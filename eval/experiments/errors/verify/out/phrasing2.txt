@@ -1,0 +1,16 @@
+card   baseline                                 phrasing 2: mAP 85.1 cvMulti 70.0 pAcc 96.1 (A 95.8 B 96.3) | all phrasings: cvMulti 74.6 pAcc 96.5
+card   KB only                                  phrasing 2: mAP 84.3 cvMulti 66.5 pAcc 94.9 (A 93.9 B 95.9) | all phrasings: cvMulti 76.8 pAcc 96.5
+card   KB only, without kb:programming          phrasing 2: mAP 85.7 cvMulti 66.5 pAcc 95.5 (A 94.8 B 96.2) | all phrasings: cvMulti 76.8 pAcc 96.7
+card   KB only, without kb:Bitcoin              phrasing 2: mAP 84.7 cvMulti 67.3 pAcc 95.0 (A 93.9 B 96.0) | all phrasings: cvMulti 77.2 pAcc 96.2
+card   KB only, without kb:eating challenges    phrasing 2: mAP 83.2 cvMulti 66.1 pAcc 94.8 (A 94.1 B 95.6) | all phrasings: cvMulti 76.6 pAcc 96.4
+card   KB only, without kb:learn Chinese        phrasing 2: mAP 84.3 cvMulti 68.6 pAcc 95.5 (A 95.2 B 95.8) | all phrasings: cvMulti 77.9 pAcc 96.8
+card   KB only, without kb:learn Spanish        phrasing 2: mAP 84.3 cvMulti 66.9 pAcc 94.9 (A 93.8 B 95.9) | all phrasings: cvMulti 77.1 pAcc 96.5
+card   KB only, without programming+Bitcoin     phrasing 2: mAP 86.1 cvMulti 68.0 pAcc 95.7 (A 94.9 B 96.4) | all phrasings: cvMulti 77.2 pAcc 96.3
+watch  baseline                                 phrasing 2: mAP 88.2 cvMulti 73.0 pAcc 96.1 (A 95.8 B 96.3) | all phrasings: cvMulti 76.0 pAcc 96.7
+watch  KB only                                  phrasing 2: mAP 87.7 cvMulti 70.2 pAcc 95.8 (A 95.1 B 96.5) | all phrasings: cvMulti 80.8 pAcc 97.2
+watch  KB only, without kb:programming          phrasing 2: mAP 88.5 cvMulti 69.8 pAcc 96.3 (A 96.1 B 96.5) | all phrasings: cvMulti 80.4 pAcc 97.2
+watch  KB only, without kb:Bitcoin              phrasing 2: mAP 88.0 cvMulti 70.0 pAcc 95.4 (A 94.1 B 96.6) | all phrasings: cvMulti 80.8 pAcc 97.1
+watch  KB only, without kb:eating challenges    phrasing 2: mAP 87.0 cvMulti 68.6 pAcc 96.0 (A 95.8 B 96.2) | all phrasings: cvMulti 80.3 pAcc 97.1
+watch  KB only, without kb:learn Chinese        phrasing 2: mAP 87.7 cvMulti 71.4 pAcc 96.4 (A 96.2 B 96.5) | all phrasings: cvMulti 81.3 pAcc 97.3
+watch  KB only, without kb:learn Spanish        phrasing 2: mAP 87.7 cvMulti 70.7 pAcc 96.2 (A 95.8 B 96.6) | all phrasings: cvMulti 81.0 pAcc 97.2
+watch  KB only, without programming+Bitcoin     phrasing 2: mAP 88.9 cvMulti 71.1 pAcc 95.8 (A 95.1 B 96.5) | all phrasings: cvMulti 80.5 pAcc 96.9

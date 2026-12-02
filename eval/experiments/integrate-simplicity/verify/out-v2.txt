@@ -1,0 +1,49 @@
+=== A. band invariants (final.mjs, all 7,740 pairs per variant) ===
+  channel, real feeds           base≠card score: 0  band≠[tau−1,tau) of card score: 0  moved outside band: 0  lowered: 0  | in band 739, moved 462, lifted over tau 99
+  channel, feeds swapped (+7)   base≠card score: 0  band≠[tau−1,tau) of card score: 0  moved outside band: 0  lowered: 0  | in band 739, moved 275, lifted over tau 77
+  channel, feeds swapped (+41)  base≠card score: 0  band≠[tau−1,tau) of card score: 0  moved outside band: 0  lowered: 0  | in band 739, moved 165, lifted over tau 17
+  channel, no feeds             base≠card score: 0  band≠[tau−1,tau) of card score: 0  moved outside band: 0  lowered: 0  | in band 739, moved 0, lifted over tau 0
+  watch+transcript, real transcripts           base≠watch score: 0  band≠|w−tau|<0.5: 0  moved outside band: 0  | in band 459, moved 433, crossed up 11, down 76
+  watch+transcript, transcripts swapped (+13)  base≠watch score: 0  band≠|w−tau|<0.5: 0  moved outside band: 0  | in band 459, moved 433, crossed up 28, down 108
+  watch+transcript, transcripts swapped (+77)  base≠watch score: 0  band≠|w−tau|<0.5: 0  moved outside band: 0  | in band 459, moved 433, crossed up 11, down 134
+  watch+transcript, no transcripts             base≠watch score: 0  band≠|w−tau|<0.5: 0  moved outside band: 0  | in band 459, moved 0, crossed up 0, down 0
+  watch+all, real transcripts           base≠watch score: 0  band≠|w−tau|<0.5: 0  moved outside band: 0  | in band 459, moved 433, crossed up 11, down 76
+  watch+all, transcripts swapped (+13)  base≠watch score: 0  band≠|w−tau|<0.5: 0  moved outside band: 0  | in band 459, moved 433, crossed up 28, down 108
+  watch+all, transcripts swapped (+77)  base≠watch score: 0  band≠|w−tau|<0.5: 0  moved outside band: 0  | in band 459, moved 433, crossed up 11, down 134
+  watch+all, no transcripts             base≠watch score: 0  band≠|w−tau|<0.5: 0  moved outside band: 0  | in band 459, moved 0, crossed up 0, down 0
+
+=== B. missing fields (final.mjs, fixed tau) ===
+  card (all fields)                              F1@tau  79.9          cvAll  78.4  persona  96.8 / shown   4.9 / hidden  19.5
+  card+channel (all fields)                      F1@tau  84.0          cvAll  83.1  persona  97.1 / shown   4.3 / hidden  10.7
+  watch (all fields)                             F1@tau  86.0          cvAll  85.0  persona  97.6 / shown   3.5 / hidden   8.0
+  watch+transcript (all fields)                  F1@tau  88.7          cvAll  88.2  persona  98.2 / shown   3.3 / hidden   8.4
+  watch, no tags (description fallback for all)  F1@tau  83.3 ( -2.8)  cvAll  82.2  persona  97.2 / shown   4.1 / hidden  10.7
+  watch+transcript, no tags                      F1@tau  86.2 ( -2.5)  cvAll  85.5  persona  97.9 / shown   3.8 / hidden  10.9
+  watch, no description                          F1@tau  85.5 ( -0.5)  cvAll  84.3  persona  97.5 / shown   3.4 / hidden   9.7
+  watch, neither tags nor description            F1@tau  79.9 ( -6.2)  cvAll  78.4  persona  96.8 / shown   4.9 / hidden  19.5
+  watch+transcript, neither                      F1@tau  82.8 ( -5.9)  cvAll  83.2  persona  97.5 / shown   4.2 / hidden  17.6
+  watch+transcript, no transcript                F1@tau  86.0 ( -2.7)  cvAll  85.0  persona  97.6 / shown   3.5 / hidden   8.0
+  card+channel, no channel feeds                 F1@tau  79.9 ( -4.1)  cvAll  78.4  persona  96.8 / shown   4.9 / hidden  19.5
+  watch with neither tags nor description: 0 of 7740 scores differ from the card tier
+  watch+transcript with no transcript: 0 of 7740 scores differ from the watch tier
+  card+channel with no channel feeds: 0 of 7740 scores differ from the card tier
+  watch+all with null fields: 0 of 7740 scores differ from the card tier
+  empty channel name, card: ok, NaN scores 0
+  empty channel name, card+channel: ok, NaN scores 0
+  empty channel name, watch+all: ok, NaN scores 0
+  empty title and channel, card: finite 0/1440, −Infinity 1440, NaN 0, ≥ tau 0
+  empty title and channel, card+channel: finite 0/1440, −Infinity 1440, NaN 0, ≥ tau 0
+  empty title and channel, watch: finite 1440/1440, −Infinity 0, NaN 0, ≥ tau 98
+  empty title and channel, watch+all: finite 1440/1440, −Infinity 0, NaN 0, ≥ tau 91
+
+=== C. placebo evidence (final.mjs, fixed tau): the gain must vanish ===
+  card                                           F1@tau  79.9          cvAll  78.4  persona  96.8 / shown   4.9 / hidden  19.5
+  card+channel, real feeds                       F1@tau  84.0 ( +4.1)  cvAll  83.1  persona  97.1 / shown   4.3 / hidden  10.7
+  card+channel, another channel's feed (+7)      F1@tau  78.1 ( -1.8)  cvAll  77.3  persona  96.1 / shown   5.3 / hidden  17.4
+  card+channel, another channel's feed (+41)     F1@tau  78.9 ( -1.0)  cvAll  77.7  persona  96.6 / shown   5.0 / hidden  19.5
+  card+channel, another channel's feed (+89)     F1@tau  77.5 ( -2.3)  cvAll  76.5  persona  96.2 / shown   5.4 / hidden  19.7
+  watch                                          F1@tau  86.0          cvAll  85.0  persona  97.6 / shown   3.5 / hidden   8.0
+  watch+transcript, real                         F1@tau  88.7 ( +2.7)  cvAll  88.2  persona  98.2 / shown   3.3 / hidden   8.4
+  watch+transcript, another video's (+13)        F1@tau  82.6 ( -3.4)  cvAll  81.3  persona  97.4 / shown   4.3 / hidden  14.5
+  watch+transcript, another video's (+77)        F1@tau  82.9 ( -3.1)  cvAll  82.1  persona  97.7 / shown   4.0 / hidden  16.0
+  watch+transcript, another video's (+131)       F1@tau  83.1 ( -2.9)  cvAll  82.3  persona  97.8 / shown   4.1 / hidden  16.0

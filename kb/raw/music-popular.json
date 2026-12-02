@@ -1,0 +1,296 @@
+[
+  {
+    "name": "pop music",
+    "aliases": ["pop", "pop songs", "top 40", "chart hits", "mainstream pop"],
+    "terms": ["Billboard Hot 100", "Taylor Swift", "Ariana Grande", "Dua Lipa", "Sabrina Carpenter", "Olivia Rodrigo", "The Weeknd", "pop girlies", "Billie Eilish", "song of the summer", "Chappell Roan", "Max Martin"],
+    "examples": ["Sabrina Carpenter - new single (Official Audio)", "Every Hot 100 number one of the year, ranked", "Why does every chorus sound like this now?", "Dua Lipa's best vocals on tour", "Top 40 hits this week - chart countdown", "The Max Martin formula that built 25 number ones", "Ranking Taylor Swift eras from worst to best", "Song of the summer contenders nobody saw coming"]
+  },
+  {
+    "name": "hip hop",
+    "aliases": ["rap", "rap music", "hip-hop", "hiphop", "hip hop music"],
+    "terms": ["Kendrick Lamar", "Drake", "J. Cole", "Travis Scott", "freestyle cypher", "trap music", "boom bap", "mixtape", "XXL Freshman", "Metro Boomin", "Tyler, the Creator", "On The Radar freestyle"],
+    "examples": ["Kendrick Lamar - new track (Official Audio)", "The 10 hardest verses of the decade", "XXL Freshman cypher, every bar broken down", "Why boom bap is making a comeback", "J. Cole freestyle over a classic Dilla beat", "Ranking every Travis Scott album", "This underground MC out-rapped everyone on the posse cut", "Best flows of the year so far"]
+  },
+  {
+    "name": "rap beef",
+    "aliases": ["diss tracks", "rap drama", "rapper feuds", "hip hop beef", "rap feud"],
+    "terms": ["diss track", "Drake vs Kendrick", "Not Like Us", "DJ Akademiks", "subliminal shots", "response track", "ghostwriter allegations", "No Jumper", "Meet the Grahams", "Hit Em Up", "rap beef timeline", "Ether vs Takeover"],
+    "examples": ["He just dropped a RESPONSE and it's brutal", "Drake vs Kendrick: the full timeline", "Every subliminal shot you missed in the new verse", "Akademiks goes off on stream after the diss", "Who actually won? Scoring every track round by round", "Rapper exposes label on Instagram Live", "The feud that ended a career in 48 hours", "Ghostwriter allegations just got way worse"]
+  },
+  {
+    "name": "drill music",
+    "aliases": ["drill", "drill rap", "drill songs", "drill tracks"],
+    "terms": ["UK drill", "Chicago drill", "Brooklyn drill", "Pop Smoke", "Central Cee", "Chief Keef", "Digga D", "Plugged In Fumez", "Mixtape Madness", "sliding 808s", "Kay Flock", "Daily Duppy"],
+    "examples": ["Central Cee - Daily Duppy (part 2)", "Plugged In with Fumez the Engineer, new episode", "How Chief Keef changed Chicago at 16", "Pop Smoke and the Brooklyn sound: where it came from", "Bronx sample tracks that took over 2022", "Sliding 808s and dark piano loops, 1 hour mix", "Scoreboard lyrics decoded: why police want these videos banned", "UK vs NY: who really does it better?"]
+  },
+  {
+    "name": "rock music",
+    "aliases": ["rock", "rock bands", "rock and roll", "rock songs", "rock n roll"],
+    "terms": ["Foo Fighters", "Nirvana", "Linkin Park", "Red Hot Chili Peppers", "Guns N' Roses", "AC/DC", "greatest guitar riffs", "grunge", "alternative rock", "arena rock", "Rock Hall induction", "power ballad"],
+    "examples": ["The 20 greatest guitar riffs ever recorded", "Foo Fighters full set, Glastonbury", "Is guitar-driven radio actually dead?", "How grunge killed hair bands overnight", "Linkin Park's comeback show, front to back", "Hall of Fame snubs that make no sense", "Nirvana at Reading 1992, the complete headline set", "Power ballads that defined arena shows in the 80s"]
+  },
+  {
+    "name": "classic rock",
+    "aliases": ["classic rock music", "classic rock songs", "classic rock hits", "classic rock bands", "dad rock"],
+    "terms": ["Led Zeppelin", "Pink Floyd", "The Rolling Stones", "The Beatles", "The Who", "Fleetwood Mac", "Jimi Hendrix", "Creedence Clearwater Revival", "Queen", "Hotel California", "Lynyrd Skynyrd", "Deep Purple"],
+    "examples": ["Why Led Zeppelin never reunited", "Pink Floyd deep cuts you have never heard", "Queen - Live at Wembley 1986 (remastered)", "Greatest hits of the 70s: 3 hours of FM radio staples", "The isolated vocals on Gimme Shelter will give you chills", "Fleetwood Mac's Rumours: every song born from a breakup", "Jimi Hendrix at Woodstock, full restored set", "Songs your dad cranked in the garage, ranked"]
+  },
+  {
+    "name": "heavy metal",
+    "aliases": ["metal", "metal music", "metal bands", "metal songs"],
+    "terms": ["Metallica", "Slipknot", "Iron Maiden", "death metal", "black metal", "metalcore", "metal breakdowns", "blast beats", "Wacken Open Air", "djent", "thrash metal", "guttural vocals"],
+    "examples": ["Metallica - Master of Puppets live in Moscow", "The heaviest breakdowns of the year", "Black vs death vs thrash: subgenres for newcomers", "Slipknot drum cam, full song", "Is djent still a thing?", "Wacken Open Air full Iron Maiden set", "Ranking every Big Four thrash album", "This vocalist's gutturals should not be humanly possible"]
+  },
+  {
+    "name": "punk rock",
+    "aliases": ["punk", "punk music", "punk bands", "punk songs"],
+    "terms": ["Green Day", "blink-182", "The Ramones", "Sex Pistols", "The Clash", "Dead Kennedys", "Black Flag", "hardcore punk", "skate punk", "pop punk", "Bad Religion", "Warped Tour"],
+    "examples": ["Green Day - Dookie full album live", "Why Warped Tour mattered so much", "The Ramones at CBGB, 1977 footage", "blink-182 reunion show highlights", "London Calling at 45: why The Clash still matter", "How hardcore shows work: pits, stage dives, etiquette", "Dead Kennedys vs the censors: the trial that nearly ended them", "Skate punk bands that deserved to be huge"]
+  },
+  {
+    "name": "emo",
+    "aliases": ["emo music", "emo songs", "emo bands", "emo rock", "emo pop punk"],
+    "terms": ["My Chemical Romance", "Paramore", "Fall Out Boy", "Panic! at the Disco", "Midwest emo", "When We Were Young", "emo night", "Taking Back Sunday", "American Football", "Pierce the Veil", "Dashboard Confessional", "scene kid"],
+    "examples": ["My Chemical Romance return tour, front row", "Late night anthems that still hit: a 2005 mixtape", "Midwest twinkly riffs that sound like a rainy parking lot", "Paramore - full set at When We Were Young", "Ranking every Fall Out Boy album, a 2005 kid's verdict", "Why 2000s scene kids never really grew out of it", "Songs that made you cry in your MySpace era", "American Football's house: the story behind that album cover"]
+  },
+  {
+    "name": "indie music",
+    "aliases": ["indie", "indie rock", "indie pop", "indie songs", "indie bands", "indie alternative"],
+    "terms": ["KEXP session", "Phoebe Bridgers", "Arctic Monkeys", "Tame Impala", "bedroom pop", "shoegaze", "dream pop", "Mac DeMarco", "The Strokes", "Mitski", "Bon Iver", "Alex G"],
+    "examples": ["Mitski: Tiny Desk Concert", "Shoegaze is back and Gen Z did it", "Tame Impala - full KEXP performance", "Bedroom pop artists with under 10k listeners", "The Strokes and the NYC scene of 2001", "Arctic Monkeys albums, worst to best", "Dream pop for rainy afternoons", "Small bands you will brag about knowing first"]
+  },
+  {
+    "name": "EDM",
+    "aliases": ["electronic dance music", "electronic music", "dance music", "rave music", "EDM music"],
+    "terms": ["Tomorrowland", "Martin Garrix", "big room drop", "future bass", "Skrillex", "Ultra Music Festival", "Avicii", "EDC Las Vegas", "mainstage set", "Monstercat", "Calvin Harris", "David Guetta"],
+    "examples": ["Martin Garrix live at Tomorrowland mainstage", "The biggest drops of festival season", "Avicii tribute mix - his greatest melodies", "Future bass mix for late night drives", "Ultra Miami aftermovie", "Skrillex b2b Fred again, full surprise set", "David Guetta closes EDC Las Vegas, kineticFIELD 4K", "Monstercat best of the year album mix"]
+  },
+  {
+    "name": "house music",
+    "aliases": ["house", "house mix", "house tracks", "house music mix"],
+    "terms": ["Chicago house", "deep house", "tech house", "Defected Records", "Fisher", "John Summit", "melodic house", "Keinemusik", "afro house", "Frankie Knuckles", "Black Coffee", "Solomun"],
+    "examples": ["Deep grooves for a sunset rooftop - 2 hour mix", "Keinemusik live from the pyramids", "How Chicago invented the four on the floor sound", "Fisher at Hi Ibiza, full set", "Afro and melodic selections, summer edition", "Defected Records weekend warm-up", "John Summit b2b Dom Dolla at Madison Square Garden", "Black Coffee - Ibiza closing party"]
+  },
+  {
+    "name": "techno",
+    "aliases": ["techno music", "techno mix", "techno set", "techno rave"],
+    "terms": ["Berghain", "Charlotte de Witte", "Amelie Lens", "acid techno", "Detroit techno", "hard techno", "HOR Berlin", "Awakenings", "warehouse rave", "Drumcode", "peak time techno", "hardgroove"],
+    "examples": ["Charlotte de Witte at Awakenings, full set", "What actually happens inside Berghain?", "Dark warehouse mix, 140 BPM, no talking", "Amelie Lens closing set, sunrise", "How Detroit invented the future in 1988", "HOR Berlin - 1 hour of hardgroove", "Acid 303 lines that melt your brain", "Peak time selections from Drumcode"]
+  },
+  {
+    "name": "trance",
+    "aliases": ["trance music", "trance mix", "trance songs", "trance classics"],
+    "terms": ["Armin van Buuren", "A State of Trance", "psytrance", "uplifting trance", "Above & Beyond", "Anjunabeats", "Paul van Dyk", "vocal trance", "Adagio for Strings", "Group Therapy radio", "138 BPM", "Goa trance"],
+    "examples": ["A State of Trance episode 1200, full broadcast", "Golden era anthems, 1998 to 2004, on vinyl", "Armin van Buuren 5 hour solo set, Amsterdam", "Uplifting vocal mix for when you need to feel something", "Psytrance at Ozora: sunrise on the main floor", "Above & Beyond Group Therapy, the push the button moment", "Why Adagio for Strings still destroys every dancefloor", "138 BPM selections, no breakdown under two minutes"]
+  },
+  {
+    "name": "drum and bass",
+    "aliases": ["dnb", "drum n bass", "d&b", "drum & bass", "DnB mix"],
+    "terms": ["liquid dnb", "174 BPM", "Chase and Status", "Sub Focus", "jump up dnb", "Amen break", "neurofunk", "Hospital Records", "Hedex", "UKF Drum & Bass", "Let It Roll", "junglist"],
+    "examples": ["Liquid mix to study and relax, 174 BPM", "Chase and Status live on a rooftop in London", "The Amen break: six seconds that changed music", "Jump up bangers, Hedex style", "Sub Focus full set at Let It Roll", "90s jungle classics on vinyl", "Neurofunk selections that rattle your skull", "Hospital Records 2 hour label showcase"]
+  },
+  {
+    "name": "dubstep",
+    "aliases": ["dubstep music", "dubstep mix", "dubstep drops", "brostep"],
+    "terms": ["Excision", "Subtronics", "wobble bass", "Lost Lands", "UKF Dubstep", "riddim dubstep", "tearout", "Skream and Benga", "Virtual Riot", "deep 140", "Zeds Dead", "Rusko"],
+    "examples": ["Excision at Lost Lands, full set 4K", "Filthiest drops of the month", "Subtronics - Cyclops Army mix", "From Croydon to stadiums: how wobble bass took over", "Riddim for breaking your neck", "Deep 140 selections, Skream era classics", "Virtual Riot plays unreleased IDs", "Tearout mix that will wreck your subwoofer"]
+  },
+  {
+    "name": "kpop",
+    "aliases": ["k-pop", "Korean pop", "K pop", "kpop idols", "Korean idol groups"],
+    "terms": ["BTS", "BLACKPINK", "comeback stage", "fancam", "NewJeans", "Stray Kids", "dance practice", "M Countdown", "bias wrecker", "HYBE", "TWICE", "debut showcase"],
+    "examples": ["Stray Kids comeback stage on M Countdown", "NewJeans dance practice (fix cam)", "Every 4th gen girl group debut, ranked", "BTS Jungkook fancam hits 100 million views", "My bias list changed after this era", "HYBE vs SM vs JYP: who runs the industry?", "TWICE world tour encore, full fancam", "Idols who trained the longest before debut"]
+  },
+  {
+    "name": "J-pop",
+    "aliases": ["jpop", "J pop", "Japanese pop", "Japanese pop music", "J-pop songs"],
+    "terms": ["YOASOBI", "Kenshi Yonezu", "Ado", "city pop", "Mariya Takeuchi", "Official HIGE DANdism", "THE FIRST TAKE", "Oricon chart", "Fujii Kaze", "AKB48", "Vaundy", "King Gnu"],
+    "examples": ["YOASOBI - Idol / THE FIRST TAKE", "City pop summer drive, 80s Tokyo", "Ado live at Budokan, full performance", "Kenshi Yonezu songs ranked by a longtime fan", "Why Plastic Love went viral 35 years later", "Fujii Kaze piano session", "Oricon weekly top 20 countdown", "King Gnu and Vaundy: the new Tokyo sound"]
+  },
+  {
+    "name": "reggaeton",
+    "aliases": ["regueton", "reggaeton music", "reggaeton mix", "musica urbana", "urbano latino"],
+    "terms": ["Bad Bunny", "Karol G", "Daddy Yankee", "dembow", "J Balvin", "perreo", "Feid", "Rauw Alejandro", "Latin trap", "Bizarrap session", "Ozuna", "Don Omar"],
+    "examples": ["Bad Bunny - new single (Video Oficial)", "Perreo mix for the weekend, old school edition", "Bizarrap Music Session with Rauw Alejandro", "Karol G stadium tour, full show", "How the dembow rhythm conquered the world", "Daddy Yankee farewell concert highlights", "Feid and Ozuna collab nobody expected", "2000s classics: Don Omar, Wisin y Yandel, Tego Calderon"]
+  },
+  {
+    "name": "Latin music",
+    "aliases": ["Latin songs", "Latin hits", "Latino music", "musica latina", "Spanish language music"],
+    "terms": ["Shakira", "salsa romantica", "bachata", "cumbia", "regional Mexican", "corridos tumbados", "Peso Pluma", "Romeo Santos", "Marc Anthony", "Latin Grammys", "Luis Miguel", "Selena Quintanilla"],
+    "examples": ["Shakira stadium tour, opening night full show", "Bachata mix for dancing all night: Romeo Santos, Aventura, Prince Royce", "How corridos tumbados took regional Mexican to number one", "Marc Anthony live at Madison Square Garden, full concert", "Cumbia classics every quinceanera DJ plays", "Latin Grammys: best performances of the night", "Luis Miguel's greatest boleros, remastered", "Peso Pluma and the new wave from Guadalajara"]
+  },
+  {
+    "name": "country music",
+    "aliases": ["country", "country songs", "country western", "Nashville country"],
+    "terms": ["Morgan Wallen", "Luke Combs", "Grand Ole Opry", "Chris Stapleton", "Zach Bryan", "honky tonk", "outlaw country", "George Strait", "CMA Awards", "Dolly Parton", "red dirt", "pedal steel"],
+    "examples": ["Luke Combs - new single (Official Video)", "Chris Stapleton stuns the Grand Ole Opry", "Honky tonk classics for a back road drive", "Zach Bryan live at Red Rocks", "Why Nashville radio hates outlaw artists", "Morgan Wallen album ranked track by track", "CMA Awards performance everyone is talking about", "Dolly Parton stories behind her biggest songs"]
+  },
+  {
+    "name": "R&B",
+    "aliases": ["rnb", "R&B music", "rhythm and blues", "R&B and soul", "soul music"],
+    "terms": ["SZA", "Frank Ocean", "slow jams", "Usher", "Motown", "D'Angelo", "Brent Faiyaz", "90s R&B", "Marvin Gaye", "Summer Walker", "neo soul", "Daniel Caesar"],
+    "examples": ["SZA - A COLORS SHOW", "90s slow jams for late nights", "Why Frank Ocean disappeared", "Usher medley, Super Bowl halftime", "Motown classics, Marvin Gaye to Stevie Wonder", "Brent Faiyaz unreleased tracks compilation", "The vocal runs on this bridge are unreal", "Neo soul Sunday: D'Angelo, Erykah Badu and more"]
+  },
+  {
+    "name": "reggae",
+    "aliases": ["reggae music", "reggae songs", "reggae mix", "reggae and dancehall"],
+    "terms": ["Bob Marley", "roots reggae", "dancehall riddim", "dub plates", "Vybz Kartel", "sound system clash", "Rastafari", "Sean Paul", "Chronixx", "Popcaan", "one drop rhythm", "Peter Tosh"],
+    "examples": ["Bob Marley and the Wailers - live at the Rainbow", "Roots and culture mix for a Sunday morning", "Dancehall bashment mix, Vybz Kartel to Popcaan", "How Kingston sound systems invented DJ culture", "Chronixx full set at Rototom Sunsplash", "King Tubby dub plates on vinyl", "The one drop rhythm that defines the island", "From ska to rocksteady: a 60s Jamaica timeline"]
+  },
+  {
+    "name": "afrobeats",
+    "aliases": ["afrobeat", "afro pop", "afrobeats mix", "afrobeats songs", "Naija music"],
+    "terms": ["Burna Boy", "Wizkid", "Davido", "Rema", "Tems", "Asake", "Ayra Starr", "Naija hits", "Fela Kuti", "Afro Nation", "CKay", "Fireboy DML"],
+    "examples": ["Burna Boy - new single (Official Video)", "Naija party mix, non-stop hits", "Asake sells out the O2: full show", "Wizkid vs Davido: who has the better catalog?", "Rema and Ayra Starr live in London", "How Lagos took over global charts", "Tems NPR Tiny Desk", "Fela Kuti and the sound that started it all"]
+  },
+  {
+    "name": "amapiano",
+    "aliases": ["amapiano music", "amapiano mix", "amapiano songs", "yanos"],
+    "terms": ["log drum", "Kabza De Small", "DJ Maphorisa", "Scorpion Kings", "Uncle Waffles", "Tyla", "Focalistic", "private school piano", "Major League DJz", "Tshwala Bam", "Kelvin Momo", "Balcony Mix Africa"],
+    "examples": ["Log drum selections from Johannesburg, 2 hour mix", "Uncle Waffles shuts down Boiler Room", "Scorpion Kings live: Kabza De Small and DJ Maphorisa", "Private school piano for a slow Sunday", "How a Pretoria township sound went global", "Major League DJz Balcony Mix, Africa edition", "The dance challenge every South African wedding is doing", "Tyla's rise: from Joburg to the Grammys"]
+  },
+  {
+    "name": "Bollywood songs",
+    "aliases": ["Bollywood music", "Hindi songs", "Hindi film songs", "Indian film music", "Bollywood hits"],
+    "terms": ["Arijit Singh", "A.R. Rahman", "T-Series", "Shreya Ghoshal", "item song", "Pritam", "audio jukebox", "Kishore Kumar", "Lata Mangeshkar", "full video song", "Sonu Nigam", "Kumar Sanu"],
+    "examples": ["Arijit Singh romantic hits - audio jukebox", "Full video song | T-Series new release", "90s evergreen melodies, Kumar Sanu and Alka Yagnik", "A.R. Rahman live in concert, full show", "Best wedding sangeet dance numbers", "Shreya Ghoshal unplugged medley", "Kishore Kumar golden collection", "Sonu Nigam vs Arijit Singh: two eras of playback singing"]
+  },
+  {
+    "name": "lofi",
+    "aliases": ["lo-fi", "lofi hip hop", "lofi beats", "chillhop", "study beats"],
+    "terms": ["Lofi Girl", "beats to study to", "chill beats", "24/7 lofi radio", "jazzhop", "vinyl crackle", "Chillhop Music", "Nujabes", "tape hiss", "lofi rain", "College Music", "sleepy beats"],
+    "examples": ["beats to relax/study to - 24/7 radio", "Rainy night in Tokyo, chill instrumentals 3 hours", "Cozy coffee shop jazzhop for deep focus", "1 AM coding session - mellow tape beats", "Chillhop Essentials, autumn edition", "Nujabes and the origins of the study-beat sound", "Sleepy instrumentals with vinyl crackle", "Sunday morning mellow mix, no ads"]
+  },
+  {
+    "name": "synthwave",
+    "aliases": ["retrowave", "outrun", "outrun music", "80s synth music", "synthwave mix"],
+    "terms": ["The Midnight", "Kavinsky", "neon grid", "Carpenter Brut", "Perturbator", "FM-84", "darksynth", "NewRetroWave", "Gunship", "Timecop1983", "chillsynth", "Miami Nights 1984"],
+    "examples": ["Night drive through neon Miami - 2 hour mix", "The Midnight - live full concert", "Outrun classics: Kavinsky, FM-84, Timecop1983", "Darksynth for cyberpunk workouts", "NewRetroWave best of the year", "Why the 80s sound came back", "Carpenter Brut vs Perturbator: who is heavier?", "Chillsynth for late night coding"]
+  },
+  {
+    "name": "phonk",
+    "aliases": ["drift phonk", "phonk music", "Brazilian phonk", "phonk mix"],
+    "terms": ["cowbell phonk", "Kordhell", "Memphis rap samples", "gym phonk", "drift edit", "DVRST", "funk mandelao", "sigma edit", "aggressive phonk", "MoonDeity", "Montagem", "Interworld"],
+    "examples": ["Aggressive cowbell mix for the gym", "Drift edit playlist, midnight Tokyo", "Kordhell - Murder In My Mind (slowed)", "Brazilian funk mandelao bangers", "How Memphis tapes became a TikTok genre", "Sigma grindset playlist 1 hour", "DVRST and Interworld night ride mix", "Hardest bass tracks for a new PR"]
+  },
+  {
+    "name": "nightcore",
+    "aliases": ["nightcore songs", "nightcore mix", "sped up songs", "sped up versions", "sped up tiktok songs"],
+    "terms": ["sped up version", "pitched up", "switching vocals", "nightcore gaming mix", "sped up TikTok audios", "chipmunk version", "nightcore lyrics", "sped up playlist", "nightcore remix", "speed up songs"],
+    "examples": ["Nightcore - Angel With A Shotgun (Lyrics)", "Viral TikTok audios (sped up) 1 hour", "Switching vocals mashup, 12 songs in 4 minutes", "Pitched up hits that feel like 2016", "Gaming mix 2026: 1 hour of high-energy anime-voice remixes", "Sped up version of that song stuck in your head", "Chipmunk version but it actually slaps", "Best speed edits of 2010s pop, full playlist"]
+  },
+  {
+    "name": "slowed and reverb",
+    "aliases": ["slowed + reverb", "slowed reverb", "slowed songs", "slowed down songs", "slowed and reverbed", "daycore"],
+    "terms": ["slowed with rain", "slowed to perfection", "slowed 1 hour", "chopped and screwed", "DJ Screw", "ultra slowed", "super slowed", "slowed playlist", "playing in another room", "sad slowed songs", "slowed TikTok version", "reverb edit"],
+    "examples": ["slowed + reverb to stare at the ceiling", "Daycore: sad songs but slower", "this song but it's playing in another room and it's raining", "The Weeknd - After Hours (slowed to perfection)", "Chopped and screwed classics, DJ Screw style", "ultra slowed TikTok hits for 3 AM thoughts", "songs that feel like driving home alone at night", "1 hour of dreamy reverb edits to fall asleep to"]
+  },
+  {
+    "name": "AI music",
+    "aliases": ["AI songs", "AI covers", "AI generated music", "AI song covers", "AI music covers"],
+    "terms": ["AI cover", "Suno AI", "Udio", "AI generated song", "RVC voice model", "AI Drake", "AI presidents sing", "Plankton AI cover", "AI voice clone", "AI Frank Sinatra", "made with Suno", "fake AI band"],
+    "examples": ["Plankton sings Skyfall (AI Cover)", "I made a full album with Suno in one afternoon", "What if Frank Sinatra sang a 2020s rap hit?", "This band has a million listeners and does not exist", "Presidents rank and sing pop punk classics", "50s Motown version of a trap anthem, fully generated", "Can you tell which of these songs was made by a machine?", "Udio vs Suno: same prompt, which track sounds real?"]
+  },
+  {
+    "name": "Christmas music",
+    "aliases": ["Christmas songs", "holiday music", "Christmas carols", "Xmas songs", "Christmas playlist"],
+    "terms": ["Mariah Carey Christmas", "White Christmas", "Michael Buble Christmas", "Last Christmas", "Jingle Bell Rock", "Bing Crosby", "Feliz Navidad", "Christmas jazz", "Nat King Cole", "Pentatonix Christmas", "Silent Night", "Trans-Siberian Orchestra"],
+    "examples": ["It's time: Mariah defrosts for the season", "Cozy fireplace jazz for wrapping presents, 3 hours", "Top 50 holiday classics, Bing Crosby to Michael Buble", "Why Last Christmas hits number one every December", "Carols by candlelight, full choir service", "A cappella medley of December favorites", "Whamageddon survivors, how long did you last?", "Xmas party mix: Rockin' Around the Tree and more"]
+  },
+  {
+    "name": "80s music",
+    "aliases": ["80s songs", "80s hits", "80s pop", "eighties music", "1980s music"],
+    "terms": ["Michael Jackson Thriller", "Madonna", "Prince Purple Rain", "new wave", "synth-pop", "Duran Duran", "a-ha Take On Me", "Tears for Fears", "Whitney Houston", "Depeche Mode", "MTV 1980s", "hair metal"],
+    "examples": ["Greatest hits of 1984, the best year in pop?", "New wave and synth-pop mix, 2 hours of neon nostalgia", "Top of the Pops 1985, full episode", "Why Take On Me's sketch animation still looks incredible", "Songs every Gen X kid recorded off the radio", "Whitney Houston's best live vocals, 1985 to 1989", "Duran Duran, Depeche Mode, Tears for Fears: the British takeover", "Aerobics class bangers from the decade of big hair"]
+  },
+  {
+    "name": "music videos",
+    "aliases": ["official music videos", "MVs", "music video", "official videos", "music video premieres"],
+    "terms": ["Official Music Video", "Vevo", "4K remastered video", "MTV VMAs", "official visualizer", "Official MV", "music video premiere", "making of the video", "most viewed music videos", "Hype Williams", "MTV classics", "Spike Jonze"],
+    "examples": ["Dua Lipa - new single (Official Music Video)", "The Weeknd - new track (Official Visualizer)", "Most viewed clips of all time, updated", "Behind the scenes of the year's most expensive shoot", "90s MTV classics remastered in 4K", "The one-take choreography that broke the internet", "Official Video premiere - live countdown", "Hype Williams and the fisheye era"]
+  },
+  {
+    "name": "live concerts",
+    "aliases": ["concerts", "live music", "full concert", "live performances", "concert footage"],
+    "terms": ["live in concert", "world tour", "setlist", "encore", "front row", "Tiny Desk", "pro shot", "tour opening night", "stadium tour", "soundcheck", "Live Aid", "MTV Unplugged"],
+    "examples": ["Full show, pro shot 4K - opening night of the world tour", "Front row at the stadium tour, entire setlist", "Nirvana MTV Unplugged, complete", "The encore nobody expected", "Queen at Live Aid, the greatest 20 minutes ever", "Tour setlist revealed: every song, in order", "Soundcheck footage fans were never meant to see", "Tiny Desk performances with the most views"]
+  },
+  {
+    "name": "music festivals",
+    "aliases": ["music festival", "festival sets", "festival season", "music fests", "festival livestreams"],
+    "terms": ["Coachella", "Glastonbury", "Lollapalooza", "festival headliner", "lineup announcement", "Pyramid Stage", "festival livestream", "Reading and Leeds", "Primavera Sound", "camping festival", "aftermovie", "Rolling Loud"],
+    "examples": ["Coachella weekend 1 livestream, Sahara stage", "Glastonbury Pyramid Stage headliner, full set", "Lineup announcement reaction: who got robbed?", "Official aftermovie 4K", "What camping at a 5 day event is really like", "Lollapalooza day 2 highlights", "Rolling Loud chaos: the set that got cut off", "Primavera Sound survival guide and schedule clashes"]
+  },
+  {
+    "name": "album reviews",
+    "aliases": ["music reviews", "album review", "record reviews", "new album reviews", "music critic reviews"],
+    "terms": ["Anthony Fantano", "theneedledrop", "track by track", "light 7", "album ranking", "Pitchfork score", "Rate Your Music", "discography ranked", "album of the year", "worst albums", "album tier list", "sophomore slump"],
+    "examples": ["ALBUM REVIEW: is this a light 7 or a strong 4?", "Track by track thoughts on the new record", "Discography ranked, worst to best", "My 50 favorite records of the year", "Was the sophomore slump real? A second look", "Pitchfork gave this a 3.2 and they were wrong", "Rate Your Music's top 10 this year: overrated or deserved?", "Fantano's most controversial scores"]
+  },
+  {
+    "name": "music reactions",
+    "aliases": ["music reaction videos", "music reaction", "song reactions", "reaction to songs", "first time hearing"],
+    "terms": ["first time listening", "vocal coach reacts", "FIRST REACTION", "rapper reacts", "blind reaction", "producer reacts", "classical musician reacts", "No Life Shaq", "drummer reacts", "metalhead reacts to", "reaction and breakdown", "hip hop head reacts"],
+    "examples": ["FIRST TIME HEARING Pink Floyd - Comfortably Numb", "Vocal coach reacts to the highest note ever sung", "Rapper hears Eminem's fastest verse (jaw dropped)", "Gen Z kid hears Bohemian Rhapsody for the first time", "Producer reacts to BABYMETAL and loses it", "I was NOT ready for this bridge", "Opera singer analyzes a death growl", "Drummer reacts to Danny Carey's isolated drum cam"]
+  },
+  {
+    "name": "cover songs",
+    "aliases": ["covers", "song covers", "cover versions", "music covers", "covers of songs"],
+    "terms": ["acoustic cover", "cover by", "piano cover", "Postmodern Jukebox", "a cappella", "Pentatonix", "metal cover", "busking cover", "duet cover", "loop pedal cover", "fingerstyle guitar cover", "Boyce Avenue"],
+    "examples": ["Someone Like You - Adele (acoustic cover)", "What if this pop hit was a metal song?", "20 songs in 5 minutes, a cappella mashup", "Postmodern Jukebox turns Radiohead into 1920s swing", "One take, one loop pedal, one street corner", "Sisters sing a three part harmony of Hallelujah", "Boyce Avenue acoustic sessions vol. 9", "This reimagined version is better than the original"]
+  },
+  {
+    "name": "karaoke",
+    "aliases": ["karaoke songs", "karaoke version", "karaoke with lyrics", "karaoke tracks", "videoke"],
+    "terms": ["instrumental with lyrics", "Sing King", "lower key karaoke", "karaoke backing track", "no lead vocal", "duet karaoke", "piano karaoke", "KaraFun", "scrolling lyrics", "minus one", "female key", "karaoke night"],
+    "examples": ["Adele - Easy On Me (Instrumental with on-screen words)", "Lower key backing track for male voices", "Sing King: 2 hours of 2000s party hits", "Piano accompaniment, no vocals, female key", "Duet version - sing the second part with me", "Minus one tracks for videoke night", "Easiest songs to sing if you cannot sing", "Disney sing-along with scrolling words"]
+  },
+  {
+    "name": "DJ sets",
+    "aliases": ["DJ mixes", "DJ mix", "DJ set", "live DJ set", "DJ livestream"],
+    "terms": ["Boiler Room", "b2b set", "Cercle", "full tracklist", "CDJ-3000", "vinyl only set", "Fred again", "open format mix", "Mixmag Lab", "Essential Mix", "unreleased IDs", "closing set"],
+    "examples": ["Boiler Room London: 90 minutes, vinyl only", "Cercle - live from a hot air balloon", "b2b closing set at sunrise, full tracklist below", "Open format party mix: hip hop, dance, throwbacks", "Mixmag Lab NYC, one hour on four CDJs", "Kitchen mix with friends, all unreleased IDs", "Essential Mix of the year, complete", "The transition that made the crowd go silent"]
+  },
+  {
+    "name": "music playlists",
+    "aliases": ["playlists", "music mix", "song compilations", "song playlists"],
+    "terms": ["1 hour playlist", "throwback hits", "road trip songs", "party mix", "workout music", "2000s nostalgia", "songs you forgot", "chill vibes playlist", "summer hits", "feel good songs", "non-stop hits", "sad songs"],
+    "examples": ["Throwback hits everyone knows the words to", "Road trip songs to scream in the car", "2000s nostalgia mix, 3 hours non-stop", "Morning vibes to start your day right", "Feel good songs for cleaning the house", "Summer hits 2026 - best of the charts", "Sad songs for when it is 3 AM", "Workout motivation mix, 140 BPM"]
+  },
+  {
+    "name": "music history",
+    "aliases": ["history of music", "music documentaries", "artist documentaries", "band documentaries", "rockumentary"],
+    "terms": ["Behind the Music", "band rise and fall", "Classic Albums documentary", "one hit wonder", "band breakup", "Woodstock 1969", "recording sessions", "British Invasion", "Laurel Canyon", "27 Club", "Beatlemania", "MTV era"],
+    "examples": ["The rise and fall of the biggest band of the 90s", "Why the Beatles really broke up", "Woodstock 1969: what the film left out", "The one hit wonder who walked away from millions", "How MTV changed what a star looked like", "Inside the recording sessions for Rumours", "The 27 Club: coincidence or curse?", "Laurel Canyon: the neighborhood that wrote the 70s"]
+  },
+  {
+    "name": "lyric videos",
+    "aliases": ["lyrics videos", "song lyrics", "lyrics", "official lyric video", "songs with lyrics"],
+    "terms": ["lyric video", "with lyrics", "lyrics on screen", "lyrics English translation", "romanized lyrics", "color coded lyrics", "lyrics meaning", "Genius Verified", "misheard lyrics", "7clouds", "clean lyrics", "full lyrics"],
+    "examples": ["Benson Boone - new single (Official Lyric Video)", "Tate McRae - latest hit (Lyrics)", "Color coded Han/Rom/Eng for the new title track", "Spanish hit with English translation on screen", "What this verse actually means, line by line", "Misheard words you can never unhear", "Genius Verified: the writer explains every line", "Top hits with words on screen, 1 hour"]
+  },
+  {
+    "name": "vocaloid",
+    "aliases": ["vocaloid songs", "vocaloid music", "vocaloids", "vocalo"],
+    "terms": ["Hatsune Miku", "Kagamine Rin and Len", "DECO*27", "Project Sekai", "Magical Mirai", "Kasane Teto", "utaite cover", "Megurine Luka", "Synthesizer V", "Miku Expo", "PinocchioP", "wowaka"],
+    "examples": ["DECO*27 - new song feat. Hatsune Miku", "Magical Mirai full hologram concert", "Kasane Teto took over the charts and here is why", "Project Sekai 3D MV, full version", "Essential producers: wowaka, PinocchioP, Kikuo", "Utaite cover that surpassed the original", "Miku Expo North America crowd reaction", "A decade of Rin and Len classics, medley"]
+  },
+  {
+    "name": "anime openings",
+    "aliases": ["anime OP", "anime OPs", "anime opening songs", "anime openings and endings", "anime theme songs", "anisong"],
+    "terms": ["full opening", "ending theme", "creditless OP", "LiSA", "Aimer", "TV size", "Linked Horizon", "Unravel", "Gurenge", "Cruel Angel's Thesis", "OP and ED", "anime opening quiz"],
+    "examples": ["Top 50 OPs of the season, ranked by fans", "Creditless opening 2, 4K 60fps", "LiSA - Gurenge live at Budokan", "Guess the show from 3 seconds of its theme", "Linked Horizon performs every Attack on Titan OP live", "Every Naruto ending theme in order", "Why Unravel still gives everyone chills", "Full version vs TV size: the verses you never heard"]
+  },
+  {
+    "name": "video game soundtracks",
+    "aliases": ["game music", "video game music", "game OST", "VGM", "gaming soundtracks"],
+    "terms": ["Koji Kondo", "Nobuo Uematsu", "boss battle theme", "chiptune", "Mick Gordon", "Toby Fox", "Zelda orchestral", "Final Fantasy OST", "Game Awards orchestra", "Darren Korb", "C418", "8-bit remix"],
+    "examples": ["Relaxing Nintendo tunes for studying, 3 hours", "Why Mick Gordon's DOOM score hits so hard", "Every Final Fantasy battle theme, 1987 to now", "C418 - Minecraft Volume Alpha, complete", "Boss themes that go way harder than they needed to", "Zelda 25th anniversary symphony, full concert", "Chiptune remixes on a real Game Boy", "Toby Fox and the leitmotifs of Undertale"]
+  },
+  {
+    "name": "film scores",
+    "aliases": ["movie soundtracks", "film music", "movie scores", "film soundtracks", "movie music"],
+    "terms": ["Hans Zimmer", "John Williams", "Ennio Morricone", "main theme suite", "Howard Shore", "Interstellar theme", "Ludwig Goransson", "Star Wars score", "end credits suite", "Two Steps From Hell", "leitmotif", "Danny Elfman"],
+    "examples": ["Hans Zimmer live in Prague, full concert", "Interstellar main theme, 1 hour organ ambience", "How John Williams writes a melody you never forget", "Epic orchestral battle mix, Two Steps From Hell", "Howard Shore's Shire theme and why it makes you cry", "Ennio Morricone conducts The Ecstasy of Gold", "Ludwig Goransson breaks down the Oppenheimer violins", "Best end credits suites of the decade"]
+  }
+]

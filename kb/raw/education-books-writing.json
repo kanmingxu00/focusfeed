@@ -1,0 +1,302 @@
+[
+  {
+    "name": "SAT prep",
+    "aliases": ["SAT", "SAT preparation", "digital SAT", "SAT study", "SAT practice"],
+    "terms": ["Bluebook practice test", "College Board SAT", "SAT Reading and Writing", "SAT math section", "Desmos calculator tricks", "1600 SAT score", "SAT superscore", "PSAT/NMSQT", "National Merit Scholarship", "Khan Academy SAT", "SAT Module 2", "words in context questions"],
+    "examples": ["How I went from 1180 to 1540 in two months", "Every Desmos trick you need for Module 2", "Bluebook Practice Test 4 math walkthrough", "The grammar rules College Board tests every single time", "Is a 1400 good enough for top 20 schools?", "Hardest Reading and Writing questions from the March test", "1600 scorer reacts to your study plans", "PSAT vs the real thing: what actually changes"]
+  },
+  {
+    "name": "ACT prep",
+    "aliases": ["ACT", "ACT test prep", "ACT preparation", "ACT practice", "ACT study"],
+    "terms": ["ACT English section", "ACT science section", "ACT composite score", "36 composite", "enhanced ACT", "ACT math formulas", "ACT reading passages", "conflicting viewpoints passage", "ACT pacing strategy", "official ACT practice", "ACT superscore", "ACT writing test"],
+    "examples": ["How to finish the science section with time to spare", "From a 24 to a 34 composite: my exact schedule", "All the punctuation rules for the English section", "36 scorer solves the last 10 math questions", "Conflicting viewpoints passages made easy", "What changed with the enhanced test this year?", "Should you take the ACT or the SAT? Quick quiz", "Reading section pacing: 4 passages in 35 minutes"]
+  },
+  {
+    "name": "GRE prep",
+    "aliases": ["GRE", "GRE preparation", "GRE general test", "GRE study"],
+    "terms": ["GRE verbal reasoning", "GRE quantitative reasoning", "text completion", "sentence equivalence", "quantitative comparison", "GRE analytical writing", "ETS PowerPrep", "GRE vocabulary words", "Magoosh GRE", "GregMat", "330 GRE score", "shorter GRE"],
+    "examples": ["How I scored 335 while working full time", "50 vocabulary words that keep showing up on test day", "Quantitative comparison traps most people fall for", "PowerPrep 2 verbal section: live solve", "Text completion strategy for three-blank questions", "Do grad schools still care about this test?", "My one month study plan for a 325+", "Writing a 5.0 Issue essay in 30 minutes"]
+  },
+  {
+    "name": "GMAT prep",
+    "aliases": ["GMAT", "GMAT Focus", "GMAT preparation", "GMAT Focus Edition", "GMAT study"],
+    "terms": ["GMAT Data Insights", "data sufficiency", "GMAT critical reasoning", "GMAT quant", "GMAT verbal", "GMAT Official Guide", "705 GMAT score", "Target Test Prep", "GMAT Club", "multi-source reasoning", "GMAT official mocks", "e-GMAT"],
+    "examples": ["Data sufficiency: the only framework you need", "How I hit 715 on my second attempt", "Critical reasoning assumption questions, solved live", "Data Insights is harder than you think", "Official mock 3 debrief and score breakdown", "GMAT or GRE for business school? An honest answer", "The section order that added 30 points to my score", "Multi-source reasoning in under 2 minutes per question"]
+  },
+  {
+    "name": "LSAT prep",
+    "aliases": ["LSAT", "LSAT preparation", "LSAT study", "law school admission test"],
+    "terms": ["LSAT logical reasoning", "LSAT reading comprehension", "LSAC", "LawHub PrepTests", "170+ LSAT score", "flaw questions", "necessary assumption questions", "conditional reasoning", "7Sage", "blind review", "LSAT Argumentative Writing", "LSAT diagnostic"],
+    "examples": ["From a 152 diagnostic to a 174", "Necessary vs sufficient assumptions finally make sense", "Every flaw question type in one sitting", "Blind review is the reason I broke 170", "PrepTest 140 logical reasoning: full section walkthrough", "How to stop running out of time on reading comp", "Is the test easier without logic games?", "Conditional reasoning drills for beginners"]
+  },
+  {
+    "name": "MCAT prep",
+    "aliases": ["MCAT", "MCAT study", "MCAT preparation", "medical college admission test"],
+    "terms": ["MCAT CARS", "AAMC full length", "UWorld MCAT", "MCAT Anki deck", "chem/phys section", "bio/biochem section", "psych/soc section", "520+ MCAT score", "MCAT content review", "AAMC section bank", "Jack Westin CARS", "Kaplan MCAT books"],
+    "examples": ["How I scored a 523 in 3 months", "CARS strategy that took me from 124 to 130", "AAMC FL 4 review: every question I missed", "Amino acids you must memorize before test day", "My Anki settings for content review", "Psych/soc in 300 pages: is it enough?", "Premed study schedule while taking 18 credits", "UWorld, Kaplan, Blueprint: ranking every practice resource"]
+  },
+  {
+    "name": "bar exam",
+    "aliases": ["bar prep", "bar exam prep", "bar exam study", "passing the bar"],
+    "terms": ["MBE questions", "MEE essays", "Multistate Performance Test", "Uniform Bar Exam", "NextGen bar", "Barbri", "Themis bar review", "MPRE", "rule statements", "bar essay IRAC", "California bar exam", "bar exam results"],
+    "examples": ["How I passed the UBE on my first try", "MBE evidence questions: 20 hearsay hypotheticals", "Writing an MEE essay answer in 30 minutes", "I failed in July. Here is what I changed for February", "Barbri vs Themis: honest comparison", "The MPT format nobody practices enough", "10 weeks of study in 12 minutes", "What the NextGen format means for 2027 takers"]
+  },
+  {
+    "name": "JEE preparation",
+    "aliases": ["JEE", "IIT JEE", "JEE prep", "JEE exam", "IIT JEE preparation", "IIT entrance exam"],
+    "terms": ["JEE Main", "JEE Advanced", "IIT Bombay", "JEE PYQs", "Kota coaching", "FIITJEE", "HC Verma", "AIR 1 JEE topper", "JEE dropper year", "JoSAA counselling", "JEE Main percentile", "IIT Madras"],
+    "examples": ["AIR 37 shares his class 12 timetable", "Rotational motion PYQs: last 10 years in one shot", "Can a dropper crack Advanced in 6 months?", "HC Verma vs Irodov: which one do you need?", "Paper 2 maths was brutal this year: full solutions", "Kota hostel life: a day before the mock test", "January attempt paper analysis and expected percentile", "How many marks for IIT Bombay CSE?"]
+  },
+  {
+    "name": "NEET preparation",
+    "aliases": ["NEET", "NEET UG", "NEET exam", "NEET prep", "medical entrance exam"],
+    "terms": ["NCERT biology", "AIIMS Delhi", "government MBBS seat", "NTA NEET", "720 out of 720", "NEET PYQs", "human physiology NEET", "NEET cutoff", "NEET dropper", "NEET counselling", "Allen test series", "NEET biology MCQs"],
+    "examples": ["How I scored 705 out of 720 from a small town", "NCERT biology line by line: human physiology", "Is one year enough to get a government MBBS seat?", "Physics for medical aspirants: every formula in 3 hours", "Expected cutoff after this year's paper", "Dropper year mistakes that cost me 40 marks", "AIIMS Delhi topper's daily routine", "Inorganic chemistry NCERT tricks you will not forget"]
+  },
+  {
+    "name": "UPSC preparation",
+    "aliases": ["UPSC", "IAS preparation", "civil services exam", "UPSC CSE", "IAS exam"],
+    "terms": ["UPSC prelims", "UPSC mains", "CSAT paper", "GS Paper 2", "UPSC optional subject", "LBSNAA", "IAS officer", "Laxmikanth polity", "The Hindu editorial analysis", "mains answer writing", "UPSC interview", "current affairs for prelims"],
+    "examples": ["AIR 12 on how she cleared it in her first attempt", "Laxmikanth polity in 8 hours: full revision", "Daily editorial analysis for mains aspirants", "How to choose your optional subject", "Mock interview: engineering graduate, home state Bihar", "Prelims paper analysis and expected cutoff", "A day at LBSNAA with officer trainees", "Answer writing: the 7-5-3 rule for GS papers"]
+  },
+  {
+    "name": "A-levels",
+    "aliases": ["A level", "A levels", "A-level revision", "A-level exams", "sixth form exams"],
+    "terms": ["sixth form", "Year 13", "Year 12", "A-level results day", "UCAS predicted grades", "Further Maths", "AS level", "A*A*A grades", "Edexcel A-level maths", "AQA A-level biology", "OCR A-level chemistry", "A-level past papers"],
+    "examples": ["How I got 4 A*s: my Year 13 revision timetable", "Edexcel pure maths paper 1 walkthrough", "Opening my results live on camera", "Year 12 mistakes I would never make again", "AQA biology 6 markers: how to hit every mark point", "Predicted grades too low? What to do before UCAS", "Is Further Maths worth the pain?", "The past paper method that saved my chemistry grade"]
+  },
+  {
+    "name": "GCSE revision",
+    "aliases": ["GCSE", "GCSEs", "GCSE exams", "GCSE study"],
+    "terms": ["Year 11", "all grade 9s", "AQA English Literature", "combined science", "GCSE mocks", "Edexcel GCSE maths", "GCSE results day", "An Inspector Calls", "Seneca Learning", "GCSE predicted papers", "required practicals", "higher tier paper"],
+    "examples": ["How I got all 9s without revising 8 hours a day", "The whole of AQA biology paper 1 in 30 minutes", "An Inspector Calls: grade 9 quotes and analysis", "Year 11 mocks are next week. Do this now", "Edexcel maths higher: predicted paper walkthrough", "Opening my results envelope with my mum", "Every required practical for combined science", "Last minute English language paper 2 tips"]
+  },
+  {
+    "name": "AP exams",
+    "aliases": ["AP classes", "Advanced Placement", "AP test prep", "AP courses", "AP tests"],
+    "terms": ["AP Calculus BC", "APUSH", "AP Biology", "AP Lang", "AP FRQs", "DBQ essay", "AP score of 5", "AP Classroom", "College Board AP", "AP Physics C", "AP unit review", "AP score release"],
+    "examples": ["APUSH periods 1 to 9 in one cram session", "How to write a DBQ that earns all 7 points", "Calc BC unit 10 series review", "Ranking every AP class by difficulty", "I self-studied five of them and got all 5s", "Free response tips from a former grader", "Reacting to my scores in July", "Lang rhetorical analysis essay: line by line"]
+  },
+  {
+    "name": "IB diploma",
+    "aliases": ["IB", "International Baccalaureate", "IB program", "IBDP", "IB exams"],
+    "terms": ["Extended Essay", "TOK essay", "Internal Assessment", "CAS hours", "HL vs SL", "IB 45 points", "IB Math AA", "Theory of Knowledge", "IB Paper 1", "IB results day", "IB Chemistry HL", "IB subject choices"],
+    "examples": ["How I got a 45: subject by subject", "Writing an A-grade Extended Essay in 3 weeks", "TOK exhibition: three objects that scored 10/10", "Math AA HL paper 1 walkthrough, May session", "Picking HL and SL subjects without regretting it", "My chemistry IA got a 7. Here is the full report", "Opening my final results: did I meet my offer?", "IB vs A-levels vs AP: which is actually hardest?"]
+  },
+  {
+    "name": "study techniques",
+    "aliases": ["study tips", "how to study", "study methods", "study skills", "learning techniques"],
+    "terms": ["active recall", "spaced repetition", "Anki flashcards", "Pomodoro technique", "Feynman technique", "interleaving", "blurting method", "retrieval practice", "forgetting curve", "memory palace", "revision timetable", "exam cramming"],
+    "examples": ["Stop rereading your notes. Do this instead", "Active recall vs spaced repetition: what the evidence says", "How I memorize a whole textbook chapter in a day", "The blurting method changed my grades", "I tried the Feynman technique for 30 days", "Why you forget everything after the exam", "Building a revision timetable you will actually follow", "7 evidence-based habits of straight-A students"]
+  },
+  {
+    "name": "note-taking",
+    "aliases": ["note taking", "taking notes", "how to take notes", "note-taking methods", "note-taking system"],
+    "terms": ["Cornell method", "Zettelkasten", "Obsidian vault", "GoodNotes", "Notability", "second brain", "mind mapping", "iPad note taking", "linked notes", "lecture notes", "outline method", "aesthetic notes"],
+    "examples": ["The Cornell method in 5 minutes", "My Obsidian vault tour after 3 years", "How I take lecture notes on an iPad", "Zettelkasten for students: a simple start", "GoodNotes vs Notability: which one for uni?", "You are writing down too much in class", "Building a second brain without overcomplicating it", "Aesthetic handwritten pages: pens, layout, headers"]
+  },
+  {
+    "name": "speed reading",
+    "aliases": ["speed-reading", "how to read faster", "reading faster", "fast reading"],
+    "terms": ["words per minute", "subvocalization", "skimming and scanning", "pointer method", "reading speed test", "100 books a year", "peripheral vision reading", "photoreading", "Jim Kwik", "Evelyn Wood method", "retain what you read", "RSVP reading app"],
+    "examples": ["I tripled my words per minute in 2 weeks. Was it worth it?", "Why subvocalization is not the enemy", "How I get through 100 titles a year with a full time job", "Speed reading is a scam, says the research", "Test how fast you read in 60 seconds", "The pointer method: finish a page in 30 seconds", "How to remember everything you read", "Skim a textbook chapter in 15 minutes without missing the point"]
+  },
+  {
+    "name": "study with me",
+    "aliases": ["study with me live", "pomodoro study session", "SWM", "study stream", "real time study"],
+    "terms": ["pomodoro 50/10", "pomodoro 25/5", "real time study", "study timer", "library study ambience", "no music study", "lofi study session", "10 hour study session", "gongbang", "study livestream", "silent study session", "background study noise"],
+    "examples": ["3 hour session with 50/10 pomodoro timer and rain", "Late night library session, no music, real time", "12 hours at my desk before finals", "Gongbang: quiet morning focus with keyboard sounds", "2 hour focus block with lofi and countdown timer", "Med student real time session at 5 AM", "Cozy autumn desk, 4 x 45 minutes with breaks", "Sit down and work with me for one hour"]
+  },
+  {
+    "name": "study motivation",
+    "aliases": ["motivation to study", "study inspiration", "academic motivation", "exam motivation"],
+    "terms": ["academic comeback", "study discipline", "romanticize studying", "exam season burnout", "exam procrastination", "4 AM study routine", "academic weapon", "motivational speech for students", "straight A mindset", "academic validation", "study glow up", "productive study day"],
+    "examples": ["Watch this when you feel like giving up on your exams", "My academic comeback: from failing to top of the class", "How to become an academic weapon this semester", "Waking up at 4 AM to revise for a week", "You are not lazy, you are overwhelmed by coursework", "Romanticizing school so I stop procrastinating", "The speech every student needs before finals", "Discipline beats talent: a message for exam season"]
+  },
+  {
+    "name": "back to school",
+    "aliases": ["back-to-school", "back to school haul", "back to school shopping", "school supplies shopping"],
+    "terms": ["school supplies haul", "first day of school", "what's in my backpack", "locker organization", "school morning routine", "back to school outfits", "Target school supplies", "pencil case tour", "school night routine", "school lunch ideas", "school hacks", "supply shopping vlog"],
+    "examples": ["School supplies haul: everything I got for junior year", "What's in my backpack for sophomore year", "GRWM for the first day of 8th grade", "25 school hacks you need before September", "Shopping for supplies at Target with a $50 budget", "My 6 AM morning routine for school days", "Decorating and organizing my locker", "Outfits for the first week of high school"]
+  },
+  {
+    "name": "college admissions",
+    "aliases": ["college applications", "university admissions", "applying to college", "college apps"],
+    "terms": ["Common App essay", "Ivy Day", "early decision", "college decision reactions", "acceptance rate", "extracurriculars", "personal statement", "UCAS application", "admissions officer", "college waitlist", "stats and ECs", "financial aid package"],
+    "examples": ["Reading the Common App essay that got me into Stanford", "Decision reactions: 20 schools, all 8 Ivies", "Former admissions officer rates your extracurriculars", "Early decision vs early action: which should you pick?", "My stats, ECs and every result", "Why perfect grades still get rejected", "How to write a personal statement that is not boring", "Waitlisted at my dream school: what I did next"]
+  },
+  {
+    "name": "college vlogs",
+    "aliases": ["student life", "university vlogs", "college life", "uni vlogs", "student vlogs"],
+    "terms": ["dorm room tour", "college move-in day", "freshman year", "finals week vlog", "college day vlog", "campus tour", "freshers week", "college roommate", "dining hall food", "sorority recruitment", "first day of classes", "uni student vlog"],
+    "examples": ["A realistic day in my life at Harvard", "Move-in day: freshman dorm tour and haul", "Finals week: 3 exams in 4 days", "What I eat in a week from the dining hall", "Freshers week at a UK uni: everything that happened", "Things nobody tells you about freshman year", "Week in my life as an engineering major", "Meeting my roommate for the first time"]
+  },
+  {
+    "name": "study abroad",
+    "aliases": ["studying abroad", "exchange student", "international student", "study overseas", "semester abroad"],
+    "terms": ["exchange semester", "Erasmus", "student visa", "F-1 visa interview", "international student life", "study in Germany", "study in Canada", "host family", "DAAD scholarship", "culture shock abroad", "post-study work visa", "study in the UK"],
+    "examples": ["My Erasmus semester in Lisbon: what it really cost", "F-1 visa interview questions and my answers", "First week as an international student in Toronto", "How to get a degree in Germany for free, step by step", "Things I wish I knew before my exchange year in Seoul", "Fully funded scholarships for a master's in Europe", "Living with a host family in Japan for 10 months", "UK vs Canada vs Australia for international students"]
+  },
+  {
+    "name": "student loans",
+    "aliases": ["student debt", "student loan debt", "college debt", "student loan repayment"],
+    "terms": ["FAFSA", "student loan forgiveness", "PSLF", "income-driven repayment", "Sallie Mae", "Parent PLUS loans", "is college worth it", "rising tuition costs", "six-figure student debt", "refinancing student loans", "federal vs private loans", "degree ROI"],
+    "examples": ["I owe $148,000 for a degree I don't use", "FAFSA walkthrough: every question explained", "Is college still worth it? The numbers by major", "How I paid off $62k in 3 years on a teacher's salary", "Forgiveness update: what borrowers need to do now", "PSLF finally wiped my balance after 10 years", "Federal vs private: which to pay off first", "Why tuition keeps going up faster than everything else"]
+  },
+  {
+    "name": "law school",
+    "aliases": ["law student", "law school life", "law student vlogs", "studying law", "JD program"],
+    "terms": ["1L year", "cold calls", "Socratic method", "case briefs", "law school outlines", "law review", "Big Law recruiting", "T14 law schools", "moot court", "torts and contracts", "law school finals", "legal writing memo"],
+    "examples": ["A day in my life as a 1L at Georgetown", "How to brief a case in 10 minutes", "I got cold called on day one. Here is what happened", "Outlining for finals: my contracts outline, start to finish", "Is a T14 worth $250k in debt?", "What nobody tells you about Big Law summer associate pay", "Torts in 40 minutes: negligence from duty to damages", "Law review write-on: should you bother?"]
+  },
+  {
+    "name": "PhD life",
+    "aliases": ["PhD", "PhD vlogs", "PhD student life", "doctorate", "grad student life"],
+    "terms": ["thesis defense", "dissertation writing", "PhD advisor", "literature review", "qualifying exam", "PhD stipend", "postdoc", "first author paper", "publish or perish", "PhD applications", "PhD viva", "leaving academia"],
+    "examples": ["A week in my life as a third year doctoral student", "I defended my thesis: the full story", "How to pick an advisor without ruining five years", "Why I left academia after my postdoc", "Writing a literature review in 10 days", "Can you live on a stipend in Boston?", "Failing my qualifying exam and what came next", "Statement of purpose that got me into 6 programs"]
+  },
+  {
+    "name": "online courses",
+    "aliases": ["MOOCs", "online learning", "e-learning", "free online courses", "online classes"],
+    "terms": ["Coursera", "edX", "Udemy", "Khan Academy", "MasterClass", "professional certificate", "Skillshare", "self-paced learning", "course completion certificate", "free certification", "Google Career Certificates", "online degree"],
+    "examples": ["12 free Ivy League classes you can take from home", "Is a Coursera certificate worth anything to employers?", "I finished 30 MOOCs in a year. Here is what stuck", "Udemy vs Skillshare vs edX: where to spend your money", "How to actually finish what you enroll in", "Free certifications that look good on a resume", "Can you replace a degree with internet classes?", "Building your own curriculum from free material"]
+  },
+  {
+    "name": "university lectures",
+    "aliases": ["college lectures", "full lectures", "lecture series", "recorded lectures", "open courseware"],
+    "terms": ["MIT OpenCourseWare", "Yale Open Courses", "Stanford lecture series", "Harvard Justice course", "NPTEL lectures", "full course lecture", "lecture hall recording", "semester course playlist", "guest lecture", "Lecture 1 introduction", "Oxford lecture", "graduate seminar recording"],
+    "examples": ["Lecture 1: Introduction and course overview", "Introduction to Ancient Greek History, session 4", "The Moral Side of Murder: full class recording", "Lecture 12: The American Novel since 1945", "Professor's final class of a 40 year career", "Fall semester, week 3: Theories of justice", "Guest seminar: reading Dante in the 21st century", "Open course: Introduction to Psychology, class 7"]
+  },
+  {
+    "name": "teaching",
+    "aliases": ["teacher vlogs", "teacher life", "teaching tips", "classroom teaching", "teachers"],
+    "terms": ["classroom management", "lesson planning", "classroom setup", "first year teacher", "pedagogy", "differentiated instruction", "teacher burnout", "IEP meeting", "formative assessment", "substitute teacher", "teacher salary", "student engagement strategies"],
+    "examples": ["Classroom setup day 3: bulletin boards and seating chart", "Why I quit after 9 years in the classroom", "Classroom management strategies that work in middle school", "A first year teacher's honest paycheck breakdown", "How I plan a whole unit in one afternoon", "Day in the life of a high school English teacher", "5 formative assessment ideas that take 2 minutes", "What I wish I knew before my first day of school"]
+  },
+  {
+    "name": "accounting",
+    "aliases": ["accountancy", "accounting basics", "learn accounting", "accounting class", "bookkeeping"],
+    "terms": ["debits and credits", "journal entries", "balance sheet", "income statement", "CPA exam", "GAAP", "accounts receivable", "T-accounts", "trial balance", "Big 4 accounting", "depreciation methods", "cash flow statement"],
+    "examples": ["Debits and credits finally make sense", "The three financial statements in 15 minutes", "Journal entries for beginners: 10 worked problems", "How I passed all four CPA sections in 9 months", "Straight line vs double declining depreciation", "A day in the life of a Big 4 auditor in busy season", "Accrual vs cash basis: the difference that trips everyone up", "Closing the books: adjusting entries step by step"]
+  },
+  {
+    "name": "book reviews",
+    "aliases": ["book review", "book recommendations", "reading recommendations", "books to read"],
+    "terms": ["spoiler free book review", "five star reads", "Booker Prize", "new book releases", "literary fiction", "DNF books", "Goodreads rating", "best books this year", "debut novel", "worst books this year", "nonfiction book recommendations", "Pulitzer Prize fiction"],
+    "examples": ["I read every Booker Prize shortlist title so you don't have to", "The best novels I read this year, ranked", "Is the new Sally Rooney worth your time? Spoiler free", "5 star reads that nobody talks about", "Popular novels I could not finish", "Honest thoughts on the most hyped debut of the fall", "10 nonfiction picks that changed how I think", "The worst thing I read this year, in detail"]
+  },
+  {
+    "name": "BookTube",
+    "aliases": ["BookTuber", "book YouTube", "bookish videos", "book channel"],
+    "terms": ["book haul", "TBR pile", "monthly reading wrap up", "bookshelf tour", "book tag", "book unhaul", "Goodreads reading challenge", "special edition books", "FairyLoot unboxing", "anticipated book releases", "BookTube drama", "TBR jar"],
+    "examples": ["Huge 40 title haul from the used bookstore", "November wrap up: 14 reads and two new favorites", "Bookshelf tour: 1,200 volumes, organized by color", "Unhauling 100 titles I will never get to", "My most anticipated releases for next year", "The end of the year tag, answered honestly", "Unboxing six special editions with sprayed edges", "Setting my TBR with a spin wheel"]
+  },
+  {
+    "name": "BookTok",
+    "aliases": ["BookTok books", "TikTok books", "BookTok recommendations", "book TikTok"],
+    "terms": ["viral BookTok books", "BookTok made me read", "Colleen Hoover", "It Ends With Us", "The Song of Achilles", "Evelyn Hugo", "The Housemaid", "overhyped books", "BookTok hype", "TikTok book recommendations", "BookTok table", "BookTok drama"],
+    "examples": ["I read the 10 most viral TikTok novels so you don't have to", "Is It Ends With Us actually good? An honest reread", "Buying everything on the Barnes & Noble viral table", "TikTok made me read it: hits and massive misses", "I read every Colleen Hoover title in a month", "The Song of Achilles destroyed me, as promised", "Overhyped or deserved? Rating 15 viral reads", "BookTok ruined reading: a rant"]
+  },
+  {
+    "name": "reading vlogs",
+    "aliases": ["reading vlog", "read with me", "readathon vlog", "cozy reading vlog", "reading diaries"],
+    "terms": ["readathon", "24 hour readathon", "cozy reading day", "read with me", "reading sprint", "weekend reading vlog", "reading journal", "annotating books", "reading nook", "reading week vlog", "reading slump", "buddy read"],
+    "examples": ["I read for 24 hours straight and tracked every page", "Cozy rainy weekend with tea and three novels", "Reading only what my subscribers picked for a week", "How I got out of a six month slump", "Sprint with me: 3 x 25 minutes, real time", "A week of annotating and journaling what I finish", "Trying to finish 7 novels in 7 days", "Slow Sunday in my nook with a 900 page chunker"]
+  },
+  {
+    "name": "fantasy books",
+    "aliases": ["fantasy novels", "fantasy book recommendations", "fantasy fiction", "fantasy series", "fantasy reads"],
+    "terms": ["Brandon Sanderson", "Cosmere", "Stormlight Archive", "Wheel of Time", "Malazan", "magic systems", "grimdark", "Joe Abercrombie", "Robin Hobb", "epic fantasy series", "First Law", "Kingkiller Chronicle"],
+    "examples": ["Where to start with the Cosmere: reading order", "Ranking every Stormlight Archive entry", "Is Malazan really that hard to get into?", "10 finished epic series you can binge right now", "Hard vs soft magic systems, with examples", "Grimdark for beginners: Abercrombie and beyond", "Will the third Kingkiller volume ever come out?", "I finally read all 14 Wheel of Time installments"]
+  },
+  {
+    "name": "sci-fi books",
+    "aliases": ["science fiction books", "sci-fi novels", "science fiction novels", "SF books", "sci-fi book recommendations"],
+    "terms": ["Frank Herbert's Dune", "Isaac Asimov", "Foundation series", "Three-Body Problem", "Ursula K. Le Guin", "Hyperion Cantos", "Hugo Award winners", "hard science fiction", "space opera novels", "Philip K. Dick", "Project Hail Mary", "Neuromancer"],
+    "examples": ["Where to start with Asimov: Foundation and Robots in order", "Hyperion is the best thing I read all year", "Every Hugo Award winner of the 2010s, ranked", "Should you read past the first Dune novel?", "Hard SF that gets the physics right: 8 picks", "The Three-Body trilogy explained without spoilers", "Le Guin, Butler, Dick: classics that still feel new", "10 space operas to read after The Expanse"]
+  },
+  {
+    "name": "romance books",
+    "aliases": ["romance novels", "romance book recommendations", "romance reads", "romance recs", "spicy books"],
+    "terms": ["romantasy", "ACOTAR", "Fourth Wing", "Sarah J. Maas", "enemies to lovers", "spice level", "Kindle Unlimited romance", "dark romance", "book boyfriends", "romance tropes", "Emily Henry", "Ali Hazelwood"],
+    "examples": ["ACOTAR reading order and what to skip", "Enemies to lovers recs with real tension", "Fourth Wing left me speechless: spoiler rant", "Kindle Unlimited hidden gems, rated by spice level", "Every Emily Henry novel ranked from cute to devastating", "Ranking my fictional boyfriends tier list", "Romantasy for people who think they hate the genre", "Slow burn vs insta-love: which trope wins?"]
+  },
+  {
+    "name": "classic literature",
+    "aliases": ["classics", "classic books", "classic novels", "literary classics", "reading the classics"],
+    "terms": ["Dostoevsky", "Tolstoy", "Jane Austen", "Crime and Punishment", "Moby-Dick", "Penguin Classics", "Victorian novels", "Russian literature", "Charles Dickens", "the Brontes", "War and Peace", "Middlemarch"],
+    "examples": ["Where to start with Dostoevsky", "I read War and Peace in 30 days", "Which translation of Anna Karenina should you buy?", "Every Jane Austen novel ranked", "Why Moby-Dick is funnier than you were told", "10 short 19th century novels for intimidated readers", "Middlemarch is the best thing I have ever read", "My Penguin clothbound collection, shelf by shelf"]
+  },
+  {
+    "name": "literature analysis",
+    "aliases": ["literary analysis", "book analysis", "literary criticism", "novel analysis", "analyzing literature"],
+    "terms": ["themes and symbolism", "close reading", "The Great Gatsby", "Orwell's 1984", "Lord of the Flies", "To Kill a Mockingbird", "Of Mice and Men", "unreliable narrator", "literary devices", "chapter summary and analysis", "motifs and imagery", "literary theory"],
+    "examples": ["The green light in Gatsby: what it really means", "Lord of the Flies chapter 8: summary and symbols", "Why Orwell's ending is bleaker than you remember", "What makes a narrator unreliable? Three case studies", "Themes of To Kill a Mockingbird for your essay", "A close reading of the first page of Beloved", "Was Holden Caulfield right about anything?", "Marxist, feminist, postcolonial: literary theory basics"]
+  },
+  {
+    "name": "Shakespeare",
+    "aliases": ["William Shakespeare", "Shakespeare plays", "Shakespearean drama", "the Bard"],
+    "terms": ["Hamlet", "Macbeth", "Romeo and Juliet", "King Lear", "iambic pentameter", "soliloquy", "Globe Theatre", "Royal Shakespeare Company", "Othello", "First Folio", "Shakespeare's sonnets", "Elizabethan theatre"],
+    "examples": ["Macbeth act 1 scene 7: Lady Macbeth's persuasion explained", "To be or not to be, line by line", "Why Iago is the most terrifying villain ever written", "Iambic pentameter in 4 minutes", "Every play ranked from worst to best", "What a performance at the Globe was actually like in 1600", "King Lear's storm scene: three actors compared", "Romeo and Juliet key quotes for your exam"]
+  },
+  {
+    "name": "poetry",
+    "aliases": ["poems", "poetry readings", "poem recitation", "poets"],
+    "terms": ["spoken word", "slam poetry", "Button Poetry", "haiku", "free verse", "Sylvia Plath", "Emily Dickinson", "Mary Oliver", "stanza and meter", "poet laureate", "T.S. Eliot", "Robert Frost"],
+    "examples": ["The slam piece that silenced the whole room", "Emily Dickinson's dashes: what are they doing?", "Reading Mary Oliver by the lake at dawn", "How to write a sonnet in 14 steps", "The Waste Land for people who find it impossible", "A poem for anyone who has lost a parent", "Free verse is not just prose with line breaks", "Poet laureate reads her inaugural piece"]
+  },
+  {
+    "name": "creative writing",
+    "aliases": ["fiction writing", "novel writing", "writing fiction", "writing advice", "AuthorTube"],
+    "terms": ["show don't tell", "novel outlining", "character arcs", "worldbuilding", "NaNoWriMo", "finishing a first draft", "plotting vs pantsing", "writing prompts", "Scrivener", "dialogue tags", "third person limited", "querying literary agents"],
+    "examples": ["Show don't tell is bad advice. Here is the better version", "How I outline a novel in one weekend", "Writing vlog: 10,000 words in a single day", "Why your first chapter gets rejected", "Plotter or pantser? What bestselling authors really do", "Fixing flat characters with one question", "The query letter that landed me an agent, annotated", "9 dialogue mistakes that scream amateur"]
+  },
+  {
+    "name": "screenwriting",
+    "aliases": ["screenplay writing", "scriptwriting", "script writing", "writing a screenplay", "writing for film"],
+    "terms": ["Save the Cat", "screenplay format", "Final Draft", "spec script", "logline", "inciting incident", "writers room", "script coverage", "The Black List", "TV pilot script", "three act structure", "WGA"],
+    "examples": ["How to write a logline producers will actually read", "Breaking down the first 10 pages of Parasite", "Formatting a script in Final Draft: the basics", "Why your second act falls apart", "I sold a spec. Here is how the deal worked", "Inside a TV writers room: who does what", "Save the Cat beat sheet applied to a real pilot", "Reading the coverage notes on my first feature"]
+  },
+  {
+    "name": "self-publishing",
+    "aliases": ["self publishing", "indie publishing", "indie author", "self-published author", "Amazon KDP"],
+    "terms": ["Kindle Direct Publishing", "KDP royalties", "IngramSpark", "Draft2Digital", "book cover design", "ISBN", "indie book launch", "Amazon ads for authors", "ARC readers", "Kindle Unlimited page reads", "Vellum formatting", "trad vs indie"],
+    "examples": ["How much I earned from my first novel on KDP", "Traditional vs indie: the real numbers", "IngramSpark setup from start to finish", "My launch flopped. Here is everything I did wrong", "Do you need to buy your own ISBN?", "Getting 50 ARC readers before release day", "Kindle Unlimited or going wide? What the royalties say", "Formatting a paperback interior in Vellum, step by step"]
+  },
+  {
+    "name": "essay writing",
+    "aliases": ["how to write an essay", "essay tips", "writing essays", "academic essay writing", "academic writing"],
+    "terms": ["thesis statement", "argumentative essay", "topic sentences", "citations and referencing", "APA format", "MLA format", "Harvard referencing", "paragraph structure", "research paper outline", "Turnitin", "essay introduction", "essay conclusion"],
+    "examples": ["How to write a first class paper in one night", "Thesis statements: weak vs strong examples", "APA 7th edition formatting in 10 minutes", "The paragraph structure my professor finally approved", "Writing a 3,000 word paper from scratch, start to finish", "Why your introductions are boring and how to fix them", "Harvard referencing made painless", "How to build an argument instead of summarizing sources"]
+  },
+  {
+    "name": "journalism",
+    "aliases": ["journalist", "news reporting", "reporters", "news writing", "the press"],
+    "terms": ["investigative reporting", "newsroom", "inverted pyramid", "press freedom", "Pulitzer Prize reporting", "freelance journalist", "fact-checking", "foreign correspondent", "journalism school", "sourcing and attribution", "local news decline", "interviewing sources"],
+    "examples": ["How investigative reporters verify a leaked document", "A day in a national newsroom on election night", "Is J-school worth the debt?", "The inverted pyramid and why wire services still use it", "How to pitch a freelance story editors will open", "Why local newspapers are disappearing", "Foreign correspondent on reporting from a war zone", "Interview techniques that get people to open up"]
+  },
+  {
+    "name": "public speaking",
+    "aliases": ["presentation skills", "public speaking tips", "speaking in public", "giving speeches", "oratory"],
+    "terms": ["stage fright", "Toastmasters", "keynote speech", "vocal variety", "filler words", "speech delivery", "impromptu speaking", "body language on stage", "storytelling in speeches", "Toastmasters World Championship", "persuasive speech", "fear of public speaking"],
+    "examples": ["How to stop saying um and like", "The opening line trick great speakers use", "I joined Toastmasters for a year: what changed", "Beat stage fright in 5 minutes before you walk on", "World champion speech breakdown: why it won", "What to do with your hands during a presentation", "Impromptu answers: think fast, talk smart", "How to structure a 5 minute persuasive talk"]
+  },
+  {
+    "name": "trivia",
+    "aliases": ["quiz", "trivia quiz", "quiz videos", "trivia questions", "general knowledge quiz", "GK quiz"],
+    "terms": ["general knowledge questions", "Jeopardy clues", "pub quiz", "guess the flag", "guess the country", "multiple choice quiz", "University Challenge", "quiz bowl", "50 question quiz", "capital cities quiz", "guess the logo", "Sporcle"],
+    "examples": ["50 questions only 1% of people get all right", "Can you name the country from its flag? 40 rounds", "Final Jeopardy clues that stumped all three contestants", "Guess the capital city in 5 seconds", "Hard pub night questions: round 7 is brutal", "Are you smarter than a 5th grader? Test yourself", "University Challenge's fastest buzzes ever", "Guess the logo with half of it hidden"]
+  },
+  {
+    "name": "fun facts",
+    "aliases": ["random facts", "interesting facts", "facts videos", "did you know facts", "general knowledge facts"],
+    "terms": ["did you know", "mind-blowing facts", "random facts", "facts compilation", "things you didn't know", "common misconceptions", "facts shorts", "amazing facts", "useless facts", "today I learned", "weird facts", "psychology facts"],
+    "examples": ["100 facts that will blow your mind in 10 minutes", "Things you use every day without knowing why", "25 common misconceptions you still believe", "Did you know this about your own tongue?", "Random things I learned this week, part 48", "Weird but true: 30 facts to fall asleep to", "Everything you were taught in school that is wrong", "One surprising fact about every country on Earth"]
+  },
+  {
+    "name": "book summaries",
+    "aliases": ["book summary", "animated book summaries", "book summary videos", "books in 10 minutes"],
+    "terms": ["Atomic Habits", "book key takeaways", "animated book summary", "Blinkist", "Rich Dad Poor Dad", "big ideas from books", "lessons from the book", "Deep Work", "summary in 10 minutes", "48 Laws of Power", "nonfiction book summary", "Think and Grow Rich"],
+    "examples": ["Atomic Habits in 9 minutes: animated", "7 lessons from Deep Work you can use today", "I read 100 self-help titles. These 5 ideas are all you need", "The 48 Laws of Power, every law in one sentence", "Rich Dad Poor Dad: key takeaways for your twenties", "Thinking, Fast and Slow: the core message in 12 minutes", "Is Blinkist a substitute for actually reading?", "Big ideas from the year's bestselling nonfiction"]
+  }
+]

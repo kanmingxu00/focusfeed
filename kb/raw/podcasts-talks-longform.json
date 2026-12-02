@@ -1,0 +1,296 @@
+[
+  {
+    "name": "podcasts",
+    "aliases": ["podcast", "video podcasts", "podcast episodes", "full podcast episodes", "pods"],
+    "terms": ["full episode", "podcast host", "podcast guest", "podcast episode", "Spotify and Apple Podcasts", "listen on Spotify", "show notes", "co-hosts", "podcast studio", "podcast network", "audio version", "new episodes weekly"],
+    "examples": ["Ep. 214: We Finally Talk About What Happened", "Full Episode | Our Guest Has Never Told This Story Before", "#87 - Growing Up Broke, Selling a Company, Starting Over", "The Boys Are Back in Studio (Season 5 Premiere)", "Episode 132: Listener Voicemails and a Very Bad Road Trip", "Is This the Most Honest Conversation We Have Recorded?", "Two Hours With the Funniest Person We Know | EP 61", "The Best Podcasts to Binge on a Long Drive"]
+  },
+  {
+    "name": "long-form interviews",
+    "aliases": ["longform interviews", "in-depth interviews", "long interviews", "long conversations", "sit-down interviews", "long form interviews"],
+    "terms": ["full interview", "extended conversation", "one-on-one interview", "uncut interview", "three hour conversation", "sits down with", "career retrospective", "exclusive sit-down", "in conversation with", "life story", "wide-ranging conversation", "rare interview"],
+    "examples": ["The Full 3-Hour Conversation, Uncut", "He Has Not Given an Interview in 10 Years. Until Now.", "A Nobel Laureate Looks Back on Her Life's Work", "Sitting Down With the Director of the Year's Biggest Film", "From Prison to Bestselling Author: The Whole Story", "In Conversation: The Architect Who Rebuilt a City", "Everything You Wanted to Ask a Retired Astronaut | Extended Cut"]
+  },
+  {
+    "name": "comedy podcasts",
+    "aliases": ["funny podcasts", "comedian podcasts", "stand-up comedian podcasts", "comedy pods"],
+    "terms": ["Kill Tony", "Theo Von", "This Past Weekend", "Bad Friends", "Your Mom's House", "Andrew Schulz Flagrant", "Tim Dillon Show", "Shane Gillis", "Bobby Lee", "2 Bears 1 Cave", "comedians riffing", "Distractible"],
+    "examples": ["Bobby Loses It Over a Sandwich | Ep 241", "The Worst Gig We Ever Did (Storytime)", "Two Comics Try to Explain the Stock Market", "We Got Kicked Out of the Airport Lounge", "Open Mic Disaster: The Bucket Pull From Hell", "Theo Tells the Rat Story Again and We Cannot Breathe", "Roasting Each Other's Old Headshots", "Why Every Comedian Moved to Austin"]
+  },
+  {
+    "name": "news podcasts",
+    "aliases": ["daily news podcasts", "news recap podcasts", "current events podcasts", "news roundups"],
+    "terms": ["The Daily", "Up First", "morning news briefing", "today's headlines", "daily news roundup", "Philip DeFranco Show", "Breaking Points", "week in review", "correspondent reports", "Today Explained", "Global News Podcast", "Post Reports"],
+    "examples": ["Your Morning Briefing: Five Stories in Fifteen Minutes", "What the New Tariffs Actually Mean | Weekday Edition", "The Week in Review: Budget Deal, Storm Recovery, Fed Decision", "Inside the Ceasefire Talks With Our Correspondent in Cairo", "Tuesday's Top Stories, Explained", "Why Gas Prices Jumped Overnight", "The Headlines You Missed While You Were Asleep"]
+  },
+  {
+    "name": "political podcasts",
+    "aliases": ["politics podcasts", "political commentary shows", "political talk shows", "political commentary", "politics shows"],
+    "terms": ["Ben Shapiro Show", "Pod Save America", "Tucker Carlson", "The Young Turks", "Megyn Kelly Show", "Candace Owens", "David Pakman Show", "Tim Pool", "Majority Report", "The Rest Is Politics", "election analysis", "culture war"],
+    "examples": ["The Senate Just Did WHAT?", "Why the Polls Keep Getting This Election Wrong", "The Left's Favorite Talking Point, Destroyed", "Republicans Panic as Shutdown Deadline Looms", "Midterm Postmortem: Who Won, Who Lost, Who Is Lying", "The Media Will Not Tell You This About the Border Bill", "A Former White House Staffer Explains the Chaos", "Emergency Episode: The Indictment"]
+  },
+  {
+    "name": "political debate clips",
+    "aliases": ["debate clips", "debate bros", "debate bro content", "campus debate videos", "destroyed compilations"],
+    "terms": ["gets destroyed", "Jubilee Surrounded", "Change My Mind", "college student vs", "Charlie Kirk campus", "Destiny debates", "owns liberal", "owns conservative", "heated debate clip", "gotcha question", "Piers Morgan Uncensored", "1 vs 20"],
+    "examples": ["Smug Student Gets DESTROYED With One Question", "1 Conservative vs 25 Liberal College Students", "She Walked Away Mid-Debate (Full Exchange)", "Feminist Left SPEECHLESS by Simple Fact", "Heated: Streamer Clashes With Professor Over Immigration", "Woke Activist Tries to Trap Him and Instantly Regrets It", "Top 10 Times He Shut Down Hecklers", "Watch This Panel Completely Fall Apart on Live TV"]
+  },
+  {
+    "name": "political speeches",
+    "aliases": ["politician speeches", "speeches by politicians", "political addresses"],
+    "terms": ["State of the Union", "inaugural address", "address to the nation", "campaign rally", "victory speech", "concession speech", "convention speech", "Senate floor speech", "UN General Assembly", "Prime Minister's Questions", "White House remarks", "press briefing"],
+    "examples": ["Full Remarks: The President Addresses the Nation on the Economy", "WATCH LIVE: Rally in Pennsylvania", "Senator's Fiery Floor Speech on the Spending Bill", "The Prime Minister Faces Questions in a Rowdy Commons", "Governor Concedes: Full Speech to Supporters", "Opening Night of the Convention | Complete Keynote Address", "Address to the General Assembly, September 2026", "Inauguration Day: The Oath and the Full Address"]
+  },
+  {
+    "name": "business podcasts",
+    "aliases": ["entrepreneurship podcasts", "startup podcasts", "founder podcasts", "business interviews"],
+    "terms": ["My First Million", "How I Built This", "All-In Podcast", "Acquired", "founder story", "Invest Like the Best", "Masters of Scale", "bootstrapped to exit", "20VC", "Founders Podcast", "Alex Hormozi", "Y Combinator podcast"],
+    "examples": ["How She Turned a Farmers Market Stall Into a $90M Brand", "The Besties Argue About AI Valuations", "The Complete History of Costco (4 Hours)", "5 Boring Businesses Quietly Printing Money", "He Sold His Startup for $400M, Then Lost It All", "What VCs Actually Look For in a Seed Round", "From Zero to 10,000 Customers With No Ad Spend", "Brainstorming Side Hustle Ideas That Could Hit $1M"]
+  },
+  {
+    "name": "finance podcasts",
+    "aliases": ["investing podcasts", "money podcasts", "personal finance podcasts", "stock market podcasts"],
+    "terms": ["The Ramsey Show", "Dave Ramsey caller", "Caleb Hammer", "Financial Audit", "We Study Billionaires", "Odd Lots", "BiggerPockets", "Animal Spirits", "The Iced Coffee Hour", "Money Guy Show", "debt-free scream", "index funds"],
+    "examples": ["Caller Owes $240,000 on Two Trucks and Wants a Boat", "Is the Market Wrong About Rates? | Weekly Macro Chat", "A Fund Manager Explains Where He Is Hiding in 2027", "We Audit a 26-Year-Old With Nine Credit Cards", "Should You Pay Off the Mortgage or Invest? Listener Questions", "What a Billionaire Investor Reads Every Morning", "How a Teacher Built a 14-Unit Rental Portfolio", "Bond Traders Are Panicking and Here Is Why It Matters"]
+  },
+  {
+    "name": "tech podcasts",
+    "aliases": ["technology podcasts", "tech talk shows", "tech news podcasts", "Silicon Valley podcasts"],
+    "terms": ["Waveform", "The Vergecast", "Hard Fork", "Pivot podcast", "WAN Show", "Decoder", "This Week in Tech", "Accidental Tech Podcast", "a16z Podcast", "gadget news roundtable", "Big Tech antitrust", "Lenny's Podcast"],
+    "examples": ["Did Apple Just Kill the Laptop? | Weekly Roundtable", "The Streaming Wars Are Over and Everybody Lost", "We Need to Talk About the New Pixel", "The Chip Wars, Explained by the People Fighting Them", "Why Every App Looks the Same Now", "Smart Glasses Are Back and We Have Thoughts", "Inside the Antitrust Case Against Google", "This Week: Leaks, Layoffs and a Folding Phone"]
+  },
+  {
+    "name": "AI podcasts",
+    "aliases": ["artificial intelligence podcasts", "AI interviews", "machine learning podcasts", "AI talk shows"],
+    "terms": ["Dwarkesh Podcast", "Machine Learning Street Talk", "Latent Space", "No Priors", "Cognitive Revolution", "Eye on AI", "AGI timelines", "AI lab CEO interview", "AI alignment researcher", "superintelligence", "scaling laws", "AI safety debate"],
+    "examples": ["A Lab Founder on Why AGI Arrives Before 2030", "Are We Hitting a Wall With Scaling? Two Researchers Disagree", "The Alignment Problem, Explained by Someone Who Works on It", "What Happens to Jobs When Agents Can Code? | Ep 58", "Inside the Race to Build Superintelligence", "A Turing Award Winner on What Language Models Still Cannot Do", "This Week in Models: New Releases, Benchmarks and Drama", "An Interpretability Researcher Opens Up the Black Box"]
+  },
+  {
+    "name": "science podcasts",
+    "aliases": ["science talk shows", "science interviews", "science conversations", "science pods"],
+    "terms": ["StarTalk", "Neil deGrasse Tyson", "Sean Carroll Mindscape", "Radiolab", "Brian Cox", "Into the Impossible", "Brian Keating", "Theories of Everything", "Science Vs", "The Infinite Monkey Cage", "physicist explains", "Ologies"],
+    "examples": ["A Physicist Answers Your Black Hole Questions", "Is Time Real? A Conversation With a Cosmologist", "What the Octopus Genome Tells Us About Intelligence", "The Scientist Who Thinks We Got Dark Matter Wrong", "Cosmic Queries: Life on Europa", "Why Consciousness Might Be the Hardest Problem in Science", "An Evolutionary Biologist on Why We Age"]
+  },
+  {
+    "name": "health podcasts",
+    "aliases": ["wellness podcasts", "health and wellness podcasts", "longevity podcasts", "health optimization podcasts"],
+    "terms": ["Huberman Lab", "Andrew Huberman", "Peter Attia Drive", "Rhonda Patrick", "FoundMyFitness", "ZOE Science and Nutrition", "science-based protocols", "Mark Hyman", "The Doctor's Farmacy", "Feel Better Live More", "longevity doctor", "dopamine and cortisol"],
+    "examples": ["Science-Based Tools to Fix Your Sleep | Ep. 84", "A Longevity Doctor on the Tests You Should Actually Get", "How Dopamine Controls Your Motivation", "The Truth About Seed Oils, According to a Lipid Scientist", "Protocols for Managing Cortisol and Morning Energy", "What Alcohol Does to Your Brain and Body", "The Gut Microbiome Expert: Stop Eating This Before Bed", "Menopause, Hormones and Strength Training With a Leading OB-GYN"]
+  },
+  {
+    "name": "psychology podcasts",
+    "aliases": ["mental health podcasts", "therapy podcasts", "psychology talks", "psychology interviews"],
+    "terms": ["Jordan Peterson", "HealthyGamerGG", "Dr. K", "Hidden Brain", "Gabor Mate", "Dr. Ramani", "childhood trauma", "narcissistic personality", "Big Five personality", "clinical psychologist", "therapist explains", "ADHD in adults"],
+    "examples": ["A Psychiatrist Explains Why You Cannot Focus Anymore", "How Childhood Trauma Shows Up in Adult Life", "12 Signs You Were Raised by a Narcissist", "Why Smart People Procrastinate | A Clinician Explains", "The Hidden Reason You Feel Empty After Achieving Your Goals", "Therapist Reacts to Your Burnout Stories", "What Personality Research Says About Changing Who You Are", "Loneliness in Young Men: A Conversation With a Psychiatrist"]
+  },
+  {
+    "name": "sports podcasts",
+    "aliases": ["sports talk shows", "sports talk", "sports debate shows", "athlete podcasts"],
+    "terms": ["Pat McAfee Show", "New Heights", "Kelce brothers", "Club Shay Shay", "The Bill Simmons Podcast", "Pardon My Take", "First Take", "Stephen A. Smith", "All the Smoke", "The Herd Colin Cowherd", "trade rumors", "Skip Bayless"],
+    "examples": ["Is the Dynasty Over? | Monday Reaction Show", "A Hall of Famer Tells the Locker Room Story He Never Told", "Travis and Jason Break Down the Wildest Game of the Year", "Trade Deadline Winners and Losers", "He Is NOT a Top 5 Quarterback and Here Is Why", "Former Players Rank the Toughest Arenas to Play In", "Week 9 Picks and the Worst Take of the Week", "The Coach Who Called That Play Finally Explains It"]
+  },
+  {
+    "name": "true crime podcasts",
+    "aliases": ["crime podcasts", "murder podcasts", "true crime shows", "true crime pods"],
+    "terms": ["Crime Junkie", "Rotten Mango", "Serial podcast", "My Favorite Murder", "Morbid podcast", "Casefile", "cold case", "missing persons case", "unsolved murder", "wrongful conviction", "Dateline NBC", "the disappearance of"],
+    "examples": ["The Disappearance of a Small-Town Nurse | Episode 118", "She Vanished on a Tuesday. The Truth Took 30 Years.", "Solved: The Cold Case Cracked by a Podcast Listener", "The Neighbor Everyone Trusted", "Part 2: What the Detectives Missed in the Garage", "A Perfect Family, a Locked Room and a Missing Hour", "The Con Artist Who Fooled an Entire Church", "Wrongfully Convicted? Re-examining the Evidence"]
+  },
+  {
+    "name": "TED talks",
+    "aliases": ["TED", "TEDx talks", "TEDx", "TED talk", "TED-style talks"],
+    "terms": ["TEDx event", "TED Conference", "TED-Ed", "TEDWomen", "TED Global", "ideas worth spreading", "18 minute talk", "Brene Brown vulnerability", "Simon Sinek", "Sir Ken Robinson", "red circle stage", "TED speaker"],
+    "examples": ["What I Learned From 100 Days of Rejection | TEDxAustin", "The Surprising Science of Procrastination", "Why We Should All Talk to Strangers | TEDxManchester", "How a Bee Taught Me to Design Better Cities", "The Power of Saying I Do Not Know", "A Surgeon's Case for Slowing Down | TEDxBoston", "What Makes a Good Life? Lessons From an 80-Year Study", "Your Body Language May Shape Who You Are"]
+  },
+  {
+    "name": "university lectures",
+    "aliases": ["college lectures", "recorded lectures", "full course lectures", "open courseware", "lecture recordings"],
+    "terms": ["MIT OpenCourseWare", "Stanford Online", "Yale Open Courses", "Lecture 1", "full semester course", "Harvard CS50", "problem set", "NPTEL", "course syllabus", "Stanford CS229", "lecture hall recording", "Professor Sapolsky"],
+    "examples": ["Lecture 14: Eigenvalues and Eigenvectors", "Introduction to Human Behavioral Biology | Lecture 1", "8.01 Classical Mechanics, Fall Term: Work and Energy", "Justice: What Is the Right Thing to Do? Episode 03", "Lec 7 | Game Theory: Nash Equilibrium and Dating", "PHIL 176: Arguments for the Existence of the Soul", "Full Course: Introduction to Macroeconomics (26 Lectures)", "Midterm Review Session | Organic Chemistry I"]
+  },
+  {
+    "name": "public lectures",
+    "aliases": ["guest lectures", "public talks", "lecture series", "evening lectures"],
+    "terms": ["Royal Institution", "Gresham College", "Talks at Google", "Long Now Foundation", "Christmas Lectures", "Friday Evening Discourse", "Perimeter Institute", "Santa Fe Institute", "distinguished lecture series", "World Science Festival", "memorial lecture", "public lecture series"],
+    "examples": ["The Hidden Mathematics of Maps | An Evening Discourse", "What Really Killed the Dinosaurs? With Q&A", "A Brief History of Money in Seven Objects", "The Physics of Music: A Live Demonstration", "How London Got Its Sewers | Museum Late Talk", "The Annual Memorial Lecture: Rethinking the Roman Collapse", "Do Plants Think? A Botanist Makes the Case", "Quantum Computing for the Curious: Distinguished Speaker Series"]
+  },
+  {
+    "name": "debates",
+    "aliases": ["formal debates", "public debates", "debate", "moderated debates", "live debates"],
+    "terms": ["Oxford Union", "Munk Debates", "Intelligence Squared", "Open to Debate", "Cambridge Union", "opening statement", "rebuttal round", "this house believes", "cross-examination", "Hitchens debate", "presidential debate", "audience vote"],
+    "examples": ["This House Believes Social Media Has Failed Democracy", "Does God Exist? The Philosopher vs The Physicist", "Is Capitalism Good for the Poor? Full Event", "Motion: Nuclear Power Is the Answer | Closing Arguments", "Atheist vs Christian: Is Morality Objective?", "Should We Colonize Mars? Four Experts Disagree", "The Free Will Showdown: Determinist vs Compatibilist", "Audience Votes: Who Won on AI Regulation?"]
+  },
+  {
+    "name": "panel discussions",
+    "aliases": ["panels", "panel talks", "roundtable discussions", "roundtables", "expert panels"],
+    "terms": ["panelists", "moderated panel", "roundtable", "Davos", "World Economic Forum", "Aspen Ideas Festival", "Comic-Con panel", "Milken Institute", "SXSW panel", "Actors Roundtable", "panel session", "PaleyFest panel"],
+    "examples": ["The Future of Cities: Four Mayors in Conversation", "Full Cast Reunion | Hall H, San Diego", "Davos 2026: Can Global Trade Survive?", "Directors Roundtable: Six Filmmakers on the Year in Movies", "Women in Venture: Lessons From the First Decade", "What Comes After the Smartphone? | Main Stage Session", "Five Economists Walk Into a Recession", "Showrunners on Writing a Series Finale | Festival Session"]
+  },
+  {
+    "name": "commencement speeches",
+    "aliases": ["graduation speeches", "commencement addresses", "graduation addresses", "commencement speech"],
+    "terms": ["Class of 2026", "commencement address", "graduating class", "Stanford commencement", "Harvard Class Day", "honorary degree", "Steve Jobs Stanford", "This Is Water", "Admiral McRaven", "dear graduates", "valedictorian speech", "convocation"],
+    "examples": ["Make Your Bed: A Navy Admiral's Advice to the Class of 2014", "Stay Hungry, Stay Foolish", "The Comedian's Address to Graduates That Had Everyone in Tears", "Valedictorian Goes Off Script and the Crowd Erupts", "What I Wish I Knew at 22 | Address to the Graduating Class", "You Will Fail, and That Is the Point | Wellesley 2025", "A Billionaire Pays Off the Whole Class's Student Debt", "Ten Rules for Life After the Diploma"]
+  },
+  {
+    "name": "documentaries",
+    "aliases": ["documentary", "full documentaries", "feature-length documentaries", "documentary films", "docs"],
+    "terms": ["full documentary", "feature documentary", "4K documentary", "narrated documentary", "DW Documentary", "Free Documentary", "archival footage", "Real Stories", "award-winning documentary", "documentary series", "Ken Burns", "observational film"],
+    "examples": ["The Last Lighthouse Keepers | Full Film", "Inside the World's Most Remote Village (4K)", "The Rise and Fall of a Shipping Empire", "A Year With Mongolian Eagle Hunters", "How One Town Survived Losing Its Only Factory", "Life on a Trans-Siberian Freight Train", "The Men Who Built the Channel Tunnel", "Lost Footage: The 1970 Expedition Nobody Talks About"]
+  },
+  {
+    "name": "investigative documentaries",
+    "aliases": ["investigative journalism", "investigative reports", "expose documentaries", "investigative docs"],
+    "terms": ["FRONTLINE PBS", "BBC Panorama", "VICE News", "Channel 4 Dispatches", "Bellingcat", "undercover investigation", "whistleblower", "leaked documents", "hidden camera", "Coffeezilla", "60 Minutes", "ABC Four Corners"],
+    "examples": ["Undercover Inside a Fake Degree Factory", "The Leaked Files That Brought Down a Bank", "Who Is Really Behind the Scam Call Centers?", "A Whistleblower Speaks: What the Company Knew", "We Tracked a Stolen Phone Across Three Continents", "The Opioid Paper Trail | A Two-Year Investigation", "Dirty Gold: Following the Supply Chain to Its Source", "Exposing the Influencer Charity That Never Existed"]
+  },
+  {
+    "name": "nature documentaries",
+    "aliases": ["wildlife documentaries", "nature docs", "animal documentaries", "nature films"],
+    "terms": ["David Attenborough", "BBC Earth", "Planet Earth", "Blue Planet", "Our Planet", "National Geographic Wild", "Free Documentary Nature", "wildlife film", "Serengeti migration", "deep sea creatures", "apex predators", "coral reef"],
+    "examples": ["The Snow Leopard's Year | Full Film in 4K", "Life in the Deep: Creatures of the Midnight Zone", "A Lion Pride Fights to Survive the Dry Season", "The Secret Lives of Octopuses", "Yellowstone in Winter: Wolves, Bison and Survival", "Great Migrations: Two Million Wildebeest on the Move", "How Emperor Penguins Survive the Coldest Place on Earth", "Amazon Rainforest: 90 Minutes Under the Canopy"]
+  },
+  {
+    "name": "true crime documentaries",
+    "aliases": ["crime documentaries", "true crime docs", "murder documentaries", "true crime docuseries"],
+    "terms": ["interrogation footage", "police interview analysis", "JCS Criminal Psychology", "Explore With Us", "bodycam footage", "courtroom footage", "Forensic Files", "48 Hours", "The First 48", "serial killer documentary", "crime scene investigation", "Netflix true crime"],
+    "examples": ["The Interrogation Where He Realizes They Already Know", "What Pretending to Be Innocent Looks Like", "The Killer Next Door | Full Crime Documentary", "How Detectives Caught Him With a Single Receipt", "Inside the Mind of a Serial Arsonist", "Bodycam: The Traffic Stop That Solved a Murder", "Verdict Day: The Jury Returns After 9 Hours", "Forensic Breakthrough: A Hair, a Fiber and a 20-Year Lie"]
+  },
+  {
+    "name": "history documentaries",
+    "aliases": ["historical documentaries", "history docs", "history documentary films"],
+    "terms": ["Timeline World History", "World War Two documentary", "The World at War", "Kings and Generals", "Epic History", "Odyssey Ancient History", "History Hit", "ancient Rome documentary", "archival newsreel", "colorized footage", "Tudor dynasty", "battlefield archaeology"],
+    "examples": ["The Last Days of Pompeii | Full Documentary", "D-Day in Colour: Rare Footage From the Beaches", "How the Roman Legions Conquered Gaul (Animated Maps)", "Secrets of the Tudor Court", "The Entire Story of the Byzantine Empire in 3 Hours", "Stalingrad: The Battle That Turned the War", "Who Were the Sea Peoples? Archaeologists Dig for Answers", "Life in a Medieval Castle: A Year Reconstructed"]
+  },
+  {
+    "name": "video essays",
+    "aliases": ["video essay", "long-form video essays", "video essayists", "deep dive essays", "essay videos"],
+    "terms": ["Nerdwriter", "Every Frame a Painting", "Contrapoints", "hbomberguy", "Lindsay Ellis", "Jacob Geller", "Folding Ideas", "Defunctland", "Like Stories of Old", "media analysis", "a retrospective", "Pyrocynical"],
+    "examples": ["The Strange Loneliness of Liminal Spaces", "Why Modern Movies Look So Flat", "The Theme Park Ride That Bankrupted a Dream (2 Hours)", "On Nostalgia, and Why It Hurts", "What Brutalist Architecture Says About Us", "The Rise and Fall of the Mall Food Court", "How One Sitcom Changed the Way We Talk", "Fear of Depths: An Exploration"]
+  },
+  {
+    "name": "audiobooks",
+    "aliases": ["audio books", "full audiobooks", "audiobook", "books on tape", "free audiobooks"],
+    "terms": ["full audiobook", "unabridged", "LibriVox", "narrated by", "public domain reading", "Audible", "audiobook chapters", "full-length book reading", "complete audiobook", "black screen reading", "classic literature reading", "dramatic reading"],
+    "examples": ["Pride and Prejudice by Jane Austen | Complete and Unabridged", "The Adventures of Sherlock Holmes (Read by a Human, 11 Hours)", "Meditations - Marcus Aurelius | Black Screen for Sleep", "Dracula, Chapters 1-9 | Classic Horror Reading", "The Great Gatsby, Read Aloud Start to Finish", "Frankenstein: Full Dramatic Reading With Multiple Voices", "A Complete Fantasy Novel to Fall Asleep To (Book 1)"]
+  },
+  {
+    "name": "radio dramas",
+    "aliases": ["audio dramas", "radio plays", "audio fiction", "audio plays", "audio drama podcasts"],
+    "terms": ["old time radio", "BBC Radio 4 drama", "The Magnus Archives", "Welcome to Night Vale", "Suspense radio show", "full cast production", "The Shadow", "CBS Radio Mystery Theater", "Orson Welles broadcast", "serialized fiction podcast", "golden age of radio", "radio theatre"],
+    "examples": ["The War of the Worlds: Original 1938 Broadcast", "Suspense: Sorry, Wrong Number (1943)", "Statement Begins | Horror Anthology, Episode 1", "Full Cast Sci-Fi Serial: The Signal From Kepler, Part One", "8 Hours of Classic Detective Shows From the 1940s", "A Ghost Story for Radio | Dramatised in Six Parts", "The Lighthouse Tapes: An Original Thriller Told in Sound"]
+  },
+  {
+    "name": "stream VODs",
+    "aliases": ["livestream archives", "VODs", "past livestreams", "stream archives", "full stream VODs", "past broadcasts"],
+    "terms": ["full VOD", "streamed live", "archived livestream", "Twitch VOD", "VOD channel", "VOD with chat", "subathon", "unedited stream", "full stream replay", "live chat replay", "Just Chatting", "12 hour stream"],
+    "examples": ["[FULL VOD] Just Chatting, Then We Cook Something Terrible", "Subathon Day 14 (Unedited, With Chat)", "Streamed Live on Mar 3: Catching Up and Reading Donations", "10 Hour Charity Marathon | Complete Broadcast", "Late Night Stream: Drawing Requests and Rambling", "2026-05-18 Full Stream: IRL Tokyo Walk Part 3", "Yesterday's Stream: Chat Picks the Game and Regrets It | VOD"]
+  },
+  {
+    "name": "Q&A",
+    "aliases": ["Q&A sessions", "Q&A videos", "AMA", "ask me anything", "Q and A", "question and answer"],
+    "terms": ["answering your questions", "subscriber questions", "mailbag episode", "listener questions", "you asked", "assumptions about me", "100k Q&A", "submitted questions", "Reddit AMA", "AMA livestream", "Q&A special", "answering Instagram questions"],
+    "examples": ["Answering the Questions I Have Been Avoiding", "Mailbag: Career Regrets, Money Mistakes and My Dog", "You Asked, I Answered | 500K Special", "Ask Me Anything: Quitting My Job to Do This Full Time", "Reading Your Assumptions About Me", "Listener Questions: Should I Go Back to School at 35?", "Monthly AMA #22: Sleep, Supplements and Reading Lists", "Do We Regret Moving Abroad? Your Top 30 Questions"]
+  },
+  {
+    "name": "book clubs",
+    "aliases": ["book club", "book club discussions", "book discussions", "online book club", "book club podcasts"],
+    "terms": ["book of the month", "spoiler discussion", "read-along", "chapter by chapter", "book club pick", "buddy read", "Reese's Book Club", "Oprah's Book Club", "reading group questions", "this month's pick", "book club meeting", "BookTube liveshow"],
+    "examples": ["Let's Talk About That Ending (Full Spoilers)", "October Pick Live Discussion: Was the Narrator Lying?", "Read-Along Week 3: Chapters 20-31", "We Read the Most Divisive Novel of the Year", "Three Friends Argue About Wuthering Heights", "Middlemarch, Book Two: Group Chat", "Our Thoughts on the Booker Winner | Spoiler Liveshow", "Did We Like It? This Month's Pick Reviewed by Five Readers"]
+  },
+  {
+    "name": "author interviews",
+    "aliases": ["author talks", "writer interviews", "interviews with authors", "novelist interviews", "author events"],
+    "terms": ["new novel", "book tour", "author in conversation", "Politics and Prose", "bestselling author", "writing process", "Booker Prize winner", "literary festival", "debut novel", "Hay Festival", "Paris Review interview", "author reading"],
+    "examples": ["A Booker Winner on Why She Rewrote Her Novel Four Times", "The Fantasy Writer Who Outlines Nothing", "On Grief, Memoir and Telling the Truth About Family", "Live From the Bookstore: A Debut Novelist Meets Her Readers", "How a Thriller Writer Plots a Twist", "The Historian Behind This Year's Biggest Biography", "He Spent 12 Years on One Book. Was It Worth It?", "Writers on Writing: The Daily Routine of a Poet Laureate"]
+  },
+  {
+    "name": "philosophy podcasts",
+    "aliases": ["philosophical conversations", "philosophy discussions", "philosophical discussions", "philosophy talks", "philosophy interviews"],
+    "terms": ["Alan Watts", "Sam Harris", "Making Sense", "Alex O'Connor", "Within Reason", "free will", "Philosophy Bites", "Slavoj Zizek", "Philosophize This", "Bernardo Kastrup", "philosophy of mind", "existentialism"],
+    "examples": ["Do We Have Free Will? Two Philosophers Disagree", "The Dream of Life | A 1960s Lecture on Zen", "Is Morality Just an Evolutionary Accident?", "A Conversation on Death, Meaning and What Matters", "Why Nietzsche Would Hate Your Morning Routine", "Idealism vs Physicalism: Is Reality Made of Mind?", "What Camus Got Right About the Absurd", "Can an Atheist Have a Sacred Life?"]
+  },
+  {
+    "name": "podcast clips",
+    "aliases": ["podcast shorts", "podcast highlights", "clipped podcasts", "clip channels", "podcast moments"],
+    "terms": ["JRE Clips", "Impaulsive Clips", "clips channel", "viral podcast moment", "goes silent", "full episode in description", "clipped from episode", "podcast clip compilation", "awkward moment", "best moments compilation", "Flagrant Clips", "walks off set"],
+    "examples": ["Host Goes SILENT After Guest Says This", "The Moment the Interview Got Awkward", "He Asked a Billionaire How Much He Tips", "Comedian Tells the Craziest Airport Story (Highlight)", "She Corrected Him and the Whole Room Froze", "Funniest Moments of the Year So Far", "Guest Walks Off Set Mid-Episode", "This 60 Seconds Will Change How You Think About Money"]
+  },
+  {
+    "name": "motivational speeches",
+    "aliases": ["motivational videos", "motivation speeches", "motivational talks", "inspirational speeches", "motivation compilations"],
+    "terms": ["David Goggins", "Jocko Willink", "Les Brown", "Eric Thomas", "Tony Robbins", "Jim Rohn", "morning motivation", "Motiversity", "discipline over motivation", "motivational speech compilation", "grind mindset", "Denzel Washington speech"],
+    "examples": ["WAKE UP AND WIN | Listen to This Every Morning", "Nobody Is Coming to Save You", "The Speech That Broke the Internet: Stay Hard", "30 Minutes to Start Your Day Right", "WHEN IT HURTS, KEEP GOING (Powerful Compilation)", "Discipline Is Your Destiny: Navy SEAL Wisdom", "You Owe It to Yourself: Best Speeches of 2026", "Watch This Before You Give Up"]
+  },
+  {
+    "name": "self-improvement podcasts",
+    "aliases": ["self-help podcasts", "personal development podcasts", "self improvement podcasts", "personal growth podcasts", "mindset podcasts"],
+    "terms": ["Diary of a CEO", "Steven Bartlett", "Modern Wisdom", "Chris Williamson", "On Purpose", "Jay Shetty", "School of Greatness", "Mel Robbins Podcast", "Impact Theory", "Tim Ferriss Show", "Rich Roll", "habits and mindset"],
+    "examples": ["The Habits Expert: Why You Keep Quitting After Two Weeks", "A Monk's Advice for Anyone Feeling Lost in Their 20s", "The Psychologist Who Says Confidence Is a Skill", "Stop Chasing Happiness and Do This Instead", "17 Harsh Truths About Your Thirties", "What a Billionaire's Morning Really Looks Like", "The World's Leading Loneliness Researcher on Making Friends", "How I Rebuilt My Life After Burnout"]
+  },
+  {
+    "name": "manosphere podcasts",
+    "aliases": ["red pill podcasts", "dating debate podcasts", "red pill content", "alpha male podcasts", "manosphere", "red pill"],
+    "terms": ["Fresh and Fit", "Whatever Podcast", "Andrew Tate", "high value man", "red pill dating advice", "modern women", "body count", "hypergamy", "sexual marketplace", "Kevin Samuels", "304s", "dating panel"],
+    "examples": ["Modern Women Have NO IDEA What They Bring to the Table", "She Said She Deserves a 6-Figure Man, Then This Happened", "Dating Panel Gets HEATED Over Who Pays", "Why High Value Men Are Walking Away", "He Asked Her One Question and She Stormed Out", "The Brutal Truth About Dating After 30", "Feminist vs Traditional Wife: It Got Ugly", "Top G Reveals the Rules Nobody Tells Young Men"]
+  },
+  {
+    "name": "relationship podcasts",
+    "aliases": ["dating podcasts", "dating advice podcasts", "relationship advice podcasts", "love and relationship podcasts"],
+    "terms": ["Esther Perel", "Where Should We Begin", "Matthew Hussey", "Jillian Turecki", "Logan Ury", "Gottman Institute", "couples therapist", "attachment styles", "anxious attachment", "avoidant partner", "situationship", "dating red flags"],
+    "examples": ["A Couples Therapist on Why You Keep Dating the Same Person", "7 Signs They Are Emotionally Unavailable", "How to Stop Overthinking After a First Date", "Anxious Meets Avoidant: Can It Ever Work?", "The Conversation Every Couple Avoids Until It Is Too Late", "Listener Dilemma: He Will Not Define the Relationship", "What 40 Years of Marriage Research Says About Fighting Fair", "Getting Over a Breakup When You Still Love Them"]
+  },
+  {
+    "name": "influencer podcasts",
+    "aliases": ["YouTuber podcasts", "creator podcasts", "streamer podcasts", "influencer talk shows"],
+    "terms": ["Impaulsive", "Logan Paul", "H3 Podcast", "Full Send Podcast", "BFFs Dave Portnoy", "Cancelled Tana Mongeau", "Zane and Heath Unfiltered", "Dropouts podcast", "TMG Podcast", "The Yard", "addresses the drama", "responds to allegations"],
+    "examples": ["We Need to Address the Drama | Ep 97", "He Finally Responds to Getting Exposed", "Our Ex-Roommate Comes On to Clear the Air", "The TikToker Everyone Hates Sits Down With Us", "Why We Almost Quit YouTube", "Ranking Every Creator Boxing Match From Worst to Worst", "She Spilled Everything About the Content House Breakup", "Storytime: The Brand Trip That Went Completely Wrong"]
+  },
+  {
+    "name": "conspiracy podcasts",
+    "aliases": ["conspiracy theory podcasts", "conspiracy shows", "conspiracy talk shows"],
+    "terms": ["Alex Jones", "InfoWars", "Tin Foil Hat", "Coast to Coast AM", "Danny Jones Podcast", "Julian Dorey Podcast", "deep state", "UFO cover-up", "secret societies", "false flag", "CIA whistleblower", "what they're hiding"],
+    "examples": ["Ex-CIA Officer Reveals What Is REALLY Under Antarctica", "They Do Not Want You to Know Who Built the Pyramids", "The Moon Landing Footage Nobody Can Explain", "Whistleblower: The Crash Retrieval Program Is Real", "Who Actually Runs the World? A 3-Hour Deep Dive", "The Secret Society Behind Every President", "What Really Happened on That Island | Ep 302", "Was It a False Flag? Breaking Down the Official Story"]
+  },
+  {
+    "name": "celebrity interviews",
+    "aliases": ["celeb interviews", "celebrity podcasts", "talk show interviews", "late night interviews", "famous people interviews"],
+    "terms": ["Hot Ones", "Call Her Daddy", "Armchair Expert", "SmartLess", "Graham Norton Show", "Jimmy Fallon", "Howard Stern", "Chicken Shop Date", "Conan Needs a Friend", "press junket", "Good Hang", "red carpet interview"],
+    "examples": ["An Oscar Winner Fights Through the Wings of Death", "The Pop Star Opens Up About Her Breakup", "The Cast Cannot Stop Laughing on the Couch", "He Told a Story About Meeting Prince and We Lost It", "First Interview Since the Scandal", "A Very Awkward Date Over Nuggets", "A-Lister Reads Mean Tweets and Plays a Game", "Her Co-Star Reveals What Happened on Set"]
+  },
+  {
+    "name": "history podcasts",
+    "aliases": ["history shows", "history audio series", "historical podcasts", "history pods"],
+    "terms": ["Hardcore History", "Dan Carlin", "The Rest Is History", "Dominic Sandbrook", "Fall of Civilizations", "The History of Rome", "Mike Duncan Revolutions", "Dan Snow's History Hit", "Behind the Bastards", "narrative history series", "Empire Podcast", "Tides of History"],
+    "examples": ["The Fall of the Aztecs, Part 3: The Night of Sorrows", "How the Bronze Age Collapsed (4 Hour Audio Epic)", "Blueprint for Armageddon, Chapter One", "The Assassination That Started It All | Episode 412", "Two Historians Argue About Who Really Won at Waterloo", "The Worst Emperor You Have Never Heard Of", "Revolution in Haiti: The Uprising Begins", "The Mongols at the Gates of Vienna"]
+  },
+  {
+    "name": "keynote speeches",
+    "aliases": ["keynotes", "conference keynotes", "keynote addresses", "keynote presentations", "keynote talks"],
+    "terms": ["opening keynote", "main stage", "WWDC keynote", "fireside chat", "Web Summit", "Google I/O", "product launch event", "NVIDIA GTC keynote", "summit keynote", "SXSW keynote", "closing keynote", "AWS re:Invent keynote"],
+    "examples": ["Opening Address: The Next Ten Years of Computing", "Fireside Chat With the CEO | Annual Summit 2026", "Everything Announced on the Main Stage in 12 Minutes", "One More Thing: The Full Product Event", "Closing Remarks: What Healthcare Looks Like in 2035", "Live From Lisbon: A Founder on Betting the Company", "State of the Industry Address | Developer Conference Day 1"]
+  },
+  {
+    "name": "sermons",
+    "aliases": ["church sermons", "preaching", "Sunday sermons", "sermon messages", "online sermons"],
+    "terms": ["Sunday service", "pastor preaching", "Elevation Church", "Steven Furtick", "Transformation Church", "Bible teaching", "John Piper", "Tim Keller", "homily", "Bishop Barron", "worship service", "Gospel message"],
+    "examples": ["When God Says Wait | Sunday Message", "The Prodigal Son Like You Have Never Heard It", "Full Service: Pentecost Sunday, 11 AM", "Stop Praying Small Prayers", "Romans 8 Verse by Verse, Week 4", "A Homily for the Third Sunday of Advent", "Your Storm Has an Expiration Date", "What Jesus Actually Said About Anxiety"]
+  },
+  {
+    "name": "storytelling podcasts",
+    "aliases": ["story podcasts", "narrative podcasts", "live storytelling", "personal story podcasts", "storytelling shows"],
+    "terms": ["The Moth", "This American Life", "Snap Judgment", "StoryCorps", "true stories told live", "RISK!", "Heavyweight", "Mortified", "true personal story", "Lore podcast", "story slam", "Radio Diaries"],
+    "examples": ["I Accidentally Crashed a Stranger's Funeral | Told Live", "The Night My Grandmother Robbed a Casino", "Three Acts on the Theme of Getting Lost", "A Paramedic's Strangest Shift", "Story Slam Winner: The Wrong Suitcase", "He Found a Letter in the Wall, and Then He Found Her", "What I Learned Driving a School Bus for a Year", "Teenage Diary Entries Read Aloud to a Live Audience"]
+  },
+  {
+    "name": "Joe Rogan Experience",
+    "aliases": ["JRE", "Joe Rogan", "Joe Rogan podcast", "Rogan podcast", "The Joe Rogan Experience"],
+    "terms": ["PowerfulJRE", "JRE MMA Show", "Protect Our Parks", "Jamie pull that up", "Joe Rogan Experience #2200", "Brian Redban", "Joey Diaz", "Graham Hancock", "elk meat", "Austin studio", "Rogan and Elon", "Onnit"],
+    "examples": ["Jamie Pulls Up the Wildest Chimp Video Yet", "Joe and a Comedian Argue About Ancient Egypt for 3 Hours", "A Bowhunter Explains Elk Season | #2291", "Fight Companion: Saturday Night Breakdown", "Joe Reacts to the New UFO Hearing Footage", "Protect Our Parks 14", "The Episode Where the Sauna and Cold Plunge Come Up Again", "MMA Show #171 With a Former Champion"]
+  },
+  {
+    "name": "Lex Fridman Podcast",
+    "aliases": ["Lex Fridman", "Lex podcast", "Lex Fridman interviews", "Fridman podcast"],
+    "terms": ["Lex Fridman Podcast #450", "the human condition", "MIT research scientist", "AGI and consciousness", "five hour conversation", "Lex Clips", "nature of intelligence", "Lex and Elon", "world leader interview", "robotics and AI", "Dostoevsky", "meaning of life question"],
+    "examples": ["A Mathematician on the Hardest Problems and Beauty | #472", "A Game Engine Legend on Programming, Doom and AGI", "The 5-Hour Conversation With a Head of State", "A Historian on Hitler, Stalin and the Nature of Evil | #431", "A Neuroscientist and Lex on Consciousness and Love", "Lex Asks a Chess Champion What Life Means", "The Founder of a Rocket Company on Mars and Mortality", "A Robotics Pioneer on Humanoid Robots and Loneliness | #488"]
+  }
+]

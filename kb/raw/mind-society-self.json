@@ -1,0 +1,302 @@
+[
+  {
+    "name": "philosophy",
+    "aliases": ["philosophy lectures", "philosophy explained", "philosophical ideas", "philosophers", "philosophy videos"],
+    "terms": ["Plato's cave allegory", "Immanuel Kant", "epistemology", "metaphysics", "free will debate", "Socratic method", "Wittgenstein", "philosophy of mind", "Descartes cogito", "Aristotle", "Hegel dialectic", "thought experiments"],
+    "examples": ["Do we actually have free will?", "Plato's allegory of the cave, animated", "Kant's Critique of Pure Reason in 12 minutes", "The Ship of Theseus and the problem of identity", "5 thought experiments that will break your brain", "Why Wittgenstein thought most arguments were nonsense", "What is consciousness? The hard problem explained", "Where to start with philosophy: a beginner reading list"]
+  },
+  {
+    "name": "ethics",
+    "aliases": ["moral philosophy", "morality", "ethical philosophy", "morals"],
+    "terms": ["trolley problem", "utilitarianism", "deontology", "virtue ethics", "moral relativism", "Peter Singer", "effective altruism", "moral dilemmas", "consequentialism", "animal ethics", "bioethics", "veil of ignorance"],
+    "examples": ["Would you pull the lever? The trolley problem revisited", "Utilitarianism vs deontology: which one is right?", "Is it wrong to eat meat? A moral argument", "Peter Singer's drowning child and what we owe strangers", "Is morality objective or just opinion?", "6 moral dilemmas with no good answer", "The case against effective altruism", "Should we edit the genes of our children?"]
+  },
+  {
+    "name": "stoicism",
+    "aliases": ["stoic philosophy", "stoic", "stoic wisdom", "the stoics", "stoic mindset"],
+    "terms": ["Marcus Aurelius", "Seneca", "Epictetus", "dichotomy of control", "memento mori", "amor fati", "Ryan Holiday", "Daily Stoic", "negative visualization", "Letters from a Stoic", "Enchiridion", "Zeno of Citium"],
+    "examples": ["Marcus Aurelius: how to stop caring what people think", "10 lessons from Seneca on the shortness of life", "Memento mori: why remembering death makes you calm", "Epictetus and the art of not being disturbed", "Control what you can, ignore the rest", "I read Marcus Aurelius every morning for a year", "Amor fati: learning to love your fate", "How a Roman emperor handled anger and betrayal"]
+  },
+  {
+    "name": "existentialism",
+    "aliases": ["existential philosophy", "existentialist philosophy", "existentialists", "existentialist thinkers"],
+    "terms": ["Nietzsche", "Albert Camus", "Jean-Paul Sartre", "Kierkegaard", "Myth of Sisyphus", "absurdism", "nihilism", "existential dread", "Thus Spoke Zarathustra", "Ubermensch", "bad faith", "optimistic nihilism"],
+    "examples": ["Nietzsche: God is dead, now what?", "Why Camus says we must imagine Sisyphus happy", "Nothing matters, and that is good news", "Sartre on why you are condemned to be free", "Kierkegaard and the dizziness of freedom", "How to live when life has no built-in meaning", "Simone de Beauvoir and the ethics of ambiguity", "The absurd: Camus vs the universe"]
+  },
+  {
+    "name": "psychology",
+    "aliases": ["human psychology", "psych", "psychology explained", "psychology lectures", "psychological science"],
+    "terms": ["cognitive biases", "Stanford prison experiment", "Milgram experiment", "confirmation bias", "Carl Jung", "Sigmund Freud", "Pavlov's dogs", "Dunning-Kruger effect", "Daniel Kahneman", "operant conditioning", "cognitive dissonance", "social psychology"],
+    "examples": ["12 cognitive biases that secretly run your decisions", "The Milgram experiment: would you obey?", "Why your brain lies to you about your memories", "Carl Jung's shadow self, explained simply", "What the marshmallow test really got wrong", "Thinking fast and slow in 15 minutes", "Why smart people believe dumb things", "The replication crisis: which famous studies failed?"]
+  },
+  {
+    "name": "dark psychology",
+    "aliases": ["manipulation tactics", "psychological manipulation", "dark psychology tricks", "mind control tricks", "manipulation psychology"],
+    "terms": ["gaslighting tactics", "Machiavellianism", "48 Laws of Power", "Robert Greene", "dark triad", "Laws of Human Nature", "manipulation techniques", "mind games", "covert persuasion", "reverse psychology", "reading people instantly", "psychological tricks"],
+    "examples": ["9 manipulation tactics people use on you every day", "How to read anyone instantly (they won't notice)", "The 48 Laws of Power: the laws nobody tells you", "Psychological tricks that make people obey you", "Signs someone is secretly playing mind games with you", "Machiavelli's rules for winning any power struggle", "How to make anyone obsessed with you", "The dark triad: spot these three traits early"]
+  },
+  {
+    "name": "narcissism",
+    "aliases": ["narcissist", "narcissists", "narcissistic abuse", "NPD", "narcissistic personality disorder"],
+    "terms": ["covert narcissist", "narcissistic supply", "flying monkeys", "hoovering", "gray rock method", "narcissistic mother", "trauma bond", "narcissistic discard", "Dr Ramani", "going no contact", "narcissistic rage", "smear campaign"],
+    "examples": ["7 signs you were raised by a covert narcissist", "What happens when you go no contact with a narcissist", "The gray rock method: how to become boring to an abuser", "Why they come back: hoovering explained", "How a narcissist reacts when you stop reacting", "The discard phase and why it hurts so much", "Breaking a trauma bond, step by step", "Things narcissists say during an argument"]
+  },
+  {
+    "name": "personality types",
+    "aliases": ["MBTI", "Myers-Briggs", "16 personalities", "personality tests", "personality typing"],
+    "terms": ["INFJ", "INTJ", "ENFP", "Enneagram", "Big Five traits", "introvert vs extrovert", "cognitive functions", "INFP", "ambivert", "personality quiz", "Enneagram type 4", "ENTP"],
+    "examples": ["The 16 types as roommates", "Why INFJs feel like outsiders everywhere", "INTJ vs INTP: how to finally tell them apart", "Which Enneagram number are you? Take this quiz", "Things only introverts will understand", "Cognitive functions explained without the jargon", "Is Myers-Briggs actually scientific? Big Five vs MBTI", "Ranking every type by how they handle a breakup"]
+  },
+  {
+    "name": "sociology",
+    "aliases": ["sociology explained", "sociology lectures", "sociology 101", "study of society"],
+    "terms": ["Emile Durkheim", "Max Weber", "social stratification", "Pierre Bourdieu", "cultural capital", "class structure", "anomie", "social constructionism", "Marx's alienation", "deviance theory", "Erving Goffman", "social mobility"],
+    "examples": ["Max Weber and the iron cage of bureaucracy", "Durkheim and why modern life feels so empty", "Bourdieu: how taste reveals your social class", "Goffman's theory that we are all performing", "The loneliness epidemic and the death of third places", "Social constructionism: is anything just natural?", "What is social capital and who has it?", "Why nobody has friends anymore: a structural look"]
+  },
+  {
+    "name": "anthropology",
+    "aliases": ["cultural anthropology", "social anthropology", "anthropology explained", "anthropology lectures"],
+    "terms": ["hunter-gatherers", "kinship systems", "uncontacted tribes", "rites of passage", "ethnographic fieldwork", "Margaret Mead", "Claude Levi-Strauss", "indigenous cultures", "gift economy", "cultural relativism", "Hadza people", "ritual and taboo"],
+    "examples": ["A day with the Hadza, one of the last hunter-gatherer tribes", "Why every culture has a coming-of-age ritual", "How humans lived before agriculture", "The tribe that has no words for numbers", "What gift-giving reveals about human societies", "Why do humans bury their dead?", "Kinship: how different cultures define family", "Living with reindeer herders in Siberia for a month"]
+  },
+  {
+    "name": "self improvement",
+    "aliases": ["self-improvement", "self help", "personal development", "personal growth", "self development"],
+    "terms": ["level up your life", "growth mindset", "life reset", "become your best self", "monk mode", "reinvent yourself", "leaving your comfort zone", "self-help books", "12 Rules for Life", "Mark Manson", "winter arc", "life advice"],
+    "examples": ["How I completely changed my life in 6 months", "7 uncomfortable truths I wish I knew at 20", "The ultimate guide to reinventing yourself", "Stop being average: a brutally honest talk", "I tried monk mode for 30 days, here is what happened", "10 books that rewired how I think", "If you feel lost in your 20s, watch this", "How to disappear and come back unrecognizable"]
+  },
+  {
+    "name": "motivation",
+    "aliases": ["motivational videos", "motivational speeches", "inspirational speeches", "motivational", "motivation videos"],
+    "terms": ["David Goggins", "motivational speech", "Jocko Willink", "Les Brown", "Eric Thomas", "never give up", "morning motivation", "mental toughness", "hard work pays off", "stay hard", "Tony Robbins", "grind mindset"],
+    "examples": ["WAKE UP AND WIN - powerful morning speech", "Goggins: they don't know me, son", "Listen to this every day before work", "When you feel like quitting, remember why you started", "NO EXCUSES - the speech that will change your year", "Tony Robbins: the one decision that changes everything", "The most powerful 10 minutes of your morning", "Nobody is coming to save you"]
+  },
+  {
+    "name": "discipline",
+    "aliases": ["self discipline", "self-discipline", "self control", "willpower", "being disciplined"],
+    "terms": ["discipline over motivation", "delayed gratification", "discipline equals freedom", "cold showers", "75 Hard challenge", "waking up at 5am", "doing hard things", "self-mastery", "resisting temptation", "no days off", "building willpower", "staying consistent"],
+    "examples": ["Motivation is useless: do this instead", "How to force yourself to do hard things", "I woke up at 5 am for 100 days straight", "Becoming disciplined when you have zero motivation", "75 Hard: what 75 days of no excuses did to me", "Why you keep breaking promises to yourself", "Cold showers every morning for a year: was it worth it?", "A Navy SEAL's rules for self-control"]
+  },
+  {
+    "name": "habits",
+    "aliases": ["habit building", "building habits", "daily habits", "good habits", "habit formation"],
+    "terms": ["Atomic Habits", "James Clear", "habit stacking", "habit tracker", "5 am club", "cue routine reward", "breaking bad habits", "two minute rule", "identity based habits", "The Power of Habit", "Charles Duhigg", "habit streak"],
+    "examples": ["Atomic Habits in 10 minutes: the 4 laws", "Why you can't stick to anything (and the fix)", "21 days or 66? How long a new behavior takes to stick", "Habit stacking: the easiest way to build a routine", "How to quit a bad habit without relying on willpower", "The two minute rule that ended my laziness", "Tiny daily changes that compound into a new life", "I tracked 6 routines for 100 days: what actually stuck"]
+  },
+  {
+    "name": "procrastination",
+    "aliases": ["stop procrastinating", "procrastinating", "beating procrastination", "overcoming procrastination", "how to stop procrastinating"],
+    "terms": ["chronic procrastinator", "putting things off", "task paralysis", "instant gratification monkey", "Tim Urban", "eat the frog", "last minute panic", "overcoming laziness", "revenge bedtime procrastination", "5 minute rule", "task avoidance", "perfectionism paralysis"],
+    "examples": ["Why you keep putting things off (it's not laziness)", "The 5 minute trick that gets me to start anything", "How perfectionism is secretly killing your output", "Confessions of a chronic procrastinator (and what fixed it)", "Do the hard thing first: eat the frog method", "Task paralysis: what to do when you can't begin", "Why you stay up late doing nothing: revenge bedtime", "The real reason you leave everything to the last minute"]
+  },
+  {
+    "name": "dopamine detox",
+    "aliases": ["dopamine fasting", "dopamine fast", "dopamine reset", "dopamine detoxing"],
+    "terms": ["phone addiction", "doomscrolling", "screen time limits", "cheap dopamine", "Dopamine Nation", "Anna Lembke", "brain rot", "social media addiction", "digital detox", "dumb phone", "quit short-form video", "reward system reset"],
+    "examples": ["I quit my phone for 30 days and my brain changed", "How cheap pleasures are ruining your focus", "Your attention span is dying, here is how to get it back", "Switching to a dumb phone: one year later", "Why you feel bored by everything now", "Deleting every app: what I learned in a week", "How to enjoy doing hard things again", "Doomscrolling is rewiring your reward system"]
+  },
+  {
+    "name": "NoFap",
+    "aliases": ["no fap", "semen retention", "quitting porn", "porn addiction recovery"],
+    "terms": ["semen retention benefits", "porn addiction", "90 day streak", "relapse recovery", "flatline phase", "Your Brain on Porn", "urge surfing", "No Nut November", "porn-induced brain fog", "rebooting", "NoFap benefits", "streak counter"],
+    "examples": ["90 days clean: every change I noticed", "Why you keep relapsing at night (and how to stop)", "The flatline: what it is and how long it lasts", "How porn rewires your reward system", "One year without porn: the honest truth", "Semen retention: superpower or placebo?", "Day 1 again: restarting my streak after a relapse", "A neuroscientist on quitting adult content for good"]
+  },
+  {
+    "name": "self confidence",
+    "aliases": ["confidence", "self-confidence", "self esteem", "self-esteem", "self worth", "building confidence"],
+    "terms": ["impostor syndrome", "people pleasing", "self-doubt", "self-love", "fear of judgment", "inner critic", "setting boundaries", "negative self-talk", "insecurity", "self-compassion", "self-respect", "comparing yourself"],
+    "examples": ["How to stop caring what other people think of you", "Impostor syndrome: why you feel like a fraud", "Signs you are a people pleaser (and how to stop)", "Quiet your inner critic in 3 steps", "Why you keep comparing yourself to everyone", "How I went from insecure to comfortable in my own skin", "Setting boundaries without feeling guilty", "Why truly secure people never need to prove it"]
+  },
+  {
+    "name": "emotional intelligence",
+    "aliases": ["EQ", "emotional quotient", "emotional IQ", "EI"],
+    "terms": ["Daniel Goleman", "self-awareness", "empathy skills", "emotional maturity", "naming your emotions", "emotionally intelligent people", "managing emotions", "high EQ signs", "emotional triggers", "responding vs reacting", "reading emotions", "emotional self-control"],
+    "examples": ["8 signs you have high EQ (most people miss number 5)", "Why smart people can be terrible with feelings", "How to respond instead of react when you're triggered", "Name it to tame it: labeling what you feel", "Empathy is a skill: here is how to practice it", "What emotionally mature people do in an argument", "Goleman's 5 components, explained with examples", "Stop taking everything personally"]
+  },
+  {
+    "name": "mental health",
+    "aliases": ["mental wellness", "mental health awareness", "emotional wellbeing", "mental illness", "mental health tips"],
+    "terms": ["burnout recovery", "emotional regulation", "nervous system regulation", "coping skills", "bipolar disorder", "OCD", "self-care", "psychiatrist explains", "mental breakdown", "HealthyGamerGG", "borderline personality disorder", "stress management"],
+    "examples": ["Signs you are burned out, not lazy", "A psychiatrist explains why you feel numb", "5 coping skills for when everything feels too much", "What living with bipolar disorder is actually like", "How to regulate your nervous system in 2 minutes", "OCD is not about being tidy", "Borderline personality disorder: 9 signs explained", "My honest mental health update after a hard year"]
+  },
+  {
+    "name": "anxiety",
+    "aliases": ["anxiety relief", "anxiety disorder", "anxiety help", "dealing with anxiety", "anxious"],
+    "terms": ["panic attacks", "generalized anxiety disorder", "intrusive thoughts", "health anxiety", "grounding techniques", "social anxiety", "exposure therapy", "racing thoughts", "5-4-3-2-1 method", "overthinking", "catastrophizing", "worry spiral"],
+    "examples": ["How to stop a panic attack in 60 seconds", "Why you overthink everything at 3 am", "Intrusive thoughts: what they mean and what they don't", "The grounding trick therapists teach for racing thoughts", "I was terrified of talking to people, here is what helped", "Stop the worry spiral before it starts", "What a panic attack feels like from the inside", "Health anxiety: when every symptom feels fatal"]
+  },
+  {
+    "name": "depression",
+    "aliases": ["clinical depression", "depression help", "major depressive disorder", "feeling depressed"],
+    "terms": ["antidepressants", "SSRIs", "anhedonia", "seasonal affective disorder", "high-functioning depression", "depressive episode", "behavioral activation", "suicide prevention", "feeling empty", "depression room", "treatment resistant depression", "low mood"],
+    "examples": ["What nobody tells you about starting antidepressants", "When you can't get out of bed: small steps that help", "High-functioning and falling apart: my story", "Anhedonia: why nothing feels good anymore", "Cleaning my room after 6 months of a depressive episode", "How to support a friend who has gone quiet", "Winter blues or something more serious?", "The science of why exercise lifts low mood"]
+  },
+  {
+    "name": "grief",
+    "aliases": ["grieving", "grief and loss", "bereavement", "coping with loss", "dealing with grief"],
+    "terms": ["losing a parent", "death of a spouse", "stages of grief", "grief counselor", "widowhood", "pet loss", "anticipatory grief", "life after loss", "mourning", "child loss", "complicated grief", "grief waves"],
+    "examples": ["What nobody tells you about losing your mom", "The five stages are a myth: how mourning really works", "My first Christmas as a widow", "How to support a friend whose parent just died", "When the sadness comes in waves months later", "Saying goodbye to my dog of 14 years", "A counselor on why you can't just move on", "Anticipatory loss: mourning someone who is still here"]
+  },
+  {
+    "name": "ADHD",
+    "aliases": ["ADD", "attention deficit disorder", "adult ADHD", "attention deficit hyperactivity disorder"],
+    "terms": ["executive dysfunction", "hyperfocus", "rejection sensitive dysphoria", "ADHD in women", "time blindness", "Adderall", "Vyvanse", "body doubling", "late diagnosis", "How to ADHD", "ADHD medication", "ADHD paralysis"],
+    "examples": ["Signs you were missed as a kid: late diagnosis at 30", "Time blindness and why you are always late", "Body doubling: the weird trick that gets chores done", "My first week on Vyvanse", "Why rejection hurts so much more for some brains", "10 things neurotypical people don't get about hyperfocus", "A planner system for brains that hate planners", "Why girls get diagnosed so much later"]
+  },
+  {
+    "name": "autism",
+    "aliases": ["autistic", "autism spectrum", "ASD", "autism spectrum disorder", "Asperger's"],
+    "terms": ["autistic masking", "late diagnosed autistic", "stimming", "sensory overload", "special interests", "autistic burnout", "AuDHD", "autistic meltdown", "nonverbal autism", "autism in women", "neurotypical vs autistic", "autism assessment"],
+    "examples": ["Diagnosed autistic at 34: the signs everyone overlooked", "What masking all day actually costs", "Stimming explained: why it helps and why to stop hiding it", "Meltdown vs tantrum: how to tell the difference", "Sensory overload in a supermarket, from the inside", "AuDHD: when two diagnoses pull in opposite directions", "A day in the life with my nonverbal son", "Special interests: why I know everything about trains"]
+  },
+  {
+    "name": "therapy",
+    "aliases": ["psychotherapy", "counseling", "therapist advice", "therapy sessions"],
+    "terms": ["cognitive behavioral therapy", "CBT", "DBT skills", "EMDR", "internal family systems", "licensed therapist", "talk therapy", "therapist reacts", "psychodynamic therapy", "cognitive distortions", "acceptance and commitment therapy", "finding a therapist"],
+    "examples": ["A therapist explains CBT in plain English", "What actually happens in your first session", "DBT skills for intense emotions: TIPP walkthrough", "EMDR: what it is and who it helps", "Internal family systems and the parts of you", "How to find a counselor who fits (and when to leave)", "10 cognitive distortions and how to challenge them", "Licensed clinician reacts to movie therapists"]
+  },
+  {
+    "name": "childhood trauma",
+    "aliases": ["trauma healing", "healing childhood trauma", "CPTSD", "complex PTSD", "childhood wounds"],
+    "terms": ["childhood emotional neglect", "inner child work", "emotionally immature parents", "Body Keeps the Score", "Gabor Mate", "fawn response", "reparenting", "adverse childhood experiences", "generational trauma", "emotional flashbacks", "Patrick Teahan", "dysfunctional family roles"],
+    "examples": ["8 signs you grew up with emotionally immature parents", "The fawn response: when people pleasing is survival", "Gabor Mate on why we carry our parents' pain", "Reparenting yourself: where to begin", "What an emotional flashback feels like", "The scapegoat and the golden child: family roles", "Why you can't remember much of growing up", "Breaking the cycle so your kids don't inherit it"]
+  },
+  {
+    "name": "dating advice",
+    "aliases": ["dating tips", "dating coach", "dating help", "modern dating", "dating"],
+    "terms": ["first date", "dating apps", "Hinge profile", "Tinder", "situationship", "texting rules", "ghosting", "dating red flags", "talking stage", "Matthew Hussey", "getting matches", "dating in your 30s"],
+    "examples": ["Why your Hinge profile gets no matches (easy fixes)", "What to text after a great first date", "5 red flags in the talking stage you keep ignoring", "Stuck in a situationship? Do this", "Why they ghosted you and what to do next", "First date questions that aren't boring", "Meeting people in real life when you hate the apps", "Being single at 32: what nobody warns you about"]
+  },
+  {
+    "name": "dating shows",
+    "aliases": ["blind date shows", "YouTube dating shows", "dating game shows", "blind dating videos"],
+    "terms": ["Pop the Balloon", "blind date", "speed dating", "20 vs 1", "swiping in real life", "blind dating by outfits", "rating strangers", "dating street interviews", "matchmaking show", "first date reactions", "The Button", "Jubilee Versus 1"],
+    "examples": ["Pop the balloon or find love: episode 42", "20 women compete for 1 guy: who gets picked?", "Blind dating 6 guys based on their outfits", "Speed dating 10 strangers in 10 minutes", "We put two exes on a blind date", "Swiping in real life: 25 singles, 1 bachelor", "Asking strangers their biggest ick on a first date", "He pressed the button after 5 seconds"]
+  },
+  {
+    "name": "relationship advice",
+    "aliases": ["relationship tips", "relationships", "couples advice", "relationship coaching", "healthy relationships", "love advice"],
+    "terms": ["attachment styles", "anxious attachment", "avoidant partner", "love languages", "Gottman method", "four horsemen", "couples communication", "long distance relationship", "marriage advice", "emotional intimacy", "Esther Perel", "trust issues"],
+    "examples": ["Anxious and avoidant: why you keep chasing each other", "The four horsemen that predict divorce", "How to argue with your partner without damaging things", "5 love languages and why yours keeps getting missed", "Esther Perel on desire in long marriages", "Rebuilding trust after a betrayal", "Making long distance work for two years", "Habits of couples who stay happy for decades"]
+  },
+  {
+    "name": "red pill",
+    "aliases": ["redpill", "manosphere", "red pill content", "alpha male content", "red pill dating"],
+    "terms": ["Andrew Tate", "high value man", "sigma male grindset", "hypergamy", "alpha vs beta", "Fresh and Fit", "pickup artist", "body count debate", "modern women", "Whatever podcast", "simp", "passport bros"],
+    "examples": ["Modern women HATE hearing this truth", "Why high value men walk away without a word", "She said her body count doesn't matter (panel EXPLODES)", "Alpha vs beta: which one are you really?", "Top G explains why you are still broke and single", "Sigma rules every man must learn before 25", "Passport bros are leaving and women are furious", "PUA coach approaches 50 women in one day"]
+  },
+  {
+    "name": "breakups",
+    "aliases": ["breakup", "breakup advice", "getting over a breakup", "getting over an ex", "heartbreak"],
+    "terms": ["no contact rule", "getting over your ex", "dumper regret", "healing after heartbreak", "getting closure", "rebound relationship", "stages of a breakup", "ex came back", "get your ex back", "divorce recovery", "dumpee", "post breakup glow up"],
+    "examples": ["The no contact rule: what they feel week by week", "Why you still miss someone who treated you badly", "How to stop checking your ex's profile", "Dumper regret: when it hits and why", "You don't need closure from them", "The 7 stages of heartbreak and how long each lasts", "Starting over after a 10 year marriage ended", "Their rebound won't last, but that's not your business"]
+  },
+  {
+    "name": "communication skills",
+    "aliases": ["effective communication", "how to communicate", "interpersonal communication", "communication", "communicating better"],
+    "terms": ["active listening", "nonviolent communication", "difficult conversations", "conflict resolution", "assertive communication", "Never Split the Difference", "Chris Voss", "I statements", "giving feedback", "de-escalation", "Crucial Conversations", "assertiveness training"],
+    "examples": ["How to have a hard conversation without it blowing up", "Active listening: 4 things good listeners actually do", "Say no without sounding rude", "An FBI negotiator's trick for calming anyone down", "Nonviolent communication in 4 steps", "Stop saying sorry: how to speak assertively", "How to give feedback people won't resent", "What to say when someone interrupts you"]
+  },
+  {
+    "name": "social skills",
+    "aliases": ["people skills", "conversation skills", "how to talk to people", "socializing", "interpersonal skills"],
+    "terms": ["small talk", "Charisma on Command", "awkward silence", "conversation starters", "being charismatic", "making friends as adult", "likability", "being more outgoing", "first impressions", "How to Win Friends", "socially awkward", "keeping conversations going"],
+    "examples": ["Never run out of things to say again", "How to make friends as an adult (it's weirdly hard)", "Socially awkward? 6 habits that make talking easier", "Why this actor is so effortlessly likable", "From awkward to outgoing: what I practiced daily", "How to join a group conversation at a party", "What to say after hello: openers that actually work", "Turning boring small talk into a real conversation"]
+  },
+  {
+    "name": "body language",
+    "aliases": ["nonverbal communication", "body language analysis", "reading body language", "body language tips"],
+    "terms": ["microexpressions", "The Behavior Panel", "Joe Navarro", "nonverbal cues", "spotting a liar", "body language expert", "power posing", "deception detection", "eye contact", "hand gestures", "Chase Hughes", "confident posture"],
+    "examples": ["Expert reacts to a tense celebrity interview: every tell", "7 nonverbal cues that make people trust you", "How to tell if someone is lying: an ex-FBI agent explains", "What their crossed arms really mean", "Was he lying? Reading the famous apology frame by frame", "Microexpressions: the 7 faces you can't hide", "The eye contact rule that makes you seem warm", "Posture mistakes that make you look nervous"]
+  },
+  {
+    "name": "public speaking",
+    "aliases": ["presentation skills", "speaking skills", "speech delivery", "how to give a speech", "giving presentations"],
+    "terms": ["stage fright", "Toastmasters", "filler words", "vocal variety", "TED talk delivery", "speech opening", "impromptu speaking", "keynote speech", "glossophobia", "speaking pace", "speech anxiety", "wedding toast"],
+    "examples": ["How to stop saying um and like", "Open your presentation like a TED speaker", "I had crippling stage fright, here is how I beat it", "Vocal exercises to sound clear and confident", "Think fast: answering questions you didn't prepare for", "How to give a best man toast people remember", "Why your slides are making your talk worse", "The pause: the most underrated tool on stage"]
+  },
+  {
+    "name": "meditation",
+    "aliases": ["mindfulness", "mindfulness meditation", "guided meditation", "meditating", "meditation practice"],
+    "terms": ["breathwork", "body scan", "Vipassana retreat", "transcendental meditation", "loving-kindness", "Headspace", "mindful breathing", "Jon Kabat-Zinn", "silent retreat", "present moment awareness", "sleep meditation", "mantra meditation"],
+    "examples": ["10 minute guided meditation for a calm morning", "I sat in silence for 10 days at a Vipassana retreat", "Body scan for deep rest before bed", "How to sit still when your mind won't shut up", "Breathwork for beginners: 3 rounds, follow along", "What 1000 hours on the cushion taught me", "Loving-kindness practice, 15 minutes", "Being present: a simple exercise you can do anywhere"]
+  },
+  {
+    "name": "spirituality",
+    "aliases": ["spiritual", "spiritual awakening", "spiritual growth", "spiritual journey", "new age spirituality"],
+    "terms": ["Eckhart Tolle", "ego death", "chakras", "third eye", "kundalini", "higher self", "Alan Watts", "dark night of soul", "nonduality", "Ram Dass", "energy healing", "astral projection"],
+    "examples": ["9 signs you are going through an awakening", "Alan Watts: you are the universe experiencing itself", "What the dark night of the soul feels like", "Opening your third eye: what really happens", "Eckhart Tolle on escaping the voice in your head", "Ego death changed how I see everything", "Balancing your 7 chakras, explained", "Why you feel disconnected from everyone after waking up"]
+  },
+  {
+    "name": "manifestation",
+    "aliases": ["law of attraction", "manifesting", "LOA", "law of assumption"],
+    "terms": ["Neville Goddard", "Abraham Hicks", "affirmations", "369 method", "scripting", "vision board", "subliminals", "specific person", "living in the end", "The Secret", "raise your vibration", "angel numbers"],
+    "examples": ["How I attracted $10,000 in a week (369 method)", "Neville Goddard: live in the end and watch it appear", "Get a text from your specific person in 24 hours", "Listen every night: I AM affirmations for wealth", "Seeing 111 and 444 everywhere? This is why", "Making a vision board that actually works", "Why what you want hasn't shown up yet", "Scripting your dream life: full walkthrough"]
+  },
+  {
+    "name": "religion",
+    "aliases": ["religions", "world religions", "comparative religion", "religious studies", "religious content"],
+    "terms": ["world religions compared", "Abrahamic religions", "history of religion", "Religion for Breakfast", "sacred texts", "theology", "Zoroastrianism", "Mormonism", "Jehovah's Witnesses", "religious rituals", "afterlife beliefs", "new religious movements"],
+    "examples": ["The 5 major world faiths compared in 15 minutes", "Where did monotheism come from?", "What do Zoroastrians actually believe?", "Every Abrahamic faith's view of the afterlife", "Why are there so many denominations?", "A scholar explains how sacred texts were compiled", "What Mormons believe, explained by a historian", "Is faith declining? What the survey data shows"]
+  },
+  {
+    "name": "Christianity",
+    "aliases": ["Christian", "Christian content", "Christian faith", "Christian videos", "Christian teaching"],
+    "terms": ["Bible study", "Gospel of John", "Sunday sermon", "Jesus Christ", "Holy Spirit", "daily devotional", "Christian apologetics", "Book of Revelation", "praise and worship", "Protestant vs Catholic", "Christian testimony", "BibleProject"],
+    "examples": ["Sunday sermon: trusting God in the waiting", "The book of Romans, verse by verse (part 1)", "My testimony: from addiction to Jesus", "Catholic vs Protestant: what is the real difference?", "What Revelation actually says about the end times", "A morning prayer to start your day with God", "Why I believe the resurrection happened", "How to read Scripture when you don't know where to start"]
+  },
+  {
+    "name": "Catholicism",
+    "aliases": ["Catholic", "Catholic Church", "Roman Catholic", "Catholic faith", "Catholic content"],
+    "terms": ["Catholic Mass", "the Rosary", "the Pope", "papal conclave", "Eucharistic adoration", "Bishop Barron", "Father Mike Schmitz", "Traditional Latin Mass", "sacrament of confession", "Catechism", "lives of the saints", "Marian apparitions"],
+    "examples": ["How to pray the Rosary: a beginner walkthrough", "Why we go to confession, explained by a priest", "The Traditional Latin Mass: what to expect your first time", "A priest answers 20 questions about the Eucharist", "What happens inside a papal conclave?", "Why I converted after 20 years as a Protestant", "The saint who levitated: St. Joseph of Cupertino", "Do Catholics worship Mary? A common question answered"]
+  },
+  {
+    "name": "Islam",
+    "aliases": ["Islamic content", "Muslim", "Islamic lectures", "Islamic reminders"],
+    "terms": ["Quran recitation", "Ramadan", "Prophet Muhammad", "hadith", "salah", "Mufti Menk", "tafsir", "Jummah khutbah", "Hajj and Umrah", "revert story", "dawah", "seerah"],
+    "examples": ["Surah Al-Kahf: beautiful recitation with translation", "How to make the most of the last 10 nights of Ramadan", "Why I became a Muslim: my revert story", "Mufti Menk: when Allah delays your dua", "Learn to pray salah step by step", "The life of the Prophet: the early years in Makkah", "My first Umrah, a full day in Madinah", "Friday khutbah: patience in hardship"]
+  },
+  {
+    "name": "Judaism",
+    "aliases": ["Jewish", "Jewish content", "Jewish learning", "Jewish faith", "Jewish religion"],
+    "terms": ["Torah study", "Talmud", "Shabbat", "rabbi", "Passover Seder", "Yom Kippur", "keeping kosher", "parsha", "Orthodox Jewish life", "Kabbalah", "Hanukkah", "synagogue"],
+    "examples": ["This week's parsha in 5 minutes", "A rabbi answers questions you were afraid to ask", "How we prepare for Shabbat in an Orthodox home", "What happens at a Passover Seder?", "Talmud for beginners: how the arguments work", "Why observant families keep kosher", "Yom Kippur explained: the holiest day of the year", "Lighting the menorah: all 8 nights explained"]
+  },
+  {
+    "name": "Buddhism",
+    "aliases": ["Buddhist", "Buddhist teachings", "Buddhist philosophy", "Buddha's teachings", "Buddha dharma"],
+    "terms": ["Four Noble Truths", "Eightfold Path", "Thich Nhat Hanh", "Dalai Lama", "Zen koan", "dharma talk", "Zen Buddhism", "Theravada", "Tibetan Buddhism", "impermanence", "non-attachment", "Ajahn Brahm"],
+    "examples": ["The Four Noble Truths, explained for beginners", "A monk on why attachment causes suffering", "Thich Nhat Hanh: how to walk with peace", "A day in a Zen monastery in Japan", "What the Buddha actually said about the self", "Dharma talk: letting go of what you cannot hold", "Theravada, Mahayana and Vajrayana: the differences", "Impermanence: the teaching that changed my life"]
+  },
+  {
+    "name": "Hinduism",
+    "aliases": ["Hindu", "Sanatana Dharma", "Hindu religion", "Hindu teachings", "Hindu dharma"],
+    "terms": ["Bhagavad Gita", "Lord Krishna", "Upanishads", "Advaita Vedanta", "Lord Shiva", "Mahabharata", "Ramayana", "karma and dharma", "Swami Sarvapriyananda", "Hanuman Chalisa", "puja", "Sadhguru"],
+    "examples": ["Bhagavad Gita chapter 2: Krishna's advice to Arjuna", "Advaita Vedanta: you are not the body or the mind", "The Mahabharata in 20 minutes", "Why Shiva is called the destroyer", "Hanuman Chalisa with meaning, line by line", "What karma really means (it is not revenge)", "A swami explains the Upanishads to a skeptic", "How to do a simple morning puja at home"]
+  },
+  {
+    "name": "Sikhism",
+    "aliases": ["Sikh", "Sikhi", "Sikh faith", "Sikh religion"],
+    "terms": ["Guru Nanak", "Guru Granth Sahib", "Golden Temple", "Gurbani kirtan", "gurdwara", "langar", "Khalsa", "Guru Gobind Singh", "Japji Sahib", "Waheguru simran", "Vaisakhi", "Basics of Sikhi"],
+    "examples": ["Who was Guru Nanak? The founder's life in 15 minutes", "Inside the Golden Temple kitchen that feeds 100,000 a day", "Japji Sahib with English translation", "Why Sikhs wear turbans and keep the five Ks", "Soothing Gurbani kirtan for the morning", "What happens inside a gurdwara? A first visit", "The story of Vaisakhi and the birth of the Khalsa", "The 10 Gurus explained in order"]
+  },
+  {
+    "name": "atheism",
+    "aliases": ["atheist", "atheism debates", "atheist debates", "religion debates", "atheist vs theist"],
+    "terms": ["Christopher Hitchens", "Richard Dawkins", "Sam Harris", "The God Delusion", "problem of evil", "Alex O'Connor", "William Lane Craig", "Kalam cosmological argument", "The Atheist Experience", "deconversion story", "God debate", "secular humanism"],
+    "examples": ["Hitchens dismantles the argument from design", "Does God exist? Full debate: Craig vs skeptic", "Caller claims proof of a creator, host responds", "Why I left the church after 25 years", "The problem of evil is still unanswered", "Dawkins on why faith is not a virtue", "A skeptic and a priest discuss the Kalam argument", "Can you be moral without religion?"]
+  },
+  {
+    "name": "astrology",
+    "aliases": ["zodiac", "zodiac signs", "horoscopes", "horoscope", "star signs"],
+    "terms": ["birth chart", "Mercury retrograde", "rising sign", "Scorpio", "Saturn return", "moon sign", "natal chart reading", "zodiac compatibility", "full moon in Aries", "monthly horoscope", "Vedic astrology", "houses and placements"],
+    "examples": ["Mercury retrograde survival guide for every sign", "How to read your birth chart for beginners", "The signs as toxic exes", "Your Saturn return: what to expect at 29", "Scorpio: what December has in store for you", "Sun, moon and rising: what each one means", "Which signs are most compatible with Gemini?", "This full moon will hit these 4 signs hardest"]
+  },
+  {
+    "name": "tarot",
+    "aliases": ["tarot reading", "tarot readings", "tarot cards", "tarot card reading"],
+    "terms": ["pick a card", "Major Arcana", "Rider-Waite deck", "Celtic cross spread", "tarot love reading", "oracle cards", "The Tower card", "timeless reading", "three card spread", "collective reading", "Minor Arcana", "tarot deck walkthrough"],
+    "examples": ["PICK A CARD: who is thinking about you right now?", "What is coming for you in the next 3 months (timeless)", "All 22 Major Arcana meanings in 20 minutes", "How to do a Celtic cross spread step by step", "Their current feelings for you: collective love reading", "Why The Tower is not as scary as it looks", "My favorite Rider-Waite style decks: unboxing", "Learning to read reversals without memorizing"]
+  }
+]

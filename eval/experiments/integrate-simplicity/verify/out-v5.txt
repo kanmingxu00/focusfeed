@@ -1,0 +1,183 @@
+=== overall (baseline at its own best development threshold; final at the fixed 3.5) ===
+baseline card            tau 2.68  mAP  87.0  F1@tau  77.0  cvAll  74.2  topic errors: false positives 57, misses 129  | persona  96.7 / shown   5.8 / hidden  19.4
+baseline watch           tau 2.68  mAP  91.6  F1@tau  79.1  cvAll  75.7  topic errors: false positives 113, misses 84  | persona  96.9 / shown   5.7 / hidden  10.6
+final card               tau 3.50  mAP  89.0  F1@tau  79.9  cvAll  78.4  topic errors: false positives 50, misses 120  | persona  96.8 / shown   4.9 / hidden  19.5
+final card+channel       tau 3.50  mAP  90.7  F1@tau  84.0  cvAll  83.1  topic errors: false positives 92, misses 72  | persona  97.1 / shown   4.3 / hidden  10.7
+final watch              tau 3.50  mAP  93.7  F1@tau  86.0  cvAll  85.0  topic errors: false positives 81, misses 60  | persona  97.6 / shown   3.5 / hidden   8.0
+final watch+transcript   tau 3.50  mAP  94.3  F1@tau  88.7  cvAll  88.2  topic errors: false positives 35, misses 68  | persona  98.2 / shown   3.3 / hidden   8.4
+
+=== baseline card  →  final card ===
+topic                 F1 (mean of 3 phrasings)      by phrasing index (final − baseline)   false positives   misses
+system-design         82.6 →  80.6 ( -2.0)     +0.0   +7.1  -13.0          2 →   0       10 →  12
+programming           56.7 →  57.1 ( +0.4)     +8.3   -7.1   +0.0          5 →   2       14 →  15
+tech-news             43.2 →  56.2 (+13.0)     +1.6  +11.5  +25.8          1 →   4       37 →  30
+piano-performance     95.7 →  93.8 ( -1.9)     -5.9   +0.0   +0.2          3 →   6        1 →   0
+guitar                89.2 →  86.2 ( -3.0)     +0.0   -5.7   -3.2          1 →   4        8 →   8
+learn-chinese         86.0 →  92.9 ( +6.8)     +8.5   +0.0  +12.0         15 →   7        0 →   0
+learn-spanish         91.4 → 100.0 ( +8.6)    +16.7   +0.0   +9.1          9 →   0        0 →   0
+personal-finance      76.3 →  77.8 ( +1.5)     +0.0   +6.1   -1.6          8 →   4        9 →  10
+crypto                92.4 →  92.2 ( -0.2)     -3.4   +2.1   +0.8          4 →   3        3 →   4
+cooking               81.9 →  78.6 ( -3.4)     -8.3   -5.7   +3.9          3 →   1        9 →  12
+mukbang               41.8 →  56.8 (+15.0)    +12.1  +53.8  -21.0          6 →  15       28 →  21
+basketball            87.5 →  86.3 ( -1.1)     +0.0   -3.4   +0.0          0 →   4       10 →   8
+topics better / equal / worse: 5 / 2 / 5;  mean  +2.8;  by phrasing index  +2.5  +4.9  +1.1
+topic bootstrap of the F1 difference:  +2.8 [ -0.0,  +5.9], above zero in  94.9%
+largest losses: food challenges 71.0→50.0; scalable backend systems 76.2→63.2; cooking 78.3→70.0; coding 57.1→50.0; piano performances 96.8→90.9
+largest gains:  eating shows 0.0→53.8; tech commentary 10.5→36.4; Spanish language learning 83.3→100.0; mukbang 54.5→66.7; mandarin chinese lessons 78.9→90.9
+final phrasings with F1 below 60: food challenges 50.0; coding 50.0; index fund investing 55.6; software development 46.2; tech commentary 36.4; eating shows 53.8
+persona (mean of 3 phrasings)   accuracy                wrongly shown (count)   wrongly hidden (count)
+backend engineer         A   95.0 →  95.5 ( +0.5)       9 →   5             23 →  24
+system design only       A   98.1 →  98.1 ( +0.0)       2 →   0             10 →  12
+pianist                  A   99.4 →  99.1 ( -0.3)       3 →   6              1 →   0
+musician                 A   98.3 →  97.8 ( -0.5)       2 →   6              9 →   8
+Chinese learner          A   97.7 →  98.9 ( +1.2)      15 →   7              0 →   0
+coder, no drama          A   96.9 →  97.2 ( +0.3)       5 →   2             14 →  15
+blocklist only A         A   92.4 →  92.6 ( +0.2)      45 →  38              2 →   8
+mixed A                  A   94.5 →  95.3 ( +0.8)      17 →  10             18 →  20
+investor, no crypto      B   98.3 →  98.1 ( -0.2)       2 →   2              9 →  10
+home cook, no mukbang    B   97.9 →  97.8 ( -0.2)       2 →   1             11 →  13
+Spanish learner          B   98.6 → 100.0 ( +1.4)       9 →   0              0 →   0
+basketball               B   98.4 →  98.1 ( -0.3)       0 →   4             10 →   8
+mixed B                  B   94.9 →  94.2 ( -0.6)       2 →   5             30 →  31
+crypto fan               B   98.9 →  98.9 ( +0.0)       4 →   3              3 →   4
+blocklist only B         B   93.6 →  93.3 ( -0.3)      31 →  25             10 →  18
+mukbang fan              B   94.7 →  94.4 ( -0.3)       6 →  15             28 →  21
+personas better / worse: 6 / 8 of 16;  wrongly shown 154 → 129;  wrongly hidden 178 → 192  (decisions over 48 persona variants)
+  half A: accuracy  96.5 →  96.8
+  half B: accuracy  96.9 →  96.9
+  phrasing 0: accuracy  97.3 →  97.5
+  phrasing 1: accuracy  96.7 →  96.7
+  phrasing 2: accuracy  96.2 →  96.2
+
+=== baseline card  →  final card+channel ===
+topic                 F1 (mean of 3 phrasings)      by phrasing index (final − baseline)   false positives   misses
+system-design         82.6 →  97.4 (+14.8)    +13.0  +11.7  +19.8          2 →   1       10 →   1
+programming           56.7 →  78.4 (+21.8)    +15.7  +25.2  +24.4          5 →   4       14 →   7
+tech-news             43.2 →  54.3 (+11.1)     -4.0  +11.5  +25.8          1 →   9       37 →  29
+piano-performance     95.7 →  92.0 ( -3.7)     -8.5   -2.8   +0.2          3 →   8        1 →   0
+guitar                89.2 →  90.4 ( +1.2)     +7.7   -4.5   +0.5          1 →   5        8 →   4
+learn-chinese         86.0 →  87.6 ( +1.6)     +5.5   -5.2   +4.4         15 →  13        0 →   0
+learn-spanish         91.4 → 100.0 ( +8.6)    +16.7   +0.0   +9.1          9 →   0        0 →   0
+personal-finance      76.3 →  76.7 ( +0.5)     -3.2   +6.1   -1.6          8 →   5        9 →  10
+crypto                92.4 →  89.1 ( -3.3)     -3.2   +0.0   -6.5          4 →  10        3 →   1
+cooking               81.9 →  88.6 ( +6.7)     +9.7   +5.2   +5.1          3 →   3        9 →   5
+mukbang               41.8 →  60.4 (+18.6)    +10.2  +59.5  -13.8          6 →  29       28 →  13
+basketball            87.5 →  92.9 ( +5.5)     +7.7   +1.1   +7.7          0 →   5       10 →   2
+topics better / equal / worse: 9 / 1 / 2;  mean  +6.9;  by phrasing index  +5.6  +9.0  +6.3
+topic bootstrap of the F1 difference:  +6.9 [ +3.2, +10.8], above zero in 100.0%
+largest losses: food challenges 71.0→57.1; piano performances 96.8→88.2; bitcoin 88.9→82.4; learn Mandarin 90.9→85.7; guitar lessons 85.7→81.3
+largest gains:  eating shows 0.0→59.5; tech commentary 10.5→36.4; coding 57.1→82.4; software development 46.2→70.6; scalable backend systems 76.2→96.0
+final phrasings with F1 below 60: food challenges 57.1; index fund investing 55.6; tech commentary 36.4; eating shows 59.5
+persona (mean of 3 phrasings)   accuracy                wrongly shown (count)   wrongly hidden (count)
+backend engineer         A   95.0 →  97.5 ( +2.5)       9 →   7             23 →   9
+system design only       A   98.1 →  99.7 ( +1.6)       2 →   1             10 →   1
+pianist                  A   99.4 →  98.8 ( -0.6)       3 →   8              1 →   0
+musician                 A   98.3 →  98.3 ( +0.0)       2 →   7              9 →   4
+Chinese learner          A   97.7 →  98.0 ( +0.3)      15 →  13              0 →   0
+coder, no drama          A   96.9 →  97.9 ( +1.0)       5 →   5             14 →   8
+blocklist only A         A   92.4 →  92.4 ( +0.0)      45 →  33              2 →  14
+mixed A                  A   94.5 →  96.4 ( +1.9)      17 →  18             18 →   5
+investor, no crypto      B   98.3 →  98.0 ( -0.3)       2 →   2              9 →  11
+home cook, no mukbang    B   97.9 →  98.3 ( +0.3)       2 →   2             11 →   9
+Spanish learner          B   98.6 → 100.0 ( +1.4)       9 →   0              0 →   0
+basketball               B   98.4 →  98.9 ( +0.5)       0 →   5             10 →   2
+mixed B                  B   94.9 →  95.4 ( +0.5)       2 →   7             30 →  22
+crypto fan               B   98.9 →  98.3 ( -0.6)       4 →  10              3 →   1
+blocklist only B         B   93.6 →  91.7 ( -1.9)      31 →  14             10 →  39
+mukbang fan              B   94.7 →  93.5 ( -1.2)       6 →  29             28 →  13
+personas better / worse: 9 / 5 of 16;  wrongly shown 154 → 161;  wrongly hidden 178 → 138  (decisions over 48 persona variants)
+  half A: accuracy  96.5 →  97.4
+  half B: accuracy  96.9 →  96.7
+  phrasing 0: accuracy  97.3 →  97.9
+  phrasing 1: accuracy  96.7 →  96.8
+  phrasing 2: accuracy  96.2 →  96.5
+
+=== baseline watch  →  final watch ===
+topic                 F1 (mean of 3 phrasings)      by phrasing index (final − baseline)   false positives   misses
+system-design         87.6 →  91.0 ( +3.4)     -4.0  +11.1   +3.1          9 →   3        2 →   4
+programming           69.9 →  81.0 (+11.0)    +19.3   +0.0  +13.7         10 →   7        7 →   4
+tech-news             44.5 →  56.0 (+11.5)     -6.7  +21.0  +20.2          3 →  14       35 →  26
+piano-performance     95.7 →  93.8 ( -1.9)     -5.9   +0.0   +0.2          3 →   6        1 →   0
+guitar                97.9 →  95.0 ( -2.9)     +0.0   -5.5   -3.2          2 →   5        0 →   0
+learn-chinese         77.7 →  89.2 (+11.5)    +12.7   +9.3  +12.5         26 →  11        0 →   0
+learn-spanish         86.8 → 100.0 (+13.2)    +23.1   +0.0  +16.7         15 →   0        0 →   0
+personal-finance      68.4 →  76.0 ( +7.6)     +8.5  +10.9   +3.4         20 →   7        7 →   9
+crypto                88.5 →  93.0 ( +4.6)     +3.2   +6.8   +3.7         10 →   6        2 →   1
+cooking               84.3 →  87.6 ( +3.3)     +2.1   +0.0   +7.7          7 →   1        5 →   7
+mukbang               49.2 →  73.5 (+24.3)    +14.1  +62.5   -3.7          8 →  17       24 →   9
+basketball            98.9 →  96.1 ( -2.8)     +0.0   -8.3   +0.0          0 →   4        1 →   0
+topics better / equal / worse: 9 / 0 / 3;  mean  +6.9;  by phrasing index  +5.5  +9.0  +6.2
+topic bootstrap of the F1 difference:  +6.9 [ +3.3, +10.7], above zero in 100.0%
+largest losses: NBA 96.6→88.2; tech news 75.0→68.3; piano performances 96.8→90.9; guitar lessons 93.8→88.2; system design 100.0→96.0
+largest gains:  eating shows 12.5→75.0; Spanish language learning 76.9→100.0; tech industry drama 48.0→69.0; tech commentary 10.5→30.8; programming tutorials 69.6→88.9
+final phrasings with F1 below 60: index fund investing 55.6; tech commentary 30.8
+persona (mean of 3 phrasings)   accuracy                wrongly shown (count)   wrongly hidden (count)
+backend engineer         A   95.9 →  97.7 ( +1.7)      18 →  11              8 →   4
+system design only       A   98.3 →  98.9 ( +0.6)       9 →   3              2 →   4
+pianist                  A   99.4 →  99.1 ( -0.3)       3 →   6              1 →   0
+musician                 A   99.4 →  98.9 ( -0.5)       3 →   7              1 →   0
+Chinese learner          A   96.0 →  98.3 ( +2.3)      26 →  11              0 →   0
+coder, no drama          A   96.4 →  97.5 ( +1.1)      15 →  11              7 →   4
+blocklist only A         A   93.6 →  92.8 ( -0.8)      35 →  26              5 →  19
+mixed A                  A   94.1 →  96.6 ( +2.5)      36 →  18              2 →   4
+investor, no crypto      B   98.3 →  98.3 ( +0.0)       3 →   2              8 →   9
+home cook, no mukbang    B   98.4 →  98.4 ( +0.0)       2 →   1              8 →   9
+Spanish learner          B   97.7 → 100.0 ( +2.3)      15 →   0              0 →   0
+basketball               B   99.8 →  99.4 ( -0.5)       0 →   4              1 →   0
+mixed B                  B   96.8 →  96.3 ( -0.5)       3 →   5             17 →  18
+crypto fan               B   98.1 →  98.9 ( +0.8)      10 →   6              2 →   1
+blocklist only B         B   93.3 →  94.9 ( +1.6)      26 →  10             17 →  23
+mukbang fan              B   95.0 →  96.0 ( +0.9)       8 →  17             24 →   9
+personas better / worse: 9 / 5 of 16;  wrongly shown 212 → 138;  wrongly hidden 103 → 104  (decisions over 48 persona variants)
+  half A: accuracy  96.6 →  97.5
+  half B: accuracy  97.2 →  97.8
+  phrasing 0: accuracy  97.8 →  98.3
+  phrasing 1: accuracy  96.6 →  97.5
+  phrasing 2: accuracy  96.4 →  97.0
+
+=== baseline watch  →  final watch+transcript ===
+topic                 F1 (mean of 3 phrasings)      by phrasing index (final − baseline)   false positives   misses
+system-design         87.6 →  93.4 ( +5.9)     -4.0  +15.0   +6.5          9 →   2        2 →   3
+programming           69.9 →  88.5 (+18.5)    +24.6   +4.6  +26.4         10 →   2        7 →   4
+tech-news             44.5 →  50.8 ( +6.3)     -4.7   +8.0  +15.6          3 →   8       35 →  31
+piano-performance     95.7 →  98.9 ( +3.2)     +3.2   +3.0   +3.4          3 →   1        1 →   0
+guitar                97.9 →  97.8 ( -0.1)     +0.0   +2.8   -3.2          2 →   1        0 →   1
+learn-chinese         77.7 →  97.8 (+20.1)    +15.7  +21.1  +23.6         26 →   2        0 →   0
+learn-spanish         86.8 → 100.0 (+13.2)    +23.1   +0.0  +16.7         15 →   0        0 →   0
+personal-finance      68.4 →  78.2 ( +9.8)    +18.0  +10.9   +0.5         20 →   5        7 →   9
+crypto                88.5 →  98.9 (+10.4)     +3.2  +21.1   +6.9         10 →   0        2 →   1
+cooking               84.3 →  87.1 ( +2.8)     +5.9   -5.2   +7.7          7 →   0        5 →   8
+mukbang               49.2 →  74.9 (+25.7)    +20.6  +66.3   -9.8          8 →  12       24 →  11
+basketball            98.9 →  97.9 ( -0.9)     +0.0   -2.8   +0.0          0 →   2        1 →   0
+topics better / equal / worse: 10 / 1 / 1;  mean  +9.6;  by phrasing index  +8.8 +12.1  +7.8
+topic bootstrap of the F1 difference:  +9.6 [ +5.8, +13.6], above zero in 100.0%
+largest losses: food challenges 74.3→64.5; home cooking recipes 90.9→85.7; tech news 75.0→70.3; system design 100.0→96.0; guitar playing 100.0→96.8
+largest gains:  eating shows 12.5→78.8; software development 62.5→88.9; programming tutorials 69.6→94.1; mandarin chinese lessons 73.2→96.8; Spanish language learning 76.9→100.0
+final phrasings with F1 below 60: index fund investing 52.6; tech industry drama 56.0; tech commentary 26.1
+persona (mean of 3 phrasings)   accuracy                wrongly shown (count)   wrongly hidden (count)
+backend engineer         A   95.9 →  98.1 ( +2.2)      18 →   7              8 →   5
+system design only       A   98.3 →  99.2 ( +0.9)       9 →   2              2 →   3
+pianist                  A   99.4 →  99.8 ( +0.5)       3 →   1              1 →   0
+musician                 A   99.4 →  99.8 ( +0.5)       3 →   0              1 →   1
+Chinese learner          A   96.0 →  99.7 ( +3.7)      26 →   2              0 →   0
+coder, no drama          A   96.4 →  98.4 ( +2.0)      15 →   6              7 →   4
+blocklist only A         A   93.6 →  93.4 ( -0.2)      35 →  32              5 →   9
+mixed A                  A   94.1 →  98.6 ( +4.5)      36 →   5              2 →   4
+investor, no crypto      B   98.3 →  98.3 ( +0.0)       3 →   2              8 →   9
+home cook, no mukbang    B   98.4 →  98.1 ( -0.3)       2 →   1              8 →  11
+Spanish learner          B   97.7 → 100.0 ( +2.3)      15 →   0              0 →   0
+basketball               B   99.8 →  99.7 ( -0.2)       0 →   2              1 →   0
+mixed B                  B   96.8 →  96.3 ( -0.5)       3 →   3             17 →  20
+crypto fan               B   98.1 →  99.8 ( +1.7)      10 →   0              2 →   1
+blocklist only B         B   93.3 →  96.3 ( +3.0)      26 →  12             17 →  12
+mukbang fan              B   95.0 →  96.4 ( +1.4)       8 →  12             24 →  11
+personas better / worse: 11 / 4 of 16;  wrongly shown 212 → 87;  wrongly hidden 103 → 90  (decisions over 48 persona variants)
+  half A: accuracy  96.6 →  98.4
+  half B: accuracy  97.2 →  98.1
+  phrasing 0: accuracy  97.8 →  98.8
+  phrasing 1: accuracy  96.6 →  98.5
+  phrasing 2: accuracy  96.4 →  97.5
+
+=== what the final pipeline still gets wrong (persona decisions, fixed tau) ===
+final card+channel: wrongly shown 161 = 58 block-topic videos not caught + 82 videos of another development topic + 21 videos of no development topic;  wrongly hidden 138 = 126 below the threshold + 12 wrongly vetoed by the block list
+final watch+transcript: wrongly shown 87 = 56 block-topic videos not caught + 27 videos of another development topic + 4 videos of no development topic;  wrongly hidden 90 = 83 below the threshold + 7 wrongly vetoed by the block list

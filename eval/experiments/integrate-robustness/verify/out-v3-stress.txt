@@ -1,0 +1,76 @@
+=== A. single perturbations the report did not make (F1@2.75, persona acc, weakest slice, ΔF1; card | card+channel | watch | watch+transcript) ===
+final pipeline                            80.5  97.0  96.2 (  0.0) |  83.6  97.3  96.6 (  0.0) |  86.4  97.7  96.8 (  0.0) |  88.7  98.2  97.5 (  0.0)
+UNIT 0.1 → 0.07                           68.8  92.9  91.8 (-11.7) |  67.6  92.5  91.1 (-16.1) |  66.6  91.4  89.6 (-19.8) |  69.8  92.6  91.5 (-18.9)
+UNIT 0.1 → 0.13                           61.9  95.3  94.7 (-18.6) |  66.1  95.8  95.1 (-17.5) |  69.1  96.2  95.4 (-17.3) |  70.7  96.5  96.1 (-18.0)
+CEILING_REF 0.30 → 0.21                   73.3  96.5  95.7 ( -7.2) |  76.0  96.9  96.3 ( -7.7) |  81.3  97.5  96.6 ( -5.1) |  82.3  97.8  96.8 ( -6.5)
+CEILING_REF 0.30 → 0.39                   77.9  95.8  95.0 ( -2.5) |  80.6  96.2  95.5 ( -3.0) |  80.5  96.0  95.1 ( -5.9) |  82.3  96.7  95.8 ( -6.4)
+CROWD_FLOOR_Q 0.25 → 0 (floor = min)      71.4  96.2  95.6 ( -9.0) |  74.9  96.9  96.2 ( -8.7) |  78.3  97.3  96.4 ( -8.0) |  79.8  97.5  96.5 ( -8.9)
+CROWD_FLOOR_Q 0.25 → 0.5                  80.4  96.8  96.2 ( -0.1) |  83.3  97.0  96.5 ( -0.3) |  85.4  97.4  96.5 ( -1.0) |  87.7  97.9  97.1 ( -1.0)
+CROWD_FLOOR_Q 0.25 → 1 (crowd off)        79.5  96.6  96.0 ( -1.0) |  82.8  96.9  96.5 ( -0.8) |  83.3  97.0  96.2 ( -3.1) |  86.6  97.7  96.8 ( -2.1)
+TR_NEUTRAL 2.4 → 1.68 (−30 % of value)    80.5  97.0  96.2 (  0.0) |  83.6  97.3  96.6 (  0.0) |  86.4  97.7  96.8 (  0.0) |  87.6  97.9  97.1 ( -1.1)
+TR_NEUTRAL 2.4 → 3.12 (+30 % of value)    80.5  97.0  96.2 (  0.0) |  83.6  97.3  96.6 (  0.0) |  86.4  97.7  96.8 (  0.0) |  86.7  98.2  97.5 ( -2.0)
+TR_NEUTRAL 2.4 → 2.75 (= tau)             80.5  97.0  96.2 (  0.0) |  83.6  97.3  96.6 (  0.0) |  86.4  97.7  96.8 (  0.0) |  89.1  98.3  97.4 (  0.4)
+TR_NEUTRAL 2.4 → 1.95 (tau − 0.8)         80.5  97.0  96.2 (  0.0) |  83.6  97.3  96.6 (  0.0) |  86.4  97.7  96.8 (  0.0) |  87.9  98.0  97.2 ( -0.8)
+TR_BETA 0.5 → 1.0                         80.5  97.0  96.2 (  0.0) |  83.6  97.3  96.6 (  0.0) |  86.4  97.7  96.8 (  0.0) |  88.4  98.1  97.3 ( -0.3)
+KB_MAX_TERMS 16 → 11                      79.9  96.9  96.1 ( -0.5) |  83.3  97.2  96.4 ( -0.3) |  86.3  97.7  96.7 ( -0.1) |  88.8  98.2  97.4 (  0.1)
+KB_MAX_TERMS 16 → 6                       79.2  96.8  95.9 ( -1.3) |  82.8  97.2  96.3 ( -0.8) |  86.6  97.8  96.8 (  0.2) |  89.2  98.2  97.5 (  0.4)
+LEXICON_MIN_SIM 0.85 → 0.6                79.9  96.8  96.3 ( -0.6) |  83.0  97.2  96.7 ( -0.6) |  86.1  97.7  97.0 ( -0.3) |  88.9  98.2  97.7 (  0.2)
+margin 0 → 0.5                            80.5  96.8  96.0 (  0.0) |  83.6  97.2  96.4 (  0.0) |  86.4  97.6  96.7 (  0.0) |  88.7  98.1  97.4 (  0.0)
+margin 0 → 1.0                            80.5  96.8  96.0 (  0.0) |  83.6  97.1  96.3 (  0.0) |  86.4  97.6  96.6 (  0.0) |  88.7  98.0  97.2 (  0.0)
+F1 at a fixed threshold as the threshold moves (bands NOT re-centred = the user did not move the slider, the scale is simply off):
+  card              1.95:  71.2  2.25:  77.2  2.45:  79.1  2.60:  80.1  2.75:  80.5  2.90:  78.7  3.05:  77.4  3.25:  72.4  3.55:  65.3   best  80.7 @ 2.73
+  card+channel      1.95:  71.3  2.25:  78.9  2.45:  82.0  2.60:  83.4  2.75:  83.6  2.90:  81.1  3.05:  79.0  3.25:  73.0  3.55:  65.4   best  83.8 @ 2.65
+  watch             1.95:  71.0  2.25:  79.3  2.45:  83.1  2.60:  85.5  2.75:  86.4  2.90:  84.8  3.05:  83.9  3.25:  79.7  3.55:  73.8   best  86.5 @ 2.73
+  watch+transcript  1.95:  73.2  2.25:  84.4  2.45:  86.9  2.60:  88.2  2.75:  88.7  2.90:  89.2  3.05:  86.9  3.25:  85.5  3.55:  75.9   best  89.2 @ 2.90
+
+=== B. joint perturbations: every constant independently ×0.7, ×1 or ×1.3 (30 draws) ===
+card              F1@2.75 min  73.4 p10  75.8 median  79.4 max  81.2 (final  80.5) | weakest phrasing F1 min  67.9 median  73.3 | acc min  96.5 median  96.8 (final  97.0) | weakest slice min  95.8
+card+channel      F1@2.75 min  75.5 p10  78.4 median  82.1 max  84.2 (final  83.6) | weakest phrasing F1 min  69.8 median  76.4 | acc min  96.8 median  97.0 (final  97.3) | weakest slice min  95.8
+watch             F1@2.75 min  80.3 p10  82.4 median  84.7 max  86.7 (final  86.4) | weakest phrasing F1 min  73.7 median  79.7 | acc min  96.9 median  97.6 (final  97.7) | weakest slice min  96.0
+watch+transcript  F1@2.75 min  81.7 p10  84.8 median  86.7 max  88.8 (final  88.7) | weakest phrasing F1 min  75.3 median  81.1 | acc min  97.4 median  98.0 (final  98.2) | weakest slice min  96.6
+
+=== C. unknown topics, own removal protocol ===
+knowledge-base entries reached by the 36 phrasings: 16 (basketball, Bitcoin, cooking, cryptocurrency, eating challenges, guitar lessons, investing, learn Chinese, learn Spanish, mukbang, NBA, personal finance, piano, programming, system design, tech news)
+phrasings with an exact lexicon name: 12
+all topics unknown (lexicon off, reached KB entries removed from lookup AND from the crowd cohort):
+  unknown                                 74.7  96.1  95.7 ( -5.7) |  78.1  96.5  96.0 ( -5.5) |  82.1  97.0  96.5 ( -4.3) |  84.1  97.6  97.2 ( -4.7)
+    card              mAP  84.6  F1@tau  74.7  worstPh  71.7 | acc  96.1  shown   5.7  hidden  25.9  worst slice  95.7  best F1  75.5 @ 2.46
+    card+channel      mAP  85.9  F1@tau  78.1  worstPh  73.7 | acc  96.5  shown   5.2  hidden  21.3  worst slice  96.0  best F1  79.5 @ 2.63
+    watch             mAP  92.0  F1@tau  82.1  worstPh  80.7 | acc  97.0  shown   4.4  hidden  14.6  worst slice  96.5  best F1  82.5 @ 2.66
+    watch+transcript  mAP  91.7  F1@tau  84.1  worstPh  82.4 | acc  97.6  shown   3.8  hidden  14.0  worst slice  97.2  best F1  84.3 @ 2.79
+  name-only, KB intact (crowd keeps siblings)  75.1  96.2  95.8 ( -5.4) |  78.8  96.6  96.1 ( -4.9) |  82.7  97.1  96.7 ( -3.7) |  84.8  97.7  97.4 ( -4.0)
+    card              mAP  84.8  F1@tau  75.1  worstPh  70.7 | acc  96.2  shown   5.5  hidden  26.4  worst slice  95.8  best F1  76.2 @ 2.71
+    card+channel      mAP  85.9  F1@tau  78.8  worstPh  73.7 | acc  96.6  shown   5.1  hidden  21.5  worst slice  96.1  best F1  79.4 @ 2.73
+    watch             mAP  91.9  F1@tau  82.7  worstPh  80.5 | acc  97.1  shown   4.2  hidden  15.1  worst slice  96.7  best F1  83.4 @ 2.71
+    watch+transcript  mAP  91.9  F1@tau  84.8  worstPh  83.1 | acc  97.7  shown   3.7  hidden  14.0  worst slice  97.4  best F1  84.8 @ 2.74
+
+=== D. mixed lists: half of the topics unknown, half known, ONE threshold ===
+even-index topics unknown: system-design, tech-news, guitar, learn-spanish, crypto, mukbang (8 KB entries removed)
+  card              F1@2.75 all  77.1 (all-known  80.5) | unknown topics  75.3 best  77.3@2.46 FPR 0.73% | known topics  78.9 best  79.6@2.65 FPR 0.73% | personas acc  96.4 shown   5.6 hidden  23.2 worst slice  95.7
+  card+channel      F1@2.75 all  80.1 (all-known  83.6) | unknown topics  77.2 best  79.4@2.47 FPR 0.90% | known topics  83.0 best  84.2@2.65 FPR 0.76% | personas acc  96.7 shown   5.2 hidden  19.4 worst slice  96.2
+  watch             F1@2.75 all  83.3 (all-known  86.4) | unknown topics  82.0 best  82.7@2.70 FPR 1.18% | known topics  84.6 best  85.9@2.65 FPR 0.98% | personas acc  97.1 shown   4.3 hidden  13.4 worst slice  96.4
+  watch+transcript  F1@2.75 all  86.4 (all-known  88.7) | unknown topics  83.4 best  83.7@2.71 FPR 0.73% | known topics  89.5 best  90.0@2.93 FPR 0.56% | personas acc  97.8 shown   3.9 hidden  11.1 worst slice  97.2
+odd-index topics unknown: programming, piano-performance, learn-chinese, personal-finance, cooking, basketball (8 KB entries removed)
+  card              F1@2.75 all  78.4 (all-known  80.5) | unknown topics  75.2 best  75.8@2.71 FPR 0.73% | known topics  81.7 best  81.8@2.70 FPR 0.56% | personas acc  96.6 shown   4.3 hidden  23.1 worst slice  96.0
+  card+channel      F1@2.75 all  81.8 (all-known  83.6) | unknown topics  79.9 best  81.1@2.68 FPR 0.76% | known topics  83.6 best  83.7@2.84 FPR 0.79% | personas acc  97.1 shown   3.8 hidden  18.2 worst slice  96.5
+  watch             F1@2.75 all  84.8 (all-known  86.4) | unknown topics  82.4 best  83.1@2.71 FPR 1.01% | known topics  87.3 best  88.2@2.84 FPR 0.93% | personas acc  97.5 shown   3.2 hidden  12.0 worst slice  96.7
+  watch+transcript  F1@2.75 all  86.2 (all-known  88.7) | unknown topics  85.3 best  85.7@2.91 FPR 0.65% | known topics  87.2 best  88.2@2.90 FPR 0.81% | personas acc  97.9 shown   2.8 hidden  12.0 worst slice  97.5
+
+=== E. persona detail at fixed constants (accuracy per persona, mean over the 3 phrasing indexes) ===
+persona                               card      card+channel             watch  watch+transcript
+backend engineer          95.1/  0.9/ 39.4  96.4/  0.9/ 27.3  97.5/  1.2/ 13.6  97.7/  1.4/ 10.6
+system design only        98.0/  0.0/ 33.3  98.4/  0.2/ 23.1  99.4/  0.2/  7.7  99.1/  0.5/  7.7
+pianist                   99.5/  0.5/  0.0  99.5/  0.5/  0.0  99.5/  0.5/  0.0  99.7/  0.3/  0.0
+musician                  98.3/  0.2/ 11.1  99.1/  0.2/  5.6  99.5/  0.2/  2.2 100.0/  0.0/  0.0
+Chinese learner           98.1/  2.0/  0.0  98.0/  2.2/  0.0  97.2/  3.0/  0.0  99.1/  1.0/  0.0
+coder, no drama           97.2/  0.3/ 55.6  98.0/  0.3/ 37.0  97.5/  1.2/ 29.6  97.9/  1.2/ 22.2
+blocklist only A          92.9/ 38.4/  1.1  93.6/ 32.3/  1.5  93.7/ 26.3/  2.5  94.8/ 25.3/  1.3
+mixed A                   94.5/  2.4/ 17.8  95.6/  2.7/ 10.9  96.2/  3.7/  3.9  98.1/  1.8/  2.3
+investor, no crypto       98.0/  0.2/ 30.8  98.1/  0.2/ 28.2  98.1/  0.2/ 28.2  98.4/  0.2/ 23.1
+home cook, no mukbang     97.3/  0.0/ 47.2  97.3/  0.0/ 47.2  97.6/  0.0/ 41.7  98.1/  0.0/ 33.3
+Spanish learner           99.8/  0.2/  0.0  99.8/  0.2/  0.0  99.8/  0.2/  0.0 100.0/  0.0/  0.0
+basketball                98.6/  0.0/ 20.0  98.8/  0.0/ 17.8 100.0/  0.0/  0.0  99.8/  0.2/  0.0
+mixed B                   93.9/  0.0/ 31.7  94.2/  0.0/ 30.0  95.8/  0.0/ 21.7  96.5/  0.2/ 17.5
+crypto fan                98.9/  0.5/  8.9  98.9/  0.8/  4.4  99.4/  0.5/  2.2  99.4/  0.5/  2.2
+blocklist only B          95.0/ 22.2/  2.2  94.9/ 17.8/  3.1  96.0/ 12.2/  2.7  95.8/ 10.0/  3.3
+mukbang fan               96.1/  1.5/ 35.6  96.0/  2.0/ 31.1  96.6/  2.0/ 22.2  96.4/  2.5/ 17.8

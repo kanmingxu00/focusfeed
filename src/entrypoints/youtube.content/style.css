@@ -1,0 +1,88 @@
+/*
+ * FocusFeed — YouTube visibility rules.
+ * Loaded from the manifest at document_start, so these apply before the first paint.
+ * The card list below must match ITEM_SELECTORS in src/youtube/selectors.ts (enforced by a unit test).
+ * Sponsored cards are never hidden by these rules: the content script marks them as allowed untouched.
+ */
+
+/* 1. Unclassified cards take up their space but are never painted. */
+html[data-ff='on']
+  :is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, ytd-grid-video-renderer, ytd-reel-item-renderer, ytd-compact-radio-renderer, ytd-compact-playlist-renderer, ytd-radio-renderer, ytd-playlist-renderer, ytd-movie-renderer, yt-lockup-view-model, ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2):not([data-ff-state]) {
+  visibility: hidden !important;
+}
+
+/* 2. Disallowed cards are removed from the layout. */
+html[data-ff='on']:not([data-ff-debug])
+  :is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, ytd-grid-video-renderer, ytd-reel-item-renderer, ytd-compact-radio-renderer, ytd-compact-playlist-renderer, ytd-radio-renderer, ytd-playlist-renderer, ytd-movie-renderer, yt-lockup-view-model, ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2)[data-ff-state='block'] {
+  display: none !important;
+}
+
+/* 3. Whitelist mode: the player's own end-of-video suggestions pull you into unchecked videos. */
+html[data-ff='on'][data-ff-mode='whitelist'] :is(.ytp-endscreen-content, .ytp-ce-element, .ytp-fullscreen-grid, .ytp-autonav-endscreen-countdown-container) {
+  display: none !important;
+}
+
+/* 4. Debug mode: keep disallowed cards visible but subdued, and label every card. */
+html[data-ff='on'][data-ff-debug] [data-ff-state='block'] {
+  opacity: 0.38;
+  filter: grayscale(1);
+}
+html[data-ff='on'][data-ff-debug] [data-ff-label] {
+  position: relative;
+}
+html[data-ff='on'][data-ff-debug] [data-ff-label]::after {
+  content: attr(data-ff-label);
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  z-index: 50;
+  max-width: calc(100% - 12px);
+  padding: 3px 7px;
+  border-radius: 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font: 500 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: #d7f9e6;
+  background: rgba(10, 20, 15, 0.92);
+  border: 1px solid #1f3a2d;
+  pointer-events: none;
+}
+html[data-ff='on'][data-ff-debug] [data-ff-state='block'][data-ff-label]::after {
+  color: #ffd9d6;
+  background: rgba(32, 12, 10, 0.92);
+  border-color: #4a211c;
+}
+/* Nested cards mirror their owner's state; only the owner shows a label. */
+html[data-ff='on'][data-ff-debug] [data-ff-label] [data-ff-label]::after {
+  content: none;
+}
+
+/* 5. Shorts off. */
+html[data-ff-noshorts]
+  :is(ytd-rich-shelf-renderer[is-shorts], ytd-reel-shelf-renderer, ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]), ytd-rich-section-renderer:has(a[href^='/shorts/']), grid-shelf-view-model:has(a[href^='/shorts/']), ytd-guide-entry-renderer:has(a[title='Shorts']), ytd-mini-guide-entry-renderer:has(a[title='Shorts']), ytd-mini-guide-entry-renderer[aria-label='Shorts'], yt-tab-shape[tab-title='Shorts'], yt-chip-cloud-chip-renderer:has([title='Shorts'])) {
+  display: none !important;
+}
+html[data-ff-noshorts]
+  :is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, ytd-grid-video-renderer, ytd-reel-item-renderer, yt-lockup-view-model, ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2):has(a[href^='/shorts/']) {
+  display: none !important;
+}
+
+/* 6. A feed where everything is hidden (whitelist or never-show): stop YouTube from loading page after page of hidden cards.
+      (Comments load through the same element, so they are excluded.) */
+html[data-ff-paused] ytd-continuation-item-renderer:not(ytd-comments ytd-continuation-item-renderer) {
+  display: none !important;
+}
+
+/* 7. Watch page: nothing of the video is visible until it has been allowed. */
+html[data-ff-watch] :is(#movie_player, #shorts-player, #player-container, ytd-watch-metadata, ytd-reel-video-renderer, #secondary) {
+  visibility: hidden !important;
+}
+
+/* ---- Watch guard: players outside the watch page (begin) ---- */
+/* 8. The miniplayer or a channel's trailer while the watch guard checks, or has blocked, the video it holds.
+      Set and removed by src/youtube/watch-guard.ts; hidden elements also take no clicks. */
+[data-ff-hold] {
+  visibility: hidden !important;
+}
+/* ---- Watch guard: players outside the watch page (end) ---- */

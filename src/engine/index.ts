@@ -1,0 +1,10 @@
+export * from './types';
+export { Classifier } from './classifier';
+export { EmbeddingService } from './embedding-service';
+export { MemoryVectorCache } from './memory-cache';
+export { KnowledgeBase, knowledgeBaseFromFiles } from './kb';
+export { cosineSimilarity, dot, fingerprint } from './math';
+export { normalizeChannelKey, resolveOverride, findChannelOverride } from './overrides';
+export { DEFAULT_THRESHOLD, SCORING, THRESHOLD_MAX, THRESHOLD_MIN, THRESHOLD_STEP } from './params';
+export { blockOnlyThreshold, relevanceBar, resolveTopics } from './resolution';
+export { cacheKey, cardText, metadataFingerprint, watchTexts } from './text';

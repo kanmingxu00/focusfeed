@@ -1,0 +1,45 @@
+(node:5902) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+KB topics the fallback uses on dev: learn to code, programming, tech news, programming drama, learn Chinese, learn Spanish, cryptocurrency, Bitcoin, mukbang, eating challenges, NBA
+After removing them, the fallback lands on:
+  scalable backend systems     -> none  system design (via "scalable system architecture", 0.73)
+  programming tutorials        -> USES  Blender (via "Blender tutorials", 0.80)
+  software development         -> none  software engineering career (via "software developer career", 0.75)
+  tech news                    -> none  tech leaks (via "tech rumors", 0.79)
+  tech industry drama          -> none  tech podcasts (via "tech talk shows", 0.70)
+  tech commentary              -> none  commentary channels (via "YouTube commentary", 0.75)
+  piano recitals               -> none  piano (via "piano performance", 0.76)
+  Chinese language learning    -> none  language learning (via "language learning", 0.72)
+  learn Mandarin               -> none  learn Cantonese (via "learn Cantonese", 0.72)
+  mandarin chinese lessons     -> none  learn Cantonese (via "Cantonese lessons", 0.75)
+  Spanish language learning    -> none  language learning (via "language learning", 0.76)
+  learn Spanish                -> none  learn Portuguese (via "learn Portuguese", 0.65)
+  spanish lessons              -> none  learn Latin (via "Latin lessons", 0.72)
+  index fund investing         -> none  stock market (via "stock investing", 0.58)
+  cryptocurrency               -> none  cryptids (via "cryptids", 0.64)
+  crypto trading               -> none  forex trading (via "currency trading", 0.77)
+  bitcoin                      -> none  forex trading (via "currency trading", 0.54)
+  mukbang                      -> none  ASMR eating (via "mukbang ASMR", 0.72)
+  eating shows                 -> none  cooking competitions (via "cooking competition shows", 0.67)
+  food challenges              -> none  food hacks (via "food hacks", 0.68)
+  NBA                          -> USES  basketball (via "basketball", 0.85)
+baseline                                       card           mAP  87.0 mF1  76.9 cv  73.8 cvMulti  74.6 | pAcc  96.5 (A  96.5 B  96.5) shown   6.1 hidden  22.7 tau 2.67
+baseline                                       watch          mAP  91.6 mF1  78.8 cv  74.9 cvMulti  76.0 | pAcc  96.7 (A  96.6 B  96.9) shown   6.2 hidden  14.0 tau 2.80
+KB only: full KB                               card           mAP  88.3 mF1  78.1 cv  77.8 cvMulti  76.8 | pAcc  96.5 (A  96.3 B  96.8) shown   5.7 hidden  22.6 tau 3.03
+KB only: full KB                               watch          mAP  92.8 mF1  82.2 cv  81.3 cvMulti  80.8 | pAcc  97.2 (A  97.0 B  97.3) shown   4.9 hidden  15.1 tau 3.31
+KB only: matched topics removed                card           mAP  87.1 mF1  77.1 cv  73.9 cvMulti  75.1 | pAcc  96.6 (A  96.5 B  96.6) shown   6.3 hidden  22.1 tau 2.69
+KB only: matched topics removed                watch          mAP  91.7 mF1  79.1 cv  75.1 cvMulti  76.4 | pAcc  97.0 (A  97.1 B  96.9) shown   6.1 hidden  14.8 tau 2.99
+KB only: matched removed, minSim 0.9           card           mAP  87.0 mF1  76.9 cv  73.8 cvMulti  74.6 | pAcc  96.5 (A  96.5 B  96.5) shown   6.1 hidden  22.7 tau 2.67
+KB only: matched removed, minSim 0.9           watch          mAP  91.6 mF1  78.8 cv  74.9 cvMulti  76.0 | pAcc  96.7 (A  96.6 B  96.9) shown   6.2 hidden  14.0 tau 2.80
+KB only: literal aliases removed               card           mAP  87.4 mF1  76.2 cv  75.7 cvMulti  74.9 | pAcc  96.1 (A  95.7 B  96.6) shown   6.6 hidden  22.0 tau 2.75
+KB only: literal aliases removed               watch          mAP  92.3 mF1  79.7 cv  78.1 cvMulti  78.5 | pAcc  96.9 (A  96.8 B  97.0) shown   6.7 hidden  14.6 tau 3.32
+KB only: dev-channel terms removed             card           mAP  88.3 mF1  78.1 cv  77.4 cvMulti  76.9 | pAcc  96.5 (A  96.3 B  96.8) shown   5.8 hidden  22.8 tau 3.03
+KB only: dev-channel terms removed             watch          mAP  92.9 mF1  82.2 cv  81.3 cvMulti  80.9 | pAcc  97.2 (A  97.0 B  97.3) shown   4.9 hidden  15.1 tau 3.31
+channel prior only                             card+channel   mAP  89.4 mF1  78.2 cv  76.4 cvMulti  76.4 | pAcc  96.6 (A  96.6 B  96.6) shown   6.0 hidden  20.2 tau 2.82
+channel prior only                             watch+channel  mAP  92.0 mF1  79.6 cv  77.5 cvMulti  76.9 | pAcc  96.8 (A  96.6 B  97.0) shown   6.0 hidden  14.5 tau 2.88
+both: full KB                                  card+channel   mAP  90.6 mF1  80.6 cv  80.5 cvMulti  79.0 | pAcc  96.9 (A  96.7 B  97.1) shown   5.4 hidden  19.3 tau 3.07
+both: full KB                                  watch+channel  mAP  93.1 mF1  83.4 cv  82.0 cvMulti  82.0 | pAcc  97.6 (A  97.5 B  97.6) shown   4.3 hidden  12.8 tau 3.45
+both: matched topics removed                   card+channel   mAP  89.6 mF1  78.7 cv  76.3 cvMulti  77.0 | pAcc  96.9 (A  96.8 B  97.0) shown   5.7 hidden  18.1 tau 2.86
+both: matched topics removed                   watch+channel  mAP  92.0 mF1  79.7 cv  77.4 cvMulti  77.2 | pAcc  96.8 (A  96.6 B  97.1) shown   6.0 hidden  12.9 tau 2.68
+both: dev-channel terms removed                card+channel   mAP  90.7 mF1  80.6 cv  80.5 cvMulti  79.0 | pAcc  96.9 (A  96.7 B  97.1) shown   5.4 hidden  19.3 tau 3.07
+both: dev-channel terms removed                watch+channel  mAP  93.2 mF1  83.4 cv  82.0 cvMulti  82.0 | pAcc  97.6 (A  97.5 B  97.6) shown   4.3 hidden  12.8 tau 3.45

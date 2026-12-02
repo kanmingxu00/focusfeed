@@ -1,0 +1,114 @@
+integrate-simplicity — fixed constants: {"tau":3.5,"localWeight":0.5,"ceilingK":3,"crowdK":10,"unit":0.1,"offset":4,"lexiconMinSim":0.85,"maxTerms":6,"termWeight":0.6,"descriptionChars":600,"channelBand":1,"channelUploads":15,"channelTopK":3,"channelWeight":0.5,"transcriptBand":0.5,"transcriptChars":600,"transcriptWeight":0.3333333333333333}
+
+=== integrate-simplicity, FIXED parameters (default threshold tau = 3.5) — holdout: 219 videos, 12 topics, 48 persona variants ===
+tier             mAP     macroF1  cvMacroF1  oracleF1  | persona acc  wrongly shown  wrongly hidden
+card              86.6%    78.1%      77.6%     85.8%  |       97.1%           5.0%           17.9%
+card+channel      88.8%    82.0%      81.9%     87.8%  |       97.2%           4.5%            9.9%
+watch             91.7%    84.2%      83.7%     90.2%  |       97.4%           3.7%            7.6%
+watch+transcript  92.1%    86.8%      86.5%     90.6%  |       98.1%           3.6%            8.0%
+watch+all         92.1%    86.8%      86.5%     90.6%  |       98.1%           3.6%            8.0%
+
+  at the fixed threshold 3.5:  macro F1 at tau | cvMacroF1 averaged over all balanced topic splits | best global threshold on this split
+  card               78.1%         |   76.4%   | 3.39
+  card+channel       81.8%         |   80.7%   | 3.56
+  watch              83.9%         |   82.8%   | 3.57
+  watch+transcript   86.5%         |   86.0%   | 3.45
+  watch+all          86.5%         |   86.0%   | 3.45
+
+=== integrate-simplicity, harness cross-validation (reference only: the product uses the fixed threshold) — holdout: 219 videos, 12 topics, 48 persona variants ===
+tier             mAP     macroF1  cvMacroF1  oracleF1  | persona acc  wrongly shown  wrongly hidden
+card              86.6%    78.1%      77.6%     85.8%  |       97.4%           5.4%           20.2%
+card+channel      88.8%    82.0%      81.9%     87.8%  |       97.8%           4.8%           12.7%
+watch             91.7%    84.2%      83.7%     90.2%  |       97.9%           3.9%           11.3%
+watch+transcript  92.1%    86.8%      86.5%     90.6%  |       98.0%           3.8%           10.9%
+watch+all         92.1%    86.8%      86.5%     90.6%  |       98.0%           3.8%           10.9%
+
+=== per phrasing index (fixed tau 3.5) ===
+tier             phrasing   mAP    F1@tau  macroF1(own tau)  cvMacroF1 | persona acc  wrongly shown  wrongly hidden
+card             0          88.8    83.7        84.5           81.5  |       97.7           3.7           13.5
+card             1          86.9    78.2        79.8           77.1  |       97.0           5.4           17.0
+card             2          83.9    72.3        73.5           71.0  |       96.7           5.9           23.4
+card+channel     0          90.2    86.4        87.6           87.2  |       97.9           3.0            7.6
+card+channel     1          90.0    82.1        84.0           82.0  |       96.9           4.9            8.0
+card+channel     2          86.1    76.7        78.5           76.1  |       96.8           5.5           14.0
+watch            0          93.3    87.4        89.2           87.4  |       98.0           2.3            6.7
+watch            1          94.2    84.5        85.7           83.8  |       97.3           3.8            6.4
+watch            2          87.6    79.7        80.1           78.1  |       97.0           5.1            9.7
+watch+transcript 0          93.4    91.0        90.7           90.1  |       98.6           2.3            6.9
+watch+transcript 1          95.0    87.3        88.6           88.0  |       98.2           3.6            5.8
+watch+transcript 2          87.8    81.2        81.9           77.0  |       97.5           5.0           11.2
+watch+all        0          93.4    91.0        90.7           90.1  |       98.6           2.3            6.9
+watch+all        1          95.0    87.3        88.6           88.0  |       98.2           3.6            5.8
+watch+all        2          87.8    81.2        81.9           77.0  |       97.5           5.0           11.2
+
+=== per persona half (fixed tau 3.5; topic metrics over the topics that half's personas use) ===
+tier             half   mAP    F1@tau | persona acc  wrongly shown  wrongly hidden
+card             H       86.6    78.1 |       97.1           5.0           17.9
+card+channel     H       88.8    81.8 |       97.2           4.5            9.9
+watch            H       91.7    83.9 |       97.4           3.7            7.6
+watch+transcript H       92.1    86.5 |       98.1           3.6            8.0
+watch+all        H       92.1    86.5 |       98.1           3.6            8.0
+
+=== close-call requests at tau 3.5 (share of video-by-persona decisions with at least one listed topic inside the band) ===
+channel feed: tau − 1 ≤ card score < tau
+  decisions inside the band: 15.9% (per persona 3.2% to 30.6%)
+  … of which the evidence exists (channel has other uploads / video has a transcript): 15.7%
+  decisions the request changes: 1.6%;  (video, topic) pairs inside the band: 9.9%
+  distinct channels fetched per persona (one cached request each): 19.5%
+transcript: |watch score − tau| < 0.5
+  decisions inside the band: 9.5% (per persona 0.5% to 22.8%)
+  … of which the evidence exists (channel has other uploads / video has a transcript): 8.8%
+  decisions the request changes: 1.3%;  (video, topic) pairs inside the band: 6.2%
+
+=== UNKNOWN TOPICS: every lexicon and knowledge-base entry that any evaluated phrasing matches is removed (fixed parameters) — holdout: 219 videos, 12 topics, 48 persona variants ===
+tier             mAP     macroF1  cvMacroF1  oracleF1  | persona acc  wrongly shown  wrongly hidden
+card              83.2%    74.1%      71.8%     82.9%  |       96.7%           5.8%           23.8%
+card+channel      84.3%    79.2%      78.2%     85.0%  |       97.1%           5.0%           15.3%
+watch             88.5%    79.8%      77.5%     87.3%  |       97.1%           4.2%           13.5%
+watch+transcript  87.9%    80.9%      79.3%     87.1%  |       97.7%           4.4%           16.0%
+watch+all         87.9%    80.9%      79.3%     87.1%  |       97.7%           4.4%           16.0%
+
+  at the fixed threshold 3.5:  macro F1 at tau | cvMacroF1 averaged over all balanced topic splits | best global threshold on this split
+  card               72.6%         |   71.7%   | 3.09
+  card+channel       78.9%         |   78.1%   | 3.52
+  watch              79.5%         |   77.8%   | 3.60
+  watch+transcript   79.7%         |   79.7%   | 3.23
+  watch+all          79.7%         |   79.7%   | 3.23
+
+=== ablations (fixed parameters) ===
+per tier: macro F1 at tau (change against the final pipeline). mean over the four tiers: mAP, F1 at tau, cvMacroF1 over all topic splits, persona accuracy.
+last column: the same variant when every evaluated topic is unknown (mean F1 at tau and persona accuracy over the four tiers).
+                                             card           card+channel   watch          watch+transcript | mAP    F1@tau        cvAll         acc          | unknown topics: F1@tau, acc
+FINAL PIPELINE                                78.1 ( +0.0)   81.8 ( +0.0)   83.9 ( +0.0)   86.5 ( +0.0)  |  89.8   82.6 ( +0.0)   81.5 ( +0.0)   97.5 ( +0.0) |  77.7 ( +0.0)   97.2 ( +0.0)
+— remove one component —
+no ceiling (own best tau 5.4)                 77.8 ( -0.3)   80.1 ( -1.7)   83.5 ( -0.4)   84.5 ( -2.0)  |  90.0   81.4 ( -1.1)   79.9 ( -1.5)   97.5 ( +0.1) |  76.1 ( -1.6)   97.1 ( -0.1)
+no crowd (own best tau 5.6)                   76.4 ( -1.7)   81.0 ( -0.7)   82.4 ( -1.5)   83.0 ( -3.5)  |  88.1   80.7 ( -1.8)   79.8 ( -1.6)   97.4 ( -0.1) |  74.7 ( -3.0)   97.0 ( -0.2)
+raw cosine: neither (own best tau 7.3)        76.1 ( -2.0)   79.0 ( -2.8)   82.1 ( -1.8)   83.3 ( -3.2)  |  88.5   80.1 ( -2.5)   79.0 ( -2.5)   97.3 ( -0.2) |  75.8 ( -1.9)   97.0 ( -0.2)
+no lexicon terms (knowledge base only)        74.3 ( -3.8)   79.7 ( -2.1)   80.5 ( -3.4)   82.2 ( -4.2)  |  88.4   79.2 ( -3.4)   78.1 ( -3.3)   97.2 ( -0.2) |  77.7 ( +0.0)   97.2 ( +0.0)
+no knowledge-base terms (lexicon only)        76.5 ( -1.6)   82.1 ( +0.3)   83.4 ( -0.5)   84.4 ( -2.1)  |  87.9   81.6 ( -1.0)   80.4 ( -1.0)   97.6 ( +0.1) |  77.7 ( +0.0)   97.2 ( +0.0)
+no terms at all (name anchor only)            73.0 ( -5.1)   79.4 ( -2.4)   80.2 ( -3.7)   79.9 ( -6.6)  |  86.3   78.1 ( -4.5)   77.8 ( -3.7)   97.3 ( -0.2) |  77.7 ( +0.0)   97.2 ( +0.0)
+no plural fold in the exact match             76.8 ( -1.3)   81.2 ( -0.5)   83.6 ( -0.3)   85.5 ( -0.9)  |  89.2   81.8 ( -0.8)   80.5 ( -0.9)   97.4 ( -0.0) |  77.7 ( +0.0)   97.2 ( +0.0)
+no detail text (watch page = card)            78.1 ( +0.0)   81.8 ( +0.0)   78.1 ( -5.8)   80.7 ( -5.8)  |  87.3   79.7 ( -2.9)   78.6 ( -2.8)   97.3 ( -0.2) |  74.3 ( -3.4)   96.9 ( -0.3)
+no description fallback (tags only)           78.1 ( +0.0)   81.8 ( +0.0)   83.3 ( -0.6)   85.6 ( -0.9)  |  89.6   82.2 ( -0.4)   81.1 ( -0.3)   97.5 ( +0.1) |  77.2 ( -0.5)   97.1 ( -0.0)
+no channel close call                         78.1 ( +0.0)   78.1 ( -3.7)   83.9 ( +0.0)   86.5 ( +0.0)  |  89.2   81.6 ( -0.9)   80.4 ( -1.1)   97.4 ( -0.0) |  76.1 ( -1.6)   97.0 ( -0.1)
+no transcript close call                      78.1 ( +0.0)   81.8 ( +0.0)   83.9 ( +0.0)   83.9 ( -2.6)  |  89.7   81.9 ( -0.7)   80.7 ( -0.8)   97.3 ( -0.2) |  77.6 ( -0.0)   97.0 ( -0.2)
+— swap in an alternative (not kept) —
+all knowledge-base terms instead of 6         78.5 ( +0.4)   80.8 ( -1.0)   82.8 ( -1.1)   85.3 ( -1.2)  |  89.5   81.8 ( -0.7)   80.9 ( -0.5)   97.2 ( -0.3) |  77.7 ( +0.0)   97.2 ( +0.0)
+KB terms as "<phrase>: <term>"                78.5 ( +0.4)   82.2 ( +0.4)   83.0 ( -0.9)   86.7 ( +0.2)  |  89.5   82.6 ( +0.0)   81.8 ( +0.4)   97.4 ( -0.1) |  77.7 ( +0.0)   97.2 ( +0.0)
+detail: description only                      78.1 ( +0.0)   81.8 ( +0.0)   81.5 ( -2.4)   84.5 ( -2.0)  |  88.9   81.4 ( -1.1)   80.0 ( -1.4)   97.3 ( -0.1) |  76.7 ( -0.9)   97.1 ( -0.1)
+detail: one merged tags + description text    78.1 ( +0.0)   81.8 ( +0.0)   82.5 ( -1.4)   85.5 ( -1.0)  |  89.4   82.0 ( -0.6)   80.6 ( -0.8)   97.4 ( -0.1) |  76.5 ( -1.2)   97.1 ( -0.1)
+detail: fields track, 4 texts, handicap 0.25  78.1 ( +0.0)   81.8 ( +0.0)   83.5 ( -0.4)   85.9 ( -0.6)  |  89.9   82.3 ( -0.3)   81.3 ( -0.1)   97.4 ( -0.1) |  77.3 ( -0.4)   97.1 ( -0.1)
+channel: best 1 upload instead of best 3      78.1 ( +0.0)   80.4 ( -1.4)   83.9 ( +0.0)   86.5 ( +0.0)  |  89.7   82.2 ( -0.3)   81.5 ( +0.0)   97.3 ( -0.1) |  77.5 ( -0.2)   97.1 ( -0.1)
+channel band 2.5 instead of 1.0               78.1 ( +0.0)   82.5 ( +0.7)   83.9 ( +0.0)   86.5 ( +0.0)  |  90.2   82.7 ( +0.2)   81.7 ( +0.2)   97.5 ( +0.0) |  78.0 ( +0.3)   97.2 ( +0.0)
+transcript weight 1/2 instead of 1/3          78.1 ( +0.0)   81.8 ( +0.0)   83.9 ( +0.0)   85.5 ( -1.0)  |  89.7   82.3 ( -0.3)   81.3 ( -0.2)   97.4 ( -0.0) |  77.4 ( -0.2)   97.1 ( -0.0)
+transcript band 1.0 instead of 0.5            78.1 ( +0.0)   81.8 ( +0.0)   83.9 ( +0.0)   86.5 ( +0.0)  |  89.8   82.6 ( +0.0)   81.4 ( -0.1)   97.5 ( +0.0) |  77.7 ( -0.0)   97.2 ( +0.0)
+
+=== resolution rule at tau 3.5 (persona accuracy / wrongly shown / wrongly hidden, mean over the four tiers) ===
+                                               all personas             | personas with both lists
+FINAL: best match wins, block list wins ties   97.5% / 4.2% / 10.8%     | 97.3% / 1.3% / 24.7%
+block list ignored when there is a Show list   97.4% / 4.3% / 10.3%     | 97.1% / 1.6% / 22.5%
+absolute veto (any block topic at tau hides)   97.4% / 4.2% / 12.9%     | 96.9% / 1.3% / 32.2%
+block wins within a margin of 0.25             97.4% / 4.2% / 11.3%     | 97.2% / 1.3% / 26.6%
+shipping rule (block ≥ tau and within 0.5)     97.4% / 4.2% / 11.9%     | 97.1% / 1.3% / 28.6%
+
+HOLDOUT-SHAPED RUN COMPLETED WITHOUT ERROR

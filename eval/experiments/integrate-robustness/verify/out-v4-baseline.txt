@@ -1,0 +1,189 @@
+baseline best global thresholds: card 2.68 (F1  77.0), watch 2.68 (F1  79.1)
+
+=== baseline card @ 2.68  versus  pipeline card @ 2.75 ===
+overall: mAP  87.0 →  88.4; macro F1 at the fixed thresholds  77.0 →  80.5
+topic               AP base→pipe     F1 base→pipe    Δ     FP base→pipe (sibling-topic FPs)   FN base→pipe   positives
+system-design        94.1 →  94.0    82.6 →  79.6    -3.0      2 →   0 (2 → 0)                     10 →  13      13
+programming          68.2 →  67.3    56.7 →  57.1     0.4      5 →   2 (4 → 2)                     14 →  15      9
+tech-news            68.0 →  70.1    43.2 →  57.5    14.4      1 →   6 (1 → 5)                     37 →  28      18
+piano-performance   100.0 →  99.9    95.7 →  96.8     1.1      3 →   3 (2 → 3)                      1 →   0      15
+guitar               91.2 →  90.1    89.2 →  87.5    -1.7      1 →   0 (1 → 0)                      8 →  10      15
+learn-chinese        99.9 →  99.7    86.0 →  88.4     2.4     15 →  12 (15 → 12)                    0 →   0      15
+learn-spanish       100.0 → 100.0    91.4 →  98.9     7.5      9 →   1 (9 → 1)                      0 →   0      15
+personal-finance     85.5 →  85.2    76.3 →  77.2     0.9      8 →   2 (8 → 2)                      9 →  12      13
+crypto               97.2 →  97.4    92.4 →  92.3    -0.1      4 →   3 (4 → 3)                      3 →   4      15
+cooking              89.1 →  88.5    81.9 →  71.3   -10.6      3 →   0 (3 → 0)                      9 →  16      12
+mukbang              58.5 →  77.1    41.8 →  70.0    28.2      6 →   9 (4 → 6)                     28 →  16      15
+basketball           91.9 →  91.5    87.5 →  88.9     1.4      0 →   0 (0 → 0)                     10 →   9      15
+errors over the 36 topic phrasings: false positives 57 → 38 (of which positives of a sibling dev topic 53 → 34); false negatives 129 → 123
+topic phrasings better by > 1.5 F1: 15, worse by > 1.5: 11, within: 10
+largest losses: home cooking recipes  85.7→ 73.7; cooking  78.3→ 66.7; recipes  81.8→ 73.7; coding  57.1→ 50.0; scalable backend systems  76.2→ 70.0
+largest gains:  eating shows   0.0→ 71.4; tech commentary  10.5→ 33.3; mukbang  54.5→ 72.0; Spanish language learning  83.3→100.0; tech news  69.0→ 80.0
+weakest pipeline phrasings: tech commentary  33.3; software development  46.2; coding  50.0; index fund investing  55.6; tech industry drama  59.3; cooking  66.7
+per phrasing index F1: ph0  82.5 →  85.7 | ph1  75.3 →  81.3 | ph2  73.3 →  74.4
+paired bootstrap over videos, Δ macro F1: median 3.5, 90 % interval [1.2, 5.6], positive in 100 %
+bootstrap over topics, Δ macro F1: median 3.2, 90 % interval [-0.8, 8.2]; topics better 4, worse 3
+personas: accuracy  96.7 →  97.0; wrongly shown   5.8 →   4.3; wrongly hidden  19.4 →  20.9
+  backend engineer         acc  95.0 →  95.1 (  0.2)  shown   1.6 →   0.9  hidden  34.8 →  39.4
+  system design only       acc  98.1 →  98.0 ( -0.2)  shown   0.3 →   0.0  hidden  25.6 →  33.3
+  pianist                  acc  99.4 →  99.5 (  0.2)  shown   0.5 →   0.5  hidden   2.2 →   0.0
+  musician                 acc  98.3 →  98.3 ( -0.0)  shown   0.4 →   0.2  hidden  10.0 →  11.1
+  Chinese learner          acc  97.7 →  98.1 (  0.5)  shown   2.5 →   2.0  hidden   0.0 →   0.0
+  coder, no drama          acc  96.9 →  97.2 (  0.3)  shown   0.9 →   0.3  hidden  51.9 →  55.6
+  blocklist only A         acc  92.4 →  92.9 (  0.5)  shown  45.5 →  38.4  hidden   0.4 →   1.1
+  mixed A                  acc  94.5 →  94.5 (  0.0)  shown   3.3 →   2.4  hidden  14.0 →  17.8
+  investor, no crypto      acc  98.3 →  98.0 ( -0.3)  shown   0.3 →   0.2  hidden  23.1 →  30.8
+  home cook, no mukbang    acc  97.9 →  97.3 ( -0.6)  shown   0.3 →   0.0  hidden  30.6 →  47.2
+  Spanish learner          acc  98.6 →  99.8 (  1.2)  shown   1.5 →   0.2  hidden   0.0 →   0.0
+  basketball               acc  98.4 →  98.6 (  0.2)  shown   0.0 →   0.0  hidden  22.2 →  20.0
+  mixed B                  acc  94.9 →  93.9 ( -1.0)  shown   0.4 →   0.0  hidden  25.0 →  31.7
+  crypto fan               acc  98.9 →  98.9 ( -0.0)  shown   0.7 →   0.5  hidden   6.7 →   8.9
+  blocklist only B         acc  93.6 →  95.0 (  1.4)  shown  34.4 →  22.2  hidden   1.8 →   2.2
+  mukbang fan              acc  94.7 →  96.1 (  1.4)  shown   1.0 →   1.5  hidden  62.2 →  35.6
+  personas better by > 0.3: 6, worse by > 0.3: 3
+  phrasing 0: acc  97.3 →  97.6  shown   4.8 →   3.1  hidden  14.9 →  17.8
+  phrasing 1: acc  96.7 →  97.0  shown   6.8 →   4.4  hidden  19.2 →  19.8
+  phrasing 2: acc  96.2 →  96.2  shown   5.9 →   5.4  hidden  24.1 →  25.2
+  half A: acc  96.5 →  96.7  shown   6.9 →   5.6  hidden  17.4 →  19.8
+  half B: acc  96.9 →  97.2  shown   4.8 →   3.1  hidden  21.4 →  22.0
+
+=== baseline card @ 2.68  versus  pipeline card+channel @ 2.75 ===
+overall: mAP  87.0 →  89.7; macro F1 at the fixed thresholds  77.0 →  83.6
+topic               AP base→pipe     F1 base→pipe    Δ     FP base→pipe (sibling-topic FPs)   FN base→pipe   positives
+system-design        94.1 →  96.9    82.6 →  85.6     3.0      2 →   1 (2 → 1)                     10 →   9      13
+programming          68.2 →  73.6    56.7 →  76.3    19.7      5 →   2 (4 → 2)                     14 →   9      9
+tech-news            68.0 →  70.5    43.2 →  57.2    14.0      1 →   8 (1 → 7)                     37 →  27      18
+piano-performance   100.0 →  99.9    95.7 →  96.8     1.1      3 →   3 (2 → 3)                      1 →   0      15
+guitar               91.2 →  92.1    89.2 →  94.1     4.9      1 →   0 (1 → 0)                      8 →   5      15
+learn-chinese        99.9 →  99.7    86.0 →  87.6     1.6     15 →  13 (15 → 13)                    0 →   0      15
+learn-spanish       100.0 → 100.0    91.4 →  98.9     7.5      9 →   1 (9 → 1)                      0 →   0      15
+personal-finance     85.5 →  86.6    76.3 →  79.7     3.5      8 →   2 (8 → 2)                      9 →  11      13
+crypto               97.2 →  98.1    92.4 →  92.9     0.5      4 →   5 (4 → 5)                      3 →   2      15
+cooking              89.1 →  89.6    81.9 →  73.7    -8.2      3 →   0 (3 → 0)                      9 →  15      12
+mukbang              58.5 →  77.9    41.8 →  70.6    28.7      6 →  12 (4 → 8)                     28 →  14      15
+basketball           91.9 →  92.0    87.5 →  90.2     2.7      0 →   0 (0 → 0)                     10 →   8      15
+errors over the 36 topic phrasings: false positives 57 → 47 (of which positives of a sibling dev topic 53 → 42); false negatives 129 → 100
+topic phrasings better by > 1.5 F1: 22, worse by > 1.5: 6, within: 8
+largest losses: home cooking recipes  85.7→ 73.7; recipes  81.8→ 73.7; learn Mandarin  90.9→ 85.7; cooking  78.3→ 73.7; food challenges  71.0→ 66.7
+largest gains:  eating shows   0.0→ 75.9; coding  57.1→ 80.0; tech commentary  10.5→ 33.3; software development  46.2→ 66.7; Spanish language learning  83.3→100.0
+weakest pipeline phrasings: tech commentary  33.3; tech industry drama  59.3; index fund investing  63.2; food challenges  66.7; software development  66.7; mukbang  69.2
+per phrasing index F1: ph0  82.5 →  87.9 | ph1  75.3 →  84.6 | ph2  73.3 →  78.4
+paired bootstrap over videos, Δ macro F1: median 6.8, 90 % interval [4.2, 9.3], positive in 100 %
+bootstrap over topics, Δ macro F1: median 6.4, 90 % interval [2.2, 11.3]; topics better 9, worse 1
+personas: accuracy  96.7 →  97.3; wrongly shown   5.8 →   3.8; wrongly hidden  19.4 →  16.7
+  backend engineer         acc  95.0 →  96.4 (  1.4)  shown   1.6 →   0.9  hidden  34.8 →  27.3
+  system design only       acc  98.1 →  98.4 (  0.3)  shown   0.3 →   0.2  hidden  25.6 →  23.1
+  pianist                  acc  99.4 →  99.5 (  0.2)  shown   0.5 →   0.5  hidden   2.2 →   0.0
+  musician                 acc  98.3 →  99.1 (  0.8)  shown   0.4 →   0.2  hidden  10.0 →   5.6
+  Chinese learner          acc  97.7 →  98.0 (  0.3)  shown   2.5 →   2.2  hidden   0.0 →   0.0
+  coder, no drama          acc  96.9 →  98.0 (  1.1)  shown   0.9 →   0.3  hidden  51.9 →  37.0
+  blocklist only A         acc  92.4 →  93.6 (  1.1)  shown  45.5 →  32.3  hidden   0.4 →   1.5
+  mixed A                  acc  94.5 →  95.6 (  1.1)  shown   3.3 →   2.7  hidden  14.0 →  10.9
+  investor, no crypto      acc  98.3 →  98.1 ( -0.2)  shown   0.3 →   0.2  hidden  23.1 →  28.2
+  home cook, no mukbang    acc  97.9 →  97.3 ( -0.6)  shown   0.3 →   0.0  hidden  30.6 →  47.2
+  Spanish learner          acc  98.6 →  99.8 (  1.2)  shown   1.5 →   0.2  hidden   0.0 →   0.0
+  basketball               acc  98.4 →  98.8 (  0.3)  shown   0.0 →   0.0  hidden  22.2 →  17.8
+  mixed B                  acc  94.9 →  94.2 ( -0.6)  shown   0.4 →   0.0  hidden  25.0 →  30.0
+  crypto fan               acc  98.9 →  98.9 ( -0.0)  shown   0.7 →   0.8  hidden   6.7 →   4.4
+  blocklist only B         acc  93.6 →  94.9 (  1.2)  shown  34.4 →  17.8  hidden   1.8 →   3.1
+  mukbang fan              acc  94.7 →  96.0 (  1.2)  shown   1.0 →   2.0  hidden  62.2 →  31.1
+  personas better by > 0.3: 11, worse by > 0.3: 2
+  phrasing 0: acc  97.3 →  97.9  shown   4.8 →   2.4  hidden  14.9 →  15.1
+  phrasing 1: acc  96.7 →  97.4  shown   6.8 →   3.8  hidden  19.2 →  14.5
+  phrasing 2: acc  96.2 →  96.6  shown   5.9 →   5.1  hidden  24.1 →  20.5
+  half A: acc  96.5 →  97.3  shown   6.9 →   4.9  hidden  17.4 →  13.2
+  half B: acc  96.9 →  97.2  shown   4.8 →   2.6  hidden  21.4 →  20.2
+
+=== baseline watch @ 2.68  versus  pipeline watch @ 2.75 ===
+overall: mAP  91.6 →  94.3; macro F1 at the fixed thresholds  79.1 →  86.4
+topic               AP base→pipe     F1 base→pipe    Δ     FP base→pipe (sibling-topic FPs)   FN base→pipe   positives
+system-design        96.3 →  99.0    87.6 →  94.7     7.1      9 →   1 (7 → 1)                      2 →   3      13
+programming          92.0 →  90.0    69.9 →  77.0     7.0     10 →   3 (9 → 3)                      7 →   8      9
+tech-news            65.7 →  73.1    44.5 →  58.9    14.4      3 →  13 (2 → 10)                    35 →  24      18
+piano-performance   100.0 →  99.9    95.7 →  96.8     1.1      3 →   3 (2 → 3)                      1 →   0      15
+guitar              100.0 → 100.0    97.9 →  97.7    -0.2      2 →   0 (2 → 0)                      0 →   2      15
+learn-chinese        99.9 → 100.0    77.7 →  83.6     5.9     26 →  18 (26 → 18)                    0 →   0      15
+learn-spanish       100.0 → 100.0    86.8 →  98.9    12.2     15 →   1 (15 → 1)                     0 →   0      15
+personal-finance     87.2 →  90.0    68.4 →  77.6     9.2     20 →   3 (20 → 3)                     7 →  11      13
+crypto               98.1 →  99.2    88.5 →  95.8     7.4     10 →   3 (10 → 3)                     2 →   1      15
+cooking              92.5 →  94.2    84.3 →  79.4    -5.0      7 →   0 (7 → 0)                      5 →  12      12
+mukbang              68.4 →  85.7    49.2 →  76.1    26.9      8 →  12 (6 → 8)                     24 →  10      15
+basketball           99.4 → 100.0    98.9 → 100.0     1.1      0 →   0 (0 → 0)                      1 →   0      15
+errors over the 36 topic phrasings: false positives 113 → 57 (of which positives of a sibling dev topic 106 → 50); false negatives 84 → 71
+topic phrasings better by > 1.5 F1: 21, worse by > 1.5: 8, within: 7
+largest losses: cooking  74.1→ 66.7; coding  77.8→ 71.4; home cooking recipes  90.9→ 85.7; system design 100.0→ 96.0; guitar 100.0→ 96.6
+largest gains:  eating shows  12.5→ 78.8; Spanish language learning  76.9→100.0; programming tutorials  69.6→ 88.9; software architecture  81.3→100.0; personal finance  74.3→ 92.3
+weakest pipeline phrasings: tech commentary  27.6; index fund investing  52.6; tech industry drama  62.1; cooking  66.7; software development  70.6; coding  71.4
+per phrasing index F1: ph0  83.8 →  91.0 | ph1  77.6 →  87.7 | ph2  76.0 →  80.4
+paired bootstrap over videos, Δ macro F1: median 7.2, 90 % interval [4.9, 9.6], positive in 100 %
+bootstrap over topics, Δ macro F1: median 7.1, 90 % interval [3.7, 11.1]; topics better 8, worse 1
+personas: accuracy  96.9 →  97.7; wrongly shown   5.7 →   3.2; wrongly hidden  10.6 →  11.1
+  backend engineer         acc  95.9 →  97.5 (  1.6)  shown   3.1 →   1.2  hidden  12.1 →  13.6
+  system design only       acc  98.3 →  99.4 (  1.1)  shown   1.5 →   0.2  hidden   5.1 →   7.7
+  pianist                  acc  99.4 →  99.5 (  0.2)  shown   0.5 →   0.5  hidden   2.2 →   0.0
+  musician                 acc  99.4 →  99.5 (  0.2)  shown   0.5 →   0.2  hidden   1.1 →   2.2
+  Chinese learner          acc  96.0 →  97.2 (  1.2)  shown   4.3 →   3.0  hidden   0.0 →   0.0
+  coder, no drama          acc  96.4 →  97.5 (  1.1)  shown   2.6 →   1.2  hidden  25.9 →  29.6
+  blocklist only A         acc  93.6 →  93.7 (  0.2)  shown  35.4 →  26.3  hidden   1.0 →   2.5
+  mixed A                  acc  94.1 →  96.2 (  2.2)  shown   7.1 →   3.7  hidden   1.6 →   3.9
+  investor, no crypto      acc  98.3 →  98.1 ( -0.2)  shown   0.5 →   0.2  hidden  20.5 →  28.2
+  home cook, no mukbang    acc  98.4 →  97.6 ( -0.8)  shown   0.3 →   0.0  hidden  22.2 →  41.7
+  Spanish learner          acc  97.7 →  99.8 (  2.2)  shown   2.5 →   0.2  hidden   0.0 →   0.0
+  basketball               acc  99.8 → 100.0 (  0.2)  shown   0.0 →   0.0  hidden   2.2 →   0.0
+  mixed B                  acc  96.8 →  95.8 ( -1.0)  shown   0.6 →   0.0  hidden  14.2 →  21.7
+  crypto fan               acc  98.1 →  99.4 (  1.2)  shown   1.7 →   0.5  hidden   4.4 →   2.2
+  blocklist only B         acc  93.3 →  96.0 (  2.6)  shown  28.9 →  12.2  hidden   3.1 →   2.7
+  mukbang fan              acc  95.0 →  96.6 (  1.6)  shown   1.3 →   2.0  hidden  53.3 →  22.2
+  personas better by > 0.3: 9, worse by > 0.3: 2
+  phrasing 0: acc  97.8 →  98.6  shown   4.2 →   1.8  hidden   5.8 →   9.2
+  phrasing 1: acc  96.6 →  97.9  shown   7.0 →   3.0  hidden  10.7 →   9.8
+  phrasing 2: acc  96.4 →  96.8  shown   5.8 →   4.8  hidden  15.2 →  14.5
+  half A: acc  96.6 →  97.6  shown   6.9 →   4.5  hidden   6.1 →   7.4
+  half B: acc  97.2 →  97.9  shown   4.5 →   1.9  hidden  15.0 →  14.8
+
+=== baseline watch @ 2.68  versus  pipeline watch+transcript @ 2.75 ===
+overall: mAP  91.6 →  94.4; macro F1 at the fixed thresholds  79.1 →  88.7
+topic               AP base→pipe     F1 base→pipe    Δ     FP base→pipe (sibling-topic FPs)   FN base→pipe   positives
+system-design        96.3 →  99.3    87.6 →  92.3     4.7      9 →   3 (7 → 2)                      2 →   3      13
+programming          92.0 →  92.2    69.9 →  82.3    12.4     10 →   3 (9 → 3)                      7 →   6      9
+tech-news            65.7 →  71.5    44.5 →  59.3    14.7      3 →   7 (2 → 4)                     35 →  25      18
+piano-performance   100.0 → 100.0    95.7 →  97.8     2.2      3 →   2 (2 → 2)                      1 →   0      15
+guitar              100.0 → 100.0    97.9 → 100.0     2.1      2 →   0 (2 → 0)                      0 →   0      15
+learn-chinese        99.9 → 100.0    77.7 →  94.0    16.3     26 →   6 (26 → 6)                     0 →   0      15
+learn-spanish       100.0 → 100.0    86.8 → 100.0    13.2     15 →   0 (15 → 0)                     0 →   0      15
+personal-finance     87.2 →  89.8    68.4 →  80.6    12.2     20 →   4 (20 → 4)                     7 →   9      13
+crypto               98.1 →  99.3    88.5 →  95.8     7.4     10 →   3 (10 → 3)                     2 →   1      15
+cooking              92.5 →  94.9    84.3 →  87.1     2.8      7 →   0 (7 → 0)                      5 →   8      12
+mukbang              68.4 →  86.0    49.2 →  76.6    27.4      8 →  15 (6 → 10)                    24 →   8      15
+basketball           99.4 →  99.9    98.9 →  98.9     0.1      0 →   1 (0 → 0)                      1 →   0      15
+errors over the 36 topic phrasings: false positives 113 → 44 (of which positives of a sibling dev topic 106 → 34); false negatives 84 → 60
+topic phrasings better by > 1.5 F1: 26, worse by > 1.5: 3, within: 7
+largest losses: home cooking recipes  90.9→ 85.7; system design 100.0→ 96.0; food challenges  74.3→ 72.7; piano performances  96.8→ 96.8; guitar 100.0→100.0
+largest gains:  eating shows  12.5→ 75.7; Spanish language learning  76.9→100.0; mukbang  60.9→ 81.5; mandarin chinese lessons  73.2→ 93.8; programming tutorials  69.6→ 88.9
+weakest pipeline phrasings: tech commentary  26.1; index fund investing  57.1; tech industry drama  66.7; software development  70.6; food challenges  72.7; eating shows  75.7
+per phrasing index F1: ph0  83.8 →  93.4 | ph1  77.6 →  89.5 | ph2  76.0 →  83.4
+paired bootstrap over videos, Δ macro F1: median 9.7, 90 % interval [7.5, 12.0], positive in 100 %
+bootstrap over topics, Δ macro F1: median 9.5, 90 % interval [6.0, 13.4]; topics better 11, worse 0
+personas: accuracy  96.9 →  98.2; wrongly shown   5.7 →   2.8; wrongly hidden  10.6 →   8.8
+  backend engineer         acc  95.9 →  97.7 (  1.7)  shown   3.1 →   1.4  hidden  12.1 →  10.6
+  system design only       acc  98.3 →  99.1 (  0.8)  shown   1.5 →   0.5  hidden   5.1 →   7.7
+  pianist                  acc  99.4 →  99.7 (  0.3)  shown   0.5 →   0.3  hidden   2.2 →   0.0
+  musician                 acc  99.4 → 100.0 (  0.6)  shown   0.5 →   0.0  hidden   1.1 →   0.0
+  Chinese learner          acc  96.0 →  99.1 (  3.1)  shown   4.3 →   1.0  hidden   0.0 →   0.0
+  coder, no drama          acc  96.4 →  97.9 (  1.5)  shown   2.6 →   1.2  hidden  25.9 →  22.2
+  blocklist only A         acc  93.6 →  94.8 (  1.3)  shown  35.4 →  25.3  hidden   1.0 →   1.3
+  mixed A                  acc  94.1 →  98.1 (  4.1)  shown   7.1 →   1.8  hidden   1.6 →   2.3
+  investor, no crypto      acc  98.3 →  98.4 (  0.2)  shown   0.5 →   0.2  hidden  20.5 →  23.1
+  home cook, no mukbang    acc  98.4 →  98.1 ( -0.3)  shown   0.3 →   0.0  hidden  22.2 →  33.3
+  Spanish learner          acc  97.7 → 100.0 (  2.3)  shown   2.5 →   0.0  hidden   0.0 →   0.0
+  basketball               acc  99.8 →  99.8 (  0.0)  shown   0.0 →   0.2  hidden   2.2 →   0.0
+  mixed B                  acc  96.8 →  96.5 ( -0.3)  shown   0.6 →   0.2  hidden  14.2 →  17.5
+  crypto fan               acc  98.1 →  99.4 (  1.2)  shown   1.7 →   0.5  hidden   4.4 →   2.2
+  blocklist only B         acc  93.3 →  95.8 (  2.5)  shown  28.9 →  10.0  hidden   3.1 →   3.3
+  mukbang fan              acc  95.0 →  96.4 (  1.4)  shown   1.3 →   2.5  hidden  53.3 →  17.8
+  personas better by > 0.3: 12, worse by > 0.3: 2
+  phrasing 0: acc  97.8 →  99.0  shown   4.2 →   1.2  hidden   5.8 →   7.1
+  phrasing 1: acc  96.6 →  98.0  shown   7.0 →   2.9  hidden  10.7 →   6.8
+  phrasing 2: acc  96.4 →  97.5  shown   5.8 →   4.4  hidden  15.2 →  12.6
+  half A: acc  96.6 →  98.3  shown   6.9 →   3.9  hidden   6.1 →   5.5
+  half B: acc  97.2 →  98.1  shown   4.5 →   1.7  hidden  15.0 →  12.1

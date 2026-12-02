@@ -1,0 +1,92 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light dark;
+  --bg: #f7f8f6;
+  --surface: #ffffff;
+  --inset: #f0f2ef;
+  --line: #e3e6e2;
+  --fg: #111412;
+  --muted: #68706b;
+  --accent: #0d8f5a;
+  --accent-soft: #e3f5ec;
+  --accent-fg: #ffffff;
+  --danger: #b93a27;
+  --danger-soft: #fbeae7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0c0c;
+    --surface: #131514;
+    --inset: #1a1d1c;
+    --line: #252927;
+    --fg: #f1f3f2;
+    --muted: #8a918d;
+    --accent: #6ee7a8;
+    --accent-soft: #14231c;
+    --accent-fg: #06140d;
+    --danger: #ff8f80;
+    --danger-soft: #2a1512;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-inset: var(--inset);
+  --color-line: var(--line);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-fg: var(--accent-fg);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+input[type='range'] {
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(to right, var(--accent) var(--fill, 50%), var(--line) var(--fill, 50%));
+  cursor: pointer;
+}
+input[type='range']::-webkit-slider-thumb {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 2px solid var(--accent);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.25);
+}
+
+/* Topic input: the box shows focus for the text field inside it, a chip for its label button. */
+.topic-box:has(.topic-text:focus-visible),
+.topic-chip:has(.topic-chip-label:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.topic-text:focus-visible,
+.topic-chip-label:focus-visible {
+  outline: none;
+}

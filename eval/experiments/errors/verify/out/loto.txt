@@ -1,0 +1,32 @@
+(node:5900) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+--- card family: [mAP macroF1 cvMulti] per variant with one topic left out
+left out            baseline                KB fallback only        channel prior only      both (best.mjs)         
+(none)               87.0  76.9  74.6        88.3  78.1  76.8        89.4  78.2  76.4        90.6  80.6  79.0       
+system-design        86.3  75.9  73.9        87.7  77.9  76.5        88.9  77.7  75.4        90.1  79.9  78.7       
+programming          88.7  78.6  76.3        90.7  80.3  79.0        91.0  79.7  77.5        92.7  81.7  79.9       
+tech-news            88.7  80.0  77.8        90.1  81.5  80.0        91.2  82.0  80.2        92.5  83.9  82.3       
+piano-performance    85.8  74.9  71.9        87.2  76.4  74.8        88.5  77.0  74.0        89.8  78.8  77.4       
+guitar               86.6  75.8  73.0        88.0  77.4  75.7        88.7  77.3  74.2        90.0  79.3  77.7       
+learn-chinese        85.8  75.7  74.1        87.2  78.0  76.9        88.5  78.3  76.0        89.8  80.0  79.2       
+learn-spanish        85.8  75.6  72.9        87.2  77.0  75.6        88.5  76.9  75.0        89.8  79.0  77.9       
+personal-finance     87.1  76.9  74.1        88.5  78.6  76.8        89.5  78.6  76.1        90.8  80.3  78.9       
+crypto               86.0  75.3  72.6        87.5  77.3  75.9        88.6  77.4  74.9        90.0  79.3  78.1       
+cooking              86.8  76.3  73.4        88.2  78.4  76.9        89.4  78.5  75.9        90.7  81.3  80.0       
+mukbang              89.6  79.8  77.5        89.0  79.2  77.3        91.9  81.5  79.0        91.4  81.2  79.5       
+basketball           86.5  75.9  72.6        87.8  77.5  75.5        88.7  77.2  75.0        89.9  79.6  77.9       
+--- watch family: [mAP macroF1 cvMulti] per variant with one topic left out
+left out            baseline                KB fallback only        channel prior only      both (best.mjs)         
+(none)               91.6  78.8  76.0        92.8  82.2  80.8        92.0  79.6  76.9        93.1  83.4  82.0       
+system-design        91.2  78.1  74.2        92.5  81.6  80.0        91.7  78.8  75.5        92.9  83.3  81.8       
+programming          91.6  79.8  76.2        93.2  82.3  80.8        91.8  79.7  76.9        93.3  82.9  81.3       
+tech-news            94.0  82.6  80.4        95.1  85.3  83.6        94.3  84.2  81.9        95.3  87.0  85.1       
+piano-performance    90.9  77.5  73.1        92.2  80.7  79.1        91.3  77.9  74.5        92.5  82.0  80.2       
+guitar               90.9  77.3  73.4        92.2  81.0  79.4        91.3  77.8  74.1        92.5  81.8  80.0       
+learn-chinese        90.9  79.0  76.3        92.2  81.9  80.3        91.3  79.4  76.9        92.5  83.0  81.3       
+learn-spanish        90.9  78.3  75.0        92.2  80.8  79.4        91.3  79.0  75.9        92.5  82.1  80.5       
+personal-finance     92.0  79.8  76.7        93.3  83.2  81.9        92.4  80.1  77.3        93.6  83.9  83.0       
+crypto               91.0  78.0  74.6        92.4  81.1  80.0        91.4  78.6  75.2        92.7  82.7  81.5       
+cooking              91.5  78.8  75.2        92.8  83.2  82.2        92.1  79.6  76.1        93.3  84.7  83.4       
+mukbang              93.7  81.6  78.8        93.6  82.6  81.5        94.0  82.3  79.3        93.8  84.1  82.5       
+basketball           90.9  77.0  73.8        92.2  80.9  79.1        91.3  77.9  74.4        92.5  82.0  80.7       

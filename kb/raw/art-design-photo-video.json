@@ -1,0 +1,302 @@
+[
+  {
+    "name": "drawing",
+    "aliases": ["sketching", "learn to draw", "pencil drawing", "drawing lessons", "how to draw"],
+    "terms": ["graphite pencil shading", "one-point perspective", "contour lines", "cross hatching", "sketchbook tour", "construction shapes", "line confidence", "charcoal drawing", "Draw a Box exercises", "pencil value scale", "kneaded eraser", "realistic eye sketch"],
+    "examples": ["Why your sketches look flat (and the 3 fixes)", "Shading a sphere with a 2B pencil, step by step", "I filled a sketchbook in 30 days: here is what changed", "Two-point perspective for total beginners", "How to draw a realistic eye in graphite", "5 line exercises I do before every sketch session", "Stop chicken scratching: get confident lines", "Charcoal portrait from start to finish"]
+  },
+  {
+    "name": "figure drawing",
+    "aliases": ["anatomy drawing", "life drawing", "gesture drawing", "drawing the human body"],
+    "terms": ["gesture poses", "Loomis method", "Bridgman anatomy", "line of action", "timed model poses", "foreshortening", "contrapposto", "torso bean shape", "Proko anatomy", "hand anatomy", "pelvis landmarks", "live model session"],
+    "examples": ["30 second poses: timed practice session", "The Loomis head, finally made simple", "How to draw hands without crying", "Foreshortening tricks for dynamic poses", "The bean: simplify the torso in any pose", "Why your characters look stiff: line of action", "Shoulder muscles every artist should know", "100 gestures a day for a month: before and after"]
+  },
+  {
+    "name": "anime drawing",
+    "aliases": ["manga drawing", "how to draw anime", "anime art", "manga art", "drawing manga"],
+    "terms": ["anime eyes", "manga screentones", "G-pen inking", "chibi proportions", "anime hair shading", "anime cel shading", "manga speed lines", "shonen art style", "manga panel inking", "anime face proportions", "mangaka workflow", "anime style redraw"],
+    "examples": ["How to draw anime eyes in 5 different styles", "Inking a manga page with a G-pen", "Chibi proportions made easy", "Redrawing a Jujutsu Kaisen panel in my style", "Cel shading hair the way studios do it", "Why your manga faces look off from the side", "Coloring a shonen character with Copic markers", "Screentones in Clip Studio Paint: full workflow"]
+  },
+  {
+    "name": "oil painting",
+    "aliases": ["oil paints", "painting in oils", "oil painting techniques", "oil on canvas"],
+    "terms": ["alla prima", "burnt umber underpainting", "glazing layers", "linseed oil", "fat over lean", "impasto palette knife", "Bob Ross wet-on-wet", "Zorn palette", "oil on linen", "odorless mineral spirits", "grisaille", "pochade box"],
+    "examples": ["Alla prima portrait in one sitting", "Fat over lean: the rule that stops cracking", "Painting a misty mountain, wet-on-wet", "The Zorn palette: 4 colors are all you need", "Why your colors turn to mud on the canvas", "Glazing over a grisaille underpainting", "Palette knife seascape with thick impasto", "Plein air setup for a windy coastline"]
+  },
+  {
+    "name": "acrylic painting",
+    "aliases": ["acrylics", "acrylic paint", "painting with acrylics", "acrylic art"],
+    "terms": ["acrylic pour", "fluid art", "Dutch pour", "gesso primed canvas", "dry brush blending", "acrylic gouache", "pouring medium", "Liquitex heavy body", "retarder medium", "paint and sip", "Posca paint markers", "varnishing acrylics"],
+    "examples": ["Easy sunset on canvas for beginners", "Dutch pour with a hair dryer: satisfying cells", "How to blend before the paint dries", "Painting fluffy clouds with a dry brush", "Heavy body vs soft body: which paint to buy", "I tried a paint and sip kit at home", "Galaxy canvas with a sponge in 20 minutes", "Varnishing a finished canvas without streaks"]
+  },
+  {
+    "name": "watercolor",
+    "aliases": ["watercolour", "watercolor painting", "watercolour painting", "aquarelle"],
+    "terms": ["wet-on-wet wash", "cold press paper", "granulating pigments", "Arches paper", "masking fluid", "Winsor and Newton pans", "loose florals", "ink and wash", "graded wash", "color bleed blooms", "Daniel Smith tubes", "lifting pigment"],
+    "examples": ["Loose florals in 10 minutes", "Wet-on-wet skies that paint themselves", "Why your paper buckles (and how to stretch it)", "Ink and wash street scene from a cafe window", "Swatching 24 granulating pigments", "Cheap vs Arches cotton paper: does it matter?", "Painting a misty forest with only 3 pigments", "Lifting, blooms and other happy accidents"]
+  },
+  {
+    "name": "digital art",
+    "aliases": ["digital painting", "digital illustration", "digital drawing", "digital artist"],
+    "terms": ["Clip Studio Paint", "Wacom tablet", "layer blend modes", "clipping masks", "Photoshop brushes", "Krita", "rendering skin tones", "line art stabilizer", "gradient map coloring", "Huion display tablet", "color dodge glow", "painterly rendering"],
+    "examples": ["My full illustration process from sketch to render", "Multiply and overlay layers, finally explained", "Screen tablet vs pen tablet: what I wish I knew", "How to render skin without it looking plastic", "Clean line art with the stabilizer turned up", "Krita is free and it is shockingly good", "Fixing a muddy painting with a gradient map", "Painting light: rim light, bounce light and glow"]
+  },
+  {
+    "name": "Procreate",
+    "aliases": ["Procreate app", "iPad drawing", "Procreate tutorials", "iPad art"],
+    "terms": ["Apple Pencil", "Procreate brushes", "alpha lock", "QuickShape", "Procreate Dreams", "StreamLine setting", "brush studio", "animation assist", "iPad drawing setup", "paperlike screen protector", "Procreate color palettes", "time-lapse replay"],
+    "examples": ["15 hidden gestures every iPad artist should know", "Alpha lock vs clipping mask: when to use which", "Making my own texture brush in the brush studio", "Draw a cozy room on the iPad, step by step", "Is the Apple Pencil Pro worth it for artists?", "Animation assist: a bouncing ball in 5 minutes", "My favorite free Procreate brush sets this year", "Paperlike vs matte glass after one year"]
+  },
+  {
+    "name": "character design",
+    "aliases": ["character art", "designing characters", "character concept art", "OC design"],
+    "terms": ["silhouette readability", "shape language", "turnaround sheet", "model sheet", "expression sheet", "character costume design", "original character", "OC redesign", "prop callouts", "exaggerated proportions", "character lineup"],
+    "examples": ["Shape language: why villains are made of triangles", "Designing a pirate crew from random silhouettes", "How to build a turnaround sheet", "Fixing my subscribers' OCs", "The silhouette test every character artist uses", "20 thumbnails before one final hero design", "Redesigning a classic cartoon cast", "Costume details that tell a backstory"]
+  },
+  {
+    "name": "2D animation",
+    "aliases": ["animation tutorials", "how to animate", "hand-drawn animation", "learn animation", "frame by frame animation", "animation making"],
+    "terms": ["12 principles of animation", "squash and stretch", "keyframes and inbetweens", "walk cycle", "onion skinning", "Toon Boom Harmony", "Adobe Animate", "smear frames", "storyboard animatic", "lip sync mouth shapes", "Animator's Survival Kit", "sakuga"],
+    "examples": ["Animate a walk cycle in 8 drawings", "The 12 principles, with real examples", "How I made a 2 minute short film alone", "Smear frames: the secret to snappy motion", "Bouncing ball exercise done right", "From storyboard to animatic in one afternoon", "Lip sync with only 7 mouth shapes", "Toon Boom vs Adobe Animate vs free tools"]
+  },
+  {
+    "name": "making comics",
+    "aliases": ["comic art", "how to make comics", "comic book drawing", "making webcomics", "drawing comics"],
+    "terms": ["panel layout", "page thumbnails", "inking brush pens", "speech balloon lettering", "Webtoon Canvas", "comic script", "gutters and pacing", "splash page", "flatting colors", "graphic novel pitch", "comic page inks", "self-publishing zines"],
+    "examples": ["How I lay out a page: thumbnails to inks", "Speech balloon mistakes that scream amateur", "Launching a series on Webtoon Canvas: what I learned", "Inking with a brush pen vs a nib", "Pacing a fight scene across six panels", "From script to finished page in one week", "Flatting colors fast for a 24 page issue", "Printing my first zine at home"]
+  },
+  {
+    "name": "graphic design",
+    "aliases": ["graphic designing", "visual design", "graphics design", "graphic designer"],
+    "terms": ["Adobe Illustrator", "layout grids", "visual hierarchy", "poster design", "Canva templates", "Adobe InDesign", "packaging design mockup", "print bleed and CMYK", "Affinity Designer", "graphic designer portfolio", "gestalt principles", "album cover layout"],
+    "examples": ["Visual hierarchy: fix any layout in 5 steps", "Designing a gig poster from scratch", "Is Canva killing the designer job?", "Grid systems that make layouts click", "Reviewing your portfolios (brutally honest)", "CMYK vs RGB: why your print looks dull", "8 layout mistakes that look amateur", "Recreating a Swiss style poster in Illustrator"]
+  },
+  {
+    "name": "logo design",
+    "aliases": ["logo making", "logo designer", "logos", "brand identity design", "logo creation"],
+    "terms": ["wordmark", "brand guidelines", "logo grid construction", "monogram", "negative space logo", "brand color palette", "golden ratio logo", "rebrand critique", "Paul Rand", "logo mark sketches", "visual identity system", "Pentagram case study"],
+    "examples": ["Designing a brand identity from brief to guidelines", "Why this billion dollar rebrand failed", "50 monogram sketches, 1 winner", "The pen tool trick for perfect curves on a symbol", "How I price a brand identity project", "Redesigning famous marks in 10 minutes each", "Wordmark vs symbol: what a startup needs", "Presenting three logo concepts to a picky client"]
+  },
+  {
+    "name": "UI UX design",
+    "aliases": ["UX design", "UI design", "user interface design", "user experience design", "UX/UI"],
+    "terms": ["wireframes", "user research interviews", "usability testing", "design systems", "user flows", "UX case study", "information architecture", "interaction design", "WCAG color contrast", "mobile app mockup", "dark patterns", "heuristic evaluation"],
+    "examples": ["Redesigning the Spotify app: full case study", "Wireframe to high fidelity mockup in 40 minutes", "Dark patterns that trick you into subscribing", "How to run a usability test with 5 people", "What a product designer does all day", "7 rules for forms users will not hate", "Portfolio review: why you are not getting interviews", "Spacing and contrast fixes for an ugly dashboard"]
+  },
+  {
+    "name": "Figma",
+    "aliases": ["Figma tutorials", "Figma design", "learn Figma", "Figma tips"],
+    "terms": ["auto layout", "Figma components", "component variants", "Figma variables", "Dev Mode", "prototyping interactions", "FigJam", "Figma plugins", "design tokens", "Figma Config", "smart animate", "Figma Make"],
+    "examples": ["Auto layout finally clicked after this", "Build a button component with every variant", "Everything announced at Config this year", "Variables and modes: light and dark in one file", "10 plugins I install on day one", "Smart animate a card swipe prototype", "Handing off to developers with Dev Mode", "Organizing a messy file like a senior designer"]
+  },
+  {
+    "name": "typography",
+    "aliases": ["fonts", "typefaces", "type design", "typographic design"],
+    "terms": ["kerning and tracking", "serif vs sans serif", "Helvetica", "font pairing", "x-height", "variable fonts", "Google Fonts", "leading and line length", "type foundry", "ligatures", "Garamond", "typeface anatomy"],
+    "examples": ["Why Helvetica is everywhere", "Kerning: the detail you cannot unsee", "10 font pairings that always work", "How a typeface is designed, from sketch to file", "The best free Google Fonts for body text", "Serif or sans serif? It depends on this", "Line length and leading rules for readable text", "The strange history of Comic Sans"]
+  },
+  {
+    "name": "architecture",
+    "aliases": ["architectural design", "building design", "architects", "architecture design"],
+    "terms": ["brutalism", "Frank Lloyd Wright", "architectural floor plans", "Zaha Hadid", "architecture school studio", "Revit and Rhino", "modernist house tour", "Le Corbusier", "parametric facade", "Bjarke Ingels", "passive house design", "architectural model making"],
+    "examples": ["Why brutalist buildings are hated (and loved)", "Inside a Frank Lloyd Wright house", "How to read a floor plan like an architect", "A day in studio: final review week", "The genius of Zaha Hadid's curves", "Why modern buildings all look the same", "Building a scale model from foam board", "Tiny cabin designed around one concrete wall"]
+  },
+  {
+    "name": "fashion design",
+    "aliases": ["fashion designing", "fashion designer", "clothing design", "garment design"],
+    "terms": ["pattern drafting", "draping on dress form", "fashion illustration croquis", "haute couture atelier", "runway collection", "toile fitting", "fashion school portfolio", "garment construction", "Central Saint Martins", "tech pack", "bias cut", "fashion flat sketches"],
+    "examples": ["Draping a gown directly on the dress form", "How a couture dress is made: 400 hours of work", "Drafting a bodice block from measurements", "My graduate collection, from sketch to runway", "Drawing croquis figures for a portfolio", "What Central Saint Martins looks for in applicants", "What a tech pack is and why factories need one", "Breaking down the craft in this season's runway shows"]
+  },
+  {
+    "name": "photography",
+    "aliases": ["photography tips", "learn photography", "photography tutorials", "taking photos"],
+    "terms": ["exposure triangle", "aperture and f-stop", "shutter speed", "ISO noise", "rule of thirds", "golden hour light", "RAW vs JPEG", "depth of field", "prime lens", "camera histogram", "composition leading lines", "manual mode"],
+    "examples": ["The exposure triangle in 8 minutes", "Stop shooting in auto: manual mode made simple", "7 composition tricks that changed my photos", "Why golden hour makes everything look better", "RAW vs JPEG: the real difference", "I shot with one prime lens for a year", "How to read a histogram", "Blurry background? Aperture is only half the story"]
+  },
+  {
+    "name": "street photography",
+    "aliases": ["street photos", "candid photography", "urban photography", "street shooting"],
+    "terms": ["zone focusing", "Ricoh GR", "Fujifilm X100", "candid strangers", "Henri Cartier-Bresson", "decisive moment", "POV street walk", "28mm lens", "Leica M rangefinder", "Vivian Maier", "shooting from the hip", "Daido Moriyama"],
+    "examples": ["POV: 2 hours in Tokyo with a Ricoh GR", "How to photograph strangers without fear", "Zone focusing: never miss a moment again", "What Vivian Maier can teach you about seeing", "Rainy night in New York with a 28mm", "Is the X100 still the best everyday carry?", "Hunting light and shadow in a harsh midday city", "The decisive moment, 70 years later"]
+  },
+  {
+    "name": "portrait photography",
+    "aliases": ["portraits", "portrait photos", "portrait shoot", "headshot photography"],
+    "terms": ["Rembrandt lighting", "softbox and strobe", "85mm f1.4", "posing prompts", "catchlights", "off-camera flash", "headshot session", "butterfly lighting", "reflector fill", "natural window light", "posing a model", "Godox flash"],
+    "examples": ["One light, five looks: softbox positions", "Posing people who hate being photographed", "85mm vs 50mm for faces", "Window light is all you need", "Rembrandt, loop and butterfly setups compared", "Behind the scenes of a corporate headshot day", "Off-camera flash outdoors at sunset", "What I say to models to get real expressions"]
+  },
+  {
+    "name": "landscape photography",
+    "aliases": ["landscape photos", "landscape photographer", "landscape shooting", "scenic photography"],
+    "terms": ["ND filters", "long exposure waterfalls", "focus stacking", "blue hour", "wide angle 16-35mm", "tripod and L-bracket", "exposure bracketing", "polarizer filter", "sunrise scouting", "foreground interest", "seascape long exposure", "PhotoPills planning"],
+    "examples": ["Chasing sunrise in the Dolomites", "Silky water with a 10 stop ND", "Focus stacking for front to back sharpness", "I hiked 6 hours for one frame", "Why your mountain shots feel empty: foreground", "Planning the exact sunrise spot with PhotoPills", "Do you still need a polarizer?", "Moody fog in an ancient forest"]
+  },
+  {
+    "name": "film photography",
+    "aliases": ["analog photography", "35mm film", "shooting film", "analogue photography"],
+    "terms": ["Kodak Portra 400", "35mm point and shoot", "medium format 120", "developing at home", "darkroom printing", "Ilford HP5", "Canon AE-1", "film scanning", "Sunny 16 rule", "Pentax 67", "expired film", "Cinestill 800T"],
+    "examples": ["Portra 400 vs Gold 200: is it worth triple the price?", "Developing black and white at home for the first time", "The Canon AE-1 is overrated: buy this instead", "My first roll of medium format", "I found a 20 year old expired roll in a thrift camera", "Scanning negatives with a mirrorless camera", "Cinestill 800T at a neon-lit gas station", "Darkroom printing: from negative to fiber paper"]
+  },
+  {
+    "name": "camera gear",
+    "aliases": ["camera reviews", "camera equipment", "photography gear", "lens reviews", "new cameras"],
+    "terms": ["Sony A7 series", "Canon RF mount", "Fujifilm X-T5", "full frame vs APS-C", "lens sharpness test", "autofocus tracking", "Sigma Art lens", "mirrorless body", "Nikon Z8", "IBIS stabilization", "camera bag setup", "megapixel comparison"],
+    "examples": ["Sony A7 V after 3 months: the honest truth", "Full frame vs APS-C: stop wasting money", "The only 3 lenses you actually need", "Canon vs Sony vs Nikon autofocus shootout", "What's in my camera bag", "This $300 lens beats the $2000 one?", "Do not buy a new body until you watch this", "Unboxing the new Fujifilm that sold out in minutes"]
+  },
+  {
+    "name": "photo editing",
+    "aliases": ["photo retouching", "editing photos", "image editing", "photo post-processing"],
+    "terms": ["Lightroom presets", "Lightroom Classic catalog", "frequency separation", "dodge and burn", "tone curve", "HSL sliders", "masking and gradients", "Capture One", "skin retouching", "RAW file processing", "sky replacement", "split toning"],
+    "examples": ["Edit with me: 10 RAW files, start to finish", "The tone curve does 90 percent of the work", "Frequency separation skin retouch in 6 minutes", "Get the dark moody look without presets", "Dodge and burn for portraits that pop", "Lightroom masking tricks nobody uses", "Editing your photos: subscriber submissions", "Capture One vs Lightroom for color"]
+  },
+  {
+    "name": "Photoshop",
+    "aliases": ["Adobe Photoshop", "Photoshop tutorials", "learn Photoshop", "Photoshop CC"],
+    "terms": ["layer masks", "adjustment layers", "smart objects", "generative fill", "content-aware fill", "photo manipulation composite", "clone stamp tool", "blend if sliders", "Camera Raw filter", "select subject", "Photoshop actions", "pen tool paths"],
+    "examples": ["Layer masks finally make sense", "Cut out hair in seconds with select subject", "Fantasy composite from 6 stock photos", "25 shortcuts that make you faster in PS", "Generative fill: useful or a gimmick?", "Smart objects: stop editing destructively", "Remove anything with content-aware fill", "Make a movie poster in Photoshop from scratch"]
+  },
+  {
+    "name": "filmmaking",
+    "aliases": ["film making", "making films", "indie filmmaking", "movie making", "short film making"],
+    "terms": ["short film production", "shot list", "micro-budget feature", "directing actors", "no-budget film", "boom mic audio", "film festival submission", "indie film crew", "blocking a scene", "film school", "call sheet", "location scouting"],
+    "examples": ["I made a short film for $500", "How to direct actors when you have no experience", "From shot list to final cut: the whole process", "Why bad audio ruins good movies", "Blocking a dialogue scene like Spielberg", "Getting into festivals: what the programmers told me", "Film school in 20 minutes", "Solo shoot day: every job on set by myself"]
+  },
+  {
+    "name": "cinematography",
+    "aliases": ["camera work", "director of photography", "film cinematography", "cinematic video"],
+    "terms": ["Roger Deakins", "anamorphic lenses", "three-point lighting", "ARRI Alexa", "motivated lighting", "gimbal movement", "dolly zoom", "cinematic framing", "book light setup", "Aputure lights", "negative fill", "haze and practicals"],
+    "examples": ["How Roger Deakins lights a night interior", "Make any room look like a movie with one light", "Anamorphic vs spherical: can you tell?", "The dolly zoom, and when not to use it", "Lighting breakdown: a moody kitchen scene", "5 camera moves that add meaning", "Why Blade Runner 2049 looks like that", "Practicals, haze and negative fill on a budget"]
+  },
+  {
+    "name": "video editing",
+    "aliases": ["editing videos", "video editor", "video editing tutorials", "how to edit videos"],
+    "terms": ["Premiere Pro", "Final Cut Pro", "CapCut", "J and L cuts", "rough cut assembly", "jump cuts", "proxy files", "B-roll sequencing", "DaVinci Resolve edit page", "multicam sequence", "retention editing", "speed ramping"],
+    "examples": ["J cuts and L cuts: instantly smoother dialogue", "How top YouTubers edit for retention", "Premiere vs Final Cut vs Resolve: pick one", "Cut twice as fast with these timeline shortcuts", "Speed ramps that do not look cheesy", "My freelance editor workflow, start to export", "Sound design is half of the edit", "CapCut on desktop is better than you think"]
+  },
+  {
+    "name": "color grading",
+    "aliases": ["colour grading", "color correction", "color grade", "colour correction"],
+    "terms": ["DaVinci Resolve nodes", "LUTs", "log to Rec 709", "waveform and vectorscope", "teal and orange", "film emulation", "skin tone line", "color space transform", "power windows", "S-Log3", "Dehancer", "halation and grain"],
+    "examples": ["My 5 node tree for every project", "Log footage looks flat? Do this first", "Recreating the Dune look in Resolve", "Why LUTs break your footage", "Reading the vectorscope for perfect skin", "Film emulation: grain, halation and bloom", "S-Log3 to Rec 709 the right way", "Teal and orange without ruining faces"]
+  },
+  {
+    "name": "visual effects",
+    "aliases": ["VFX", "special effects", "CGI", "movie VFX"],
+    "terms": ["compositing in Nuke", "green screen keying", "rotoscoping", "camera tracking", "Houdini simulations", "VFX artists react", "Corridor Crew", "matte painting", "Industrial Light and Magic", "CG breakdown reel", "motion capture", "virtual production"],
+    "examples": ["VFX artists react to bad and great CGI", "How the water in Avatar was simulated", "Green screen keying that looks real", "Rotoscoping is pain: here is a faster way", "Why CGI looked better in 2006", "I added a dragon to my backyard footage", "Before and after: breakdown reel of a Marvel shot", "LED volume stages explained by a compositor"]
+  },
+  {
+    "name": "motion graphics",
+    "aliases": ["motion design", "mograph", "motion graphics design", "animated graphics"],
+    "terms": ["After Effects expressions", "kinetic typography", "easing graph editor", "shape layers", "Cinema 4D", "logo animation", "lower thirds", "Lottie animation", "trim paths", "School of Motion", "explainer animation", "wiggle expression"],
+    "examples": ["The graph editor is why your animation feels stiff", "Kinetic type intro in After Effects", "Animate a logo reveal in 10 minutes", "5 expressions that save me hours", "Shape layer tricks for slick transitions", "How explainer animations are made", "Is Cinema 4D worth learning for mograph?", "Trim paths: line animations from scratch"]
+  },
+  {
+    "name": "stop motion",
+    "aliases": ["stop motion animation", "stopmotion", "stop-motion", "claymation"],
+    "terms": ["claymation puppets", "Laika studio", "Aardman", "Dragonframe", "LEGO brickfilm", "replacement faces", "Stop Motion Studio app", "miniature set building", "plasticine characters", "shooting on twos", "puppet armature rig", "paper cutout animation"],
+    "examples": ["I animated a LEGO fight scene with 2,000 photos", "How Laika makes a puppet blink", "Claymation for beginners using only a phone", "Building a tiny kitchen set for my short film", "Cooking a felt breakfast, frame by frame", "Dragonframe workflow: shooting on twos", "Behind the scenes at Aardman: Wallace and Gromit", "My first brickfilm vs my latest: 5 years of progress"]
+  },
+  {
+    "name": "Blender",
+    "aliases": ["Blender 3D", "Blender tutorials", "learn Blender", "Blender software"],
+    "terms": ["donut tutorial", "geometry nodes", "Cycles render", "Eevee", "Blender Guru", "shader editor", "grease pencil", "rigid body simulation", "UV unwrapping", "HDRI lighting", "Blender add-ons", "modifiers stack"],
+    "examples": ["I did the donut tutorial: was it worth it?", "Geometry nodes for people scared of nodes", "Cycles vs Eevee: which renderer and when", "Make a cozy isometric room in 1 hour", "Everything new in Blender 5.0", "Photorealistic glass with the shader editor", "10 free add-ons I cannot work without", "Satisfying rigid body simulation loop"]
+  },
+  {
+    "name": "3D modeling",
+    "aliases": ["3D modelling", "3D art", "3D design", "CG modeling", "3D modeler"],
+    "terms": ["ZBrush sculpting", "retopology", "Autodesk Maya", "Substance Painter", "hard surface modeling", "polygon topology", "PBR textures", "low poly game asset", "character rigging", "normal map baking", "edge loops", "Marmoset Toolbag render"],
+    "examples": ["Sculpting a creature head in ZBrush", "Good topology vs bad topology", "Game asset pipeline: high poly to low poly bake", "Texturing a rusty robot in Substance Painter", "Hard surface sci-fi helmet, start to finish", "Retopology does not have to be painful", "How long it takes to get a job as a 3D artist", "Rigging a character for the first time"]
+  },
+  {
+    "name": "concept art",
+    "aliases": ["concept artist", "concept design", "game concept art", "entertainment design"],
+    "terms": ["environment concept painting", "photobashing", "keyframe illustration", "prop design sheet", "creature design", "visual development", "thumbnail iterations", "FZD School", "Feng Zhu", "3D blockout paintover", "ArtStation portfolio", "mech design"],
+    "examples": ["Designing a sci-fi city from a 3D blockout", "Photobashing: cheating or industry standard?", "How I got hired as a concept artist at a game studio", "50 thumbnails for one alien creature", "Portfolio review: what art directors want to see", "Painting a moody keyframe for a fantasy film pitch", "Prop sheet for a post-apocalyptic scavenger rifle", "Visual development secrets from an art-of book"]
+  },
+  {
+    "name": "pixel art",
+    "aliases": ["pixelart", "pixel art tutorials", "sprite art", "8-bit art"],
+    "terms": ["Aseprite", "sprite animation", "16x16 tileset", "limited color palette", "dithering", "Lospec palettes", "pixel perfect lines", "isometric pixel scene", "game sprite sheet", "sub-pixel animation", "jaggies cleanup", "hue shifting ramps"],
+    "examples": ["Aseprite basics: your first 32x32 character", "Why your sprites look muddy: fixing jaggies", "Animating a 4 frame run cycle for a platformer", "I drew a tileset every day for a month", "Dithering explained with only 4 colors", "Choosing a Lospec palette for a tiny RPG", "Pixel art mistakes every beginner makes", "Isometric bedroom, one square at a time"]
+  },
+  {
+    "name": "calligraphy",
+    "aliases": ["hand lettering", "lettering", "brush lettering", "modern calligraphy"],
+    "terms": ["pointed pen nib", "Copperplate script", "brush pen strokes", "Gothic blackletter", "Pilot Parallel pen", "Tombow Fudenosuke", "ink flourishing", "Spencerian", "oblique pen holder", "italic hand", "sumi ink", "calligraphy drill sheets"],
+    "examples": ["Copperplate basics: the 8 fundamental strokes", "Brush pen practice for absolute beginners", "Blackletter alphabet with a Pilot Parallel", "Writing names in 10 different scripts", "Why your thin upstrokes wobble", "Flourishing without making a mess", "Addressing wedding envelopes with a pointed nib", "Oddly satisfying ink writing compilation"]
+  },
+  {
+    "name": "graffiti",
+    "aliases": ["street art", "graffiti art", "graff", "graffiti writing"],
+    "terms": ["wildstyle lettering", "throw-up letters", "tagging handstyles", "Montana spray cans", "mural wall", "Banksy", "blackbook sketches", "bombing trains", "fat cap", "legal wall", "wheatpaste", "stencil street art"],
+    "examples": ["Painting a full wall mural in 2 days", "Handstyle practice: 10 tags, one marker", "Who is Banksy? The evidence so far", "Wildstyle piece from blackbook sketch to wall", "Fat cap vs skinny cap: can control basics", "Abandoned factory session with 30 cans", "How writers covered whole subway cars in the 80s", "Throw-up letters for beginners"]
+  },
+  {
+    "name": "tattoos",
+    "aliases": ["tattoo art", "tattooing", "tattoo artist", "tattoo ideas"],
+    "terms": ["tattoo flash", "fine line tattoo", "American traditional", "cover-up tattoo", "tattoo machine", "tattoo stencil", "Japanese irezumi", "blackwork sleeve", "tattoo aftercare", "Ink Master", "tattoo apprenticeship", "black and grey realism"],
+    "examples": ["Full sleeve in one session time-lapse", "Artists react to the worst ink ever", "Fine line work: will it age badly?", "Covering up an ex's name with a blackwork rose", "What a tattoo apprenticeship is really like", "My first tattoo: pain levels by placement", "American traditional vs neo traditional", "Healing a fresh forearm piece day by day"]
+  },
+  {
+    "name": "sculpture",
+    "aliases": ["sculpting", "clay sculpting", "sculptures", "sculpture art"],
+    "terms": ["polymer clay figure", "armature wire", "marble carving", "bronze casting", "Monster Clay", "Super Sculpey", "lost wax process", "stone chisel", "Michelangelo's David", "Apoxie Sculpt", "silicone mold casting", "Rodin"],
+    "examples": ["Sculpting a dragon from polymer clay", "How a bronze statue is cast: lost wax", "Carving a face from a marble block", "Building a wire armature that will not collapse", "I made a life size bust of my friend", "Why Bernini's marble looks like skin", "Monster Clay creature maquette, full process", "Making a silicone mold of my figure"]
+  },
+  {
+    "name": "art history",
+    "aliases": ["history of art", "art movements", "famous paintings", "art analysis"],
+    "terms": ["Renaissance masters", "Impressionism", "Van Gogh", "Caravaggio chiaroscuro", "Baroque", "Picasso cubism", "Dada and surrealism", "Louvre masterpieces", "Vermeer", "abstract expressionism", "Great Art Explained", "Sistine Chapel ceiling"],
+    "examples": ["Why the Mona Lisa is so famous", "Starry Night: what Van Gogh was really seeing", "Impressionism in 12 minutes", "The darkest painting Goya ever made", "How Caravaggio changed light forever", "Why is modern art so weird?", "The hidden details in Las Meninas", "Baroque vs Rococo: how to tell them apart"]
+  },
+  {
+    "name": "art restoration",
+    "aliases": ["painting restoration", "art conservation", "restoring paintings", "painting conservation"],
+    "terms": ["Baumgartner Restoration", "varnish removal", "canvas relining", "retouching paint losses", "conservation studio", "craquelure", "solvent swab cleaning", "flaking paint consolidation", "torn canvas repair", "overpaint removal", "fine art conservator", "botched restoration"],
+    "examples": ["Removing 200 years of yellowed varnish", "A torn canvas, rewoven thread by thread", "The worst botched restorations in history", "Conservator finds a hidden figure under overpaint", "Saving a water damaged family portrait", "Scraping old glue off the back of a canvas (ASMR)", "How museums clean a Rembrandt", "Filling and retouching losses on a 17th century panel"]
+  },
+  {
+    "name": "art challenges",
+    "aliases": ["drawing challenges", "art challenge videos", "artist challenges", "art supply challenges"],
+    "terms": ["cheap vs expensive supplies", "Inktober", "DTIYS challenge", "3 marker challenge", "art supply haul", "mystery art box", "Smart Art box", "redrawing old art", "artist vs AI", "blindfolded drawing", "10 minute art challenge", "art style swap"],
+    "examples": ["$1 vs $1000 art supplies", "I drew with only 3 markers picked at random", "10 minutes vs 10 hours on the same sketch", "Unboxing a mystery supply box and using everything", "Redrawing my cringe art from 2016", "Artists swap styles for a day", "I survived all 31 days of Inktober", "Painting with my eyes closed: disaster"]
+  },
+  {
+    "name": "speedpaint",
+    "aliases": ["speed painting", "speedpaints", "speed drawing", "art timelapse", "speedart"],
+    "terms": ["time-lapse art process", "paint with me", "draw with me", "lofi art session", "art process video", "commission speedpaint", "fan art timelapse", "Paint Tool SAI", "sped-up painting", "sketch to final timelapse", "OC speedpaint", "no commentary painting"],
+    "examples": ["Forest spirit: full process time-lapse", "Draw with me: cozy lofi evening session", "Commission sheet, 6 hours in 6 minutes", "Fan art time-lapse with chatty voiceover", "Painting clouds for 3 hours, no talking", "Sketch to final render, sped up 20x", "Redesigning my OC in Paint Tool SAI (speedpaint)", "Relaxing brush sounds while I render hair"]
+  },
+  {
+    "name": "art drama",
+    "aliases": ["art community drama", "art commentary", "artist drama", "art YouTube drama"],
+    "terms": ["tracing accusations", "art thief exposed", "stolen art callout", "artist callout", "commission scam", "art community controversy", "tracing scandal", "problematic artist", "art Twitter discourse", "plagiarism receipts", "fake speedpaint", "art cringe reaction"],
+    "examples": ["This popular artist traced everything (with receipts)", "The commission scammer who fooled thousands", "Reacting to the cringiest art takes on Twitter", "Why everyone is mad at this illustrator", "Fake process videos: the speedpaint scandal", "She stole my art and sold it on shirts", "The downfall of a famous art YouTuber", "Art Twitter discourse is exhausting: a rant"]
+  },
+  {
+    "name": "AI art",
+    "aliases": ["AI generated art", "AI image generation", "AI images", "AI art generators"],
+    "terms": ["Midjourney", "Stable Diffusion", "text-to-image prompts", "DALL-E", "ComfyUI workflow", "LoRA training", "AI vs artists debate", "ControlNet", "Flux model", "AI copyright lawsuit", "AI slop", "Nano Banana"],
+    "examples": ["Midjourney prompts that look like real photos", "Why illustrators are furious about generators", "ComfyUI for beginners: your first workflow", "Can you tell which image is machine made?", "I trained a LoRA on my own drawings", "The lawsuit that could reshape image generators", "Stable Diffusion vs Flux: side by side", "Turning rough sketches into renders with ControlNet"]
+  },
+  {
+    "name": "astrophotography",
+    "aliases": ["astro photography", "night sky photography", "deep sky imaging", "astroimaging"],
+    "terms": ["star tracker mount", "Milky Way core", "deep sky stacking", "Orion Nebula", "PixInsight", "DeepSkyStacker", "Bortle dark sky", "equatorial mount guiding", "Andromeda galaxy", "narrowband filters", "Seestar smart telescope", "500 rule"],
+    "examples": ["I photographed the Orion Nebula from my backyard", "Star tracker vs no tracker: is it worth it?", "Stacking 4 hours of data on Andromeda", "Milky Way settings for any camera", "Bortle 8 city skies: what can you actually capture?", "PixInsight workflow for beginners", "This smart telescope does everything for you", "Narrowband filters and the Hubble palette, simply"]
+  },
+  {
+    "name": "wildlife photography",
+    "aliases": ["animal photography", "wildlife photos", "wildlife photographer", "bird and wildlife photography"],
+    "terms": ["birds in flight", "600mm telephoto", "photo hide", "animal eye autofocus", "safari photography", "camouflage blind", "kingfisher dive", "200-600mm lens", "camera trap", "fieldcraft stalking", "teleconverter", "backyard bird setup"],
+    "examples": ["Birds in flight: settings that finally worked", "12 hours in a hide for one kingfisher dive", "Photographing wild foxes at dawn", "Is the 200-600 still the best budget telephoto?", "Fieldcraft: getting close without scaring animals", "My first African safari with a 600mm", "Backyard bird setup for under $100", "A week alone in the Arctic photographing polar bears"]
+  },
+  {
+    "name": "wedding photography",
+    "aliases": ["wedding photographer", "wedding photos", "shooting weddings", "wedding photography business"],
+    "terms": ["first look", "bridal portraits", "getting ready shots", "reception flash", "second shooter", "family formals", "wedding day timeline", "client gallery delivery", "elopement photographer", "engagement session", "culling wedding images", "golden hour couples portraits"],
+    "examples": ["Full wedding day behind the scenes, solo shooter", "How I light a dark reception with one flash", "Posing awkward couples: 10 prompts that work", "My gear for an 8 hour ceremony and reception", "Family formals in 15 minutes flat", "How I booked 30 couples in my first year", "Culling and editing 4,000 images in two days", "Second shooting taught me more than any course"]
+  }
+]

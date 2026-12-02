@@ -1,0 +1,302 @@
+[
+  {
+    "name": "programming",
+    "aliases": ["coding", "software development", "computer programming", "software engineering", "writing code"],
+    "terms": ["source code", "programming languages", "debugging", "refactoring", "compiler errors", "object-oriented programming", "functional programming", "software developer", "legacy codebase", "technical debt", "tech stack", "stack trace"],
+    "examples": ["I rewrote my whole app in a weekend and regret nothing", "7 habits that made me a better developer", "Why your code is slow (and how to fix it)", "Object-oriented vs functional: which should you use?", "Refactoring a 2,000 line function live", "Recursion finally makes sense", "The bug that took me three days to find", "Junior vs senior developer: same problem, different code"]
+  },
+  {
+    "name": "Python",
+    "aliases": ["Python programming", "Python coding", "Python 3", "Python language", "learn Python"],
+    "terms": ["list comprehension", "pip install", "venv virtual environment", "Django", "Flask", "FastAPI", "Python decorators", "PEP 8", "asyncio", "Python type hints", "uv package manager", "dunder methods"],
+    "examples": ["Decorators finally explained with real examples", "Stop using pip: try uv instead", "Build a REST backend with FastAPI in 30 minutes", "10 list comprehension tricks you probably missed", "Why is the GIL being removed?", "Automate boring spreadsheet work with 20 lines of code", "Django vs Flask vs FastAPI: which one in 2026?", "Python type hints are better than you think"]
+  },
+  {
+    "name": "JavaScript",
+    "aliases": ["JS", "JavaScript programming", "vanilla JavaScript", "ECMAScript", "java script", "learn JavaScript"],
+    "terms": ["JavaScript event loop", "closures", "promises and async await", "DOM manipulation", "ES6 modules", "arrow functions", "prototype chain", "hoisting", "fetch API", "map filter reduce", "this keyword", "event listeners"],
+    "examples": ["The event loop visualized in 8 minutes", "Closures: the interview question everyone fails", "map, filter, reduce: stop writing for loops", "Why does 0.1 + 0.2 not equal 0.3?", "Build a todo app with zero frameworks", "Promises vs async await: what actually happens", "15 weird JS quirks that will break your brain", "this keyword explained once and for all"]
+  },
+  {
+    "name": "TypeScript",
+    "aliases": ["TS", "TypeScript programming", "TypeScript language", "typed JavaScript", "type script"],
+    "terms": ["TypeScript generics", "tsconfig", "mapped types", "union types", "utility types", "Zod validation", "type narrowing", "interfaces vs types", "strict null checks", "discriminated unions", "any vs unknown", "tsc compiler"],
+    "examples": ["Generics are not scary: a practical walkthrough", "Stop using any: 5 safer alternatives", "Interfaces vs types: the debate settled", "The tsconfig options you should always turn on", "Type narrowing tricks senior devs use", "I migrated 50k lines from JS and here is what broke", "Zod plus inferred types is a cheat code", "Advanced TypeScript: conditional and mapped types"]
+  },
+  {
+    "name": "Node.js",
+    "aliases": ["Node", "NodeJS", "Node JS", "Node.js development", "server-side JavaScript"],
+    "terms": ["Express.js", "npm", "NestJS", "package.json", "Bun and Deno", "Node streams", "worker threads", "Fastify", "nodemon", "libuv", "node_modules", "CommonJS vs ESM"],
+    "examples": ["Build a REST server with Express in 20 minutes", "Bun vs Deno vs Node: which runtime wins in 2026?", "Why is node_modules so heavy?", "Streams and buffers finally explained", "CommonJS vs ES modules: end the confusion", "How libuv handles 10,000 connections on one thread", "NestJS crash course for Express developers", "You do not need nodemon anymore"]
+  },
+  {
+    "name": "Rust",
+    "aliases": ["Rust programming", "Rust lang", "rustlang", "Rust language"],
+    "terms": ["borrow checker", "ownership and lifetimes", "cargo crates", "Rust traits", "Tokio async", "unsafe Rust", "Result and Option", "rewrite in Rust", "zero-cost abstractions", "memory safety", "rustc compiler", "Axum"],
+    "examples": ["Fighting the borrow checker (and finally winning)", "Lifetimes explained without the pain", "Why Linux kernel devs are arguing about Rust", "Build a CLI tool with clap in one sitting", "Ownership in 100 seconds", "I rewrote my Go service in Rust: was it worth it?", "Traits vs interfaces: what is the difference?", "Async with Tokio from scratch"]
+  },
+  {
+    "name": "Go",
+    "aliases": ["Golang", "Go programming", "Go lang", "Go language"],
+    "terms": ["goroutines", "Go channels", "Go modules", "gofmt", "sync.WaitGroup", "Gin framework", "defer and panic", "Go interfaces", "net/http", "Rob Pike", "Go generics", "if err != nil"],
+    "examples": ["Goroutines and channels in 12 minutes", "if err != nil is actually fine: error handling defended", "Build a web server using only net/http", "Concurrency patterns every gopher should know", "I left Node for goroutines and my server bill dropped", "Structs, interfaces and embedding explained", "Is Golang still worth learning in 2026?", "Writing a rate limiter with channels"]
+  },
+  {
+    "name": "C programming",
+    "aliases": ["C language", "C programming language", "C lang", "programming in C", "C coding"],
+    "terms": ["pointers in C", "malloc and free", "segmentation fault", "header files", "gcc", "Makefile", "structs and unions", "K&R book", "null-terminated strings", "Valgrind", "pointer arithmetic", "C23 standard"],
+    "examples": ["Pointers finally clicked after this", "malloc, free and where your memory actually goes", "Why did I get a segmentation fault?", "Writing a hash table from scratch with nothing but structs", "Makefiles in 10 minutes", "Is C still worth learning in 2026?", "Strings are just char arrays (and that is the problem)", "Build your own shell in 300 lines"]
+  },
+  {
+    "name": "C++",
+    "aliases": ["cpp", "C plus plus", "C++ programming", "modern C++", "cplusplus"],
+    "terms": ["smart pointers", "STL containers", "C++ templates", "move semantics", "RAII", "undefined behavior", "CMake", "std::vector", "C++20 concepts", "constexpr", "CppCon", "Bjarne Stroustrup"],
+    "examples": ["Lambdas and std::function from zero", "Move semantics and rvalue references made simple", "Smart pointers: unique_ptr vs shared_ptr", "Why undefined behavior will ruin your day", "Templates deep dive: from basics to SFINAE", "CMake is not as bad as you think", "What is new in C++26?", "Stop using raw new and delete"]
+  },
+  {
+    "name": "Java",
+    "aliases": ["Java programming", "Java development", "Java language", "core Java"],
+    "terms": ["Spring Boot", "JVM", "Maven", "Java garbage collection", "Java streams", "Hibernate", "IntelliJ IDEA", "virtual threads", "Java records", "checked exceptions", "JDK release", "Java collections framework"],
+    "examples": ["Spring Boot crash course: build a REST service", "How JVM garbage collection really works", "Streams and lambdas in 15 minutes", "Virtual threads changed everything", "HashMap internals: the interview favorite", "Maven vs Gradle: which build tool?", "Records, sealed classes and pattern matching", "Is Java dying? Let us look at the numbers"]
+  },
+  {
+    "name": "Kotlin",
+    "aliases": ["Kotlin programming", "Kotlin language", "Kotlin lang", "learn Kotlin"],
+    "terms": ["Kotlin coroutines", "Kotlin Flow", "null safety", "Kotlin Multiplatform", "Ktor", "data classes", "extension functions", "suspend functions", "when expression", "KotlinConf", "Kotlin vs Java", "Compose Multiplatform"],
+    "examples": ["Coroutines and Flow without the headache", "Kotlin for Java developers in one hour", "Null safety: goodbye NullPointerException", "Share one codebase between Android and iOS with KMP", "Build a backend with Ktor from scratch", "Extension functions are a superpower", "Sealed classes and when expressions explained", "Everything announced at KotlinConf"]
+  },
+  {
+    "name": "C#",
+    "aliases": ["C sharp", "csharp", ".NET", "dotnet", "C# programming"],
+    "terms": ["ASP.NET Core", "Entity Framework", "LINQ", "Blazor", "Visual Studio IDE", "NuGet", "async Task", ".NET runtime", "Razor pages", ".NET MAUI", "WPF", "minimal APIs"],
+    "examples": ["LINQ tricks that clean up your loops", "Build a minimal API with ASP.NET Core", "Blazor vs React: should .NET devs switch?", "Entity Framework performance mistakes", "What is new in .NET 10?", "async and await done right with Task", "Dependency injection in dotnet from zero", "Records vs classes vs structs: when to use each"]
+  },
+  {
+    "name": "Swift",
+    "aliases": ["Swift programming", "Swift language", "Swift lang", "Swift coding", "learn Swift"],
+    "terms": ["Swift optionals", "Swift protocols", "Swift closures", "structs vs classes", "Swift concurrency", "Swift actors", "Swift Playgrounds", "server-side Swift", "guard let", "Swift Package Manager", "Swift 6", "property wrappers"],
+    "examples": ["Optionals explained: if let, guard let and ??", "async await and actors in Swift", "Protocol-oriented programming in practice", "Structs vs classes: which should you reach for?", "Swift 6 strict concurrency broke my project", "Closures and trailing closure syntax made simple", "Build a backend with Vapor (yes, on the server)", "Learn the language behind every iPhone app in 1 hour"]
+  },
+  {
+    "name": "PHP",
+    "aliases": ["PHP programming", "PHP development", "PHP language", "PHP 8"],
+    "terms": ["Laravel", "Composer", "Symfony", "WordPress plugin development", "Eloquent ORM", "Blade templates", "PHP 8 features", "Livewire", "Artisan commands", "PHPUnit", "LAMP stack", "Laravel Herd"],
+    "examples": ["Laravel in 100 minutes: build a full blog", "Is PHP dead? It still runs most of the web", "Property hooks and the pipe operator: what 8.5 brings", "Eloquent relationships made simple", "Livewire vs Inertia: which stack should you pick?", "Build your first WordPress plugin from scratch", "Composer and autoloading explained", "Why developers love to hate the elephant language"]
+  },
+  {
+    "name": "web development",
+    "aliases": ["web dev", "webdev", "website development", "full stack development", "building websites", "web programming"],
+    "terms": ["HTML CSS JavaScript", "full stack", "responsive website", "frontend and backend", "web hosting", "browser DevTools", "MERN stack", "web app deployment", "static site generator", "portfolio website", "progressive web app", "htmx"],
+    "examples": ["The full stack roadmap I would follow today", "Build and deploy a portfolio site from scratch", "HTML, CSS and JS in one sitting", "Which framework should you pick in 2026?", "htmx made me delete half my JavaScript", "How the browser turns your code into pixels", "MERN stack project: a complete job board", "Deploying to Vercel vs a cheap VPS"]
+  },
+  {
+    "name": "frontend development",
+    "aliases": ["front end", "frontend", "front-end development", "frontend engineering", "front end web development"],
+    "terms": ["Vue.js", "Svelte", "Angular", "state management", "component library", "server-side rendering", "Vite", "web accessibility", "Core Web Vitals", "hydration", "single page application", "web components"],
+    "examples": ["Vue vs Svelte vs Angular: an honest comparison", "Why your site fails Core Web Vitals", "Hydration explained: what SSR actually does", "Building an accessible dropdown the right way", "Vite is fast, but why?", "State management is easier than you were told", "Signals are taking over every framework", "From Figma mockup to working UI"]
+  },
+  {
+    "name": "HTML",
+    "aliases": ["HTML5", "hypertext markup language", "HTML markup", "learn HTML"],
+    "terms": ["semantic HTML", "HTML tags", "HTML forms", "div and span", "anchor tags", "meta tags", "HTML tables", "alt attributes", "doctype", "iframe embed", "input types", "dialog element"],
+    "examples": ["Semantic tags you should be using instead of div", "Build your first web page in 15 minutes", "Forms and input types: the complete walkthrough", "10 HTML elements you did not know existed", "The dialog element makes modals easy", "Why your meta tags matter when sharing links", "Tables, lists and links: markup basics", "Stop using div for everything"]
+  },
+  {
+    "name": "CSS",
+    "aliases": ["CSS styling", "CSS3", "cascading style sheets", "CSS tricks"],
+    "terms": ["flexbox", "CSS grid", "media queries", "CSS animations", "Tailwind CSS", "CSS selectors", "specificity", "CSS variables", "container queries", "Sass", "keyframes", "box model"],
+    "examples": ["Flexbox or grid? Here is how to decide", "Center a div: every method ranked", "Container queries make media queries obsolete", "Pure CSS animations that look expensive", "Specificity wars and how to end them", "Is Tailwind worth it or just inline styles?", "10 one-line layout tricks", "Building a responsive navbar with no JavaScript"]
+  },
+  {
+    "name": "React",
+    "aliases": ["ReactJS", "React.js", "React development", "React JS"],
+    "terms": ["useState and useEffect", "React hooks", "JSX", "React Server Components", "Redux", "React Router", "props and state", "re-renders", "TanStack Query", "useMemo", "custom hooks", "Zustand"],
+    "examples": ["You are using useEffect wrong", "Server components explained in plain English", "Why does my component re-render so much?", "Custom hooks that will clean up your codebase", "Redux vs Zustand vs Context", "Build a movie search app with hooks", "useMemo and useCallback: when they actually help", "Everything new in React 19"]
+  },
+  {
+    "name": "Next.js",
+    "aliases": ["NextJS", "Next JS", "Next.js framework", "Next.js development"],
+    "terms": ["App Router", "server actions", "Vercel", "getServerSideProps", "incremental static regeneration", "Next.js middleware", "Turbopack", "route handlers", "Pages Router", "Auth.js", "use client directive", "T3 stack"],
+    "examples": ["App Router vs Pages Router: which should you use?", "Server actions replaced my entire API layer", "I built a SaaS in 48 hours with Next.js", "Why I am moving off Vercel to a $5 VPS", "Caching in the App Router is confusing: here is the fix", "Full stack blog with Prisma, Auth.js and Tailwind", "use client vs use server: where does my code run?", "Turbopack is finally stable: is it faster?"]
+  },
+  {
+    "name": "backend development",
+    "aliases": ["back end", "backend", "back-end development", "backend engineering", "server-side development"],
+    "terms": ["JWT authentication", "OAuth 2.0 login", "server middleware", "session cookies", "background jobs", "ORM", "Redis caching", "request validation", "connection pooling", "password hashing", "backend framework", "CRUD app"],
+    "examples": ["JWT vs sessions: how login actually works", "Same CRUD app in Django, Rails, Laravel and Spring Boot", "What happens when your request hits the server?", "Background jobs and queues for beginners", "Caching with Redis cut my response time by 90%", "Middleware explained with real examples", "The backend roadmap nobody gave me", "OAuth 2.0 without the confusion"]
+  },
+  {
+    "name": "mobile app development",
+    "aliases": ["mobile development", "app development", "mobile dev", "mobile app dev", "building mobile apps"],
+    "terms": ["Flutter", "React Native", "Expo", "Dart", "App Store submission", "Google Play release", "push notifications", "cross-platform framework", "in-app purchases", "native modules", "Flutter widgets", "app store optimization"],
+    "examples": ["Flutter vs React Native: which wins in 2026?", "I shipped my first app to both stores in a month", "Build a chat app with Expo", "Why my app got rejected by App Store review", "Dart basics for people coming from JavaScript", "Native or cross-platform? How to choose", "Adding push notifications step by step", "In-app purchases and subscriptions from scratch"]
+  },
+  {
+    "name": "iOS development",
+    "aliases": ["iOS app development", "iPhone app development", "iOS programming", "iOS dev", "Apple app development"],
+    "terms": ["SwiftUI", "Xcode", "UIKit", "Core Data", "SwiftData", "WWDC sessions", "TestFlight", "App Store Connect", "Combine framework", "Objective-C", "WidgetKit", "iOS Simulator"],
+    "examples": ["SwiftUI navigation done properly", "Xcode tips that save me hours every week", "UIKit or SwiftUI: what should you learn first?", "Everything developers need from WWDC", "From Xcode to TestFlight: shipping your first build", "Build a weather app for iPhone from scratch", "SwiftData replaces Core Data? Let us test it", "@State, @Binding and @Observable demystified"]
+  },
+  {
+    "name": "Android development",
+    "aliases": ["Android app development", "Android programming", "Android dev", "native Android development", "building Android apps"],
+    "terms": ["Jetpack Compose", "Android Studio", "ViewModel", "Gradle build", "Room database", "activities and fragments", "Hilt", "Material Design 3", "APK", "Android SDK", "Google Play Console", "Android emulator"],
+    "examples": ["Jetpack Compose basics in 20 minutes", "Build a notes app in Android Studio from scratch", "MVVM with ViewModel and Room: a full project", "Why is my Gradle build so slow?", "Fragments are dead? Navigation in Compose", "What Google I/O means for app developers", "Dependency injection with Hilt made easy", "Publishing your first APK to Google Play"]
+  },
+  {
+    "name": "DevOps",
+    "aliases": ["dev ops", "DevOps engineering", "DevOps engineer", "site reliability engineering", "SRE", "platform engineering"],
+    "terms": ["CI/CD pipeline", "GitHub Actions", "Terraform", "infrastructure as code", "Ansible", "Jenkins", "Prometheus and Grafana", "observability", "blue-green deployment", "on-call incident", "GitOps", "Nginx reverse proxy"],
+    "examples": ["Build a CI/CD pipeline with GitHub Actions", "Terraform in 15 minutes: infrastructure as code", "Monitoring with Prometheus and Grafana", "What does an SRE actually do all day?", "Blue-green vs canary deployments", "The outage that taught me about rollbacks", "Ansible vs Terraform: do you need both?", "From zero to production: a complete deploy pipeline"]
+  },
+  {
+    "name": "Docker",
+    "aliases": ["Docker containers", "containerization", "software containers", "dockerizing apps"],
+    "terms": ["Dockerfile", "Docker Compose", "container images", "Docker Hub", "multi-stage builds", "volumes and bind mounts", "container networking", "Podman", "image layers", "docker run", "container registry", "distroless images"],
+    "examples": ["Containers vs virtual machines in 5 minutes", "Write a Dockerfile that is not 2 GB", "Compose your whole dev environment in one file", "Multi-stage builds: shrink your image by 90%", "Why does it work on my machine but not in prod?", "Volumes, bind mounts and where your data goes", "Podman instead? I tried switching for a month", "Containerize a Node app step by step"]
+  },
+  {
+    "name": "Kubernetes",
+    "aliases": ["k8s", "kube", "Kubernetes cluster", "container orchestration"],
+    "terms": ["pods and deployments", "kubectl", "Helm charts", "ingress controller", "minikube", "control plane", "ConfigMaps and Secrets", "horizontal pod autoscaler", "service mesh", "EKS and GKE", "YAML manifests", "CKA exam"],
+    "examples": ["Pods, deployments and services explained", "Do you really need k8s? Probably not", "kubectl commands I use every single day", "Helm charts from scratch", "Set up a local cluster with minikube", "How ingress routing works under the hood", "Passing the CKA exam on my first try", "Autoscaling a cluster under real traffic"]
+  },
+  {
+    "name": "AWS",
+    "aliases": ["Amazon Web Services", "AWS cloud", "AWS services", "Amazon cloud"],
+    "terms": ["EC2", "S3 buckets", "AWS Lambda", "IAM roles", "DynamoDB", "CloudFormation", "AWS VPC", "Solutions Architect certification", "CloudFront", "Amazon RDS", "AWS re:Invent", "AWS billing"],
+    "examples": ["EC2, S3 and Lambda: the only three you need at first", "IAM roles and policies finally make sense", "How I passed Solutions Architect Associate", "I got a $4,000 bill by accident: do not do this", "Host a static site on S3 and CloudFront", "VPC networking for people who hate networking", "Lambda cold starts and how to avoid them", "Biggest announcements from re:Invent"]
+  },
+  {
+    "name": "cloud computing",
+    "aliases": ["cloud", "cloud engineering", "cloud infrastructure", "cloud services"],
+    "terms": ["Microsoft Azure", "Google Cloud Platform", "serverless functions", "IaaS PaaS SaaS", "cloud certification", "cloud migration", "multi-cloud", "object storage", "AZ-900 exam", "cloud cost optimization", "edge computing", "Cloudflare Workers"],
+    "examples": ["Azure vs GCP vs Amazon: which should you learn?", "IaaS, PaaS and SaaS in plain English", "Serverless is not always cheaper", "Why companies are leaving the cloud for own servers", "Which cloud certification is worth it in 2026?", "Become a cloud engineer: complete roadmap", "Edge functions with Cloudflare Workers", "How we cut our hosting bill in half"]
+  },
+  {
+    "name": "databases",
+    "aliases": ["database", "DBMS", "database systems", "database management", "db"],
+    "terms": ["PostgreSQL", "MongoDB", "MySQL", "NoSQL", "database indexing", "ACID transactions", "schema design", "Redis", "SQLite", "database replication", "database normalization", "B-tree index"],
+    "examples": ["Postgres vs MongoDB: stop choosing wrong", "How a B-tree index makes lookups fast", "ACID transactions explained with bank transfers", "SQLite is all you need for most apps", "Normalization: 1NF to 3NF with examples", "Why your schema will hurt you in a year", "Relational or NoSQL? A decision guide", "What actually happens during replication lag"]
+  },
+  {
+    "name": "SQL",
+    "aliases": ["SQL queries", "structured query language", "SQL programming", "learn SQL"],
+    "terms": ["SELECT statement", "SQL joins", "GROUP BY", "window functions", "subqueries", "common table expressions", "stored procedures", "query optimization", "EXPLAIN ANALYZE", "primary and foreign keys", "WHERE clause", "aggregate functions"],
+    "examples": ["Joins explained with Venn diagrams (and why that is wrong)", "Window functions: the feature you are missing", "GROUP BY and HAVING in 10 minutes", "Write queries like a senior analyst using CTEs", "Why is my query slow? Reading EXPLAIN output", "20 interview queries you must be able to write", "Subquery or join? Which is faster", "From SELECT to stored procedures: full course"]
+  },
+  {
+    "name": "system design",
+    "aliases": ["software architecture", "systems design", "scalable system architecture", "system design interview", "distributed system design"],
+    "terms": ["load balancing", "database sharding", "microservices", "caching and CDNs", "message queues", "CAP theorem", "horizontal scaling", "API gateway", "high availability", "rate limiting", "consistent hashing", "event-driven architecture"],
+    "examples": ["How Netflix serves 200 million users", "Design a URL shortener: interview walkthrough", "Database sharding explained in 10 minutes", "Why Discord moved from Cassandra to ScyllaDB", "Kafka vs RabbitMQ: which message queue?", "Scaling to 1 million requests per second", "7 patterns every backend engineer should know", "Monolith or microservices? The real trade-offs"]
+  },
+  {
+    "name": "design patterns",
+    "aliases": ["software design patterns", "OOP design patterns", "object-oriented design patterns", "Gang of Four patterns", "GoF patterns"],
+    "terms": ["Gang of Four", "singleton pattern", "factory pattern", "observer pattern", "strategy pattern", "decorator pattern", "builder pattern", "adapter pattern", "command pattern", "composition over inheritance", "dependency injection", "anti-patterns"],
+    "examples": ["The singleton is an anti-pattern: change my mind", "Composition over inheritance, shown in real code", "5 patterns you will actually use at work", "Factory, builder, strategy: when to use which", "Dependency injection without a framework", "Observer pattern: how event systems really work", "Every Gang of Four pattern in 20 minutes", "The decorator pattern in real code, not UML diagrams"]
+  },
+  {
+    "name": "clean code",
+    "aliases": ["clean coding", "writing clean code", "coding best practices", "code quality", "readable code"],
+    "terms": ["SOLID principles", "Uncle Bob", "code smells", "DRY principle", "naming variables", "code review", "clean architecture", "domain-driven design", "guard clauses", "KISS and YAGNI", "self-documenting code", "premature abstraction"],
+    "examples": ["SOLID principles with examples that are not shapes", "Clean code is slowing you down", "Code smells and how to refactor them", "Why I stopped writing comments", "Naming things: the hardest problem in programming", "Uncle Bob was wrong about small functions", "Stop nesting your if statements: use guard clauses", "DRY is overrated: the cost of the wrong abstraction"]
+  },
+  {
+    "name": "APIs",
+    "aliases": ["API", "API development", "API design", "REST API", "web APIs"],
+    "terms": ["REST endpoints", "GraphQL", "gRPC", "HTTP status codes", "Postman", "OpenAPI spec", "webhooks", "API keys", "cursor pagination", "JSON payload", "idempotency", "API versioning"],
+    "examples": ["REST vs GraphQL vs gRPC: pick the right one", "What is an API? The restaurant analogy, improved", "HTTP status codes you are using wrong", "Design endpoints your teammates will not hate", "Webhooks explained in 6 minutes", "Testing requests with Postman like a pro", "Idempotency keys: how Stripe avoids double charges", "Pagination: offset vs cursor"]
+  },
+  {
+    "name": "software testing",
+    "aliases": ["software tests", "automated testing", "test automation", "QA testing", "QA automation"],
+    "terms": ["unit tests", "integration tests", "TDD", "Jest", "pytest", "Playwright", "Cypress", "mocking and stubs", "code coverage", "end-to-end tests", "Selenium", "flaky tests"],
+    "examples": ["TDD in practice: red, green, refactor", "Stop mocking everything", "End-to-end tests with Playwright in 20 minutes", "100% code coverage is a lie", "Why are my tests flaky? 6 common causes", "Write your first pytest suite", "The testing pyramid is outdated", "Cypress vs Playwright vs Selenium"]
+  },
+  {
+    "name": "Git",
+    "aliases": ["version control", "Git and GitHub", "GitHub", "source control", "Git version control"],
+    "terms": ["git rebase", "merge conflicts", "pull requests", "git branch", "commit history", "git stash", "cherry-pick", "GitHub repository", "git reflog", "interactive rebase", "GitLab", "trunk-based development"],
+    "examples": ["Merge vs rebase: the argument ends here", "Fix any merge conflict without panicking", "I deleted my branch: reflog to the rescue", "15 commands beyond add, commit and push", "How to write commit messages people can read", "Your first open pull request, start to finish", "Undo almost anything: reset, revert, restore", "Trunk-based development vs feature branches"]
+  },
+  {
+    "name": "command line",
+    "aliases": ["terminal", "CLI", "bash", "shell scripting", "bash scripting", "Unix shell"],
+    "terms": ["bash script", "zsh", "grep sed awk", "tmux", "fzf", "shell aliases", "pipes and redirection", "dotfiles", "terminal emulator", "ripgrep", "cron jobs", "Oh My Zsh"],
+    "examples": ["Write your first bash script in 10 minutes", "grep, sed and awk: the holy trinity", "My zsh setup: fast, minimal, no Oh My Zsh", "tmux in 100 seconds", "Pipes and redirection finally explained", "fzf changed how I use my computer", "Modern replacements for ls, cat and find", "Automate your backups with cron and a 15-line script"]
+  },
+  {
+    "name": "Neovim",
+    "aliases": ["Vim", "nvim", "Vim editor", "Neovim editor", "vi"],
+    "terms": ["Vim motions", "init.lua", "LazyVim", "Telescope plugin", "vimrc", "Lua config", "Neovim LSP setup", "kickstart.nvim", "lazy.nvim", "Treesitter", "modal editing", "Vim keybindings"],
+    "examples": ["Motions that make you 10x faster", "My entire config from scratch in Lua", "How to exit (and why you should stay)", "tmux plus a terminal editor is all I need", "LazyVim setup in 15 minutes", "I ditched my IDE for a month", "hjkl is just the start: text objects explained", "Setting up LSP and autocomplete properly"]
+  },
+  {
+    "name": "VS Code",
+    "aliases": ["Visual Studio Code", "VSCode", "vscode editor", "Microsoft VS Code"],
+    "terms": ["VS Code extensions", "settings.json", "VS Code shortcuts", "integrated terminal", "command palette", "dev containers", "code snippets", "Prettier and ESLint", "VS Code theme", "Remote SSH extension", "multi-cursor editing", "VS Code debugger"],
+    "examples": ["25 extensions I cannot work without", "Shortcuts that save me an hour a day", "My editor setup and theme for 2026", "Set up Prettier and ESLint once and forget it", "Dev containers: never install dependencies again", "The command palette tricks nobody uses", "Multi-cursor editing tricks that feel like cheating", "Remote SSH: code on a server like it is local"]
+  },
+  {
+    "name": "AI coding tools",
+    "aliases": ["AI coding assistants", "vibe coding", "AI pair programming", "coding with AI", "AI code generation"],
+    "terms": ["GitHub Copilot", "Cursor editor", "Claude Code", "coding agents", "agentic coding", "prompt to app", "MCP servers", "AI code review", "Windsurf", "Replit Agent", "Codex CLI", "AI-generated code"],
+    "examples": ["I built a full app without writing a line myself", "Copilot vs Cursor vs Claude Code: a real project test", "Vibe coding is creating a security nightmare", "My agentic workflow for shipping features in a day", "MCP servers explained for developers", "Can an agent fix a real production bug?", "Senior dev reacts to AI-generated code", "The right way to prompt a coding agent"]
+  },
+  {
+    "name": "open source",
+    "aliases": ["open source software", "OSS", "FOSS", "open source projects", "open-source"],
+    "terms": ["open source contribution", "MIT license", "GPL", "project maintainer", "good first issue", "GitHub stars", "maintainer burnout", "license change", "project fork", "Hacktoberfest", "Linux Foundation", "GitHub Sponsors"],
+    "examples": ["Make your first contribution in 20 minutes", "MIT vs GPL vs Apache: licenses in plain English", "Why this popular library just changed its license", "The maintainer who quit and broke the internet", "How to find a good first issue", "Can you make a living from a free project?", "The fork that overtook the original", "One unpaid developer holds up half the web"]
+  },
+  {
+    "name": "coding interviews",
+    "aliases": ["technical interviews", "coding interview prep", "software engineer interview", "programming interviews", "tech interview"],
+    "terms": ["FAANG interview", "whiteboard interview", "mock coding interview", "behavioral round", "Big O complexity", "Cracking the Coding Interview", "onsite loop", "take-home assignment", "Google interview", "technical phone screen", "live coding round", "online assessment"],
+    "examples": ["Mock interview with an ex-Google engineer", "How I prepared for FAANG in 3 months", "The behavioral round is where most people fail", "What interviewers are actually looking for", "I bombed my Amazon onsite: lessons learned", "Thinking out loud: a live coding round breakdown", "Take-home assignments: how to stand out", "Big O in 10 minutes for your next tech screen"]
+  },
+  {
+    "name": "LeetCode",
+    "aliases": ["LeetCode problems", "LeetCode solutions", "leet code", "LeetCode grind", "DSA problems"],
+    "terms": ["Two Sum", "NeetCode 150", "Blind 75", "sliding window", "dynamic programming problems", "two pointers", "backtracking", "LeetCode hard", "LeetCode daily challenge", "binary search problems", "HackerRank", "linked list problems"],
+    "examples": ["Two Sum: from brute force to optimal", "The sliding window pattern solves 30 problems", "I solved 500 problems: here is what I learned", "Blind 75 in order of difficulty", "Dynamic programming is just this one trick", "Daily challenge: Longest Palindromic Substring", "Stop grinding randomly: learn these 14 patterns", "Trapping Rain Water explained visually"]
+  },
+  {
+    "name": "software engineering career",
+    "aliases": ["developer career", "tech career", "software developer career", "programmer career advice", "career in tech"],
+    "terms": ["junior developer", "senior engineer promotion", "software engineer salary", "staff engineer", "developer resume", "tech job market", "total compensation", "new grad offer", "IC vs manager track", "engineering manager", "remote developer jobs", "Levels.fyi"],
+    "examples": ["How I went from junior to senior in 3 years", "My total compensation as a staff engineer", "Is the job market for developers finally recovering?", "The resume that got me 12 interviews", "Should you become an engineering manager?", "Why you are stuck at mid-level", "Negotiating a new grad offer: what I got wrong", "What nobody tells you about your first dev job"]
+  },
+  {
+    "name": "tech layoffs",
+    "aliases": ["tech industry layoffs", "software engineer layoffs", "big tech layoffs", "developer layoffs"],
+    "terms": ["laid off engineer", "mass layoffs", "hiring freeze", "tech job market crash", "AI replacing programmers", "offshoring developer jobs", "return to office mandate", "severance package", "unemployed software engineer", "Meta layoffs", "CS degree worthless", "layoff vlog"],
+    "examples": ["I got laid off from Meta after 6 years", "Another 10,000 engineers cut this week", "Is software engineering dead?", "AI will replace programmers by next year (really?)", "The tech job market is worse than you think", "500 applications, zero offers", "Why big tech keeps firing people while profits soar", "CS grads cannot find jobs anymore"]
+  },
+  {
+    "name": "software engineer vlogs",
+    "aliases": ["day in the life of a software engineer", "developer day in the life", "coding vlog", "programmer vlog", "SWE vlog", "tech lifestyle vlog"],
+    "terms": ["engineer day in life", "big tech office tour", "free office food", "developer morning routine", "standup meeting", "work from home developer", "tech worker lifestyle", "software engineer week vlog", "code with me", "FAANG engineer vlog", "new grad engineer life", "digital nomad programmer"],
+    "examples": ["A day in my life as a Google engineer in NYC", "What I actually do in 8 hours working remotely", "My 5am routine as a developer", "Week in my life at a startup in San Francisco", "Realistic day as a junior dev (not glamorous)", "Office tour and free lunch at a big tech campus", "Coding for 12 hours straight: vlog", "Working from Bali as a remote programmer"]
+  },
+  {
+    "name": "learn to code",
+    "aliases": ["learning to code", "coding for beginners", "how to code", "programming for beginners", "learn programming"],
+    "terms": ["coding bootcamp", "freeCodeCamp", "tutorial hell", "CS50", "first programming language", "self-taught developer", "The Odin Project", "coding roadmap", "computer science degree", "beginner coding projects", "100 days of code", "career switch to tech"],
+    "examples": ["How I would start from zero in 2026", "Escaping tutorial hell for good", "Bootcamp vs degree vs self-taught", "Which language should you pick first?", "I studied 4 hours a day for 6 months: results", "5 beginner projects that actually teach you something", "Am I too old to become a developer at 35?", "The fastest roadmap from nothing to hired"]
+  },
+  {
+    "name": "programming drama",
+    "aliases": ["tech drama", "developer drama", "coding drama", "tech Twitter drama", "programming rage bait"],
+    "terms": ["tech Twitter", "developer reacts", "programming hot takes", "framework wars", "language flame war", "10x engineer", "worst code ever", "code roast", "Hacker News outrage", "tech influencer", "language tier list", "tabs vs spaces"],
+    "examples": ["This tweet made every developer furious", "Senior engineer reacts to the worst code on the internet", "Ranking every language: tier list (you will be mad)", "The framework creator feud nobody saw coming", "JavaScript developers are the problem", "Tech influencer exposed for faking his projects", "Maintainer rage quits after one GitHub thread", "Why everyone suddenly hates this library"]
+  },
+  {
+    "name": "programming memes",
+    "aliases": ["programmer humor", "coding memes", "programming humor", "developer memes", "programming jokes", "coding humor"],
+    "terms": ["ProgrammerHumor", "coding skit", "types of programmers", "works on my machine", "Stack Overflow jokes", "junior vs senior skit", "programmer meme compilation", "tech interview parody", "relatable developer moments", "dev meme review", "coding comedy shorts", "pushing to prod Friday"],
+    "examples": ["Memes only programmers will understand", "Types of developers in every standup", "Junior dev vs senior dev: fixing a bug", "Reviewing your cursed code memes", "POV: you pushed to prod on a Friday", "If programming languages were people", "The interview where the candidate knows nothing (skit)", "Programmer humor that hits too close to home #47"]
+  }
+]

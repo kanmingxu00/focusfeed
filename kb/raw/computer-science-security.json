@@ -1,0 +1,302 @@
+[
+  {
+    "name": "computer science",
+    "aliases": ["comp sci", "compsci", "CS fundamentals", "computer science courses"],
+    "terms": ["Harvard CS50", "David Malan", "Computerphile", "Crash Course Computer Science", "discrete mathematics", "CS degree curriculum", "teach yourself CS", "how binary works", "computational thinking", "CS major", "Alan Turing", "CS undergrad"],
+    "examples": ["CS50x 2026 - lecture 0 in full", "Is a CS degree still worth it in 2026?", "Every core CS concept explained in 20 minutes", "How do computers read code?", "Every class in my CS major, ranked by difficulty", "Teach yourself the whole degree for free: my course list", "Why does 0.1 + 0.2 not equal 0.3?", "Alan Turing and the machine that started it all"]
+  },
+  {
+    "name": "data structures and algorithms",
+    "aliases": ["DSA", "algorithms", "data structures", "algorithms and data structures", "algos"],
+    "terms": ["Big O notation", "binary search tree", "dynamic programming", "Dijkstra's algorithm", "hash table", "linked list", "graph traversal BFS DFS", "merge sort", "heap and priority queue", "recursion and backtracking", "time complexity", "trie data structure"],
+    "examples": ["Big O notation in 12 minutes", "Why quicksort is faster than you think", "Hash tables: what actually happens on a collision?", "Dijkstra's shortest path, visualized step by step", "Dynamic programming finally clicked for me", "Every sorting algorithm compared in one animation", "Binary trees vs B-trees: when each one wins", "The 10 graph algorithms you actually need"]
+  },
+  {
+    "name": "LeetCode",
+    "aliases": ["leetcode problems", "coding interview prep", "coding interview questions", "leetcode grind", "technical interview prep"],
+    "terms": ["Two Sum", "sliding window", "two pointers", "Blind 75", "NeetCode 150", "LeetCode hard", "FAANG interview", "mock coding interview", "LeetCode daily problem", "monotonic stack", "coding online assessment", "HackerRank"],
+    "examples": ["Two Sum: the optimal solution in Python", "I solved 500 problems and here is what I learned", "Sliding window pattern: solve 12 questions with one template", "Google mock interview: median of two sorted arrays", "Blind 75 in order: week 1 study plan", "Trapping Rain Water - hard problem made easy", "How I passed the Amazon online assessment", "Stop grinding randomly: 8 patterns that cover everything"]
+  },
+  {
+    "name": "competitive programming",
+    "aliases": ["competitive coding", "programming contests", "sport programming", "coding competitions"],
+    "terms": ["Codeforces", "ICPC", "AtCoder", "USACO", "segment tree", "Codeforces Div 2", "CodeChef", "International Olympiad in Informatics", "Meta Hacker Cup", "Advent of Code", "CSES problem set", "virtual contest"],
+    "examples": ["Codeforces Round Div 2 - full screencast with commentary", "How I reached Codeforces grandmaster in 18 months", "Segment trees with lazy propagation from scratch", "ICPC World Finals problem walkthrough", "USACO Gold in one summer: my training plan", "Solving the entire CSES graph section live", "Why your solution gets TLE on test 47", "AtCoder Beginner Contest speedrun, all problems"]
+  },
+  {
+    "name": "operating systems",
+    "aliases": ["OS", "operating system", "operating system internals", "OS internals", "OS concepts"],
+    "terms": ["kernel development", "process scheduling", "virtual memory", "page tables", "system calls", "context switch", "file system internals", "bootloader", "xv6", "osdev", "mutex and semaphore", "kernel mode"],
+    "examples": ["What really happens when you press the power button", "Virtual memory: how every program thinks it owns the RAM", "Writing a bootloader from scratch in 512 bytes", "Processes vs threads, and why the difference matters", "How a system call crosses into the kernel", "I wrote my own kernel and it immediately triple faulted", "Page tables and the TLB, visualized", "Deadlocks: the four conditions and how schedulers avoid them"]
+  },
+  {
+    "name": "computer networking",
+    "aliases": ["networking", "computer networks", "network engineering", "networking fundamentals"],
+    "terms": ["TCP/IP", "OSI model", "subnetting", "DNS resolution", "BGP routing", "TCP handshake", "NAT and port forwarding", "packet switching", "VLAN", "Wireshark capture", "IPv6", "HTTP/3 and QUIC"],
+    "examples": ["What happens when you type a URL and hit enter", "Subnetting in your head in under 7 seconds", "The OSI model is a lie (sort of)", "How BGP holds the entire internet together", "TCP vs UDP: the three-way handshake animated", "DNS, from root servers to your browser cache", "Why your home router uses NAT", "Following a single packet across the Atlantic"]
+  },
+  {
+    "name": "CCNA",
+    "aliases": ["Cisco CCNA", "CCNA 200-301", "Cisco Certified Network Associate", "CCNA exam prep", "CCNA certification"],
+    "terms": ["Cisco Packet Tracer", "200-301 exam", "OSPF configuration", "Cisco IOS commands", "spanning tree protocol", "EtherChannel", "access control lists", "router on a stick", "Jeremy's IT Lab", "switch port security", "inter-VLAN routing", "CCNP"],
+    "examples": ["Day 14: OSPF single area configuration lab", "Free 200-301 full course - spanning tree part 2", "Packet Tracer lab: inter-VLAN routing step by step", "I passed on my first attempt: study resources ranked", "Standard vs extended ACLs with practice questions", "Router on a stick: the config you will be tested on", "EtherChannel with LACP and PAgP - lab walkthrough", "Is the Cisco associate cert still worth it in 2026?"]
+  },
+  {
+    "name": "IT certifications",
+    "aliases": ["IT certs", "CompTIA certifications", "CompTIA", "tech certifications", "certification exam prep"],
+    "terms": ["CompTIA A+", "Network+", "Security+ SY0-701", "Professor Messer", "CISSP", "performance-based questions", "exam voucher", "help desk job", "CySA+", "AZ-900", "AWS Cloud Practitioner", "certification roadmap"],
+    "examples": ["A+ Core 1 full course: hardware and troubleshooting", "Security+ in 30 days: the exact study plan I used", "Network+ or CCNA first? Which gets you hired", "Top 5 certs that still pay off in 2026", "I failed my exam twice. Here is what changed on attempt 3", "Performance-based questions walkthrough with answers", "No degree, three certs, first help desk job", "Is the CISSP worth it? Salary before and after"]
+  },
+  {
+    "name": "computer architecture",
+    "aliases": ["computer organization", "CPU architecture", "processor design", "CPU design", "computer organization and architecture"],
+    "terms": ["instruction pipeline", "branch prediction", "CPU cache hierarchy", "RISC-V", "x86 vs ARM", "out-of-order execution", "instruction set architecture", "superscalar processor", "SIMD", "memory hierarchy", "speculative execution", "microcode"],
+    "examples": ["How a CPU actually executes one instruction", "Branch prediction: why sorted arrays run faster", "L1, L2, L3: what the cache is really doing", "RISC-V is coming for ARM, and here is why", "Inside a modern processor: out-of-order execution animated", "Pipelining: how a CPU works on five instructions at once", "Why Apple's M-series chips are so efficient", "Spectre and Meltdown: the hardware flaw explained"]
+  },
+  {
+    "name": "semiconductors",
+    "aliases": ["chip manufacturing", "semiconductor industry", "chipmaking", "computer chips", "semiconductor manufacturing"],
+    "terms": ["TSMC", "EUV lithography", "ASML", "silicon wafer", "2nm process node", "Intel foundry", "Moore's law", "gate-all-around transistor", "chip fab cleanroom", "FinFET", "photolithography", "CHIPS Act"],
+    "examples": ["From sand to silicon: how a chip is made", "Why only one company can build EUV machines", "Is Moore's law finally dead?", "TSMC vs Intel vs Samsung: the race to 2nm", "How 50 billion transistors fit on your fingernail", "The chip war: why Taiwan matters so much", "I made my own integrated circuit in a garage", "Inside a $20 billion fab: a wafer's 3 month journey"]
+  },
+  {
+    "name": "digital logic",
+    "aliases": ["logic gates", "digital electronics", "digital circuits", "digital logic design", "digital design"],
+    "terms": ["NAND gate", "8-bit breadboard computer", "full adder", "flip-flop", "Ben Eater", "6502 processor", "Karnaugh map", "arithmetic logic unit", "nand2tetris", "boolean algebra", "Logisim", "ripple carry adder"],
+    "examples": ["Building an 8-bit computer on breadboards: the clock module", "Every gate from just NAND", "How a full adder adds two binary numbers", "I built a working CPU out of relays", "SR latch to D flip-flop: how circuits remember", "Hello world on a 6502 from scratch", "Karnaugh maps made simple", "Designing an ALU one gate at a time"]
+  },
+  {
+    "name": "compilers",
+    "aliases": ["compiler design", "compiler construction", "writing a compiler", "compiler development", "compilers and interpreters"],
+    "terms": ["lexer and parser", "abstract syntax tree", "LLVM", "intermediate representation", "recursive descent", "SSA form", "garbage collector", "just-in-time compilation", "type checker", "Crafting Interpreters", "register allocation", "bytecode virtual machine"],
+    "examples": ["I made my own programming language in a weekend", "Writing a recursive descent parser from scratch", "How LLVM turns your code into machine instructions", "Tokenizing source code: building a lexer in C", "Why JIT can beat ahead-of-time", "What -O3 really does to your loop", "Building a bytecode VM, part 4: closures", "Garbage collection algorithms: mark-sweep vs generational"]
+  },
+  {
+    "name": "distributed systems",
+    "aliases": ["distributed computing", "distributed systems theory", "distributed systems engineering"],
+    "terms": ["Raft consensus", "Paxos", "Jepsen testing", "eventual consistency", "vector clocks", "leader election", "Byzantine fault tolerance", "two-phase commit", "CRDTs", "gossip protocol", "linearizability", "split brain"],
+    "examples": ["Raft consensus: how a cluster agrees on anything", "The CAP theorem is misunderstood - here is what it really says", "Lamport clocks and why time is hard", "MIT 6.824 lecture 6: fault tolerance", "How Google Spanner cheats physics with atomic clocks", "CRDTs: collaborative editing without a central server", "What happens during a network partition?", "Paxos made (actually) simple"]
+  },
+  {
+    "name": "Linux",
+    "aliases": ["GNU/Linux", "Linux tutorials", "Linux desktop", "Linux OS", "Linux distros"],
+    "terms": ["Ubuntu", "Arch Linux", "Linux distro", "systemd", "Linux kernel", "Linus Torvalds", "apt and pacman", "Fedora", "Wayland", "chmod file permissions", "Debian", "Linux Mint"],
+    "examples": ["60 terminal commands you need to know", "I switched from Windows after 20 years - one month later", "Ubuntu vs Fedora vs Mint: which should you install?", "File permissions and chmod finally make sense", "Wayland is ready now. Mostly.", "What is systemd and why do people argue about it?", "Dual boot with Windows 11 without breaking anything", "Linus Torvalds on the new kernel release"]
+  },
+  {
+    "name": "Linux ricing",
+    "aliases": ["Linux rice", "desktop ricing", "ricing", "Linux customization", "unixporn"],
+    "terms": ["Hyprland", "dotfiles", "i3 window manager", "tiling window manager", "Neofetch", "Waybar", "Arch btw", "NixOS config", "KDE Plasma theme", "Catppuccin", "Omarchy", "distro hopping"],
+    "examples": ["My Hyprland setup tour (dotfiles in description)", "I tried 12 distros in 30 days", "The most beautiful desktop you have ever seen", "Tiling window managers ranked: i3, Sway, dwm and more", "Making KDE Plasma look like macOS", "I use Arch btw - the full install and theme", "Kitty, tmux and Neovim all themed in Catppuccin", "Waybar and Rofi config from zero"]
+  },
+  {
+    "name": "bash scripting",
+    "aliases": ["shell scripting", "bash", "shell script", "bash shell scripting", "command line scripting"],
+    "terms": ["shebang line", "grep sed awk", "piping and redirection", "cron job", "zsh", "bashrc aliases", "for loop one-liner", "exit codes", "xargs", "regex with grep", "ShellCheck", "POSIX shell"],
+    "examples": ["Automate your boring tasks with a 20 line script", "grep, sed and awk: the only three tools you need", "Pipes and redirection finally explained", "Stop writing loops like this in your shell", "10 one-liners that save me hours every week", "Variables, quoting and why your script breaks on spaces", "Write a backup script and schedule it with cron", "Bash vs Zsh vs Fish: does it matter?"]
+  },
+  {
+    "name": "open source",
+    "aliases": ["open source software", "FOSS", "free software", "open source projects", "OSS"],
+    "terms": ["GPL license", "MIT license", "open source maintainer", "Richard Stallman", "Free Software Foundation", "first pull request", "license change controversy", "project fork", "Linux Foundation", "maintainer burnout", "Google Summer of Code", "copyleft"],
+    "examples": ["How to make your first contribution on GitHub", "GPL vs MIT vs Apache: licenses in 8 minutes", "The maintainer who quit and broke half the internet", "Why this company relicensed and the community forked it", "20 free alternatives to software you pay for", "Getting into Google Summer of Code: my proposal", "Who actually funds the code the world runs on?", "The xz backdoor: how one volunteer almost got owned"]
+  },
+  {
+    "name": "cybersecurity",
+    "aliases": ["cyber security", "infosec", "information security", "IT security"],
+    "terms": ["SOC analyst", "MITRE ATT&CK", "zero-day vulnerability", "ransomware attack", "phishing attack", "SIEM", "incident response", "CVE", "blue team", "threat intelligence", "zero trust", "security operations center"],
+    "examples": ["A day in the life of a SOC analyst", "SIEM for beginners: triaging your first real alert", "How one phishing email took down a casino", "The roadmap I would follow to get hired in 2026", "This zero-day affects every Windows machine", "Ransomware gangs: how the business model works", "Blue team vs red team: which career fits you?", "Reading a CVE advisory like a professional"]
+  },
+  {
+    "name": "ethical hacking",
+    "aliases": ["hacking", "penetration testing", "pentesting", "pen testing", "hacking tutorials", "white hat hacking"],
+    "terms": ["Kali Linux", "Metasploit", "Nmap scan", "Burp Suite", "privilege escalation", "SQL injection", "reverse shell", "OSCP", "WiFi cracking", "red team engagement", "password cracking hashcat", "Active Directory attack"],
+    "examples": ["Full penetration test from recon to root", "Nmap for beginners: scanning your first network", "How hackers crack WPA2 passwords (and how to stop them)", "SQL injection demonstrated on a vulnerable app", "I passed the OSCP: exam tips and what I would change", "Privilege escalation on Windows: 5 techniques", "Attacking Active Directory: Kerberoasting step by step", "Setting up a Kali lab in VirtualBox"]
+  },
+  {
+    "name": "hacking gadgets",
+    "aliases": ["hacker gadgets", "hacking devices", "hacker hardware", "pentest gadgets"],
+    "terms": ["Flipper Zero", "WiFi Pineapple", "USB Rubber Ducky", "Hak5", "O.MG cable", "HackRF One", "Proxmark3", "BadUSB payload", "ESP32 Marauder", "RFID badge cloner", "deauther watch", "software defined radio"],
+    "examples": ["What can a Flipper Zero really do?", "8 devices that look illegal but are not", "This charging cable can take over your laptop", "I cloned my own hotel key card in 4 seconds", "Rubber Ducky payloads: 3 seconds of USB access", "HackRF vs Flipper: replaying a garage door signal", "The $15 board that knocks devices off WiFi", "Every tool in my everyday carry pentest bag"]
+  },
+  {
+    "name": "CTF",
+    "aliases": ["capture the flag", "CTF challenges", "CTF writeups", "CTF walkthroughs", "hacking challenges"],
+    "terms": ["Hack The Box", "TryHackMe", "picoCTF", "pwn challenge", "DEF CON CTF", "binary exploitation", "buffer overflow", "return-oriented programming", "web exploitation", "CTFtime", "pwntools", "OverTheWire Bandit"],
+    "examples": ["Hack The Box walkthrough: easy retired machine", "picoCTF 2026 - all binary exploitation challenges solved", "My first buffer overflow: smashing the stack", "TryHackMe Advent of Cyber day 9", "ROP chains from zero with pwntools", "How our team qualified for DEF CON finals", "Web challenge: bypassing a JWT check for the flag", "Format string bugs: leak the canary, win the shell"]
+  },
+  {
+    "name": "malware analysis",
+    "aliases": ["malware", "computer viruses", "virus analysis", "malware research"],
+    "terms": ["ransomware sample", "keylogger", "remote access trojan", "infostealer", "sandbox detonation", "WannaCry", "Stuxnet", "MEMZ", "antivirus evasion", "botnet", "YARA rules", "rootkit"],
+    "examples": ["Running the most dangerous ransomware in a virtual machine", "Dissecting an infostealer hidden in a fake game cheat", "How Stuxnet destroyed centrifuges without the internet", "What happens if you open every email attachment?", "Unpacking a packed trojan step by step", "Antivirus tested against 1000 fresh samples", "Writing YARA rules to catch a botnet loader", "WannaCry: the kill switch that saved the world"]
+  },
+  {
+    "name": "bug bounty",
+    "aliases": ["bug bounty hunting", "bug hunting", "bug bounties", "bug bounty programs"],
+    "terms": ["HackerOne", "Bugcrowd", "cross-site scripting", "IDOR", "server-side request forgery", "recon methodology", "subdomain enumeration", "bounty payout", "responsible disclosure", "account takeover", "duplicate report", "live hacking event"],
+    "examples": ["How I found a $20,000 account takeover", "My recon methodology for new targets", "IDOR in 5 minutes: the easiest bug to find", "I hunted full time for 30 days - earnings revealed", "SSRF to cloud metadata: a real report walkthrough", "Why your reports keep getting marked duplicate", "Subdomain enumeration tools compared", "Stored XSS in a major app: disclosure story"]
+  },
+  {
+    "name": "social engineering",
+    "aliases": ["social engineering attacks", "human hacking", "social engineering hacks"],
+    "terms": ["vishing call", "pretexting", "physical penetration test", "tailgating into buildings", "badge cloning", "Social Engineering Village", "phishing simulation", "Christopher Hadnagy", "impersonation attack", "covert entry", "spear phishing", "SIM swap"],
+    "examples": ["Watch her take over a phone account in one call", "I walked into a bank vault with a clipboard and a vest", "The 6 principles of persuasion attackers use on you", "Live vishing at DEF CON: getting a password in 3 minutes", "How a fake IT help desk call got domain admin", "Covert entry stories: breaking into a data center legally", "Would your coworkers hold the door? Tailgating test", "Spear phishing: building the perfect pretext from LinkedIn"]
+  },
+  {
+    "name": "hacking documentaries",
+    "aliases": ["hacker stories", "cybercrime documentaries", "cybercrime stories", "data breach stories", "famous hacks"],
+    "terms": ["Anonymous hacktivists", "Lazarus Group", "Kevin Mitnick", "data breach", "nation-state hackers", "Darknet Diaries", "LulzSec", "NotPetya", "SolarWinds hack", "crypto exchange heist", "Pegasus spyware", "teenage hacker arrested"],
+    "examples": ["The teenager who hacked the Pentagon", "How North Korea stole $1.5 billion in one night", "The rise and fall of LulzSec", "NotPetya: the most destructive cyberattack in history", "The hacker who vanished with 400,000 bitcoin", "Inside the SolarWinds breach, hour by hour", "He social engineered his way into Twitter", "The spyware that can read any phone"]
+  },
+  {
+    "name": "cryptography",
+    "aliases": ["encryption", "cryptology", "codes and ciphers", "encryption algorithms"],
+    "terms": ["RSA encryption", "AES", "public key cryptography", "Diffie-Hellman key exchange", "elliptic curve", "SHA-256 hash", "zero-knowledge proof", "post-quantum cryptography", "Enigma machine", "digital signature", "TLS handshake", "end-to-end encryption"],
+    "examples": ["How RSA works, with real numbers", "Diffie-Hellman: sharing a secret in public, with paint", "Elliptic curves and why your phone trusts them", "Zero-knowledge proofs explained at 5 levels", "Breaking the Enigma machine", "What actually happens in a TLS handshake?", "SHA-256 step by step, by hand", "Is your password hash safe? Salting and bcrypt"]
+  },
+  {
+    "name": "online privacy",
+    "aliases": ["privacy", "digital privacy", "internet privacy", "data privacy", "privacy tools"],
+    "terms": ["VPN comparison", "GrapheneOS", "de-Google your phone", "browser fingerprinting", "password manager", "data brokers", "Mullvad VPN", "Signal messenger", "two-factor authentication", "Proton Mail", "ad tracker blocking", "threat model"],
+    "examples": ["Stop using these 7 apps if you care about your data", "I de-Googled my phone for a year: was it worth it?", "Do you actually need a VPN? The honest answer", "How data brokers sell your address, and how to opt out", "The best password manager setup in 2026", "Your browser fingerprint identifies you without cookies", "Signal vs WhatsApp vs Telegram: which is really private?", "GrapheneOS on a Pixel: complete walkthrough"]
+  },
+  {
+    "name": "game development",
+    "aliases": ["gamedev", "game dev", "making games", "game programming", "indie game development"],
+    "terms": ["game jam", "Ludum Dare", "GMTK Game Jam", "Steam wishlists", "itch.io", "game feel", "procedural generation", "game prototyping", "enemy AI state machine", "collision detection", "solo game dev", "GDC talk"],
+    "examples": ["I made a game in 48 hours for Ludum Dare", "Why your first project should be tiny", "The secret to juice: screen shake, hit stop and particles", "Procedural dungeon generation in 100 lines", "How I got 10,000 wishlists before launch", "5 mistakes every new solo dev makes", "Coyote time and jump buffering: making platformers feel good", "Finite state machines for enemy behavior"]
+  },
+  {
+    "name": "game design",
+    "aliases": ["video game design", "game design analysis", "game design theory", "game mechanics design"],
+    "terms": ["Game Maker's Toolkit", "level design", "core gameplay loop", "boss fight design", "difficulty curve", "game balance", "player onboarding", "ludonarrative dissonance", "emergent gameplay", "Masahiro Sakurai", "metroidvania world design", "Mark Brown"],
+    "examples": ["What makes a good boss fight?", "Why the first level of this platformer is a masterclass", "The problem with open world map markers", "How great games teach without tutorials", "Difficulty settings are harder to get right than you think", "5 mechanics that sound fun but never are", "Analyzing the perfect roguelike progression loop", "How one stamina bar changed an entire genre"]
+  },
+  {
+    "name": "Unity",
+    "aliases": ["Unity engine", "Unity 3D", "Unity3D", "Unity tutorials", "Unity game engine"],
+    "terms": ["Unity C# scripting", "MonoBehaviour", "Unity prefab", "Universal Render Pipeline", "Shader Graph", "Unity Asset Store", "ScriptableObject", "Unity DOTS", "Cinemachine", "Unity 6", "Rigidbody", "Unity runtime fee"],
+    "examples": ["First person controller in 10 minutes with C#", "ScriptableObjects: the feature you are not using enough", "URP vs HDRP: which render pipeline to choose", "Make a 2D platformer - part 1: Rigidbody movement", "Shader Graph water that looks incredible", "DOTS and ECS: 100,000 enemies on screen", "Everything new in Unity 6", "Cinemachine camera tricks for smooth follow"]
+  },
+  {
+    "name": "Unreal Engine",
+    "aliases": ["UE5", "Unreal Engine 5", "Unreal", "UE4", "Unreal tutorials"],
+    "terms": ["Blueprint visual scripting", "Nanite", "Lumen global illumination", "MetaHuman", "Unreal C++", "Niagara VFX", "Sequencer cinematics", "Quixel Megascans", "World Partition", "Gameplay Ability System", "Chaos physics", "Fab marketplace"],
+    "examples": ["Blueprints crash course: your first third-person game", "Nanite and Lumen: is this real time?", "Photorealistic forest in one hour with Megascans", "Blueprints vs C++: when to switch", "Creating a MetaHuman and animating it", "Niagara fire and smoke from scratch", "Why UE5 games stutter, and how to fix it", "Gameplay Ability System for beginners"]
+  },
+  {
+    "name": "Godot",
+    "aliases": ["Godot engine", "Godot 4", "Godot tutorials", "Godot game engine"],
+    "terms": ["GDScript", "nodes and scenes", "CharacterBody2D", "Godot signals", "TileMapLayer", "Godot 4.5", "AnimationPlayer", "Juan Linietsky", "GDExtension", "Godot shaders", "Godot C#", "Node2D"],
+    "examples": ["Your first 2D game with GDScript - complete course", "Signals: the cleanest way to connect nodes", "I left Unity for an open source engine - 1 year later", "CharacterBody2D movement done right", "What is new in Godot 4.5?", "Tilemaps and autotiling in 15 minutes", "Scenes vs nodes: how to structure a project", "GDScript or C#? I shipped a game in both"]
+  },
+  {
+    "name": "Roblox Studio",
+    "aliases": ["Roblox development", "Roblox scripting", "Roblox game development", "Roblox dev"],
+    "terms": ["Luau", "RemoteEvent", "DataStore saving", "Roblox obby", "tycoon game kit", "DevEx payout", "LocalScript", "Roblox GUI", "ProximityPrompt", "TweenService", "Roblox simulator game", "Creator Hub"],
+    "examples": ["How to script your first obby - beginner Luau course", "I made a simulator game in 7 days and it earned this much", "RemoteEvents explained: client to server the safe way", "Saving player data with DataStores", "Making a tycoon from scratch - part 1: droppers", "10 scripting mistakes every new dev makes", "How much Robux did my game make in a month?", "Building a round-based system with teleports and timers"]
+  },
+  {
+    "name": "graphics programming",
+    "aliases": ["computer graphics", "shader programming", "real-time rendering", "graphics coding"],
+    "terms": ["ray tracer from scratch", "OpenGL", "Vulkan", "GLSL shader", "rasterization", "signed distance functions", "path tracing", "Shadertoy", "ray marching", "physically based rendering", "WebGPU", "vertex and fragment shader"],
+    "examples": ["I wrote a ray tracer in a weekend", "How rasterization puts triangles on your screen", "Ray marching and signed distance functions", "Your first triangle in Vulkan (it only takes 900 lines)", "Shader art coding: an intro to GLSL", "Path tracing vs ray tracing: what is the difference?", "The math behind physically based materials", "WebGPU from scratch: compute shaders in the browser"]
+  },
+  {
+    "name": "game engine development",
+    "aliases": ["custom game engine", "game engine programming", "making a game engine", "engine dev"],
+    "terms": ["entity component system", "custom renderer", "game loop", "physics engine", "SDL3", "Handmade Hero", "scene graph", "asset pipeline", "raylib", "memory arena allocator", "game engine architecture", "The Cherno"],
+    "examples": ["I built my own engine in C++ - 2 years of progress", "Entity component systems: why and how", "Writing a 2D physics solver from scratch", "Fix your timestep: the loop every engine needs", "Arena allocators changed how I write C", "Should you write your own instead of using Unity?", "Hot reloading C++ code while the game runs", "Building a 3D renderer on top of SDL"]
+  },
+  {
+    "name": "game devlogs",
+    "aliases": ["devlogs", "devlog", "indie game devlogs", "indie devlog", "dev diaries"],
+    "terms": ["devlog episode", "dream game", "Steam release", "playtest feedback", "indie game progress", "roguelike devlog", "demo launch", "Steam Next Fest", "Steam sales numbers", "art overhaul", "Kickstarter campaign", "publisher deal"],
+    "examples": ["Devlog 14: adding a grappling hook to my roguelike", "I quit my job to make my dream game", "3 years of development in 10 minutes", "My game made $4,000 in its first week. Here is why.", "Completely redoing the art style", "What I learned from Steam Next Fest", "Devlog 0: starting an open world survival project", "Players hated my demo, so I fixed everything"]
+  },
+  {
+    "name": "game hacking",
+    "aliases": ["game cheats", "cheat development", "game cheating", "making game cheats"],
+    "terms": ["Cheat Engine", "aimbot", "wallhack ESP", "anti-cheat bypass", "Vanguard kernel anti-cheat", "DLL injection", "memory scanning", "EasyAntiCheat", "pointer scan", "trainer mod menu", "DMA cheat hardware", "cheater ban wave"],
+    "examples": ["How aimbots read the game's memory", "Finding the health value with Cheat Engine in 5 minutes", "Why kernel anti-cheat exists (and why people hate it)", "I wrote a wallhack to understand how they are detected", "The $500 hardware cheat that software cannot see", "How devs caught 10,000 cheaters in one ban wave", "Pointer scanning: values that survive a restart", "Writing a trainer in C++ for a single-player game"]
+  },
+  {
+    "name": "embedded systems",
+    "aliases": ["embedded programming", "embedded software", "firmware development", "microcontroller programming"],
+    "terms": ["STM32", "bare metal C", "RTOS", "FreeRTOS", "I2C and SPI", "UART", "interrupt service routine", "ARM Cortex-M", "JTAG debugger", "STM32CubeIDE", "embedded Rust", "Zephyr RTOS"],
+    "examples": ["Blinking an LED on STM32 without any libraries", "I2C vs SPI vs UART: which bus and when", "FreeRTOS tasks, queues and semaphores", "Reading a datasheet and writing a driver from it", "What firmware engineers actually do all day", "Interrupts done right: keep your ISR short", "Rust on a Cortex-M: is it ready?", "Debugging a hard fault with a JTAG probe"]
+  },
+  {
+    "name": "Arduino",
+    "aliases": ["Arduino projects", "Arduino tutorials", "Arduino programming", "Arduino coding"],
+    "terms": ["Arduino Uno", "ESP32", "Arduino IDE", "servo motor", "ultrasonic sensor", "Arduino Nano", "NeoPixel LED strip", "sketch upload", "DHT11 sensor", "ESP8266", "PWM pin", "analogRead"],
+    "examples": ["15 projects for your first Uno kit", "ESP32 weather station with a web dashboard", "Controlling a servo with a potentiometer", "I automated my plants with a $5 microcontroller", "Addressable LED strips: NeoPixel basics", "Why does my sketch not upload? Common errors fixed", "Obstacle avoiding robot with an ultrasonic sensor", "ESP32 vs Nano vs Pico: which board to buy"]
+  },
+  {
+    "name": "Raspberry Pi",
+    "aliases": ["RPi", "RasPi", "Raspberry Pi projects", "Pi projects"],
+    "terms": ["Raspberry Pi 5", "Pi Zero 2 W", "Raspberry Pi OS", "GPIO pins", "Pi-hole", "RetroPie", "Raspberry Pi Pico", "Compute Module", "Pi cluster", "NVMe HAT", "Jeff Geerling", "Pi Camera Module"],
+    "examples": ["10 things to do with your new Pi 5", "Block ads on your whole network with Pi-hole", "I built a cluster out of 8 tiny computers", "Retro gaming console for under $80", "Is the Pi 5 with NVMe a real desktop replacement?", "GPIO for beginners: buttons, LEDs and Python", "Pico vs Zero: which tiny board should you get?", "A wildlife camera that runs for months on solar"]
+  },
+  {
+    "name": "FPGA",
+    "aliases": ["FPGAs", "FPGA development", "FPGA programming", "FPGA design", "field programmable gate array"],
+    "terms": ["Verilog", "VHDL", "Xilinx Vivado", "SystemVerilog", "soft-core CPU", "logic synthesis", "testbench simulation", "Lattice iCE40", "timing closure", "lookup table LUT", "Tang Nano", "MiSTer FPGA"],
+    "examples": ["Your first Verilog design: a blinking LED", "What is inside one of these chips? LUTs and routing", "I built a RISC-V core on a $25 board", "VHDL or Verilog: which should you learn first?", "Writing a testbench and reading waveforms", "VGA output from scratch in hardware", "Why my design failed timing, and how I fixed it", "Open source toolchain: Yosys and nextpnr setup"]
+  },
+  {
+    "name": "quantum computing",
+    "aliases": ["quantum computers", "quantum computation", "quantum information"],
+    "terms": ["qubit", "superposition and entanglement", "Shor's algorithm", "quantum error correction", "Qiskit", "quantum supremacy", "Grover's algorithm", "superconducting qubits", "quantum gate", "IBM Quantum", "Google Willow chip", "logical qubits"],
+    "examples": ["Qubits are not just 0 and 1 at the same time", "Shor's algorithm: how it breaks RSA", "Google's new chip: breakthrough or hype?", "Programming a real IBM machine with Qiskit", "Why error correction is the whole ballgame", "Grover's search, visualized", "When will these machines actually be useful?", "Superconducting vs trapped ion vs photonic hardware"]
+  },
+  {
+    "name": "reverse engineering",
+    "aliases": ["reversing", "reverse engineer", "software reverse engineering", "binary reverse engineering"],
+    "terms": ["Ghidra", "IDA Pro", "disassembly", "decompiler", "x64dbg", "crackme", "firmware dump", "DRM bypass", "software cracking", "anti-debugging", "Binary Ninja", "decompilation project"],
+    "examples": ["Ghidra crash course: your first crackme", "Dumping firmware from a cheap router", "How fans fully decompiled a 1996 console game", "Reading compiled code without the source", "Defeating anti-debug tricks in x64dbg", "I pulled apart a smart doorbell and found this", "How copy protection worked on old discs", "Finding a hidden debug menu with a disassembler"]
+  },
+  {
+    "name": "homelab",
+    "aliases": ["home lab", "home server", "self-hosting", "selfhosted"],
+    "terms": ["Proxmox", "TrueNAS", "Docker Compose stack", "Unraid", "server rack tour", "Nextcloud", "Jellyfin", "pfSense firewall", "ZFS pool", "mini PC server", "reverse proxy Traefik", "10GbE networking"],
+    "examples": ["My server rack tour 2026", "Proxmox for beginners: your first virtual machines", "20 services I self-host and why", "Turning an old office PC into a NAS", "TrueNAS vs Unraid: which is right for you?", "Replace Google Photos with your own server", "pfSense on a mini PC: full firewall build", "How much power does my rack use per month?"]
+  },
+  {
+    "name": "assembly language",
+    "aliases": ["assembly", "assembly programming", "x86 assembly", "asm", "assembly code"],
+    "terms": ["x86-64 registers", "ARM assembly", "NASM", "stack frame", "calling convention", "machine code", "opcode", "mov and jmp", "Compiler Explorer", "6502 assembly", "syscall instruction", "RISC-V assembly"],
+    "examples": ["Hello world in x86-64 with no libraries", "Registers, the stack and the heap in 15 minutes", "What your C function looks like as machine code", "ARM on Apple Silicon: a first program", "I wrote a whole game in 6502", "Calling conventions: who saves which register?", "Reading compiler output on Godbolt", "Why low level code still matters in 2026"]
+  },
+  {
+    "name": "theory of computation",
+    "aliases": ["theoretical computer science", "computability theory", "computational complexity theory", "automata theory"],
+    "terms": ["P vs NP", "Turing machine", "halting problem", "finite automata", "NP-complete", "lambda calculus", "Turing completeness", "context-free grammar", "busy beaver", "Church-Turing thesis", "pumping lemma", "undecidability"],
+    "examples": ["P vs NP: the biggest unsolved problem in the field", "Why no program can solve the halting problem", "Turing machines in 9 minutes", "The busy beaver numbers are absurdly large", "Lambda calculus: computing with nothing but functions", "From NFA to DFA: subset construction", "Is this puzzle game NP-complete?", "The pumping lemma without the pain"]
+  },
+  {
+    "name": "dark web",
+    "aliases": ["darknet", "deep web", "dark net", "dark web stories"],
+    "terms": ["Tor browser", "onion sites", "Silk Road", "Ross Ulbricht", "darknet market", "dark web mystery box", "red room myth", "AlphaBay", "hidden services", "stolen data for sale", "exit scam"],
+    "examples": ["I bought a mystery box from a hidden marketplace", "The rise and fall of Silk Road", "Exploring onion sites so you do not have to", "What is really for sale down there?", "How the FBI took down AlphaBay", "5 disturbing things found on hidden services", "Is Tor still anonymous in 2026?", "The market admin who vanished with everyone's money"]
+  },
+  {
+    "name": "scam baiting",
+    "aliases": ["scambaiting", "scam baiters", "scammer baiting", "scammer trolling"],
+    "terms": ["tech support scam", "scam call center", "refund scam", "Kitboga", "Jim Browning", "Scammer Payback", "gift card scam", "syskey", "AnyDesk remote access", "scammer rage", "CCTV camera hack", "fake virtual machine"],
+    "examples": ["Scammer panics when I show him his own webcam", "Wasting a fake tech support agent's time for 6 hours", "I deleted the call center's files while they watched", "Refund fraudster loses it over fake gift cards", "Pretending to be a confused grandma (he rage quit)", "Inside the building: we got their CCTV", "Calling the fake Microsoft number with a booby-trapped VM", "He tried to lock my PC, so I locked his first"]
+  },
+  {
+    "name": "retro computing",
+    "aliases": ["retrocomputing", "vintage computers", "vintage computing", "retro computers", "old computers"],
+    "terms": ["Commodore 64", "Amiga", "MS-DOS", "Apple II", "IBM PC 5150", "Windows 95", "CRT monitor", "floppy disk", "capacitor recap", "ZX Spectrum", "Xerox PARC", "retrobrite"],
+    "examples": ["Restoring a yellowed Commodore 64 found in a barn", "What was it like to use a PC in 1985?", "Building the ultimate Windows 98 machine", "The Amiga was 10 years ahead of its time", "Booting a 40-year-old hard drive for the first time", "How Xerox invented the future and gave it away", "Recapping a dead Macintosh SE", "Can you get online with MS-DOS today?"]
+  },
+  {
+    "name": "OSINT",
+    "aliases": ["open source intelligence", "open-source intelligence", "OSINT investigation", "online investigations"],
+    "terms": ["geolocating a photo", "Bellingcat", "reverse image search", "Google dorking", "Maltego", "metadata EXIF", "satellite imagery analysis", "username enumeration", "Shodan search", "digital footprint", "Sherlock tool", "flight tracking ADS-B"],
+    "examples": ["Finding where any photo was taken in under 10 minutes", "How investigators tracked a yacht using public data", "Google dorks that expose way too much", "I let strangers try to find me from one picture", "Shodan: the search engine for exposed devices", "Shadows, signs and power lines: geolocation tricks", "What your username reveals across 300 sites", "Verifying war footage with satellite imagery"]
+  }
+]

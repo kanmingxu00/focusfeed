@@ -1,0 +1,302 @@
+[
+  {
+    "name": "let's plays",
+    "aliases": ["lets play", "let's play", "let's play videos", "playthroughs", "gaming playthrough", "gameplay series"],
+    "terms": ["blind playthrough", "first playthrough", "full playthrough", "let's play part 1", "gameplay commentary", "no commentary gameplay", "longplay", "co-op playthrough", "modded playthrough", "let's play series", "first time playing", "full game gameplay"],
+    "examples": ["I finally started Subnautica and I'm terrified - Part 1", "We built our first base! | Valheim Ep. 3", "My blind first playthrough of Outer Wilds (no spoilers please)", "The ending broke me... Final Episode", "Playing Portal 2 co-op with my brother for the first time", "Hollow Knight Part 12 - How is this boss even fair?", "Full game longplay, no commentary, 4K 60fps", "Starting a new hardcore world - Episode 1"]
+  },
+  {
+    "name": "game walkthroughs",
+    "aliases": ["walkthroughs", "walkthrough", "game guides", "gaming guides", "video game walkthroughs", "game tutorials"],
+    "terms": ["all collectibles", "100% completion", "boss guide", "puzzle solution", "secret locations", "missable items", "trophy guide", "achievement guide", "best ending guide", "side quest locations", "platinum trophy", "100% walkthrough"],
+    "examples": ["All 120 shrine locations in order (with map)", "How to beat the Water Temple without getting lost", "Chapter 7 - All collectibles and hidden chests", "Stuck on the final boss? Easy cheese strategy", "Platinum trophy roadmap: every missable in one run", "Where to find all 12 legendary weapons early", "Mission 14 on Legendary difficulty - step by step", "How to unlock the secret true ending"]
+  },
+  {
+    "name": "speedrunning",
+    "aliases": ["speedruns", "speed running", "speedrun", "speed runs", "speedrunners"],
+    "terms": ["any% world record", "glitchless run", "tool-assisted speedrun", "Games Done Quick", "AGDQ", "frame-perfect trick", "sequence break", "RNG manipulation", "wrong warp", "speedrun.com leaderboard", "world record progression", "100% speedrun"],
+    "examples": ["Super Mario 64 16 Star in 14:35 (former WR)", "How one trick saved 4 seconds after 10 years", "The history of the Ocarina of Time any% world record", "This run was thought impossible by humans", "Developers react to their game being beaten in 20 minutes", "I spent 600 hours learning one frame-perfect trick", "AGDQ's most hype finish ever", "Why nobody can beat this 2014 record"]
+  },
+  {
+    "name": "esports",
+    "aliases": ["e-sports", "esport", "competitive gaming", "pro gaming", "professional gaming"],
+    "terms": ["VCT Champions", "LoL Worlds", "The International", "CS2 Major", "pro player POV", "T1 Faker", "LAN tournament", "esports prize pool", "LCK", "IEM Katowice", "esports roster changes", "shoutcasters"],
+    "examples": ["T1 vs Gen.G - Worlds Semifinals Game 5 Highlights", "The greatest 1v4 clutch in Major history", "Why this roster move changes everything for NA", "FULL MATCH: Grand Finals, Map 3 on Mirage", "How a team of rookies won a $2 million prize pool", "Top 10 plays of the playoffs", "Pro breaks down the reverse sweep everyone is talking about", "Casters lose their minds at this Baron steal"]
+  },
+  {
+    "name": "game reviews",
+    "aliases": ["video game reviews", "gaming reviews", "game review", "game critiques"],
+    "terms": ["before you buy", "review after 100 hours", "spoiler-free game review", "Metacritic score", "OpenCritic", "launch state", "day one patch", "buy wait or skip", "PC port performance", "review in progress", "review embargo", "worth full price"],
+    "examples": ["Is it actually worth $70? My verdict after 60 hours", "Before You Buy: the good, the bad and the buggy", "I played 40 hours so you don't have to", "A deeply flawed masterpiece (spoiler-free)", "Buy, wait for sale, or never touch?", "Two years later: did the patches fix it?", "Why critics and players disagree about this sequel", "The most disappointing launch of the year"]
+  },
+  {
+    "name": "gaming news",
+    "aliases": ["video game news", "game news", "games industry news", "video game industry news", "gaming updates"],
+    "terms": ["Nintendo Direct", "State of Play", "Xbox Showcase", "The Game Awards", "release date leak", "game studio layoffs", "studio acquisition", "game delayed", "Summer Game Fest", "gaming insider rumor", "Gamescom Opening Night", "game sales numbers"],
+    "examples": ["Everything announced at today's Nintendo Direct in 9 minutes", "Huge leak reveals the next Xbox lineup", "Another major studio just shut down - what happened", "The sequel got delayed AGAIN, plus a surprise shadow drop", "Game Awards nominees: biggest snubs and surprises", "This week in games: price hikes, layoffs and a new console", "Insider claims a remake is coming next spring", "State of Play recap: every announcement ranked"]
+  },
+  {
+    "name": "retro gaming",
+    "aliases": ["retro games", "classic gaming", "old school games", "vintage video games", "retrogaming"],
+    "terms": ["SNES", "Sega Genesis", "Nintendo 64", "PlayStation 1", "CRT television", "cartridge collecting", "game pickups", "Dreamcast", "Game Boy Color", "arcade cabinet", "Commodore 64", "RGB mod"],
+    "examples": ["I bought a box of untested SNES cartridges for $50", "Why games look better on a CRT", "The Dreamcast was years ahead of its time", "10 hidden gems on the original PlayStation", "Restoring a yellowed Game Boy found at a flea market", "My game room tour: 2,000 cartridges", "The strange history of the Virtual Boy", "What happened to the arcade?"]
+  },
+  {
+    "name": "game lore",
+    "aliases": ["video game lore", "game lore videos", "game story explained", "game story analysis", "video game stories"],
+    "terms": ["game lore explained", "full game story recap", "item description lore", "environmental storytelling", "VaatiVidya", "Elden Ring lore", "FNAF lore", "Zelda timeline", "cut content lore", "Dark Souls lore", "game ending explained", "Elder Scrolls lore"],
+    "examples": ["The complete timeline of Hollow Knight, in order", "What actually happened to the Dwemer?", "The ending you probably misunderstood", "Every item description hints at the same secret", "The entire Metal Gear saga recapped in 30 minutes", "The darkest theory about the Pale King", "Who really is the Hunter? A deep dive", "The story so far: everything to know before the sequel"]
+  },
+  {
+    "name": "streamer highlights",
+    "aliases": ["stream highlights", "Twitch highlights", "streamer clips", "Twitch clips", "livestream clips"],
+    "terms": ["Twitch chat", "stream VOD", "most viewed Twitch clips", "Kick streamer", "subathon", "donation reaction", "chat trolls streamer", "LivestreamFail", "stream fails", "xQc", "Kai Cenat", "stream sniper"],
+    "examples": ["Most viewed Twitch clips of the week #214", "Chat convinced him to do WHAT?", "Streamer gets stream sniped five games in a row", "Best moments from the 30-day subathon", "He donated $10,000 and her reaction is priceless", "Top 50 funniest stream fails this month", "When streamers forget the camera is still on", "The raid that ended his stream"]
+  },
+  {
+    "name": "horror games",
+    "aliases": ["scary games", "horror gaming", "horror video games", "scary video games", "horror game"],
+    "terms": ["Resident Evil", "Silent Hill", "Five Nights at Freddy's", "Amnesia The Dark Descent", "Outlast", "Phasmophobia", "Lethal Company", "P.T. demo", "3 scary games", "survival horror", "indie horror game", "Poppy Playtime"],
+    "examples": ["3 SCARY GAMES #112", "I should not have played this alone at 3 AM", "The scariest game nobody is talking about", "Ghost hunting with friends goes horribly wrong", "This PS1-style indie game genuinely disturbed me", "All jump scares ranked from weak to heart attack", "Why Silent Hill 2 still terrifies players", "We tried to hit quota and everybody died"]
+  },
+  {
+    "name": "RPGs",
+    "aliases": ["RPG", "role-playing games", "role playing games", "RPG games", "RPG gaming"],
+    "terms": ["Baldur's Gate 3", "The Witcher 3", "Skyrim", "CRPG", "dialogue choices", "companion romance", "open world RPG", "Fallout New Vegas", "Cyberpunk 2077", "Mass Effect", "RPG character build", "Obsidian Entertainment"],
+    "examples": ["The most overpowered paladin build before Act 2", "15 choices you will regret in your first run", "Which class should you pick? All 12 compared", "Why Fallout: New Vegas has the best quest design", "I romanced every companion so you don't have to", "Dialogue checks that completely change the ending", "Stealth archer is a problem and here is why", "CRPGs are back and better than ever"]
+  },
+  {
+    "name": "JRPGs",
+    "aliases": ["JRPG", "Japanese RPGs", "JRPG games", "Japanese role-playing games"],
+    "terms": ["Final Fantasy", "Persona 5", "Dragon Quest", "Xenoblade Chronicles", "Square Enix", "Atlus", "Chrono Trigger", "Tales of series", "Trails series", "social links", "Shin Megami Tensei", "turn-based party combat"],
+    "examples": ["Where to start with the Trails series in 2026", "Chrono Trigger is still perfect 30 years later", "Every mainline Final Fantasy ranked worst to best", "How to max every confidant in one Persona 5 Royal run", "Is turn-based combat really dead?", "Atlus did it again: first 20 hours impressions", "Hidden gem PS2 role-playing epics you never played", "Why Xenoblade's story hits so hard"]
+  },
+  {
+    "name": "strategy games",
+    "aliases": ["strategy gaming", "strategy game", "strategy video games", "PC strategy games"],
+    "terms": ["Civilization VI", "Age of Empires II", "StarCraft II", "Total War Warhammer", "Crusader Kings 3", "Hearts of Iron IV", "Europa Universalis", "Paradox Interactive", "XCOM", "real-time strategy", "4X strategy", "grand strategy"],
+    "examples": ["I formed the Roman Empire as a one-province minor", "The perfect 21 villager build order for fast castle", "Deity difficulty with zero military - can it be done?", "Can 10,000 peasants beat 300 knights?", "World conquest in under 100 years", "Zerg vs Protoss: pro match cast", "Beginner mistakes every Paradox player makes", "Ironman only: the 99% hit chance that missed"]
+  },
+  {
+    "name": "simulation games",
+    "aliases": ["sim games", "simulator games", "simulators", "simulation gaming"],
+    "terms": ["The Sims 4", "Microsoft Flight Simulator", "Farming Simulator 25", "Euro Truck Simulator 2", "PowerWash Simulator", "House Flipper", "PC Building Simulator", "Kerbal Space Program", "Planet Zoo", "Sims 4 legacy challenge", "Car Mechanic Simulator", "Train Sim World"],
+    "examples": ["Flying a 747 from London to New York in real time", "I spent 100 days running a virtual farm", "Trucking across Scandinavia in the rain (relaxing)", "Building a rocket to Duna with zero engineering knowledge", "100 Baby Challenge - Part 1", "Cleaning the dirtiest skatepark ever", "I flipped an abandoned house for $1 million profit", "Managing a zoo where everything escapes"]
+  },
+  {
+    "name": "racing games",
+    "aliases": ["racing video games", "car racing games", "driving games", "car games"],
+    "terms": ["Forza Horizon", "Gran Turismo 7", "iRacing", "Assetto Corsa", "Need for Speed", "F1 25 game", "direct drive wheel", "sim racing rig", "sim racing", "Forza tune", "Mario Kart", "BeamNG.drive"],
+    "examples": ["My first online race in iRacing was a disaster", "Fastest drag tune in Forza Horizon - 0 to 300 in 9s", "Nordschleife hot lap in a GT3: onboard with wheel cam", "$500 vs $5,000 sim rig: is it worth it?", "Every Need for Speed ranked", "Career mode: last to first at Monaco in the wet", "This Assetto Corsa mod pack looks like real life", "Winning 200cc online with the worst kart"]
+  },
+  {
+    "name": "fighting games",
+    "aliases": ["FGC", "fighting game community", "fighting game", "fighting video games"],
+    "terms": ["Street Fighter 6", "Tekken 8", "Super Smash Bros", "EVO", "frame data", "combo guide", "Guilty Gear Strive", "Mortal Kombat", "rollback netcode", "arcade stick", "footsies", "Daigo Umehara"],
+    "examples": ["EVO Top 8 - Grand Finals reset!", "Learn your first bread-and-butter combo in 5 minutes", "Why you keep losing neutral (and how to fix it)", "The most disrespectful comeback in Tekken history", "Frame data explained for people who hate numbers", "Leverless vs arcade stick vs pad", "Road to Master rank with a low tier", "Every DLC character ranked after the balance patch"]
+  },
+  {
+    "name": "MMOs",
+    "aliases": ["MMO", "MMORPG", "MMORPGs", "MMO games", "massively multiplayer online games"],
+    "terms": ["World of Warcraft", "Final Fantasy XIV", "Old School RuneScape", "Guild Wars 2", "Elder Scrolls Online", "mythic plus", "world first race", "raid tier", "WoW Classic", "Lost Ark", "gold farming", "Black Desert Online"],
+    "examples": ["Race to World First: day 6 recap", "Which class should you main next expansion?", "I maxed a new ironman account in 30 days", "Is it too late to start FFXIV in 2026?", "The best gold farm nobody is using right now", "Mythic raid boss guide: all phases and positioning", "Why every new MMORPG fails", "Returning after 10 years: is Azeroth still fun?"]
+  },
+  {
+    "name": "MOBAs",
+    "aliases": ["MOBA", "MOBA games", "multiplayer online battle arena", "MOBA gaming"],
+    "terms": ["League of Legends", "Dota 2", "jungle pathing", "mid lane", "champion tier list", "wave management", "ADC", "Challenger rank", "Mobile Legends", "Smite", "last hitting", "Summoner's Rift"],
+    "examples": ["How to carry from jungle every single game", "Patch 14.20 rundown: winners and losers", "Iron to Challenger: episode 14", "Why you are hardstuck Gold (wave management 101)", "This support pick has a 56% win rate and nobody bans it", "7,000 MMR offlane gameplay with commentary", "The new champion is completely broken", "Coaching a Silver ADC: every mistake explained"]
+  },
+  {
+    "name": "indie games",
+    "aliases": ["indie gaming", "indie game", "indie video games", "independent games", "indie titles"],
+    "terms": ["Hollow Knight Silksong", "Celeste", "Undertale", "Team Cherry", "itch.io", "Steam Next Fest", "indie hidden gems", "solo-developed game", "metroidvania", "Devolver Digital", "Annapurna Interactive", "indie showcase"],
+    "examples": ["15 hidden gems you missed this year", "One person made this and it outsold AAA releases", "The best demos from Steam Next Fest", "This $10 game is better than most $70 ones", "Metroidvanias you need to play after Silksong", "I played 100 itch.io games - here are the best 5", "Why this tiny card game took over the internet", "Upcoming small studio releases to wishlist now"]
+  },
+  {
+    "name": "VR gaming",
+    "aliases": ["virtual reality gaming", "VR games", "virtual reality games", "VR gameplay"],
+    "terms": ["Meta Quest 3", "Beat Saber", "Half-Life: Alyx", "PSVR2", "VRChat", "Gorilla Tag", "Valve Index", "full body tracking", "Bonelab", "SteamVR", "Blade and Sorcery", "VR motion sickness"],
+    "examples": ["Best Quest 3 games to buy first", "Expert+ full combo on the hardest custom song", "I spent 24 hours straight inside a headset", "Half-Life: Alyx with mods is unbelievable", "Things get weird in VRChat at 3 AM", "PSVR2 on PC: is it finally worth it?", "Medieval sword physics are terrifyingly realistic", "How to stop feeling sick in virtual reality"]
+  },
+  {
+    "name": "mobile gaming",
+    "aliases": ["mobile games", "phone games", "smartphone gaming", "iOS and Android games"],
+    "terms": ["Clash Royale", "Clash of Clans", "Brawl Stars", "PUBG Mobile", "Call of Duty Mobile", "Supercell", "Free Fire", "best Android games", "iOS games", "gaming phone", "touch controls", "Subway Surfers"],
+    "examples": ["Best deck after the balance changes (easy trophies)", "Top 15 offline Android and iOS games this month", "Maxing a Town Hall 16 base in one sitting", "4-finger claw HUD settings for no recoil", "I tested those fake ads games so you don't have to", "Free-to-play to 9,000 trophies: day 30", "New brawler is insane - unlocking and maxing it", "Console quality games you can play on your phone"]
+  },
+  {
+    "name": "gacha games",
+    "aliases": ["gacha", "gacha game", "gacha gaming", "gacha RPGs", "hero collector games"],
+    "terms": ["Genshin Impact", "Honkai Star Rail", "banner pulls", "pity system", "5-star character", "Zenless Zone Zero", "Wuthering Waves", "primogems", "limited banner", "reroll guide", "Fate/Grand Order", "HoYoverse"],
+    "examples": ["I spent 300 pulls and lost every 50/50", "Should you pull or skip the new banner?", "F2P account review: what did I do wrong?", "C6 R5 showcase - is this the strongest DPS ever?", "Version 5.4 livestream codes and banner leaks", "Whale summons until max constellation", "Best team comps for Spiral Abyss this rotation", "My luckiest 10-pull of all time"]
+  },
+  {
+    "name": "game mods",
+    "aliases": ["modding", "game modding", "modded games", "mod showcases", "video game mods"],
+    "terms": ["Nexus Mods", "Skyrim mod list", "Steam Workshop", "ReShade", "texture pack", "total conversion", "Mod Organizer 2", "Vortex mod manager", "ROM hack", "script extender", "CurseForge", "mod load order"],
+    "examples": ["I installed 1,500 mods and it looks like a new game", "How to mod Skyrim in 2026 without crashing", "This total conversion took fans 12 years to make", "20 must-have quality of life mods", "Thomas the Tank Engine replaces every dragon", "Fixing your load order: a step-by-step", "Fans remade the entire campaign in a new engine", "The best ROM hacks you have never heard of"]
+  },
+  {
+    "name": "gaming challenges",
+    "aliases": ["challenge runs", "challenge run", "game challenge videos", "video game challenges"],
+    "terms": ["no hit run", "Nuzlocke", "100 days hardcore", "level 1 run", "pacifist run", "without taking damage", "randomizer", "can you beat", "no healing run", "challenge run", "deathless run", "one HP challenge"],
+    "examples": ["Can you beat Fallout 4 without leaving the vault suit?", "I survived 100 days in hardcore and this happened", "Beating every boss at level 1 with a broken sword", "Hardcore Nuzlocke with only bug types", "Is it possible to finish Skyrim without attacking?", "No-hitting the entire trilogy back to back", "Randomizer made the first enemy the final boss", "I beat the game using only a dance pad"]
+  },
+  {
+    "name": "gaming PC builds",
+    "aliases": ["gaming PC", "PC builds", "PC building", "build a gaming PC", "custom PC build"],
+    "terms": ["RTX 5080", "Ryzen 7 9800X3D", "GPU benchmark", "FPS test", "budget gaming PC", "DLSS", "frame generation", "1440p gaming", "cable management", "AIO cooler", "mini-ITX build", "CPU bottleneck"],
+    "examples": ["The best $800 build you can put together right now", "RTX 5070 vs RX 9070 XT - 30 games tested", "Fixing a viewer's overheating rig", "Is 8GB of VRAM enough in 2026?", "My all-white mini-ITX setup - full parts list", "Used parts only: 1440p high settings for $500", "Stop wasting money on these components", "First-time builder mistakes I see every week"]
+  },
+  {
+    "name": "game consoles",
+    "aliases": ["consoles", "console gaming", "video game consoles", "gaming consoles"],
+    "terms": ["PS5 Pro", "Xbox Series X", "Nintendo Switch 2", "console exclusives", "Game Pass", "PlayStation Plus", "DualSense", "console teardown", "backwards compatibility", "console launch lineup", "next-gen console", "console SSD upgrade"],
+    "examples": ["PS5 Pro vs base PS5: can you actually see the difference?", "Switch 2 after six months - the honest truth", "Is Game Pass still worth it after the price hike?", "Xbox Series X vs PS5 in 2026: which should you buy?", "Every launch lineup ranked from worst to best", "Opening up the new slim model: what changed inside", "Best exclusives you can't play anywhere else", "What we know about the next generation so far"]
+  },
+  {
+    "name": "handheld gaming",
+    "aliases": ["gaming handhelds", "handheld consoles", "handheld gaming PCs", "portable gaming"],
+    "terms": ["Steam Deck OLED", "ROG Ally X", "Legion Go", "SteamOS", "Anbernic", "Retroid Pocket", "Miyoo Mini Plus", "AYANEO", "MSI Claw", "handheld battery life", "Deck Verified", "Bazzite"],
+    "examples": ["Steam Deck OLED vs ROG Ally X: one clear winner", "The best $60 retro handheld is tiny", "25 games that run perfectly on Deck", "I replaced Windows with SteamOS on my Legion Go", "Retroid Pocket 5 review after 3 months", "Best settings for 60fps and 4 hours of battery", "Which pocket emulation device should you buy?", "Must-have accessories for your Deck"]
+  },
+  {
+    "name": "emulation",
+    "aliases": ["emulators", "game emulation", "console emulation", "emulator setup"],
+    "terms": ["RetroArch", "Dolphin emulator", "PCSX2", "RPCS3", "ROMs", "EmuDeck", "Switch emulation", "emulator upscaling", "BIOS files", "shader cache", "Delta emulator", "MiSTer FPGA"],
+    "examples": ["Full RetroArch setup from scratch (cores, shaders, BIOS)", "PS3 games at 4K 60fps: RPCS3 best settings", "Play GameCube on your phone - Dolphin for Android", "EmuDeck installation made simple", "Why FPGA is more accurate than software", "The legal fight that killed a Switch emulator", "PS2 classics upscaled look incredible", "Fix stuttering and shader compilation lag"]
+  },
+  {
+    "name": "game design",
+    "aliases": ["game design analysis", "game design theory", "video game design", "game design breakdowns"],
+    "terms": ["level design", "Game Maker's Toolkit", "difficulty curve", "game feel", "core gameplay loop", "GDC talk", "tutorial design", "boss design", "game mechanics analysis", "emergent gameplay", "ludonarrative dissonance", "open world design"],
+    "examples": ["Why the first level of Super Mario Bros is genius", "How Celeste teaches you without a single word", "What makes a good boss fight?", "The problem with open world map markers", "Why does jumping feel good in some games and awful in others?", "Dark Souls and the art of the shortcut", "How stealth AI pretends to be dumb", "The invisible tricks that make you feel skilled"]
+  },
+  {
+    "name": "FPS games",
+    "aliases": ["FPS", "first-person shooters", "first person shooter games", "shooter games", "FPS gaming", "shooters"],
+    "terms": ["Call of Duty", "Counter-Strike 2", "Valorant", "aim training", "crosshair settings", "Battlefield 6", "Halo Infinite", "sensitivity settings", "Rainbow Six Siege", "Kovaak's", "Overwatch 2", "Aim Lab"],
+    "examples": ["The best SMG class setup for ranked play this season", "How I fixed my aim in 30 days", "Best crosshair codes and sens used by pros", "1v5 ace clutch to win the ranked match", "Every Call of Duty campaign ranked", "Smokes you must know on every map", "Radiant player reviews your worst rounds", "Is the new Battlefield finally good?"]
+  },
+  {
+    "name": "battle royale",
+    "aliases": ["battle royale games", "BR games", "battle royales", "battle royale gaming"],
+    "terms": ["Fortnite", "Apex Legends", "Warzone", "PUBG", "Victory Royale", "hot drop", "final circle", "high kill game", "zero build", "solo vs squads", "Fortnite Chapter", "drop spot"],
+    "examples": ["32 kill solo vs squads world record attempt", "Everything new in Chapter 7 Season 1", "Winning with only gray weapons", "Best landing spots for easy wins this season", "I hot dropped 50 times in a row", "The final circle ended in the craziest way", "Ranked Predator grind: day 12", "Zero build tips that pros don't tell you"]
+  },
+  {
+    "name": "roguelikes",
+    "aliases": ["roguelites", "roguelike games", "rogue-like games", "roguelite games", "roguelike"],
+    "terms": ["Hades", "Slay the Spire", "The Binding of Isaac", "Balatro", "Dead Cells", "Risk of Rain 2", "Vampire Survivors", "Enter the Gungeon", "ascension 20", "roguelike deckbuilder", "broken synergy run", "meta progression"],
+    "examples": ["This synergy literally crashed the game", "Ascension 20 Heart kill with a starter deck", "The luckiest Isaac run I've ever had", "Naneinf on ante 4: how the score went infinite", "Winning with 32 heat on a fresh save", "Every item tier list after the DLC", "I played 1,000 hours of deckbuilders - here are the best", "Infinite damage build breaks the final boss"]
+  },
+  {
+    "name": "soulslikes",
+    "aliases": ["soulslike games", "souls-like games", "souls games", "soulsborne", "FromSoftware games"],
+    "terms": ["Elden Ring", "Dark Souls", "Bloodborne", "Sekiro", "FromSoftware", "Shadow of the Erdtree", "Elden Ring build", "Malenia", "parry timing", "Lies of P", "PvP invasions", "Hidetaka Miyazaki"],
+    "examples": ["Malenia took me 9 hours and I almost quit", "Every Elden Ring boss ranked easiest to hardest", "The most broken bleed build after patch 1.16", "Which FromSoftware title should you start with?", "Trolling invaders with a fake NPC disguise", "How to parry literally everything", "Bloodborne at 60fps is finally real", "I finished Sekiro and now nothing feels hard"]
+  },
+  {
+    "name": "survival games",
+    "aliases": ["survival crafting games", "survival gaming", "open world survival games", "survival craft"],
+    "terms": ["Rust solo wipe", "Rust raid", "ARK Survival Ascended", "Valheim", "Sons of the Forest", "DayZ", "Subnautica", "7 Days to Die", "Palworld", "Project Zomboid", "The Long Dark", "survival base building"],
+    "examples": ["Solo player vs a 12-man clan - the full wipe", "I built an unraidable base inside a cliff", "100 days stranded on an alien ocean planet", "Taming the strongest creature on day one", "We survived the blood moon horde (barely)", "From naked on the beach to full metal kit in 3 hours", "Best starter base location on the new map", "A DayZ story: the stranger who saved my life"]
+  },
+  {
+    "name": "city builders",
+    "aliases": ["city building games", "city builder games", "city-building games", "city builder"],
+    "terms": ["Cities: Skylines II", "Anno 1800", "Frostpunk 2", "Manor Lords", "traffic fix", "SimCity", "Tropico", "Timberborn", "RimWorld", "Dwarf Fortress", "colony sim", "road layout"],
+    "examples": ["Fixing your terrible traffic: city review #48", "This colony ran on war crimes and it worked", "Building a realistic European town from scratch", "I let 500 hours of dwarves dig too deep", "Surviving the storm at -150 degrees", "A perfectly balanced supply chain for 50,000 citizens", "Why your downtown always gridlocks (and the roundabout fix)", "From empty field to medieval market town - timelapse"]
+  },
+  {
+    "name": "factory games",
+    "aliases": ["automation games", "factory building games", "factory builders", "factory sims"],
+    "terms": ["Factorio", "Satisfactory", "Dyson Sphere Program", "megabase", "main bus", "conveyor belts", "Shapez 2", "production ratios", "Factorio Space Age", "blueprint book", "Captain of Industry", "train network"],
+    "examples": ["My megabase launches a rocket every minute", "Spaghetti conveyor belts vs a clean main bus", "1,000 science per minute with zero trains", "Perfect ratios for the entire oil chain", "I automated everything and now I can't stop", "Building a Dyson sphere around a blue giant", "The factory must grow: 500 hours later", "Starter blueprints every new engineer needs"]
+  },
+  {
+    "name": "gaming drama",
+    "aliases": ["gaming controversy", "gamer drama", "gaming community drama", "gaming outrage"],
+    "terms": ["review bombing", "developer responds", "cheating scandal exposed", "streamer banned", "microtransactions backlash", "gamer backlash", "fake speedrun exposed", "developer apology", "mass refunds", "woke games debate", "game studio controversy", "player count collapse"],
+    "examples": ["The cheating scandal that destroyed a top streamer", "This developer just insulted their entire player base", "Gamers are furious and honestly they're right", "Exposed: his world record was fake all along", "The $40 skin that broke the community", "Why everyone is refunding this sequel", "It keeps getting worse for this studio...", "He got permanently banned live on stream"]
+  },
+  {
+    "name": "game trailers",
+    "aliases": ["game trailer", "video game trailers", "gameplay trailers", "game reveal trailers"],
+    "terms": ["official gameplay trailer", "gameplay reveal trailer", "game launch trailer", "cinematic reveal trailer", "game trailer breakdown", "game trailer reaction", "announcement trailer", "gameplay overview trailer", "world premiere trailer", "release date trailer", "GTA 6 trailer", "extended gameplay demo"],
+    "examples": ["Ashes of the Deep - Official Gameplay Reveal Trailer", "45 details you missed in the reveal (frame by frame)", "World premiere: gameplay overview in 4K", "My live reaction to the surprise teaser", "Official launch cinematic | Season of the Wolf", "Breaking down every second of the story teaser", "All the biggest reveals from the showcase in one place", "Is that who I think it is at 1:42?"]
+  },
+  {
+    "name": "upcoming games",
+    "aliases": ["upcoming video games", "upcoming game releases", "new game releases", "new games", "most anticipated games"],
+    "terms": ["anticipated game releases", "game release schedule", "games releasing this month", "new games 2027", "release date confirmed", "wishlist on Steam", "new releases this week", "early access launch", "upcoming PS5 games", "upcoming Switch 2 games", "game release calendar", "hands-on preview"],
+    "examples": ["30 biggest releases still to come in 2027", "Every new game launching in December (PC and console)", "Our 15 most anticipated titles of next year", "New releases this week: 12 worth your time", "We played it early: 4 hours hands-on with the sequel", "Hidden releases flying under the radar this spring", "Every confirmed Switch 2 title and when it arrives", "What to play next: the full fall release calendar"]
+  },
+  {
+    "name": "funny gaming moments",
+    "aliases": ["gaming funny moments", "funny moments gaming", "game funny moments", "funny gaming videos", "funny gaming clips"],
+    "terms": ["funny moments compilation", "rage quit", "proximity chat", "voice chat trolling", "gaming fails", "WTF moments", "gamer rage", "ragdoll physics fails", "voice changer trolling", "VanossGaming", "funny moments montage", "Garry's Mod funny moments"],
+    "examples": ["Proximity chat was a mistake", "Gamers raging for 12 minutes straight", "We laughed so hard we couldn't breathe", "Trolling the lobby with a voice changer", "WTF moments #387", "My friends are the worst teammates ever", "Top 100 fails and lucky wins of the month", "When the ragdoll physics have other plans"]
+  },
+  {
+    "name": "game glitches",
+    "aliases": ["glitches", "video game glitches", "game bugs", "game exploits", "gaming glitches"],
+    "terms": ["out of bounds glitch", "duplication glitch", "clipping through walls", "boundary break", "game-breaking bug", "arbitrary code execution", "infinite money exploit", "glitch compilation", "MissingNo", "launch day bugs", "wall clip", "unused areas"],
+    "examples": ["What's hidden behind the walls of this level?", "Duplication exploit still works after the patch", "How players escaped the map nobody was meant to leave", "Off camera secrets the developers hid from you", "This bug lets you finish in under 3 minutes", "Unlimited money in 5 minutes before they fix it", "The funniest launch day bugs of the year", "Running arbitrary code using only a controller"]
+  },
+  {
+    "name": "case openings",
+    "aliases": ["case opening", "case unboxing", "loot box openings", "crate openings", "pack openings"],
+    "terms": ["CS2 case opening", "knife unboxing", "FC Ultimate Team packs", "TOTY pack", "loot boxes", "skin gambling site", "case battle", "trade up contract", "gold gold gold", "pack luck", "CS2 skins", "walkout animation"],
+    "examples": ["I opened 1,000 cases and got THIS", "My craziest pack luck ever - 3 TOTYs in one video", "$20,000 case battle against a viewer", "Unboxing a knife on the very first try?!", "Opening 500 crates until I get the rarest skin", "Profit or loss? 50 trade up contracts", "I packed a 97 rated icon and lost my mind", "Is it rigged? Testing 2,000 spins"]
+  },
+  {
+    "name": "cozy games",
+    "aliases": ["cosy games", "cozy gaming", "cozy game", "wholesome games", "relaxing games"],
+    "terms": ["Stardew Valley", "Animal Crossing New Horizons", "farming sim", "cozy Switch games", "island tour", "Disney Dreamlight Valley", "A Short Hike", "Spiritfarer", "Unpacking", "Wholesome Direct", "Fields of Mistria", "cozy game recommendations"],
+    "examples": ["My year 3 farm tour (every building decorated)", "20 relaxing Switch titles for rainy days", "Decorating my island for autumn - speed build", "Wholesome Direct: every announcement worth wishlisting", "I played this farming sim for 100 days and couldn't stop", "Low-stress games for when you're burnt out", "Is the new Animal Crossing update worth coming back for?", "Cozy games I can't stop playing this fall"]
+  },
+  {
+    "name": "platformers",
+    "aliases": ["platformer", "platform games", "platformer games", "platforming games"],
+    "terms": ["Super Mario Odyssey", "Celeste", "Donkey Kong Country", "Crash Bandicoot", "precision platformer", "3D platformer", "Kaizo Mario", "Super Mario Maker 2", "Astro Bot", "collectathon", "Rayman Legends", "Sonic the Hedgehog"],
+    "examples": ["Every 3D Mario ranked from worst to best", "This troll level took me 4,000 attempts", "Why Astro Bot is the best collectathon in 20 years", "Clearing the hardest Kaizo hack ever made", "Chapter 9 golden strawberry - finally, after 60 hours", "The rise and fall of the mascot platformer", "Sonic's best 2D levels, played back to back", "10 precision jumpers that will destroy your thumbs"]
+  },
+  {
+    "name": "sports games",
+    "aliases": ["sports video games", "sports gaming", "sports game", "sports sims"],
+    "terms": ["EA Sports FC", "Madden NFL", "NBA 2K", "Ultimate Team", "career mode", "MyCareer", "MLB The Show", "franchise mode", "Road to Glory", "player ratings reveal", "Pro Clubs", "eFootball"],
+    "examples": ["Rebuilding Wrexham into Champions League winners", "I reset my 99 overall build and here's why", "Franchise mode: relocating a team to London", "Top 100 player ratings revealed - who got robbed?", "Road to Glory #1: the free-to-play squad begins", "Best meta formation and custom tactics after the patch", "Is this year's Madden actually different?", "Division Rivals rage: scripting is real"]
+  },
+  {
+    "name": "open world games",
+    "aliases": ["open-world games", "open world game", "open world gaming", "open world video games"],
+    "terms": ["Grand Theft Auto V", "Red Dead Redemption 2", "Breath of the Wild", "Tears of the Kingdom", "free roam", "map size comparison", "Assassin's Creed", "Ghost of Tsushima", "Horizon Forbidden West", "open world exploration", "Rockstar Games", "open world map"],
+    "examples": ["25 insane details in Red Dead Redemption 2", "Biggest game maps ever, compared to scale", "I walked across the entire map without fast travel", "Why climbing towers ruined exploration", "Free roam chaos: surviving 5 stars for an hour", "The best open worlds to get lost in this year", "30 things you can do in Tears of the Kingdom nobody told you", "Does a bigger map actually make a better game?"]
+  },
+  {
+    "name": "puzzle games",
+    "aliases": ["puzzle video games", "puzzle gaming", "puzzle game", "brain teaser games"],
+    "terms": ["Portal 2", "The Witness", "Baba Is You", "classic Tetris", "escape room game", "sokoban", "Blue Prince", "Obra Dinn", "logic puzzle game", "Myst", "Zachtronics", "The Talos Principle"],
+    "examples": ["How classic Tetris players finally broke level 29", "This rule-bending brain teaser broke me in the best way", "Solving every laser room without hints", "I finally understood the last puzzle after 3 years", "10 mind-bending games for people who loved Portal", "Who was on the ship? Deducing all 60 fates", "The one room I couldn't solve - viewers explain", "Can you escape this room with only three objects?"]
+  },
+  {
+    "name": "game cutscenes",
+    "aliases": ["video game cutscenes", "all cutscenes", "game movies", "game movie", "cutscene movies"],
+    "terms": ["all cutscenes", "game movie", "full game movie", "cinematics only", "all endings", "all boss fights", "story mode cutscenes", "secret ending cutscene", "all cinematics", "all dialogue scenes", "cutscenes 4K 60fps", "full story no gameplay"],
+    "examples": ["All cutscenes in order - full story, no gameplay (4K 60fps)", "Every ending and secret scene, including the post-credits one", "The complete story as a 6-hour movie", "All boss intros and death scenes back to back", "Every romance scene with all four companions", "Final chapter and true ending, cinematics only", "All Joker scenes from the Arkham trilogy", "Game Movie: the full campaign with all dialogue choices"]
+  },
+  {
+    "name": "gaming setups",
+    "aliases": ["gaming setup", "setup tours", "gaming room tours", "desk setups", "battlestations"],
+    "terms": ["gaming room tour", "desk setup", "RGB lighting", "dual monitor setup", "gaming chair", "ultrawide monitor", "setup wars", "monitor arm", "gaming desk", "streaming setup", "setup makeover", "gaming mouse and keyboard"],
+    "examples": ["My dream gaming room tour 2026", "Rating my subscribers' setups (some are rough)", "$300 vs $3,000 desk: what do you actually get?", "Transforming my brother's messy bedroom into a battlestation", "The cleanest all-white desk I've ever built", "10 cheap accessories that upgrade any desk", "Is an OLED ultrawide worth it for gaming?", "Small room, big setup: making 8 square meters work"]
+  },
+  {
+    "name": "video game history",
+    "aliases": ["gaming history", "history of video games", "video game documentaries", "gaming documentaries", "game retrospectives"],
+    "terms": ["development hell", "console wars", "video game crash 1983", "game studio documentary", "making of documentary", "franchise retrospective", "cancelled games", "Noclip documentary", "Atari", "dead game franchises", "Sega vs Nintendo", "troubled development"],
+    "examples": ["The rise and fall of Sega's console empire", "What happened to the studio behind Guitar Hero?", "Six years in development hell: the full story", "How one terrible cartridge crashed an entire industry", "The making of Half-Life, told by the people who built it", "A complete retrospective of the Halo series (4 hours)", "10 cancelled sequels we will never get to play", "Why a failed Nintendo deal created the PlayStation"]
+  }
+]

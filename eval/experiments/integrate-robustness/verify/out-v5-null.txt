@@ -1,0 +1,16 @@
+null topics: 743 knowledge-base names (union of the integrator's three samples) × 215 videos
+all (as in lab/derive.mjs)            743 topics | card p99 2.79 p99.5 3.15 ≥2.75: 1.07% | card+channel p99 2.83 p99.5 3.16 ≥2.75: 1.16% | watch p99 2.95 p99.5 3.30 ≥2.75: 1.49% | watch+transcript p99 2.94 p99.5 3.40 ≥2.75: 1.27%
+cosine to every dev phrasing < 0.5    653 topics | card p99 2.63 p99.5 2.94 ≥2.75: 0.77% | card+channel p99 2.66 p99.5 2.95 ≥2.75: 0.83% | watch p99 2.79 p99.5 3.08 ≥2.75: 1.10% | watch+transcript p99 2.67 p99.5 3.14 ≥2.75: 0.88%
+< 0.4                                 543 topics | card p99 2.53 p99.5 2.81 ≥2.75: 0.59% | card+channel p99 2.56 p99.5 2.84 ≥2.75: 0.63% | watch p99 2.68 p99.5 2.96 ≥2.75: 0.85% | watch+transcript p99 2.49 p99.5 2.89 ≥2.75: 0.62%
+< 0.3                                 252 topics | card p99 2.43 p99.5 2.66 ≥2.75: 0.39% | card+channel p99 2.45 p99.5 2.69 ≥2.75: 0.41% | watch p99 2.52 p99.5 2.78 ≥2.75: 0.54% | watch+transcript p99 2.28 p99.5 2.57 ≥2.75: 0.36%
+< 0.2                                  25 topics | card p99 2.16 p99.5 2.39 ≥2.75: 0.11% | card+channel p99 2.19 p99.5 2.40 ≥2.75: 0.13% | watch p99 2.28 p99.5 2.50 ≥2.75: 0.30% | watch+transcript p99 2.13 p99.5 2.30 ≥2.75: 0.22%
+
+=== slider: the user moves tau; bands follow, TR_NEUTRAL / CH_BIAS / HANDICAP stay (PIPELINE.md §6) ===
+F1 at the moved threshold and persona accuracy; "no close call" = the same tier scored without the fetched evidence
+tau 2.00 | card+channel: F1  73.7 acc  94.4 shown   5.4 hidden   8.3 (no close call: F1  72.2 acc  94.2) | watch+transcript: F1  78.3 acc  95.6 shown   4.3 hidden   6.1 (no close call: F1  72.6 acc  93.6; neutral point moved with tau: F1  73.9 acc  94.2)
+tau 2.25 | card+channel: F1  79.5 acc  95.9 shown   4.5 hidden   9.4 (no close call: F1  77.2 acc  95.6) | watch+transcript: F1  83.3 acc  97.0 shown   3.3 hidden   6.5 (no close call: F1  79.3 acc  95.8; neutral point moved with tau: F1  80.6 acc  96.3)
+tau 2.50 | card+channel: F1  82.7 acc  96.9 shown   4.2 hidden  11.7 (no close call: F1  79.0 acc  96.4) | watch+transcript: F1  86.8 acc  97.7 shown   3.0 hidden   8.1 (no close call: F1  84.1 acc  97.0; neutral point moved with tau: F1  86.5 acc  97.7)
+tau 2.75 | card+channel: F1  83.6 acc  97.3 shown   3.8 hidden  16.7 (no close call: F1  80.5 acc  97.0) | watch+transcript: F1  88.7 acc  98.2 shown   2.8 hidden   8.8 (no close call: F1  86.4 acc  97.7; neutral point moved with tau: F1  88.7 acc  98.2)
+tau 3.00 | card+channel: F1  81.0 acc  97.3 shown   4.2 hidden  21.4 (no close call: F1  77.6 acc  96.8) | watch+transcript: F1  88.3 acc  98.3 shown   2.9 hidden  11.0 (no close call: F1  84.0 acc  97.8; neutral point moved with tau: F1  86.5 acc  98.2)
+tau 3.25 | card+channel: F1  75.4 acc  96.8 shown   4.9 hidden  27.3 (no close call: F1  72.4 acc  96.4) | watch+transcript: F1  84.9 acc  98.0 shown   3.4 hidden  15.2 (no close call: F1  79.7 acc  97.5; neutral point moved with tau: F1  81.3 acc  97.7)
+tau 3.50 | card+channel: F1  70.1 acc  96.3 shown   5.7 hidden  32.6 (no close call: F1  66.0 acc  95.7) | watch+transcript: F1  80.5 acc  97.5 shown   4.1 hidden  20.3 (no close call: F1  74.5 acc  96.9; neutral point moved with tau: F1  75.9 acc  97.0)

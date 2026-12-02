@@ -1,0 +1,11 @@
+crowd floor recomputed from §1: 0.372532 (shipped constant in the specification: 0.3725)
+median ceiling of the 1530 knowledge-base names: 0.2995 (CEILING_REF 0.30)
+card              7740 pairs, 0 through a close-call path | max |spec − final.mjs|: 1.60e-4 with CROWD_FLOOR 0.3725 literal (0 decisions differ), 8.87e-8 with the floor recomputed | worst: 3tLEyKCvrEI / spanish lessons: spec -0.00503 final.mjs -0.00487
+card+channel      7740 pairs, 507 through a close-call path | max |spec − final.mjs|: 1.60e-4 with CROWD_FLOOR 0.3725 literal (0 decisions differ), 8.87e-8 with the floor recomputed | worst: 3tLEyKCvrEI / spanish lessons: spec -0.00503 final.mjs -0.00487
+watch             7740 pairs, 0 through a close-call path | max |spec − final.mjs|: 1.60e-4 with CROWD_FLOOR 0.3725 literal (0 decisions differ), 8.68e-8 with the floor recomputed | worst: yvNpoXd3sRc / cryptocurrency: spec -0.35535 final.mjs -0.35520
+watch+transcript  7740 pairs, 349 through a close-call path | max |spec − final.mjs|: 2.40e-4 with CROWD_FLOOR 0.3725 literal (0 decisions differ), 1.20e-7 with the floor recomputed | worst: npH236HEC_w / bitcoin: spec 2.05014 final.mjs 2.05038
+watch+all         7740 pairs, 349 through a close-call path | max |spec − final.mjs|: 2.40e-4 with CROWD_FLOOR 0.3725 literal (0 decisions differ), 1.20e-7 with the floor recomputed | worst: npH236HEC_w / bitcoin: spec 2.05014 final.mjs 2.05038
+watch+comments    7740 pairs, 0 through a close-call path | max |spec − final.mjs|: 1.60e-4 with CROWD_FLOOR 0.3725 literal (0 decisions differ), 8.68e-8 with the floor recomputed | worst: yvNpoXd3sRc / cryptocurrency: spec -0.35535 final.mjs -0.35520
+watch+channel     7740 pairs, 0 through a close-call path | max |spec − final.mjs|: 1.60e-4 with CROWD_FLOOR 0.3725 literal (0 decisions differ), 8.68e-8 with the floor recomputed | worst: yvNpoXd3sRc / cryptocurrency: spec -0.35535 final.mjs -0.35520
+texts my recipes produced that final.mjs never embedded (recipe mismatches): 0
+topic sources: {"lexicon":15,"name only":10,"kb":11}; terms per phrasing mean 5.89, anchors mean 6.89

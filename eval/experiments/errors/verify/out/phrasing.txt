@@ -1,0 +1,42 @@
+(node:5898) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+--- phrasing index [0] (card family)
+baseline                                       card           mAP  89.5 mF1  82.8 cv  82.8 cvMulti  81.2 | pAcc  97.1 (A  97.1 B  97.1) shown   5.5 hidden  19.5 tau 2.85
+KB fallback only                               card           mAP  91.3 mF1  85.3 cv  84.1 cvMulti  83.7 | pAcc  97.5 (A  97.2 B  97.7) shown   4.1 hidden  15.4 tau 2.94
+channel prior only                             card+channel   mAP  91.8 mF1  84.6 cv  82.0 cvMulti  82.7 | pAcc  97.6 (A  97.5 B  97.6) shown   4.6 hidden  14.8 tau 3.26
+both (best.mjs)                                card+channel   mAP  93.3 mF1  86.9 cv  85.6 cvMulti  85.9 | pAcc  97.8 (A  97.8 B  97.9) shown   3.2 hidden  14.4 tau 3.04
+--- phrasing index [1] (card family)
+baseline                                       card           mAP  86.3 mF1  74.3 cv  70.9 cvMulti  71.5 | pAcc  96.3 (A  96.6 B  96.0) shown   7.1 hidden  23.8 tau 2.71
+KB fallback only                               card           mAP  89.3 mF1  79.8 cv  78.4 cvMulti  76.4 | pAcc  96.8 (A  96.7 B  96.9) shown   5.4 hidden  19.5 tau 3.11
+channel prior only                             card+channel   mAP  89.1 mF1  75.8 cv  73.4 cvMulti  72.2 | pAcc  96.8 (A  97.0 B  96.6) shown   7.7 hidden  20.7 tau 2.90
+both (best.mjs)                                card+channel   mAP  91.4 mF1  80.4 cv  80.9 cvMulti  78.4 | pAcc  96.4 (A  95.8 B  97.0) shown   6.2 hidden  17.3 tau 3.18
+--- phrasing index [2] (card family)
+baseline                                       card           mAP  85.1 mF1  74.0 cv  68.6 cvMulti  70.0 | pAcc  96.1 (A  95.8 B  96.3) shown   7.0 hidden  25.1 tau 2.30
+KB fallback only                               card           mAP  84.3 mF1  71.0 cv  69.5 cvMulti  66.5 | pAcc  94.9 (A  93.9 B  95.9) shown   8.5 hidden  26.2 tau 2.70
+channel prior only                             card+channel   mAP  87.4 mF1  78.1 cv  77.2 cvMulti  75.0 | pAcc  96.9 (A  96.7 B  97.2) shown   5.2 hidden  14.0 tau 2.47
+both (best.mjs)                                card+channel   mAP  87.2 mF1  73.4 cv  71.1 cvMulti  69.7 | pAcc  95.3 (A  94.5 B  96.2) shown   7.5 hidden  25.6 tau 3.04
+--- phrasing index [0,1,2] (card family)
+baseline                                       card           mAP  87.0 mF1  76.9 cv  73.8 cvMulti  74.6 | pAcc  96.5 (A  96.5 B  96.5) shown   6.1 hidden  22.7 tau 2.67
+KB fallback only                               card           mAP  88.3 mF1  78.1 cv  77.8 cvMulti  76.8 | pAcc  96.5 (A  96.3 B  96.8) shown   5.7 hidden  22.6 tau 3.03
+channel prior only                             card+channel   mAP  89.4 mF1  78.2 cv  76.4 cvMulti  76.4 | pAcc  96.6 (A  96.6 B  96.6) shown   6.0 hidden  20.2 tau 2.82
+both (best.mjs)                                card+channel   mAP  90.6 mF1  80.6 cv  80.5 cvMulti  79.0 | pAcc  96.9 (A  96.7 B  97.1) shown   5.4 hidden  19.3 tau 3.07
+--- phrasing index [0] (watch family)
+baseline                                       watch          mAP  93.9 mF1  85.8 cv  82.5 cvMulti  82.9 | pAcc  97.8 (A  97.8 B  97.8) shown   4.4 hidden   9.8 tau 3.32
+KB fallback only                               watch          mAP  96.2 mF1  89.0 cv  87.3 cvMulti  87.1 | pAcc  98.4 (A  98.5 B  98.2) shown   2.6 hidden   8.9 tau 3.31
+channel prior only                             watch+channel  mAP  93.9 mF1  86.9 cv  83.7 cvMulti  84.2 | pAcc  98.1 (A  98.4 B  97.8) shown   4.4 hidden  13.1 tau 3.39
+both (best.mjs)                                watch+channel  mAP  96.1 mF1  89.3 cv  87.7 cvMulti  87.5 | pAcc  98.3 (A  98.3 B  98.2) shown   2.8 hidden   9.9 tau 3.50
+--- phrasing index [1] (watch family)
+baseline                                       watch          mAP  92.8 mF1  77.3 cv  69.7 cvMulti  73.3 | pAcc  96.2 (A  95.9 B  96.6) shown   8.9 hidden  13.5 tau 2.41
+KB fallback only                               watch          mAP  94.5 mF1  84.2 cv  83.8 cvMulti  82.8 | pAcc  97.0 (A  96.8 B  97.1) shown   5.8 hidden  11.2 tau 3.43
+channel prior only                             watch+channel  mAP  93.5 mF1  77.4 cv  69.9 cvMulti  73.1 | pAcc  96.1 (A  95.8 B  96.4) shown   8.7 hidden  13.9 tau 2.65
+both (best.mjs)                                watch+channel  mAP  95.0 mF1  84.8 cv  84.4 cvMulti  83.1 | pAcc  96.8 (A  96.6 B  97.1) shown   5.0 hidden   9.8 tau 3.47
+--- phrasing index [2] (watch family)
+baseline                                       watch          mAP  88.2 mF1  76.5 cv  75.4 cvMulti  73.0 | pAcc  96.1 (A  95.8 B  96.3) shown   6.7 hidden  19.2 tau 2.47
+KB fallback only                               watch          mAP  87.7 mF1  74.2 cv  72.3 cvMulti  70.2 | pAcc  95.8 (A  95.1 B  96.5) shown   7.5 hidden  16.1 tau 3.03
+channel prior only                             watch+channel  mAP  88.6 mF1  77.9 cv  75.9 cvMulti  74.3 | pAcc  96.0 (A  95.7 B  96.2) shown   7.1 hidden  17.6 tau 2.50
+both (best.mjs)                                watch+channel  mAP  88.3 mF1  75.8 cv  74.9 cvMulti  72.0 | pAcc  95.7 (A  94.6 B  96.9) shown   7.2 hidden  15.0 tau 3.53
+--- phrasing index [0,1,2] (watch family)
+baseline                                       watch          mAP  91.6 mF1  78.8 cv  74.9 cvMulti  76.0 | pAcc  96.7 (A  96.6 B  96.9) shown   6.2 hidden  14.0 tau 2.80
+KB fallback only                               watch          mAP  92.8 mF1  82.2 cv  81.3 cvMulti  80.8 | pAcc  97.2 (A  97.0 B  97.3) shown   4.9 hidden  15.1 tau 3.31
+channel prior only                             watch+channel  mAP  92.0 mF1  79.6 cv  77.5 cvMulti  76.9 | pAcc  96.8 (A  96.6 B  97.0) shown   6.0 hidden  14.5 tau 2.88
+both (best.mjs)                                watch+channel  mAP  93.1 mF1  83.4 cv  82.0 cvMulti  82.0 | pAcc  97.6 (A  97.5 B  97.6) shown   4.3 hidden  12.8 tau 3.45

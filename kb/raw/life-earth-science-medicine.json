@@ -1,0 +1,302 @@
+[
+  {
+    "name": "chemistry",
+    "aliases": ["chem", "general chemistry", "gen chem", "chemistry class"],
+    "terms": ["periodic table", "stoichiometry", "covalent and ionic bonds", "molar mass", "acid-base titration", "redox reactions", "electron configuration", "Le Chatelier's principle", "chemical equilibrium", "balancing equations", "Lewis structures", "thermochemistry"],
+    "examples": ["Balancing chemical equations the easy way", "Why does the periodic table have that weird shape?", "Moles and molar mass: practice problems with answers", "Ionic vs covalent bonds in 8 minutes", "The element so reactive it explodes in air", "Acids, bases and pH: full unit recap", "How electrons really fill orbitals", "AP Chem equilibrium crash session before your exam"]
+  },
+  {
+    "name": "organic chemistry",
+    "aliases": ["orgo", "ochem", "organic chem", "o-chem"],
+    "terms": ["SN1 and SN2 reactions", "reaction mechanisms", "functional groups", "stereochemistry", "NMR spectroscopy", "arrow pushing", "alkenes and alkynes", "aromatic substitution", "chirality", "Grignard reagent", "carbonyl chemistry", "retrosynthesis"],
+    "examples": ["SN1 vs SN2: how to pick the right mechanism every time", "Reading an NMR spectrum step by step", "R and S configuration made painless", "Every functional group you need to memorize", "Why students fail orgo 2 (and how to pass)", "Electrophilic aromatic substitution: full walkthrough", "Arrow pushing for people who hate arrow pushing", "Synthesis problems: working backwards from the product"]
+  },
+  {
+    "name": "chemistry experiments",
+    "aliases": ["chem experiments", "chemistry demos", "chemistry demonstrations", "chemical experiments"],
+    "terms": ["elephant toothpaste", "thermite", "liquid nitrogen", "sodium in water", "gallium", "aqua regia", "piranha solution", "home lab synthesis", "NileRed", "cesium explosion", "ferrofluid", "luminol glow"],
+    "examples": ["Dropping a kilo of sodium into a lake", "Making the world's largest elephant toothpaste eruption", "What happens when gallium touches aluminum?", "Dissolving a gold ring in aqua regia", "I turned peanut butter into diamonds (sort of)", "Thermite vs a block of ice", "Extracting caffeine from energy drinks in my garage lab", "The most dangerous liquid I have ever handled"]
+  },
+  {
+    "name": "biology",
+    "aliases": ["bio", "life science", "general biology", "biology class"],
+    "terms": ["mitosis and meiosis", "photosynthesis", "cellular respiration", "mitochondria", "cell membrane", "protein synthesis", "organelles", "Krebs cycle", "prokaryotes and eukaryotes", "osmosis and diffusion", "taxonomy and classification", "homeostasis"],
+    "examples": ["Mitosis vs meiosis: the side by side comparison", "How a single cell makes a protein", "Photosynthesis in under 10 minutes", "A tour inside a living cell", "The Krebs cycle finally makes sense", "Why are mitochondria the powerhouse, really?", "Domains and kingdoms: how we sort every living thing", "AP Bio unit 3 in one sitting"]
+  },
+  {
+    "name": "biochemistry",
+    "aliases": ["biochem", "biological chemistry", "biochemistry class"],
+    "terms": ["amino acids", "glycolysis", "enzyme kinetics", "Michaelis-Menten", "protein folding", "electron transport chain", "metabolic pathways", "gluconeogenesis", "AlphaFold", "beta oxidation", "Lineweaver-Burk plot", "peptide bonds"],
+    "examples": ["Memorize all 20 amino acids in 15 minutes", "Glycolysis step by step with every enzyme", "Michaelis-Menten kinetics without the headache", "How AlphaFold cracked protein folding", "Competitive vs noncompetitive inhibition on a graph", "Where the ATP really comes from: the electron transport chain", "Fatty acid breakdown: beta oxidation walkthrough", "Biochem for the MCAT: high-yield metabolism review"]
+  },
+  {
+    "name": "genetics",
+    "aliases": ["genomics", "heredity", "DNA and genes", "human genetics"],
+    "terms": ["CRISPR", "gene editing", "Punnett square", "DNA sequencing", "epigenetics", "Mendelian inheritance", "chromosomes", "gene mutations", "gene expression", "human genome", "dominant and recessive alleles", "ancestry DNA test"],
+    "examples": ["CRISPR in plain English: cutting and pasting genes", "How to solve dihybrid Punnett square problems", "What your ancestry test is not telling you", "Epigenetics: can trauma be inherited?", "Why two brown-eyed parents can have a blue-eyed child", "One wrong letter: how a single mutation causes sickle cell", "The first gene-edited babies: what went wrong", "How scientists read an entire genome in a day"]
+  },
+  {
+    "name": "evolution",
+    "aliases": ["evolutionary biology", "theory of evolution", "Darwinism", "Darwinian evolution"],
+    "terms": ["Charles Darwin", "natural selection", "common ancestor", "speciation", "human origins", "convergent evolution", "phylogenetic tree", "genetic drift", "transitional fossils", "Homo erectus", "Neanderthals", "sexual selection"],
+    "examples": ["Why crabs keep evolving over and over again", "Did humans really come from apes? The actual answer", "How whales walked back into the sea", "The eye is not too complex to have evolved", "Meet the Neanderthals: our closest lost relatives", "Speciation: how one species splits into two", "7 leftover body parts you no longer need", "Why peacocks have such ridiculous tails"]
+  },
+  {
+    "name": "botany",
+    "aliases": ["plant biology", "plant science", "plants", "plant life"],
+    "terms": ["carnivorous plants", "xylem and phloem", "pollination", "seed dispersal", "mycorrhizal network", "auxin plant hormones", "angiosperms", "Venus flytrap", "stomata", "mosses and ferns", "germination time-lapse", "plant taxonomy"],
+    "examples": ["How a Venus flytrap counts to five", "Do trees really talk to each other through fungi?", "Bean seed sprouting: 25 days in 2 minutes", "How water climbs 100 meters up a redwood", "The corpse flower blooms once a decade (and it reeks)", "Flower anatomy: stamens, pistils and pollination", "Why leaves change color in autumn", "The weirdest plants on Earth, ranked by a botanist"]
+  },
+  {
+    "name": "microbiology",
+    "aliases": ["microbes", "microorganisms", "bacteriology", "microscopic life"],
+    "terms": ["gram stain", "bacteria", "bacteriophage", "antibiotic resistance", "agar plate", "tardigrade", "pond water microscope", "biofilm", "E. coli", "gut microbiome", "protists", "archaea"],
+    "examples": ["Gram positive vs gram negative: staining walkthrough", "I looked at pond water under a microscope for a month", "Phages: the viruses that hunt bacteria", "How superbugs outsmart our antibiotics", "What actually lives on your phone screen?", "Tardigrades are tougher than you think", "The trillions of bacteria running your gut", "Streak plate technique for lab practicals"]
+  },
+  {
+    "name": "neuroscience",
+    "aliases": ["brain science", "neurobiology", "the brain", "neuro"],
+    "terms": ["neurons", "synapse", "dopamine pathways", "neuroplasticity", "prefrontal cortex", "action potential", "amygdala", "hippocampus", "neurotransmitters", "fMRI", "optogenetics", "brain-computer interface"],
+    "examples": ["How a neuron fires: the action potential animated", "What dopamine actually does (it is not pleasure)", "Can adults really rewire their brains?", "Where does a memory live?", "The man who lost his hippocampus", "Why we still cannot explain consciousness", "What an fMRI scan can and cannot show", "Split brain patients and the two selves problem"]
+  },
+  {
+    "name": "human anatomy",
+    "aliases": ["anatomy", "anatomy and physiology", "A&P", "human body", "physiology"],
+    "terms": ["skeletal system", "muscle origins and insertions", "cranial nerves", "cardiovascular system", "cadaver dissection", "brachial plexus", "nephron", "digestive tract", "heart chambers", "endocrine glands", "bones of the skull", "respiratory system"],
+    "examples": ["All 12 cranial nerves with a mnemonic that sticks", "Blood flow through the heart in 5 minutes", "What is inside a real human knee?", "Brachial plexus drawn from scratch", "How your kidneys filter 180 liters a day", "Every bone in the hand, labeled", "What happens to food after you swallow it", "A&P 1 lab practical review: muscles of the arm"]
+  },
+  {
+    "name": "immune system",
+    "aliases": ["immunology", "immunity", "the immune system", "immune response"],
+    "terms": ["T and B cells", "antibodies", "macrophages", "innate and adaptive immunity", "cytokine storm", "white blood cells", "autoimmunity", "MHC molecules", "histamine and allergies", "lymph nodes", "complement system", "natural killer cells"],
+    "examples": ["Your body's army: what happens when a germ gets in", "Antibodies vs T cells: who does what?", "Why do allergies exist at all?", "Innate vs adaptive immunity for exam day", "When your defenses attack you: lupus and autoimmunity", "A macrophage eats a bacterium (real microscope footage)", "Can you really boost your immunity? What the science says", "What a fever is really doing to invaders"]
+  },
+  {
+    "name": "medicine",
+    "aliases": ["medical science", "clinical medicine", "medical", "medical topics"],
+    "terms": ["pathophysiology", "differential diagnosis", "ECG interpretation", "internal medicine", "cardiology", "clinical trials", "autoimmune disease", "hypertension", "sepsis", "blood test results", "atrial fibrillation", "kidney failure"],
+    "examples": ["How doctors read an ECG in 60 seconds", "What your blood test results really mean", "Heart attack vs cardiac arrest: the difference", "Why autoimmune diseases are rising", "A patient came in with chest pain. Here is the workup", "Sepsis: the killer most people never recognize", "High blood pressure: what is happening inside your arteries", "How a clinical trial decides if a drug works"]
+  },
+  {
+    "name": "medical school",
+    "aliases": ["med school", "med student", "premed", "medical student life"],
+    "terms": ["USMLE Step 1", "MCAT prep", "residency match", "Anki decks", "clinical rotations", "white coat ceremony", "med school application", "First Aid book", "shelf exams", "Step 2 CK", "AMCAS", "intern year"],
+    "examples": ["How I scored 520 on the MCAT while working full time", "A day on my surgery rotation (4 am wake up)", "Match Day reaction: where am I going for residency?", "My Anki settings for Step 1", "Is becoming a doctor still worth the debt?", "First week of M1: what nobody warned me about", "Ranking every specialty by lifestyle and pay", "Reading my personal statement that got 12 interviews"]
+  },
+  {
+    "name": "nursing",
+    "aliases": ["nursing school", "nurse", "RN", "nurse life", "registered nurse"],
+    "terms": ["NCLEX", "nursing student", "med-surg", "ICU nurse", "nursing care plans", "nursing clinicals", "travel nurse", "nursing fundamentals", "IV insertion", "new grad RN", "BSN program", "head-to-toe assessment"],
+    "examples": ["NCLEX practice questions with rationales", "12 hour night shift in the ICU: come with me", "How I passed med-surg without crying (much)", "Starting an IV on the first try", "Travel nurse pay breakdown: what I actually take home", "Fluid and electrolytes made simple for students", "New grad RN: my first code blue", "Head-to-toe assessment demo for clinical checkoffs"]
+  },
+  {
+    "name": "pharmacology",
+    "aliases": ["pharm", "pharmacology review", "drugs and medications", "medications"],
+    "terms": ["mechanism of action", "pharmacokinetics", "beta blockers", "antibiotic classes", "statins", "SSRIs", "opioids", "drug interactions", "drug half-life", "ACE inhibitors", "dosage calculations", "GLP-1 agonists"],
+    "examples": ["Beta blockers: how they slow your heart", "Antibiotic classes in 7 minutes with mnemonics", "How Ozempic works inside the body", "Why you should never mix these two medications", "What an SSRI does to your brain week by week", "Drug suffixes every student should memorize", "Dosage calc practice: 10 problems worked out", "How ibuprofen knows where the pain is"]
+  },
+  {
+    "name": "surgery",
+    "aliases": ["surgeon", "surgical procedures", "surgical operations", "operating room"],
+    "terms": ["laparoscopic", "open heart surgery", "organ transplant", "robotic surgery", "suturing technique", "general anesthesia", "gallbladder removal", "da Vinci robot", "appendectomy", "neurosurgery", "orthopedic surgery", "surgical residency"],
+    "examples": ["Inside a 10 hour brain tumor removal", "How a heart transplant is performed, step by step", "Suturing basics: simple interrupted stitch", "What happens to you under general anesthesia?", "A robot just removed this gallbladder", "Total knee replacement, animated", "Surgeon answers: what if you wake up mid operation?", "Day in the life of a trauma surgeon on call"]
+  },
+  {
+    "name": "plastic surgery",
+    "aliases": ["cosmetic surgery", "plastic surgeon", "cosmetic procedures", "aesthetic surgery"],
+    "terms": ["rhinoplasty", "BBL", "deep plane facelift", "breast augmentation", "buccal fat removal", "Botox and fillers", "liposuction", "blepharoplasty", "tummy tuck", "celebrity surgery analysis", "mommy makeover", "botched procedures"],
+    "examples": ["Surgeon analyzes what this actress really had done", "My nose job recovery: day 1 to day 30", "Why the BBL is the deadliest cosmetic operation", "Deep plane facelift at 45: was it worth $60k?", "Botched abroad: fixing a cheap overseas tummy tuck", "Dissolving all my filler after 8 years", "Buccal fat removal regret: 3 years later", "Lower blepharoplasty explained with real results"]
+  },
+  {
+    "name": "emergency medicine",
+    "aliases": ["ER", "emergency room", "emergency department", "ER medicine"],
+    "terms": ["paramedic", "EMT", "ambulance ride along", "trauma bay", "triage", "intubation", "ACLS", "Narcan overdose", "gunshot wound", "level 1 trauma center", "cardiac arrest call", "ER physician"],
+    "examples": ["Ride along with a big city paramedic crew", "ER doctor explains the 5 things that will kill you first", "What triage nurses are deciding when you walk in", "24 hours inside a level 1 trauma center", "Paramedic POV: cardiac arrest call from dispatch to hospital", "How we intubate a crashing patient", "EMT school: what the first month is really like", "The overnight shift that almost made me quit the ER"]
+  },
+  {
+    "name": "first aid",
+    "aliases": ["first aid training", "emergency first aid", "basic first aid", "first aid skills"],
+    "terms": ["CPR", "Heimlich maneuver", "AED", "tourniquet", "recovery position", "wound packing", "EpiPen", "Stop the Bleed", "burn treatment", "infant choking", "wilderness first aid", "trauma kit"],
+    "examples": ["How to do CPR correctly: updated guidelines", "Someone is choking. Do exactly this", "How to pack a wound and apply a tourniquet", "What to keep in a trauma kit for your car", "Using an AED: it talks you through every step", "Treating a burn: 5 mistakes that make it worse", "Baby not breathing? Infant CPR step by step", "Snake bite in the backcountry: what actually helps"]
+  },
+  {
+    "name": "dentistry",
+    "aliases": ["dentist", "dental", "dental care", "oral health", "teeth"],
+    "terms": ["root canal", "wisdom teeth removal", "cavity filling", "dental implants", "tartar removal", "braces and Invisalign", "veneers", "dental school", "tooth extraction", "gum disease", "dental hygienist", "teeth whitening"],
+    "examples": ["Root canal start to finish: is it really that bad?", "10 years of tartar scraped off in one visit", "Getting all four wisdom teeth out: my recovery week", "Veneers gone wrong: what they do not tell you", "Dentist ranks toothpastes from worst to best", "How a cavity forms, animated", "Braces timelapse: 2 years in 60 seconds", "Implant vs bridge: which should you choose?"]
+  },
+  {
+    "name": "cancer",
+    "aliases": ["oncology", "cancer research", "cancer biology", "tumors"],
+    "terms": ["chemotherapy", "immunotherapy", "metastasis", "CAR-T cell therapy", "biopsy", "radiation therapy", "oncologist", "carcinogens", "leukemia", "breast cancer screening", "remission", "tumor suppressor genes"],
+    "examples": ["How one cell turns into a tumor", "Chemo explained: why it makes your hair fall out", "CAR-T: reprogramming immune cells to hunt leukemia", "Why are more young adults getting colon cancer?", "My stage 3 diagnosis at 29: the first symptoms I ignored", "What metastasis looks like inside the body", "Mammogram, MRI or ultrasound: which screening do you need?", "Are we actually close to a cure?"]
+  },
+  {
+    "name": "diabetes",
+    "aliases": ["diabetic", "diabetes mellitus", "blood sugar", "diabetes management"],
+    "terms": ["insulin resistance", "continuous glucose monitor", "A1C", "insulin pump", "prediabetes", "metformin", "hypoglycemia", "glucose spike", "type 2 diabetes", "ketoacidosis", "carb counting", "Dexcom"],
+    "examples": ["What insulin resistance is doing to your cells", "I wore a glucose monitor for 30 days: what I learned", "Lowering your A1C: what the evidence says", "Type 1 vs type 2: they are not the same disease", "Prediabetes warning signs most people miss", "How metformin works", "What a low blood sugar episode feels like", "Setting up my new insulin pump: a day with T1D"]
+  },
+  {
+    "name": "infectious diseases",
+    "aliases": ["infectious disease", "contagious diseases", "communicable diseases", "disease outbreaks", "epidemics"],
+    "terms": ["bird flu H5N1", "Ebola", "measles outbreak", "zoonotic spillover", "tuberculosis", "malaria", "prions", "bubonic plague", "cholera", "rabies", "virology", "epidemiology"],
+    "examples": ["How a virus hijacks your cells", "Is bird flu the next pandemic?", "The Black Death: how plague killed half of Europe", "Why measles is coming back", "Rabies: the deadliest virus you can catch", "Prions: the infectious proteins that cannot be killed", "Tracking an outbreak back to patient zero", "Why tuberculosis still kills a million people a year"]
+  },
+  {
+    "name": "COVID-19",
+    "aliases": ["covid", "coronavirus", "covid 19", "SARS-CoV-2", "covid pandemic"],
+    "terms": ["long COVID", "covid lockdowns", "Omicron variant", "PCR test", "mask mandates", "Wuhan lab leak", "Paxlovid", "spike protein", "rapid antigen test", "covid booster", "Fauci", "new covid variant"],
+    "examples": ["New variant spreading fast: what we know so far", "Long haulers: why some people never fully recovered", "Lab leak or wet market? Weighing the evidence", "Do masks work? Reviewing the studies", "What the 2020 lockdowns actually accomplished", "Tested positive again: my symptoms day by day", "Should you get this fall's updated booster?", "How the spike protein gets into your cells"]
+  },
+  {
+    "name": "vaccines",
+    "aliases": ["vaccine", "vaccination", "vaccinations", "immunization"],
+    "terms": ["mRNA vaccine", "herd immunity", "booster shot", "polio vaccine", "adjuvants", "MMR", "vaccine side effects", "smallpox eradication", "flu shot", "HPV vaccine", "immunization schedule", "anti-vaxxers"],
+    "examples": ["How mRNA shots teach your body to fight", "How we wiped smallpox off the planet", "Do you really need a flu shot every year?", "The childhood immunization schedule, explained by a pediatrician", "Why some shots need boosters and others last for life", "What herd immunity actually requires", "Pediatrician answers the top 10 parent worries about the MMR", "Inside the factory that makes 500 million doses a year"]
+  },
+  {
+    "name": "rare diseases",
+    "aliases": ["rare conditions", "rare disorders", "rare genetic disorders", "orphan diseases", "medical mysteries"],
+    "terms": ["fatal familial insomnia", "progeria", "Ehlers-Danlos syndrome", "fibrodysplasia ossificans", "congenital insensitivity to pain", "Huntington's disease", "alien hand syndrome", "harlequin ichthyosis", "hypertrichosis", "undiagnosed illness", "diagnostic odyssey", "rare genetic disorder"],
+    "examples": ["The family that cannot sleep until it kills them", "The girl whose muscles are turning to bone", "Doctors missed it for 9 years: my diagnosis journey", "What it is like to never feel pain", "Aging 8 times faster: living with progeria", "Her hand has a mind of its own: alien hand syndrome", "Why this family's disorder took 40 years to name", "10 conditions so uncommon they have fewer than 100 patients"]
+  },
+  {
+    "name": "pimple popping",
+    "aliases": ["zit popping", "popping videos", "pimple extractions", "blackhead popping", "cyst popping"],
+    "terms": ["Dr. Pimple Popper", "blackheads", "sebaceous cyst", "lipoma removal", "abscess drainage", "comedone extractor", "ingrown hair removal", "dilated pore of Winer", "earwax removal", "ingrown toenail removal", "tonsil stones", "satisfying extractions"],
+    "examples": ["Giant cyst on the back finally drained", "20 year old blackhead comes out in one piece", "Massive lipoma squeezed out whole", "Most satisfying extractions of the month", "Deep ingrown hair removal compilation", "Impacted earwax removal: he could not hear for a year", "Nose pores cleaned out up close", "This abscess had been growing for 6 months"]
+  },
+  {
+    "name": "chiropractor",
+    "aliases": ["chiropractic", "chiropractic adjustments", "back cracking", "chiropractor cracks", "bone cracking"],
+    "terms": ["neck crack", "Y-strap adjustment", "full body adjustment", "spinal decompression", "loud cracks", "ring dinger", "Gonstead technique", "scoliosis adjustment", "ASMR cracking", "first time adjustment", "jaw adjustment", "bone setting"],
+    "examples": ["LOUDEST cracks of the year compilation", "Her first time getting the Y-strap (she screamed)", "Powerlifter gets full body adjustment after 10 years of pain", "Fixing a stuck neck in one pop", "Unbelievable relief for severe scoliosis", "The ring dinger: full spine decompression", "Construction worker has not been cracked in 20 years", "Is this even safe? Doctor watches viral neck cracks"]
+  },
+  {
+    "name": "alternative medicine",
+    "aliases": ["alt medicine", "holistic medicine", "natural remedies", "natural healing", "complementary medicine"],
+    "terms": ["homeopathy", "detox cleanse", "essential oils", "herbal remedies", "parasite cleanse", "acupuncture", "Ayurveda", "naturopath", "big pharma coverup", "miracle cure", "castor oil", "colloidal silver"],
+    "examples": ["Doctors do not want you to know this one root", "I did a parasite cleanse for 14 days", "Heal your thyroid naturally without medication", "Castor oil in the belly button: what happens next", "The ancient herb that melts inflammation overnight", "Does homeopathy do anything? A pharmacist checks", "Why I quit my prescriptions for essential oils", "7 kitchen cures your grandmother swore by"]
+  },
+  {
+    "name": "doctor reacts",
+    "aliases": ["doctors react", "doctor reaction videos", "real doctor reacts", "medical reactions"],
+    "terms": ["Doctor Mike", "Grey's Anatomy scenes", "medical memes", "House MD accuracy", "ER nurse reacts", "TikTok health myths", "The Good Doctor", "medical drama review", "surgeon rates scenes", "debunking health trends", "Scrubs accuracy", "paramedic reacts"],
+    "examples": ["Real surgeon rates TV operating room scenes", "ER physician watches the craziest episode of House", "Debunking the worst health advice on TikTok", "Is The Pitt the most accurate hospital show ever?", "Nurse loses it at Grey's Anatomy CPR", "Medical memes that are a little too true", "Paramedic breaks down movie injuries: could you survive?", "Responding to your wildest medical comments"]
+  },
+  {
+    "name": "geology",
+    "aliases": ["earth science", "geoscience", "rocks and minerals", "geological science"],
+    "terms": ["plate tectonics", "igneous and metamorphic rock", "sedimentary layers", "rock cycle", "mineral identification", "stratigraphy", "geologic time scale", "continental drift", "Grand Canyon formation", "mountain building", "crystals and geodes", "Pangaea"],
+    "examples": ["How the Grand Canyon was carved", "Reading rock layers like a history book", "What was Earth like when all continents were one?", "The rock cycle in 6 minutes", "Cracking open a 50 pound geode", "Why are the Himalayas still growing?", "Identifying 12 common minerals in the field", "What is actually at the center of the Earth?"]
+  },
+  {
+    "name": "volcanoes",
+    "aliases": ["volcano", "volcanic eruptions", "volcanology", "eruptions"],
+    "terms": ["lava flow", "Yellowstone supervolcano", "pyroclastic flow", "Kilauea", "Mount St. Helens", "Iceland eruption", "caldera", "magma", "ash cloud", "Mount Etna", "Pompeii and Vesuvius", "Campi Flegrei"],
+    "examples": ["Lava fountains 300 meters high in Iceland last night", "What happens if Yellowstone erupts tomorrow?", "The day Mount St. Helens blew its side off", "Drone flies straight into an active crater", "How Vesuvius buried Pompeii in 18 hours", "Kilauea update: new fissure opens", "Pyroclastic flows: faster than you can run", "The sleeping giant under Naples is waking up"]
+  },
+  {
+    "name": "earthquakes",
+    "aliases": ["earthquake", "seismology", "quakes", "seismic activity"],
+    "terms": ["San Andreas Fault", "Richter scale", "Cascadia subduction zone", "seismic waves", "aftershocks", "tsunami warning", "epicenter", "USGS earthquake map", "the Big One", "liquefaction", "2011 Tohoku", "seismograph"],
+    "examples": ["Magnitude 7.4 strikes off the coast: what we know", "The Big One: when will California rupture?", "Why Cascadia could be worse than San Andreas", "How a tsunami crosses an entire ocean", "CCTV captures the moment the ground split", "P waves and S waves: how we locate an epicenter", "What soil liquefaction does to a city", "Can we ever predict the next one?"]
+  },
+  {
+    "name": "weather",
+    "aliases": ["meteorology", "weather forecast", "weather forecasting", "weather science"],
+    "terms": ["jet stream", "cold front", "polar vortex", "El Nino", "Doppler radar", "atmospheric pressure", "cloud types", "blizzard", "heat dome", "forecast models", "thunderstorm formation", "National Weather Service"],
+    "examples": ["Polar vortex collapse: brutal cold heading south", "How to read a radar map like a meteorologist", "Why the jet stream is behaving strangely this winter", "Every cloud type and what it means", "El Nino is back. Here is your winter outlook", "Major snowstorm to slam the Northeast this weekend", "What makes thunder so loud?", "GFS vs Euro: which model should you trust?"]
+  },
+  {
+    "name": "tornadoes",
+    "aliases": ["tornado", "twisters", "storm chasing", "storm chasers", "tornado chasing"],
+    "terms": ["EF5 tornado", "supercell", "Tornado Alley", "wedge tornado", "Reed Timmer", "hail core", "tornado intercept", "mesocyclone", "tornado warning", "Dominator vehicle", "Joplin 2011", "tornado outbreak"],
+    "examples": ["We drove straight into a mile wide wedge", "Violent EF4 intercept in Oklahoma: full chase", "The Joplin disaster minute by minute", "Baseball size hail destroys our windshield", "How a supercell gives birth to a twister", "Inside the vortex: probe footage from an armored truck", "LIVE: severe outbreak across the Plains, chasers on the ground", "Why Dixie Alley is now deadlier than the Great Plains"]
+  },
+  {
+    "name": "hurricanes",
+    "aliases": ["hurricane", "tropical cyclones", "typhoons", "cyclones", "tropical storms"],
+    "terms": ["Category 5", "storm surge", "National Hurricane Center", "eyewall", "spaghetti models", "hurricane landfall", "hurricane hunters", "rapid intensification", "Hurricane Katrina", "tropical depression", "cone of uncertainty", "Saffir-Simpson scale"],
+    "examples": ["Category 5 monster takes aim at the Gulf Coast", "Flying through the eyewall with the hurricane hunters", "Storm surge: the part that actually kills", "Tropical update: two systems to watch in the Atlantic", "What went wrong during Katrina", "Why storms are intensifying faster than ever", "Landfall LIVE: 150 mph winds on the coast", "How to read spaghetti models without panicking"]
+  },
+  {
+    "name": "wildfires",
+    "aliases": ["wildfire", "forest fires", "bushfires", "wildland fires"],
+    "terms": ["Cal Fire", "firenado", "fire containment", "air tanker drop", "Santa Ana winds", "hotshot crew", "prescribed burn", "Paradise Camp Fire", "red flag warning", "wildland firefighter", "Lahaina fire", "megafire"],
+    "examples": ["Evacuating as flames crest the ridge behind our house", "How hotshot crews dig a fire line with hand tools", "The town of Paradise burned in four hours", "DC-10 tanker drops retardant right over the camera", "Why the West burns worse every decade", "Santa Ana winds return: red flag warnings across SoCal", "Prescribed burns: fighting fire with fire", "Firenado filmed from a fire engine near Redding"]
+  },
+  {
+    "name": "natural disasters",
+    "aliases": ["natural catastrophes", "disaster footage", "extreme weather footage", "disasters caught on camera", "natural disaster compilation"],
+    "terms": ["flash flood footage", "landslide", "mudslide", "mega tsunami", "avalanche", "sinkhole", "dam collapse", "deadliest natural disasters", "mother nature angry", "apocalyptic scenes", "hailstorm damage", "disaster compilation"],
+    "examples": ["Mother nature got angry: 50 moments caught on camera", "Entire hillside collapses onto highway", "Flash flood sweeps cars away in seconds", "Giant hailstones smash through car roofs in minutes", "The 10 deadliest disasters in recorded history", "Sinkhole swallows a street in broad daylight", "Skiers outrun a massive avalanche", "The world is shaking! Chaos across 3 countries this week"]
+  },
+  {
+    "name": "climate change",
+    "aliases": ["global warming", "climate crisis", "climate science", "climate"],
+    "terms": ["carbon emissions", "greenhouse gases", "sea level rise", "melting ice sheets", "IPCC report", "1.5 degrees", "net zero", "carbon capture", "permafrost thaw", "AMOC collapse", "Paris Agreement", "tipping points"],
+    "examples": ["What 2 degrees of warming really looks like", "The Atlantic current that could shut down this century", "Is it already too late? A scientist answers honestly", "Why Antarctica's doomsday glacier matters", "CO2 and temperature: 800,000 years of ice core data", "Carbon capture: solution or distraction?", "Which cities will be underwater by 2100?", "Answering the 10 most common skeptic arguments"]
+  },
+  {
+    "name": "oceanography",
+    "aliases": ["ocean science", "the ocean", "oceans", "marine science"],
+    "terms": ["ocean currents", "Gulf Stream", "thermohaline circulation", "ocean tides", "rogue waves", "ocean acidification", "upwelling", "seafloor mapping", "mid-ocean ridge", "ocean gyres", "salinity", "tidal bore"],
+    "examples": ["Why the sea rises and falls twice a day", "The Gulf Stream: the river inside the Atlantic", "Rogue waves were a myth until one hit an oil rig", "How we map a seafloor nobody has ever seen", "Why is the sea salty when rivers are not?", "The great garbage patch and the gyre that traps it", "Ocean acidification in 6 minutes", "What would happen if the currents stopped?"]
+  },
+  {
+    "name": "deep sea",
+    "aliases": ["deep ocean", "deep sea creatures", "deep sea exploration", "ocean depths"],
+    "terms": ["Mariana Trench", "hydrothermal vents", "ROV dive", "bioluminescence", "anglerfish", "giant squid", "abyssal zone", "deep sea gigantism", "Challenger Deep", "submersible", "midnight zone", "whale fall"],
+    "examples": ["What lives at the bottom of the Mariana Trench?", "ROV finds something nobody can identify at 4,000 meters", "Every ocean layer explained, from surface to abyss", "The first ever footage of a living giant squid", "A dead whale feeds an entire city on the seabed", "Creatures that make their own light", "Black smokers: life without sunlight", "How deep can a human really go?"]
+  },
+  {
+    "name": "marine biology",
+    "aliases": ["sea life", "ocean animals", "marine life", "sea creatures", "ocean life"],
+    "terms": ["coral reef", "great white shark", "orcas", "octopus intelligence", "whale migration", "sea turtles", "coral bleaching", "plankton", "jellyfish", "kelp forest", "dolphin behavior", "tide pools"],
+    "examples": ["Why orcas are sinking yachts", "An octopus solves a puzzle in 40 seconds", "Great Barrier Reef: what bleaching looks like up close", "Tagging a 16 foot great white", "The secret life of a kelp forest", "How humpbacks sing across an entire ocean", "Tide pool walk: 15 animals in one hour", "The jellyfish that might live forever"]
+  },
+  {
+    "name": "dinosaurs",
+    "aliases": ["dinosaur", "dinos", "dinosaur facts", "dinosaur science"],
+    "terms": ["Tyrannosaurus rex", "Spinosaurus", "Velociraptor", "Triceratops", "sauropods", "Cretaceous", "Jurassic period", "feathered theropods", "Giganotosaurus", "Chicxulub impact", "Prehistoric Planet", "Jurassic Park accuracy"],
+    "examples": ["T. rex was even scarier than the movies showed", "Spinosaurus keeps changing: the latest reconstruction", "The last day of the Cretaceous, hour by hour", "Did raptors really hunt in packs?", "How big could a sauropod get before collapsing?", "Ranking every Jurassic Park creature by accuracy", "Which ones had feathers? The current evidence", "The biggest predator ever to walk on land"]
+  },
+  {
+    "name": "paleontology",
+    "aliases": ["palaeontology", "fossils", "prehistoric life", "prehistoric animals"],
+    "terms": ["megalodon", "woolly mammoth", "Cambrian explosion", "trilobites", "fossil dig", "mass extinction", "Ice Age megafauna", "saber-toothed cat", "Permian extinction", "amber fossils", "La Brea Tar Pits", "fossil preparation"],
+    "examples": ["Megalodon: what really killed the giant shark", "Unearthing a mammoth tusk from frozen ground", "The Great Dying: when 90 percent of life vanished", "Weird wonders of the Cambrian seas", "Fossil hunting on the beach: I found a huge tooth", "Giant sloths, terror birds and other Ice Age beasts", "A 99 million year old tail trapped in amber", "Cleaning a trilobite out of solid rock"]
+  },
+  {
+    "name": "ecology",
+    "aliases": ["ecosystems", "environmental science", "ecology and conservation", "conservation biology"],
+    "terms": ["keystone species", "invasive species", "rewilding", "food web", "habitat loss", "trophic cascade", "endangered species", "Yellowstone wolves", "deforestation", "pollinator decline", "wetland restoration", "carrying capacity"],
+    "examples": ["How wolves changed the rivers of Yellowstone", "The invasive python problem eating the Everglades", "Bringing beavers back fixed this dry valley", "What happens if all the bees disappear?", "Food webs and energy pyramids for APES students", "The Amazon is nearing a point of no return", "Rewilding Europe: bison return after 6,000 years", "5 species saved from the brink of extinction"]
+  },
+  {
+    "name": "renewable energy",
+    "aliases": ["clean energy", "green energy", "renewables", "renewable power"],
+    "terms": ["solar panels", "wind turbines", "grid-scale batteries", "offshore wind", "hydropower", "geothermal", "green hydrogen", "perovskite solar cells", "energy storage", "heat pumps", "pumped hydro", "sodium-ion batteries"],
+    "examples": ["Why solar got 90 percent cheaper in a decade", "The giant battery that saved a state's power grid", "Are perovskite cells finally ready?", "How offshore turbines are installed in open sea", "Green hydrogen: hype or the missing piece?", "Enhanced geothermal could power everything", "What happens when the sun is not shining?", "Sodium-ion vs lithium: the storage race"]
+  },
+  {
+    "name": "nuclear energy",
+    "aliases": ["nuclear power", "nuclear reactors", "atomic energy", "nuclear power plants"],
+    "terms": ["Chernobyl", "Fukushima", "small modular reactors", "uranium enrichment", "fusion reactor", "ITER tokamak", "nuclear waste storage", "thorium", "reactor meltdown", "fission chain reaction", "Three Mile Island", "control rods"],
+    "examples": ["Chernobyl: what happened in reactor 4, second by second", "Small modular reactors: are they finally coming?", "Where does spent fuel go for 100,000 years?", "Fusion ignition: how close are we really?", "Inside the control room of a working power plant", "Why thorium never took off", "How dangerous is the Fukushima water release?", "Fission in 5 minutes: splitting the atom for electricity"]
+  },
+  {
+    "name": "fossil fuels",
+    "aliases": ["oil and gas", "petroleum", "oil industry", "coal oil and gas"],
+    "terms": ["crude oil", "fracking", "offshore drilling rig", "oil refinery", "natural gas pipeline", "OPEC", "coal power plant", "LNG tanker", "Permian Basin", "peak oil", "oil sands", "Deepwater Horizon"],
+    "examples": ["How a refinery turns crude into gasoline", "Life on an offshore drilling rig: 21 days at sea", "Fracking: what really happens two miles down", "Why OPEC still controls what you pay at the pump", "Deepwater Horizon: the blowout minute by minute", "Will we ever actually run out of oil?", "Inside the world's largest LNG tanker", "The day Britain shut its last coal plant"]
+  },
+  {
+    "name": "sustainability",
+    "aliases": ["sustainable living", "eco friendly living", "zero waste", "going green", "eco lifestyle"],
+    "terms": ["plastic pollution", "recycling myths", "carbon footprint", "microplastics", "fast fashion waste", "composting", "greenwashing", "low waste swaps", "circular economy", "ocean cleanup", "single-use plastic", "PFAS forever chemicals"],
+    "examples": ["Where your recycling really ends up", "Microplastics are in your blood. Now what?", "I produced one jar of trash in a year", "The greenwashing tricks brands hope you miss", "Cleaning 10 tons of plastic out of a river", "Forever chemicals: how PFAS got into everything", "Does your personal carbon footprint even matter?", "What happens to clothes you donate"]
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "name": "chess",
+    "aliases": ["chess games", "chess videos", "playing chess", "online chess"],
+    "terms": ["grandmaster", "Magnus Carlsen", "Hikaru Nakamura", "checkmate", "Elo rating", "blitz and bullet", "Candidates Tournament", "rook endgame", "Stockfish evaluation", "queen sacrifice", "Lichess", "FIDE World Championship"],
+    "examples": ["Magnus sacrifices his queen on move 12 and still wins", "I played 100 blitz games to reach 1500 Elo", "The most brilliant rook endgame ever played", "Why do grandmasters resign so early?", "Guess the Elo: this 600 found a brilliancy", "Hikaru vs Stockfish: can a human hold a draw?", "5 checkmate patterns every club player must know", "Candidates round 9 recap: three players tied for first"]
+  },
+  {
+    "name": "chess openings",
+    "aliases": ["chess opening theory", "opening theory", "chess opening repertoire", "openings in chess"],
+    "terms": ["Sicilian Defense", "Queen's Gambit Declined", "Caro-Kann", "London System", "King's Indian Defense", "Ruy Lopez", "Italian Game", "Fried Liver Attack", "Vienna Gambit", "Najdorf variation", "Englund Gambit trap", "1.e4 vs 1.d4"],
+    "examples": ["Crush the Sicilian with the Alapin: full repertoire", "The London System is not boring, here's proof", "Win in 8 moves with this Englund Gambit trap", "Caro-Kann for Black: every main line covered", "Which first move is better, 1.e4 or 1.d4?", "Stop losing to the Fried Liver Attack", "A complete King's Indian setup against everything", "The Vienna Gambit destroys players under 1600"]
+  },
+  {
+    "name": "poker",
+    "aliases": ["Texas Hold'em", "no limit holdem", "poker videos", "playing poker"],
+    "terms": ["World Series of Poker", "preflop ranges", "GTO solver", "river bluff", "pocket aces", "high stakes cash game", "Hustler Casino Live", "pot odds", "WSOP final table", "Daniel Negreanu", "three-bet", "pot limit Omaha"],
+    "examples": ["He shoved all in with 7-2 offsuit for $400,000", "Pocket aces cracked three times in one session", "How to play ace-king out of position", "$1/$3 cash game vlog: flopping a set in Vegas", "WSOP Main Event final table highlights", "Is this the sickest river bluff ever caught on stream?", "Preflop ranges simplified for live low stakes", "What a GTO solver says about calling this overbet"]
+  },
+  {
+    "name": "gambling",
+    "aliases": ["casino gambling", "casino games", "casino videos", "gambling streams"],
+    "terms": ["blackjack card counting", "roulette strategy", "baccarat", "craps table", "high roller", "house edge", "Las Vegas casino", "Stake streamer", "Martingale system", "live dealer blackjack", "casino comps", "high limit table"],
+    "examples": ["Card counter gets backed off at a Vegas blackjack table", "Putting $10,000 on red: all or nothing", "Does the Martingale roulette system actually work?", "I turned $500 into $20,000 at the craps table", "High roller loses $1 million in one baccarat session", "Streamer goes all in on live dealer blackjack at 4am", "The house edge on every table game, ranked", "24 hours in a Las Vegas casino with $1,000"]
+  },
+  {
+    "name": "slot machines",
+    "aliases": ["slots", "slot videos", "online slots", "pokies", "slot machine videos"],
+    "terms": ["handpay jackpot", "bonus buy", "max bet spins", "Dragon Link", "Buffalo Gold", "Gates of Olympus", "high limit slots", "free spins bonus", "Huff N More Puff", "Pragmatic Play", "max win", "Lightning Link"],
+    "examples": ["$50,000 handpay on a high limit Dragon Link!", "I did 100 bonus buys and here is what happened", "My biggest max win ever on Gates of Olympus", "$1,000 vs Buffalo Gold at max bet", "Free spins retriggered five times in a row!", "Up to $250 a spin in the high limit room", "Landed the mansion feature on Huff N More Puff", "Which penny machines actually pay? A casino insider answers"]
+  },
+  {
+    "name": "sports betting",
+    "aliases": ["sports gambling", "betting picks", "sports bets", "betting tips"],
+    "terms": ["parlay", "prop bets", "DraftKings", "FanDuel", "point spread", "over/under", "moneyline", "PrizePicks", "best bets today", "betting odds", "sportsbook promo", "same game parlay"],
+    "examples": ["This 12-leg parlay missed by one point", "NFL Week 9 best bets: three locks against the spread", "I bet $100 on every underdog for a month", "Top 5 NBA player props for tonight", "How sportsbooks limit winning players", "Free picks: Saturday college football slate", "My $5 same game parlay paid $14,000", "Moneyline, spread and totals: how odds actually work"]
+  },
+  {
+    "name": "Go board game",
+    "aliases": ["Go game", "baduk", "weiqi", "igo", "game of Go"],
+    "terms": ["joseki", "tsumego", "life and death problems", "dan and kyu ranks", "AlphaGo", "Lee Sedol", "fuseki", "3-3 invasion", "komi", "KataGo review", "9x9 board", "Shin Jinseo"],
+    "examples": ["Tsumego for beginners: 20 life and death problems", "Why the 3-3 invasion changed everything after AlphaGo", "Lee Sedol's move 78 explained stone by stone", "From 15 kyu to 1 dan: what I studied", "Reviewing my loss with KataGo", "The only joseki you need at the star point", "Shin Jinseo vs Ke Jie: Ing Cup final commentary", "How to stop your groups from dying in the corner"]
+  },
+  {
+    "name": "contract bridge",
+    "aliases": ["bridge card game", "duplicate bridge", "bridge game", "playing bridge"],
+    "terms": ["bidding conventions", "Stayman convention", "declarer play", "no trump contract", "Blackwood convention", "ruffing finesse", "opening lead", "ACBL", "Bermuda Bowl", "2 over 1 bidding", "Jacoby transfer", "takeout double"],
+    "examples": ["Stayman and Jacoby transfers in 15 minutes", "Declarer play: how to plan a 3NT contract", "Which card do you lead against a slam?", "Bermuda Bowl final, board 14: a grand slam swing", "The finesse that most club players get wrong", "2 over 1 game forcing: a complete introduction", "Defending 4 spades: count your tricks first", "Weak two bids and how to respond to them"]
+  },
+  {
+    "name": "mahjong",
+    "aliases": ["mah jong", "mahjongg", "majiang", "mahjong game"],
+    "terms": ["riichi mahjong", "Mahjong Soul", "yaku list", "tenpai", "pon and chi", "Hong Kong mahjong", "American mahjong card", "M-League", "tile efficiency", "dora indicator", "Tenhou", "thirteen orphans"],
+    "examples": ["Learn riichi in 20 minutes: tiles, sets and yaku", "Tile efficiency: which discard keeps the most outs?", "I hit thirteen orphans on stream!", "Climbing to Master rank on Mahjong Soul", "Hong Kong style scoring made simple", "Reading this year's National Mah Jongg League card", "When to fold: defending against a riichi declaration", "M-League highlights: a yakuman in the final hand"]
+  },
+  {
+    "name": "board games",
+    "aliases": ["tabletop games", "boardgames", "board gaming", "modern board games"],
+    "terms": ["BoardGameGeek", "worker placement", "Catan", "Wingspan", "deck-building game", "Gloomhaven", "Eurogame", "Kickstarter board game", "Spiel des Jahres", "Terraforming Mars", "Ticket to Ride", "Essen Spiel"],
+    "examples": ["Top 10 worker placement games of all time", "Is Gloomhaven still worth the shelf space?", "Wingspan: how to play in 12 minutes", "Our 15 most anticipated Kickstarter games this year", "The best two-player games for couples", "Terraforming Mars full playthrough with all expansions", "Shelf tour: 400 games in a tiny apartment", "Everything we played at Essen Spiel"]
+  },
+  {
+    "name": "Dungeons & Dragons",
+    "aliases": ["D&D", "DnD", "D&D 5e", "dungeons and dragons"],
+    "terms": ["Dungeon Master", "Critical Role", "5th edition", "Player's Handbook", "5e subclass", "natural 20", "Forgotten Realms", "homebrew campaign", "multiclassing", "Wizards of the Coast", "Dimension 20", "Curse of Strahd"],
+    "examples": ["The most broken paladin multiclass in 5e", "How to run your first session as a Dungeon Master", "Curse of Strahd, episode 1: Into the Mists", "Ranking every 2024 Player's Handbook subclass", "My players killed the final boss in one round", "10 homebrew rules that fix combat pacing", "Why nobody plays the ranger correctly", "DM tips: making a villain your table will hate"]
+  },
+  {
+    "name": "tabletop RPGs",
+    "aliases": ["TTRPGs", "TTRPG", "tabletop RPG", "tabletop roleplaying games", "pen and paper RPGs"],
+    "terms": ["Pathfinder 2e", "Call of Cthulhu", "game master advice", "indie TTRPG", "Blades in the Dark", "actual play", "OSR", "Powered by the Apocalypse", "session zero", "Shadowdark", "Daggerheart", "one-shot adventure"],
+    "examples": ["Pathfinder 2e vs 5e: which one should your group run?", "Call of Cthulhu actual play: The Haunting, part 1", "Why the OSR keeps growing", "Session zero checklist for new game masters", "Blades in the Dark: how position and effect work", "5 indie systems you can learn in one evening", "Shadowdark changed how I prep dungeons", "Running a horror one-shot with zero prep"]
+  },
+  {
+    "name": "Warhammer 40k",
+    "aliases": ["Warhammer", "Warhammer 40,000", "40k", "WH40k"],
+    "terms": ["Space Marines", "Games Workshop", "40k battle report", "Space Marine codex", "Horus Heresy", "Adeptus Mechanicus", "Citadel paints", "Kill Team", "2000 point army list", "Tyranids", "Age of Sigmar", "Astra Militarum"],
+    "examples": ["Space Marines vs Tyranids: 2000 point battle report", "How to paint Ultramarines fast with contrast paints", "The Horus Heresy lore in 30 minutes", "Is the new Ork codex overpowered?", "Building my first Kill Team on a budget", "Games Workshop raised prices again, is it worth it?", "Every faction ranked after the latest balance dataslate", "Tournament-winning Necron army list breakdown"]
+  },
+  {
+    "name": "miniature painting",
+    "aliases": ["mini painting", "painting miniatures", "painting minis", "miniatures painting"],
+    "terms": ["contrast paints", "edge highlighting", "wet blending", "non-metallic metal", "drybrushing", "zenithal priming", "Army Painter Speedpaint", "Vallejo Model Color", "Golden Demon", "wet palette", "object source lighting", "slapchop method"],
+    "examples": ["Slapchop: paint a whole squad in one evening", "Non-metallic metal gold in five steps", "I entered Golden Demon and here is what the judges said", "Speedpaint vs contrast: side by side on skin and cloth", "Zenithal priming without an airbrush", "Fix chalky drybrushing with one simple change", "Painting realistic faces at 28mm scale", "Glowing plasma coils: object source lighting made easy"]
+  },
+  {
+    "name": "trading card games",
+    "aliases": ["TCG", "TCGs", "collectible card games", "CCG"],
+    "terms": ["Disney Lorcana", "One Piece Card Game", "Flesh and Blood", "Digimon TCG", "Star Wars Unlimited", "TCGplayer prices", "locals tournament", "Dragon Shield sleeves", "sideboard guide", "meta decklist", "Union Arena", "Riftbound"],
+    "examples": ["Lorcana set review: the inks that will define the meta", "One Piece top cut decklists from the latest regional", "Flesh and Blood: learn to play in 15 minutes", "Which new card game will survive past year two?", "I went 4-0 at locals with a $30 budget list", "Star Wars Unlimited prerelease: building from six packs", "Are singles prices crashing? TCGplayer market update", "Double sleeving: does it actually protect your deck?"]
+  },
+  {
+    "name": "Magic: The Gathering",
+    "aliases": ["MTG", "Magic the Gathering", "magic cards", "MTG cards", "Magic TCG"],
+    "terms": ["Commander deck", "EDH", "mana base", "booster draft", "planeswalker", "MTG Arena", "Secret Lair", "Black Lotus", "deck tech", "Sol Ring", "Universes Beyond", "Modern format"],
+    "examples": ["$50 budget Commander deck that wins at any pod", "Drafting the new set: 7-0 trophy run on Arena", "Why this three mana artifact got banned in Modern", "Commander gameplay: four precons battle it out", "The 10 most expensive cards ever printed", "Mono red aggro deck tech for Standard", "Building a mana base without spending $400", "Pro Tour top 8: every decklist explained"]
+  },
+  {
+    "name": "Pokemon cards",
+    "aliases": ["Pokemon TCG", "Pokemon trading cards", "Pokemon card collecting", "Pokemon card game"],
+    "terms": ["Charizard", "Elite Trainer Box", "illustration rare", "Base Set first edition", "alt art Umbreon", "Scarlet and Violet booster", "Pokemon Center exclusive", "Pokemon 151", "Prismatic Evolutions", "Pikachu promo", "holo rare", "Pokemon TCG Pocket"],
+    "examples": ["I pulled the $1,000 Umbreon alt art!", "Is a Base Set first edition Charizard still a good buy?", "Opening a full booster box of 151", "Sending 50 cards to PSA: grades revealed", "Every illustration rare in the new set ranked", "Scalpers cleared the shelves again, so I went at 6am", "Best Charizard ex deck list for the current meta", "How to spot a fake Elite Trainer Box"]
+  },
+  {
+    "name": "Yu-Gi-Oh",
+    "aliases": ["YuGiOh", "Yu-Gi-Oh!", "Yu-Gi-Oh TCG", "Yugioh cards", "YGO"],
+    "terms": ["Master Duel", "Blue-Eyes White Dragon", "banlist", "hand traps", "Exodia", "YCS", "deck profile", "Dark Magician", "Link summon", "Synchro summon", "Ash Blossom", "Maxx C"],
+    "examples": ["New banlist reaction: Konami finally hit it", "1st place YCS deck profile: Snake-Eye", "Blue-Eyes is actually good now?!", "Learn the full Branded combo line in 10 minutes", "Master Duel ladder climb to Master 1", "Drawing all five pieces of Exodia on turn one", "Which hand traps should you run this format?", "Opening a 2002 Legend of Blue Eyes box"]
+  },
+  {
+    "name": "card pack openings",
+    "aliases": ["pack openings", "booster box openings", "card breaks", "pack opening videos", "box breaks"],
+    "terms": ["booster box opening", "chase card pull", "hobby box break", "god pack", "sealed product", "pull rates", "case break", "vintage pack", "booster pack rip", "hit of the box", "resealed packs", "graded slab reveal"],
+    "examples": ["Opening $10,000 of vintage packs until I hit the chase", "I bought a $500 mystery box from a card shop", "GOD PACK?! You won't believe this pull", "36 packs, zero hits: are pull rates getting worse?", "Hobby case break: one-of-one hunting", "Opening every set from 1999 to today", "This sealed box was resealed and I got scammed", "100 packs in 10 minutes: the hits"]
+  },
+  {
+    "name": "sports cards",
+    "aliases": ["sports card collecting", "sports trading cards", "collecting sports cards", "sports card hobby"],
+    "terms": ["rookie card", "Topps Chrome", "Panini Prizm", "card show", "autograph patch", "refractor parallel", "Superfractor", "Bowman prospects", "eBay comps", "National Sports Collectors Convention", "junk wax era", "Topps Series 1"],
+    "examples": ["I spent $5,000 at a card show: here's what I bought", "Which rookie cards will hold value in five years?", "Topps Chrome hobby vs retail: which is the better buy?", "My PSA submission came back and I'm furious", "Are junk wax era baseball cards worth anything?", "Negotiating dealer tables at the National", "Prizm silver vs base: understanding parallels", "Flipping a $20 card into a $2,000 collection"]
+  },
+  {
+    "name": "speedcubing",
+    "aliases": ["Rubik's cube", "rubiks cube", "cubing", "speed cubing", "Rubik's cube solving"],
+    "terms": ["CFOP method", "F2L", "OLL and PLL", "World Cube Association", "3x3 world record", "finger tricks", "Max Park", "GAN cube", "one-handed solve", "blindfolded solve", "Roux method", "magnetic cube"],
+    "examples": ["How I got sub-10 on 3x3", "Learn full PLL: all 21 algorithms with finger tricks", "3.05 world record single reconstructed", "Solve a Rubik's cube in 5 easy steps", "GAN vs MoYu: which flagship is faster?", "F2L is slowing you down, fix your lookahead", "My first WCA competition was a disaster", "Solving a 7x7 blindfolded"]
+  },
+  {
+    "name": "mechanical puzzles",
+    "aliases": ["physical puzzles", "puzzle solving", "puzzle toys", "metal brain teasers"],
+    "terms": ["Hanayama cast puzzle", "Japanese puzzle box", "Chris Ramsay", "sequential discovery", "burr puzzle", "trick lock", "disentanglement puzzle", "Mr. Puzzle", "level 10 puzzle", "impossible bottle", "packing puzzle", "Karakuri box"],
+    "examples": ["Solving a $2,000 Japanese box with 72 hidden moves", "This level 10 Hanayama took me three days", "The lock with no keyhole: can I open it?", "Sequential discovery: every tool is hidden inside", "I got stuck on a six piece wooden burr for an hour", "World's hardest metal brain teaser, solved on camera", "Unboxing five handmade Karakuri boxes", "A coin trapped in a block of brass: how does it come out?"]
+  },
+  {
+    "name": "jigsaw puzzles",
+    "aliases": ["jigsaws", "jigsaw", "jigsaw puzzling", "puzzling"],
+    "terms": ["1000 piece puzzle", "Ravensburger", "speed puzzling", "puzzle time lapse", "edge pieces", "sorting trays", "wooden jigsaw", "puzzle mat", "gradient puzzle", "Cobble Hill", "puzzle with me", "puzzle glue and framing"],
+    "examples": ["Assembling a 5000 piece Ravensburger: time lapse", "How speed puzzlers finish 500 pieces in under an hour", "The hardest puzzle I own is a pure white one", "My sorting strategy for a 2000 piece landscape", "Puzzle haul: 12 new boxes from the thrift store", "Wooden whimsy pieces: are they worth the price?", "One piece was missing after 40 hours", "Puzzle with me: cozy rainy afternoon, 1000 pieces"]
+  },
+  {
+    "name": "riddles",
+    "aliases": ["brain teasers", "riddles and brain teasers", "logic riddles", "riddles with answers"],
+    "terms": ["lateral thinking", "detective riddle", "can you solve", "trick question", "Einstein's riddle", "who is lying", "matchstick puzzle", "prisoner hat puzzle", "river crossing puzzle", "7-second riddles", "spot the difference", "optical illusion test"],
+    "examples": ["Only 2% of people can solve this in 30 seconds", "Can you solve the prisoner hat puzzle?", "9 detective mysteries: who is the killer?", "Move one matchstick to fix the equation", "The bridge crossing problem that stumps engineers", "15 lateral thinking questions with answers", "Who is lying? Test your observation skills", "Einstein's five houses problem, step by step"]
+  },
+  {
+    "name": "sudoku",
+    "aliases": ["sudoku puzzles", "sudoku solving", "su doku", "soduku"],
+    "terms": ["Cracking the Cryptic", "killer sudoku", "X-wing technique", "naked pairs", "pencil marks", "thermo sudoku", "given digits", "swordfish pattern", "sandwich sudoku", "miracle sudoku", "NYT hard sudoku", "hidden singles"],
+    "examples": ["This grid has only two given digits. Watch it get solved", "The X-wing technique finally makes sense", "Killer cage tricks: the rule of 45", "Solving the NYT hard puzzle without guessing", "A thermometer puzzle with a beautiful break-in", "Naked pairs and hidden singles for new solvers", "Stuck on an expert grid? Try the swordfish", "The setter said this was impossible by hand"]
+  },
+  {
+    "name": "crossword puzzles",
+    "aliases": ["crosswords", "crossword", "crossword puzzle", "crossword solving"],
+    "terms": ["NYT crossword", "cryptic clue", "Saturday themeless", "rebus square", "crosswordese", "American Crossword Puzzle Tournament", "Will Shortz", "The Times cryptic", "anagram indicator", "crossword constructor", "NYT Mini", "downs-only solve"],
+    "examples": ["Solving the Saturday NYT in under five minutes", "Cryptic clues decoded: anagrams, hidden words, containers", "Why Thursday grids break all the rules", "I tried the Times cryptic with zero experience", "Downs only: can I finish Monday without the acrosses?", "How a constructor builds a themed 15x15 grid", "50 words of crosswordese every solver should memorize", "Live from the ACPT finals: three solvers, one whiteboard"]
+  },
+  {
+    "name": "word games",
+    "aliases": ["word puzzles", "word puzzle games", "daily word games"],
+    "terms": ["Wordle", "NYT Connections", "Spelling Bee pangram", "Scrabble tournament", "Wordle starting word", "NYT Strands", "Quordle", "Boggle", "Bananagrams", "Words With Friends", "two-letter Scrabble words", "purple category"],
+    "examples": ["Today's Wordle in two guesses: the best starting word", "Connections is brutal today: that purple category!", "How a Scrabble champion memorizes 100,000 words", "Queen Bee every day: my pangram-finding method", "I solved four grids at once in Quordle", "The math behind the optimal first guess", "Scrabble final: a 149-point triple-triple", "Ranking every daily NYT game from easiest to hardest"]
+  },
+  {
+    "name": "trivia quizzes",
+    "aliases": ["quizzes", "trivia", "general knowledge quiz", "pub quiz", "quiz videos"],
+    "terms": ["general knowledge questions", "guess the flag", "guess the logo", "guess the movie", "pub quiz night", "capital cities quiz", "Jeopardy clues", "trivia night", "emoji quiz", "guess the country", "quiz bowl", "true or false quiz"],
+    "examples": ["50 general knowledge questions: how many can you get?", "Guess the flag in 3 seconds: all 197 countries", "Can you name these 40 logos from the 90s?", "Only a genius scores 30/30 on this capital cities test", "Guess the movie from the emojis", "Pub night round 4: science and nature", "True or false: 25 facts that sound fake", "Jeopardy champion breaks down buzzer strategy"]
+  },
+  {
+    "name": "coin collecting",
+    "aliases": ["numismatics", "collecting coins", "rare coins", "coin collection"],
+    "terms": ["coin roll hunting", "Morgan silver dollar", "mint error", "wheat penny", "PCGS graded", "doubled die", "proof set", "key date", "NGC slab", "Buffalo nickel", "American Silver Eagle", "Lincoln cent varieties"],
+    "examples": ["I searched $1,000 in half dollars and found silver", "Check your change: this penny is worth $20,000", "Morgan dollars: which key dates to look for", "My PCGS submission results surprised me", "Top 10 mint errors still in circulation", "Never clean an old coin: here is what happens when you do", "Unboxing a 1970s proof set estate lot", "How to spot a doubled die without a microscope"]
+  },
+  {
+    "name": "stamp collecting",
+    "aliases": ["philately", "stamps", "postage stamp collecting", "collecting stamps"],
+    "terms": ["Penny Black", "first day cover", "stamp album", "Scott catalogue", "kiloware", "perforation gauge", "stamp watermark fluid", "stock book", "Stanley Gibbons", "stamp hinges", "Inverted Jenny", "mint never hinged"],
+    "examples": ["Sorting 2 kg of kiloware: any hidden gems?", "The Inverted Jenny: the $2 million printing mistake", "How to soak stamps off paper without damaging them", "Inherited an old album? Here's how to value it", "Penny Black plates and how to tell them apart", "Using a perforation gauge and watermark fluid", "First day covers: are they worth anything today?", "Organizing a worldwide collection in stock books"]
+  },
+  {
+    "name": "comic book collecting",
+    "aliases": ["comic collecting", "collecting comics", "comic book collection", "comic book investing"],
+    "terms": ["CGC 9.8", "key issue", "first appearance", "variant cover", "long boxes", "Amazing Fantasy 15", "silver age comics", "comic con haul", "bagged and boarded", "back issue bins", "comic pressing", "comic speculation"],
+    "examples": ["Digging through dollar bins for hidden key issues", "My CGC submission came back: three 9.8s!", "10 first appearances that are still undervalued", "Are variant covers killing the hobby?", "I bought a 3,000 book collection from a storage unit", "Silver age Spider-Man: grading a rough copy", "Does pressing really bump a grade? Before and after", "Convention haul: what $500 gets you in back issues"]
+  },
+  {
+    "name": "model trains",
+    "aliases": ["model railroading", "model railways", "model railroad", "scale model trains"],
+    "terms": ["HO scale", "N gauge", "layout tour", "DCC sound decoder", "Lionel", "track plan", "scenery and ballast", "Hornby", "weathering rolling stock", "Kato Unitrack", "switching yard", "Bachmann locomotive"],
+    "examples": ["Tour of a 30-year basement HO scale empire", "Ballasting track without ruining your turnouts", "N gauge in a small room: a 2x4 foot track plan", "Installing a sound decoder in an old diesel", "Weathering freight cars with chalk and an airbrush", "Hornby vs Bachmann starter sets compared", "Running a 60 car freight around my garage layout", "Building realistic rock faces with plaster castings"]
+  },
+  {
+    "name": "juggling",
+    "aliases": ["juggling tricks", "how to juggle", "learn to juggle", "jugglers"],
+    "terms": ["three ball cascade", "Mills Mess", "siteswap", "juggling clubs", "five ball cascade", "diabolo", "contact juggling", "club passing", "IJA championships", "shower pattern", "Anthony Gatto", "numbers juggling"],
+    "examples": ["Learn the three ball cascade in 10 minutes", "Mills Mess broken down throw by throw", "Siteswap notation finally makes sense", "My progress from 3 to 7 balls in one year", "Club passing patterns for two people", "Anthony Gatto's legendary routine analyzed", "Why five is so much harder than four", "Contact ball isolations for absolute beginners"]
+  },
+  {
+    "name": "lockpicking",
+    "aliases": ["lock picking", "locksport", "lockpick", "picking locks"],
+    "terms": ["LockPickingLawyer", "tension wrench", "single pin picking", "security pins", "Master Lock", "rake picks", "locksport belts", "disc detainer", "padlock shim", "spool pin", "Abloy", "bump key"],
+    "examples": ["This $80 bike lock opens in four seconds", "Single pin picking: feeling your first set", "Spool pins and false sets, explained", "Master Lock No. 3 opened with a soda can shim", "Earning my blue belt: the pick, the gut and the reassembly", "Which practice lock should a beginner buy?", "Raking vs picking: when each one works", "I made my own picks from windshield wiper inserts"]
+  },
+  {
+    "name": "everyday carry",
+    "aliases": ["EDC", "EDC gear", "every day carry", "everyday carry gear"],
+    "terms": ["pocket dump", "folding knife", "Leatherman multitool", "titanium pry bar", "EDC flashlight", "Benchmade", "minimalist wallet", "Spyderco", "key organizer", "pocket organizer pouch", "Olight", "fidget slider"],
+    "examples": ["What's in my pockets: 2026 pocket dump", "10 EDC items under $25 that punch above their price", "Benchmade Bugout vs Spyderco Para 3 after a year", "The only multitool I carry every single day", "Are titanium pry bars just pocket jewelry?", "Best keychain flashlights tested for runtime", "Office-friendly carry: what gets through security", "Building a tech pouch for commuting"]
+  },
+  {
+    "name": "fountain pens",
+    "aliases": ["fountain pen", "fountain pen collecting", "fountain pens and ink"],
+    "terms": ["nib sizes", "Lamy Safari", "Pilot Metropolitan", "ink swatches", "TWSBI Eco", "piston filler", "shimmer ink", "Tomoe River paper", "Montblanc 149", "flex nib", "Goulet Pens", "feathering and bleed"],
+    "examples": ["Lamy Safari vs Pilot Metropolitan: the best first pen", "Swatching 30 blue inks side by side", "Is a Montblanc 149 worth $1,000?", "How to clean and refill a piston filler", "My currently inked: six pens for autumn", "Flex nib writing sample: vintage vs modern", "Why your nib skips and how to fix it", "Tomoe River vs Rhodia: sheen and bleed test"]
+  },
+  {
+    "name": "stationery",
+    "aliases": ["stationary", "stationery supplies", "stationery items", "pens and stationery"],
+    "terms": ["stationery haul", "washi tape", "Muji pens", "Zebra Mildliner", "Pilot G2", "Uni Kuru Toga", "Kokuyo Campus notebook", "Midori MD notebook", "JetPens", "pencil case tour", "gel pens", "Tombow brush pen"],
+    "examples": ["Huge Japanese haul from Tokyo: Loft and Itoya", "What's in my pencil case for the new semester", "Ranking 20 gel pens from worst to best", "Muji vs Kokuyo notebooks: which paper is better?", "The best mechanical pencils under $15", "Organizing my desk drawer and washi tape collection", "Back to school supplies I actually use", "Unboxing a JetPens mystery order"]
+  },
+  {
+    "name": "bullet journaling",
+    "aliases": ["bullet journal", "bujo", "bullet journalling", "dot journaling"],
+    "terms": ["plan with me", "monthly spread", "habit tracker spread", "dot grid notebook", "Leuchtturm1917", "weekly spread", "Ryder Carroll method", "future log", "rapid logging", "mood tracker", "cover page theme", "Archer and Olive"],
+    "examples": ["Plan with me: November setup, mushroom theme", "My minimalist weekly layout takes five minutes", "Setting up a new dot grid notebook for 2027", "10 habit tracker ideas that aren't a grid", "Rapid logging explained the Ryder Carroll way", "Flip through of my finished Leuchtturm1917", "Why I quit decorative spreads and went back to basics", "Mood tracker and future log ideas for busy people"]
+  },
+  {
+    "name": "birdwatching",
+    "aliases": ["birding", "bird watching", "bird spotting", "twitching"],
+    "terms": ["Merlin Bird ID", "eBird checklist", "lifer bird", "warbler migration", "birding binoculars", "backyard feeder cam", "Cornell Lab of Ornithology", "birding big year", "bird song identification", "spotting scope", "raptor identification", "field marks"],
+    "examples": ["I saw 12 lifers in one morning at Magee Marsh", "Identify 25 common backyard birds by song", "Spring warbler migration: where to look and when", "Best binoculars under $300 for beginners", "My big year: chasing 500 species", "Hawk or falcon? Field marks that settle it", "Live feeder cam: cardinals, chickadees and a surprise", "How to submit your first eBird checklist"]
+  },
+  {
+    "name": "amateur astronomy",
+    "aliases": ["stargazing", "backyard astronomy", "visual astronomy", "telescope observing"],
+    "terms": ["Dobsonian telescope", "telescope eyepieces", "Messier objects", "Bortle scale", "collimation", "star hopping", "Celestron", "planetary observing", "star party", "finder scope", "Stellarium", "Schmidt-Cassegrain"],
+    "examples": ["Your first telescope: don't buy the wrong one", "What Saturn really looks like through an 8 inch Dobsonian", "Collimating a Newtonian in five minutes", "Star hopping to the Andromeda Galaxy", "What to see in the night sky this month", "Can you observe anything from a Bortle 8 city?", "The three eyepieces every beginner needs", "Messier marathon: 110 objects in one night"]
+  },
+  {
+    "name": "astrophotography",
+    "aliases": ["astro photography", "deep sky imaging", "astroimaging", "night sky photography"],
+    "terms": ["deep sky object", "star tracker", "PixInsight", "stacking subs", "equatorial mount", "ZWO ASI camera", "narrowband filter", "Orion Nebula", "Milky Way photography", "autoguiding", "DeepSkyStacker", "integration time"],
+    "examples": ["20 hours on the Orion Nebula from my backyard", "Milky Way core with a DSLR and a cheap tripod", "PixInsight workflow from raw stack to final image", "Star tracker vs equatorial mount: which do you need?", "Why my stars are trailing: fixing guiding errors", "Narrowband imaging in a light polluted city", "My first galaxy with a $500 setup", "Calibration frames: darks, flats and bias made simple"]
+  },
+  {
+    "name": "amateur radio",
+    "aliases": ["ham radio", "hamradio", "ham radio operator", "amateur radio operator"],
+    "terms": ["ham radio license", "HF bands", "Parks on the Air", "dipole antenna", "Baofeng UV-5R", "FT8", "QRP", "Technician class exam", "DX contact", "SWR meter", "2 meter repeater", "Morse code CW"],
+    "examples": ["I talked to Japan on 5 watts and a wire", "Pass the Technician exam in one weekend", "Building a 40 meter dipole for under $30", "Parks on the Air activation from a mountain summit", "Is the Baofeng UV-5R still worth buying?", "FT8 setup from start to first contact", "Learning Morse code at 20 words per minute", "Why your SWR is high and how to tune it"]
+  },
+  {
+    "name": "metal detecting",
+    "aliases": ["metal detector", "metal detectorist", "detectorist", "metal detecting finds"],
+    "terms": ["Minelab Equinox", "pinpointer", "silver coin find", "Civil War relics", "beach detecting", "gold nugget detecting", "hoard discovery", "permission dig", "Garrett detector", "target ID", "Roman coin find", "plug digging"],
+    "examples": ["I found a silver hoard in a farmer's field", "Beach hunt after the storm: rings everywhere", "Minelab vs Garrett: which machine finds deeper coins?", "Digging Civil War relics at an old campsite", "My best finds of the year laid out on the table", "How to get permission to hunt private land", "Gold nuggets in the Australian outback", "1700s colonial coppers at an abandoned homestead"]
+  },
+  {
+    "name": "magnet fishing",
+    "aliases": ["magnetfishing", "magnet fishing finds", "river magnet fishing", "magnet fisher"],
+    "terms": ["neodymium magnet", "canal finds", "grappling hook", "safe pulled from canal", "pull force", "rusty gun found", "360 magnet", "double-sided magnet", "bridge drop", "scrap metal haul", "bomb squad called", "unexploded grenade"],
+    "examples": ["We pulled a locked safe out of the canal", "Police called after we found this under the bridge", "Testing a 3,600 lb neodymium magnet in the river", "I found three bikes and a motorcycle in one spot", "What's inside the rusty cash box?", "Cleaning up a city canal: 400 lbs of scrap", "The most dangerous thing we ever pulled out of the water", "Best knots and rope so you never lose your magnet"]
+  },
+  {
+    "name": "mudlarking",
+    "aliases": ["mudlark", "mudlarks", "mudlarking finds", "foreshore searching"],
+    "terms": ["Thames foreshore", "clay pipe", "low tide finds", "Tudor pins", "Bartmann jug", "hammered coin", "Victorian bottles", "Roman pottery sherd", "foreshore permit", "medieval pilgrim badge", "Georgian button", "trade token"],
+    "examples": ["Low tide on the Thames: a Tudor ring in the mud", "I found a 400 year old clay pipe with a maker's mark", "What the river left behind after the storm surge", "Roman pottery and a hammered silver penny in one morning", "Do you need a permit to search the foreshore?", "Cleaning and identifying a week of river finds", "A complete Victorian poison bottle sticking out of the bank", "Reporting my find to the museum: was it treasure?"]
+  },
+  {
+    "name": "rockhounding",
+    "aliases": ["rock hounding", "rock collecting", "mineral collecting", "crystal hunting"],
+    "terms": ["geode cracking", "agate hunting", "rock tumbler", "quartz crystal dig", "Lake Superior agate", "Herkimer diamond", "petrified wood", "lapidary slab saw", "thunderegg", "mineral specimen", "UV fluorescent minerals", "fee dig mine"],
+    "examples": ["Cracking open 20 geodes: which one has amethyst?", "Digging quartz clusters at an Arkansas fee mine", "I tumbled beach stones for six weeks: before and after", "Hunting agates on Lake Superior after a storm", "Found a pocket of smoky crystals on public land", "Cutting a thunderegg on the slab saw", "Glowing rocks at night with a UV flashlight", "How to identify the minerals in your backyard"]
+  },
+  {
+    "name": "aquascaping",
+    "aliases": ["planted aquarium", "planted tank", "aquascape", "nature aquarium"],
+    "terms": ["Iwagumi layout", "Dutch style aquascape", "CO2 injection", "carpeting plants", "aquarium hardscape", "dragon stone", "Takashi Amano", "aqua soil", "nano tank", "dry start method", "Monte Carlo carpet", "IAPLC contest"],
+    "examples": ["Building an Iwagumi layout step by step", "No CO2, no problem: a low tech jungle scape", "Dry start method: growing a carpet in six weeks", "Choosing hardscape: dragon stone vs seiryu", "My 60cm nature aquarium, one year later", "Why your carpeting plants keep floating up", "Nano shrimp tank for under $100", "IAPLC top 10 layouts analyzed"]
+  },
+  {
+    "name": "genealogy",
+    "aliases": ["family history", "family tree research", "ancestry research", "tracing ancestors"],
+    "terms": ["Ancestry.com", "AncestryDNA results", "census records", "FamilySearch", "brick wall ancestor", "DNA matches", "23andMe ethnicity", "parish registers", "immigration records", "centimorgans", "Ellis Island manifest", "GEDCOM"],
+    "examples": ["My DNA results revealed a half-sibling I never knew", "Breaking through a brick wall with census records", "FamilySearch tricks most researchers miss", "How many centimorgans do cousins share?", "Finding your great-grandfather's Ellis Island manifest", "Reading old parish registers in German script", "I traced my surname back to the 1500s", "Organizing your research files and sources"]
+  },
+  {
+    "name": "origami",
+    "aliases": ["paper folding", "origami folding", "paper origami", "origami art"],
+    "terms": ["paper crane", "modular origami", "crease pattern", "valley and mountain fold", "kami paper", "Robert Lang", "wet folding", "kusudama", "origami dragon", "origami tessellation", "bird base", "Satoshi Kamiya"],
+    "examples": ["Fold a paper crane: easy step by step", "Ancient Dragon by Satoshi Kamiya, part 1 of 4", "30 unit kusudama ball without glue", "How to read a crease pattern", "A jumping frog from a single sticky note", "Wet folding makes your animals look alive", "Which paper is best for complex models?", "Tessellations: folding a flat sheet into a 3D grid"]
+  },
+  {
+    "name": "whittling",
+    "aliases": ["whittling wood", "wood whittling", "knife carving", "hand carving wood"],
+    "terms": ["basswood block", "sloyd knife", "spoon carving", "Morakniv", "flat-plane carving", "stop cut", "hook knife", "chip carving", "carving a gnome", "green wood carving", "comfort bird", "carving glove"],
+    "examples": ["Carve a simple gnome from a basswood block", "Your first spoon from a green birch branch", "The four basic knife cuts everyone should learn", "Stropping: keep your blade razor sharp", "Morakniv 120 vs 106: which sloyd is better?", "A comfort bird in under an hour", "Carving a fox with just one knife", "Why your cuts keep tearing the grain"]
+  }
+]

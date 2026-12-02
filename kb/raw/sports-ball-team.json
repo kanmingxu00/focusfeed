@@ -1,0 +1,302 @@
+[
+  {
+    "name": "soccer",
+    "aliases": ["football", "association football", "futbol", "footy"],
+    "terms": ["free kick goal", "penalty shootout", "VAR decision", "offside rule", "clean sheet", "Ballon d'Or", "stoppage time winner", "golden boot", "nutmeg", "Kylian Mbappe", "Erling Haaland", "FIFA"],
+    "examples": ["The greatest stoppage time winners of the decade", "Why did VAR rule this goal out?", "Mbappe or Haaland: who is having the better season?", "He nutmegged three defenders and scored from 30 yards", "How the offside rule actually works", "Derby day chaos: red cards, penalties and a 95th minute equaliser", "Ballon d'Or power rankings after matchday 20", "10 free kicks that defied physics"]
+  },
+  {
+    "name": "Premier League",
+    "aliases": ["EPL", "English Premier League", "the Prem", "Premier League football", "PL"],
+    "terms": ["Arsenal", "Manchester City", "Liverpool FC", "Manchester United", "Chelsea FC", "Tottenham Hotspur", "Newcastle United", "Aston Villa", "Match of the Day", "Old Trafford", "Anfield", "Boxing Day fixtures"],
+    "examples": ["Arsenal 3-1 Liverpool: extended match recap", "Who goes down? The relegation battle explained", "Title race predictions with 8 games left", "Manchester United are a mess and here is why", "Every goal from the Boxing Day fixtures", "Is this the best Man City side Guardiola has built?", "Ranking all 20 clubs' summer business", "Anfield erupts: late drama against Chelsea"]
+  },
+  {
+    "name": "Champions League",
+    "aliases": ["UCL", "UEFA Champions League", "European Cup", "Champions League football"],
+    "terms": ["UCL knockout stage", "round of 16 draw", "league phase", "second leg comeback", "aggregate score", "European nights", "Champions League anthem", "remontada", "UCL final", "Paris Saint-Germain", "Bayern Munich", "Istanbul 2005"],
+    "examples": ["Real Madrid do it again: the comeback nobody saw coming", "Round of 16 draw reaction: group of death?", "Bayern Munich vs PSG: all goals from the second leg", "The 10 greatest European nights at the Bernabeu", "How the new league phase format works", "Down 3-0 on aggregate... then this happened", "Quarter-final predictions: who lifts the trophy in May?", "PSG finally conquer Europe: the final in 10 minutes"]
+  },
+  {
+    "name": "La Liga",
+    "aliases": ["LaLiga", "Spanish La Liga", "Spanish league", "Spanish football", "Primera Division"],
+    "terms": ["El Clasico", "FC Barcelona", "Real Madrid", "Atletico Madrid", "Camp Nou", "Santiago Bernabeu", "Lamine Yamal", "La Masia", "Pichichi trophy", "Sevilla FC", "Athletic Club", "Real Sociedad"],
+    "examples": ["El Clasico: Barcelona 2-3 Real Madrid, all goals", "Lamine Yamal is doing things no teenager should", "How La Masia keeps producing world-class midfielders", "Atletico Madrid's defensive masterclass at the Bernabeu", "Pichichi race: who finishes top scorer in Spain?", "Barcelona's financial levers finally explained", "Athletic Club's Basque-only policy: how does it still work?", "Real Madrid 4-0 Sevilla: goals and talking points"]
+  },
+  {
+    "name": "Serie A",
+    "aliases": ["Italian Serie A", "Italian football", "Italian league", "Calcio", "Serie A football"],
+    "terms": ["Juventus", "AC Milan", "Inter Milan", "Napoli", "AS Roma", "Lazio", "Atalanta", "Derby della Madonnina", "Scudetto", "San Siro", "Capocannoniere", "catenaccio"],
+    "examples": ["Inter 2-1 Milan: Derby della Madonnina goals and reaction", "How Napoli won the Scudetto against all odds", "Juventus are rebuilding again. Will it work this time?", "The last days of San Siro", "Why Italian defenders are still the best coached in the world", "Roma vs Lazio: the most hostile derby in Europe", "Atalanta's academy keeps beating the giants", "Capocannoniere race: who finishes top scorer in Italy?"]
+  },
+  {
+    "name": "MLS",
+    "aliases": ["Major League Soccer", "MLS soccer", "MLS football", "American soccer league"],
+    "terms": ["Inter Miami CF", "LAFC", "LA Galaxy", "Atlanta United", "Seattle Sounders", "MLS Cup", "Leagues Cup", "Supporters' Shield", "designated player", "MLS playoffs", "MLS Season Pass", "El Trafico"],
+    "examples": ["Messi scores twice as Miami clinch the Supporters' Shield", "El Trafico: LAFC vs Galaxy gets ugly late", "Why the designated player rule is holding the league back", "MLS Cup final: every goal and the trophy lift", "Atlanta's 70,000 crowd is the best atmosphere in America", "Ranking every new signing from Europe this summer", "Sounders vs Timbers: Cascadia derby recap", "Should American soccer finally adopt promotion and relegation?"]
+  },
+  {
+    "name": "World Cup",
+    "aliases": ["FIFA World Cup", "soccer World Cup", "football World Cup", "World Cup 2026", "Mundial"],
+    "terms": ["World Cup qualifiers", "World Cup group draw", "World Cup final", "golden ball award", "Jules Rimet trophy", "Argentina vs France", "CONMEBOL qualifying", "national team squad", "FIFA 2026", "USMNT", "Qatar 2022", "Hand of God"],
+    "examples": ["Predicting every group: who survives the group of death?", "Argentina vs France 2022: the greatest final ever played?", "England squad announcement: the 26 names and the snubs", "The smallest nations ever to qualify", "Why Brazil keeps falling short in the knockout rounds", "CONMEBOL qualifiers: Messi's last dance begins", "Every tournament winner since 1930 in 12 minutes", "The 48-team format: did it actually work?"]
+  },
+  {
+    "name": "women's soccer",
+    "aliases": ["women's football", "womens soccer", "womens football", "WoSo"],
+    "terms": ["NWSL", "Women's Super League", "Lionesses", "USWNT", "Aitana Bonmati", "Alexia Putellas", "Women's World Cup", "Barcelona Femeni", "Women's Euros", "Trinity Rodman", "Arsenal Women", "Sam Kerr"],
+    "examples": ["Lionesses win it on penalties: the full shootout", "The USWNT's new generation is terrifying", "Bonmati runs the midfield in another Barcelona masterclass", "NWSL championship: every goal from the final", "Record crowd at the Emirates as Arsenal Women beat Chelsea", "Trinity Rodman's best goals this season", "Women's World Cup 2027 in Brazil: who are the favourites?", "Sam Kerr is back and scoring again"]
+  },
+  {
+    "name": "football transfer news",
+    "aliases": ["transfer news", "football transfers", "soccer transfers", "transfer rumours", "transfer rumors", "transfer window"],
+    "terms": ["Fabrizio Romano", "here we go", "deadline day", "release clause", "loan with buy option", "David Ornstein", "medical booked", "personal terms agreed", "transfer fee", "January window", "bid rejected", "done deal"],
+    "examples": ["HERE WE GO! Striker agrees personal terms with Chelsea", "Deadline day live: every done deal as it happens", "Fabrizio Romano on the latest Arsenal and United targets", "His 150m release clause has been triggered", "5 January signings that could change the title race", "Bid rejected: why the Bayern deal collapsed", "Medical booked for Monday, contract until 2031", "Grading every club's summer window"]
+  },
+  {
+    "name": "football tactics",
+    "aliases": ["soccer tactics", "football tactical analysis", "soccer tactical analysis", "tactical analysis", "football tactical breakdown"],
+    "terms": ["inverted full back", "high press", "false nine", "low block", "4-3-3 formation", "half spaces", "build-up play", "gegenpressing", "positional play", "expected goals xG", "back three", "pressing triggers"],
+    "examples": ["Why every top team now uses inverted full backs", "How Arteta beat the low block", "The false nine is back and nobody noticed", "Guardiola's 3-2-5 build-up shape broken down", "Gegenpressing: how Klopp changed modern pressing", "What xG really tells you about a match", "How to exploit the half spaces against a back five", "Why 4-4-2 is quietly making a comeback"]
+  },
+  {
+    "name": "soccer training",
+    "aliases": ["football training", "soccer drills", "football drills", "soccer skills training", "football skills training"],
+    "terms": ["first touch drills", "weak foot training", "ball juggling", "cone dribbling", "rondo drill", "finishing drills", "ball mastery", "solo soccer session", "striker movement", "goalkeeper training", "wall passes", "1v1 dribbling moves"],
+    "examples": ["Full individual session: first touch and finishing", "Fix your weak foot in 15 minutes a day", "5 ball mastery exercises you can do in your garage", "How to beat any defender 1v1", "Rondo variations every youth coach should run", "A pro striker's movement in the box, step by step", "Goalkeeper diving technique for young keepers", "Can I hit 1,000 juggles in 30 days?"]
+  },
+  {
+    "name": "Messi vs Ronaldo",
+    "aliases": ["Ronaldo vs Messi", "football GOAT debate", "soccer GOAT debate", "Messi Ronaldo debate"],
+    "terms": ["Lionel Messi", "Cristiano Ronaldo", "CR7", "football GOAT", "career goals tally", "Inter Miami", "Al Nassr", "Ballon d'Or count", "Siuu celebration", "Messi Ronaldo stats", "Penaldo", "1000 career goals"],
+    "examples": ["This stat ENDS the debate forever", "CR7 fans will not like this video", "Comparing every trophy, goal and assist side by side", "Ronaldo reacts to Messi's eighth Ballon d'Or", "Who was really better at their peak? An honest answer", "Inter Miami vs Al Nassr: the last dance we deserve", "Pundits argue for 20 minutes over the greatest of all time", "Leo at 38 vs Cristiano at 38: the numbers are wild"]
+  },
+  {
+    "name": "Fantasy Premier League",
+    "aliases": ["FPL", "Premier League fantasy", "Fantasy PL", "EPL fantasy"],
+    "terms": ["gameweek", "wildcard team", "triple captain", "bench boost", "free hit", "captain pick", "differentials", "price rises", "template team", "double gameweek", "FPL team selection", "overall rank"],
+    "examples": ["Gameweek 14 team selection: Haaland or Salah captain?", "My wildcard draft is locked in", "5 differentials under 5% ownership", "When to use triple captain and bench boost", "Price rises tonight: who to buy before the deadline", "From 2 million to top 10k overall rank: here is how", "Double gameweek 26: best free hit team", "The template team is wrong about Arsenal defenders"]
+  },
+  {
+    "name": "basketball",
+    "aliases": ["hoops", "bball", "basketball games", "basketball videos"],
+    "terms": ["slam dunk", "three-pointer", "alley-oop", "pick and roll", "point guard", "zone defense", "EuroLeague", "FIBA World Cup", "AAU basketball", "high school hoops", "dunk contest", "full court press"],
+    "examples": ["Why the three-pointer took over the sport", "EuroLeague Final Four: Real Madrid vs Olympiacos recap", "16-year-old point guard drops 52 in an AAU final", "The 20 best alley-oops ever caught on camera", "Zone defense vs man-to-man: which actually wins?", "USA vs Serbia: FIBA semifinal instant classic", "How the pick and roll became unstoppable", "This high school dunk contest got out of hand"]
+  },
+  {
+    "name": "NBA",
+    "aliases": ["National Basketball Association", "NBA basketball", "pro basketball", "NBA games"],
+    "terms": ["LeBron James", "Stephen Curry", "Nikola Jokic", "Victor Wembanyama", "Luka Doncic", "Shai Gilgeous-Alexander", "NBA playoffs", "NBA Finals", "Los Angeles Lakers", "Boston Celtics", "triple double", "NBA All-Star"],
+    "examples": ["Wembanyama just did something we have never seen", "Lakers vs Celtics full game recap", "Jokic drops a 40 point triple double in Game 7", "MVP ladder: who leads at the All-Star break?", "Curry from the logo for the win!", "Why the Thunder are built to dominate for a decade", "The 10 nastiest poster dunks this month", "How LeBron is still doing this at 41"]
+  },
+  {
+    "name": "NBA trade rumors",
+    "aliases": ["NBA trades", "NBA trade news", "NBA rumors", "NBA trade rumours"],
+    "terms": ["Shams Charania", "NBA trade deadline", "three-team trade", "second apron", "buyout market", "trade request", "pick swap", "sign-and-trade", "supermax extension", "trade machine", "Woj bomb", "NBA free agency"],
+    "examples": ["BREAKING: superstar requests trade out of Milwaukee", "Shams reports a three-team blockbuster", "5 deals the Lakers must make before the deadline", "How the second apron killed the superteam", "Grading every move from free agency day one", "Buyout market targets for contenders", "Fake trade machine deals that actually work", "Why nobody will trade for a 250 million dollar contract"]
+  },
+  {
+    "name": "LeBron vs Jordan",
+    "aliases": ["Jordan vs LeBron", "MJ vs LeBron", "NBA GOAT debate", "basketball GOAT debate", "LeBron or Jordan"],
+    "terms": ["Michael Jordan", "LeBron legacy", "6-0 in the Finals", "NBA GOAT conversation", "Kobe Bryant", "all-time scoring record", "rings argument", "NBA Mount Rushmore", "all-time top 10", "longevity vs peak", "1990s Bulls", "Finals record"],
+    "examples": ["The stat that ends the GOAT conversation for good", "6-0 vs 4-6: why Finals records are misleading", "Could MJ's Bulls survive in today's league?", "Old heads vs new fans: the argument that never ends", "Where does Kobe rank? Rebuilding the all-time top 10", "LeBron passes 50,000 points. Is the debate over?", "Jordan's former teammates react to the comparison", "Longevity or peak: which matters more for greatness?"]
+  },
+  {
+    "name": "college basketball",
+    "aliases": ["NCAA basketball", "college hoops", "men's college basketball", "NCAAB", "CBB"],
+    "terms": ["March Madness", "NCAA tournament", "bracket picks", "Final Four", "Sweet 16", "Cinderella team", "Duke Blue Devils", "Selection Sunday", "bracketology", "one and done", "UConn Huskies", "12 seed upset"],
+    "examples": ["A 15 seed just knocked out Kentucky", "Bracketology: the last four teams in", "Final Four preview: Duke, UConn, Houston, Purdue", "Every buzzer beater from the first weekend", "My perfect bracket picks for this year", "Why one-and-done freshmen struggle in March", "Selection Sunday snubs that make no sense", "The greatest Cinderella runs in tournament history"]
+  },
+  {
+    "name": "women's basketball",
+    "aliases": ["WNBA", "womens basketball", "women's hoops", "WBB"],
+    "terms": ["Caitlin Clark", "Angel Reese", "A'ja Wilson", "Indiana Fever", "Las Vegas Aces", "Paige Bueckers", "New York Liberty", "women's Final Four", "Unrivaled league", "WNBA draft", "Dawn Staley", "JuJu Watkins"],
+    "examples": ["Caitlin Clark hits 7 threes in Fever comeback win", "A'ja Wilson's fourth MVP season by the numbers", "Paige Bueckers rookie year film breakdown", "Aces vs Liberty: Finals Game 5 recap", "Why TV ratings for the league keep breaking records", "Dawn Staley mic'd up at South Carolina practice", "Angel Reese sets the rebounding record again", "Mock draft: who goes number one?"]
+  },
+  {
+    "name": "streetball",
+    "aliases": ["street basketball", "pickup basketball", "1v1 basketball", "park basketball"],
+    "terms": ["Rucker Park", "AND1 mixtape", "ankle breaker", "Venice Beach courts", "The Professor", "king of the court", "trash talker exposed", "open run", "hooper exposed", "Ballislife", "Dyckman Park", "Drew League"],
+    "examples": ["Trash talker gets exposed at Venice Beach", "I played 1v1 against strangers for $100 a game", "The Professor goes undercover as a nerd at the park", "Rucker Park legends you have never heard of", "Ankle breakers that ended friendships", "5'6 hooper cooks a D1 player in king of the court", "AND1 mixtape tour: where are they now?", "Open run gets heated after a bad foul call"]
+  },
+  {
+    "name": "basketball training",
+    "aliases": ["basketball drills", "basketball workout", "hoops training", "basketball skills training"],
+    "terms": ["shooting form", "ball handling drills", "jump shot mechanics", "vertical jump program", "finishing at the rim", "triple threat footwork", "euro step", "pick and roll reads", "catch and shoot", "floater package", "defensive slides", "two ball dribbling"],
+    "examples": ["Fix your jump shot in 3 simple steps", "Daily ball handling routine, no hoop needed", "How to finish at the rim over taller defenders", "The euro step broken down in slow motion", "Add 6 inches to your vertical in 8 weeks", "Reading the pick and roll like a point guard", "500 makes a day: my summer shooting workout", "Footwork secrets from an NBA skills coach"]
+  },
+  {
+    "name": "American football",
+    "aliases": ["gridiron football", "gridiron", "tackle football", "football American"],
+    "terms": ["quarterback", "touchdown", "wide receiver routes", "offensive line", "flag football", "high school football", "7 on 7", "tackling drills", "pass rush moves", "Cover 2 defense", "Friday night lights", "run pass option"],
+    "examples": ["Every position on the field explained for new fans", "How to read a Cover 2 defense before the snap", "5 route running drills every wide receiver needs", "Friday night lights: Texas state championship recap", "Why flag football is growing faster than tackle", "Offensive line pass protection basics", "First down, safety, touchback: the rules in 10 minutes", "7 on 7 tournament: 5-star quarterback puts on a show"]
+  },
+  {
+    "name": "NFL",
+    "aliases": ["National Football League", "NFL football", "pro football", "NFL games"],
+    "terms": ["Patrick Mahomes", "Josh Allen", "Lamar Jackson", "Kansas City Chiefs", "Dallas Cowboys", "Philadelphia Eagles", "NFL playoffs", "AFC Championship", "Monday Night Football", "Thursday Night Football", "NFL RedZone", "NFL power rankings"],
+    "examples": ["Mahomes leads a 13 second miracle drive", "Chiefs vs Bills: divisional round full recap", "Ranking all 32 starting quarterbacks after week 10", "Pick six seals it for Philadelphia!", "Why the Cowboys always collapse in January", "Every touchdown from Sunday's late window", "AFC Championship: how the game flipped after halftime", "Film room: how the Lions offense creates open receivers"]
+  },
+  {
+    "name": "Super Bowl",
+    "aliases": ["Superbowl", "the Super Bowl", "NFL Super Bowl", "Super Bowl Sunday", "Super Bowl LXI"],
+    "terms": ["halftime show", "Super Bowl commercials", "Lombardi Trophy", "Super Bowl MVP", "Super Bowl LX", "Super Bowl ads ranked", "Gatorade shower", "Super Bowl prop bets", "Super Bowl opening night", "The Big Game", "confetti celebration", "Super Bowl halftime performance"],
+    "examples": ["Every commercial from the big game, ranked worst to best", "Halftime show reaction: was that the best one ever?", "The drive that won the Lombardi Trophy", "Super Bowl LX: full game recap in 15 minutes", "Chiefs or Eagles? My final score prediction for Sunday", "Mic'd up: the final two minutes and the confetti", "Why a 30 second ad now costs 8 million dollars", "Ranking every halftime performance since 2000"]
+  },
+  {
+    "name": "NFL draft",
+    "aliases": ["NFL draft prospects", "NFL draft analysis", "football draft", "NFL draft 2027"],
+    "terms": ["NFL mock draft", "NFL combine", "40 yard dash", "first round pick", "big board", "Mel Kiper", "pro day", "draft bust", "Daniel Jeremiah", "QB prospect", "draft grades", "Mr. Irrelevant"],
+    "examples": ["Full first round mock 3.0 with trades", "Fastest 40 yard dash times at this year's combine", "Is this the best quarterback prospect since Andrew Luck?", "Grades for all 32 teams after day three", "The 10 biggest busts of the last decade", "Scouting report: Ohio State's edge rusher", "Who goes number one overall? My big board", "Sleepers from rounds 4 to 7 who will start as rookies"]
+  },
+  {
+    "name": "college football",
+    "aliases": ["CFB", "NCAA football", "NCAAF", "college football games"],
+    "terms": ["College Football Playoff", "Heisman Trophy", "SEC football", "Alabama Crimson Tide", "Ohio State Buckeyes", "transfer portal", "NIL deals", "College GameDay", "rivalry week", "bowl games", "AP Top 25", "Big Ten football"],
+    "examples": ["Ohio State vs Michigan: the game recap", "AP Top 25 reaction after a chaotic week 9", "How NIL money broke recruiting", "Heisman watch: three quarterbacks and a running back", "The transfer portal winners and losers", "Alabama stunned at home in overtime", "12-team playoff bracket predictions", "Rivalry week upsets nobody saw coming"]
+  },
+  {
+    "name": "fantasy football",
+    "aliases": ["NFL fantasy", "fantasy NFL", "fantasy football advice", "fantasy football rankings"],
+    "terms": ["start sit", "waiver wire", "PPR rankings", "sleeper picks", "dynasty league", "fantasy draft strategy", "running back handcuff", "buy low sell high", "flex rankings", "average draft position", "league winners", "zero RB"],
+    "examples": ["Week 7 start 'em, sit 'em: tough lineup calls", "Waiver wire pickups you need before Tuesday", "My top 12 running backs in PPR", "Zero RB strategy: does it still work?", "8 sleepers going after round 10", "Buy low, sell high: trade targets for the stretch run", "Dynasty rookie rankings after the draft", "The perfect draft from the 6th pick"]
+  },
+  {
+    "name": "baseball",
+    "aliases": ["MLB", "Major League Baseball", "pro baseball", "big league baseball"],
+    "terms": ["Shohei Ohtani", "home run", "World Series", "New York Yankees", "Los Angeles Dodgers", "no-hitter", "pitching mechanics", "walk-off", "strikeout", "bullpen", "Aaron Judge", "spring training"],
+    "examples": ["Ohtani goes 50-50: every homer and stolen base", "Walk-off grand slam in Game 1 of the World Series", "Why pitchers keep blowing out their elbows", "Yankees vs Dodgers: the series recap", "The nastiest pitches of the month", "How a 102 mph sinker actually moves", "Aaron Judge crushes one 470 feet", "A no-hitter through 8... and then heartbreak"]
+  },
+  {
+    "name": "ice hockey",
+    "aliases": ["hockey", "NHL", "National Hockey League", "pro hockey"],
+    "terms": ["Stanley Cup", "Connor McDavid", "power play goal", "hockey fight", "slap shot", "goalie save", "empty net goal", "Toronto Maple Leafs", "Auston Matthews", "penalty kill", "Original Six", "Sidney Crosby"],
+    "examples": ["McDavid goes coast to coast in overtime", "Stanley Cup Final Game 7: full recap", "The 10 best goalie saves of the season", "Why the Maple Leafs can't get past round one", "Line brawl breaks out after a late hit", "How to read a power play setup", "Crosby's backhand is still unfair", "Every overtime winner from the first round"]
+  },
+  {
+    "name": "cricket",
+    "aliases": ["international cricket", "cricket matches", "ICC cricket"],
+    "terms": ["Test match", "The Ashes", "Virat Kohli", "T20 World Cup", "five-wicket haul", "batting century", "ODI", "India vs Pakistan", "fast bowling", "reverse swing", "LBW review", "Lord's Cricket Ground"],
+    "examples": ["India vs Pakistan: the last over that had everything", "Kohli brings up his 82nd international century", "Ashes day 5: England chase 370 at Headingley", "How reverse swing works, shown in slow motion", "The fastest spells ever bowled", "Was that LBW out? The review everyone is arguing about", "T20 World Cup final: full match recap", "LBW, no-balls and overs: the rules for complete beginners"]
+  },
+  {
+    "name": "IPL",
+    "aliases": ["Indian Premier League", "IPL cricket", "IPL T20", "TATA IPL"],
+    "terms": ["Chennai Super Kings", "Mumbai Indians", "Royal Challengers Bengaluru", "MS Dhoni", "IPL auction", "orange cap", "super over", "powerplay overs", "impact player", "Wankhede Stadium", "Rohit Sharma", "purple cap"],
+    "examples": ["Dhoni finishes it with three sixes in the last over", "CSK vs MI: the El Clasico of T20", "Mega auction: the most expensive buys ever", "RCB finally lift the trophy", "Super over thriller at the Wankhede", "Orange cap race: who is leading after week 4?", "Is the impact player rule ruining all-rounders?", "Best playing XI for every franchise this season"]
+  },
+  {
+    "name": "rugby",
+    "aliases": ["rugby union", "rugby league", "rugger", "rugby football"],
+    "terms": ["Six Nations", "All Blacks", "Springboks", "Rugby World Cup", "scrum", "match-winning try", "lineout", "British and Irish Lions", "haka", "State of Origin", "NRL", "rugby big hits"],
+    "examples": ["All Blacks vs Springboks: a Test match for the ages", "The biggest hits of the Six Nations", "Scrum laws that confuse everyone", "Ireland's 20-phase try against France", "The most intense haka responses ever", "State of Origin Game 3: full recap", "Why South Africa's bomb squad wins World Cups", "Lions tour squad: picks and shock omissions"]
+  },
+  {
+    "name": "tennis",
+    "aliases": ["pro tennis", "ATP tennis", "WTA tennis", "lawn tennis"],
+    "terms": ["Wimbledon", "Carlos Alcaraz", "Novak Djokovic", "Jannik Sinner", "Iga Swiatek", "Roland Garros", "Australian Open", "US Open tennis", "Grand Slam final", "one-handed backhand", "serve and volley", "ATP Finals"],
+    "examples": ["Alcaraz vs Sinner: five sets of madness in Paris", "Djokovic saves three match points on Centre Court", "Fix your forehand with this one grip change", "The longest tiebreak in Grand Slam history", "Swiatek's clay court dominance in numbers", "How to hit a kick serve", "Roland Garros final: the best points", "Why serve and volley died and might return"]
+  },
+  {
+    "name": "golf",
+    "aliases": ["golfing", "pro golf", "PGA golf", "golf game"],
+    "terms": ["The Masters", "Scottie Scheffler", "Rory McIlroy", "Tiger Woods", "PGA Tour", "Ryder Cup", "LIV Golf", "Augusta National", "driver swing", "hole in one", "scratch golfer", "break 80"],
+    "examples": ["Rory finally wins at Augusta: final round recap", "Stop slicing your driver with this simple fix", "Can a 15 handicap break 80 from the tips?", "Scheffler's footwork makes no sense but it works", "Every hole in one on tour this year", "Ryder Cup Sunday singles: Europe's comeback", "We played an 18 hole match at Pebble Beach", "3 putting drills that dropped my scores"]
+  },
+  {
+    "name": "volleyball",
+    "aliases": ["indoor volleyball", "volley ball", "vball", "volleyball games"],
+    "terms": ["volleyball spike", "libero", "setter", "Volleyball Nations League", "jump serve", "monster block", "outside hitter", "pancake dig", "beach volleyball", "FIVB", "middle blocker", "float serve"],
+    "examples": ["The hardest spikes of the Nations League", "How to jump serve with topspin", "Libero saves that defied gravity", "Brazil vs Poland: five set final recap", "Setter hand position for cleaner sets", "Approach footwork for outside hitters", "Monster blocks compilation", "Beach doubles gold medal match at the Olympics"]
+  },
+  {
+    "name": "table tennis",
+    "aliases": ["ping pong", "pingpong", "ping-pong", "table-tennis"],
+    "terms": ["Ma Long", "Fan Zhendong", "forehand loop", "backspin serve", "WTT Champions", "penhold grip", "Tenergy rubber", "chop defender", "ITTF", "pendulum serve", "counter loop", "Tomokazu Harimoto"],
+    "examples": ["Fan Zhendong vs Harimoto: the rally of the year", "Learn the pendulum serve in 10 minutes", "Forehand loop against backspin, step by step", "Which rubber should an intermediate player buy?", "Ma Long's footwork in slow motion", "Chop defender vs attacker: 40 shot rallies", "WTT Champions final: full match", "Penhold or shakehand: which grip suits you?"]
+  },
+  {
+    "name": "badminton",
+    "aliases": ["badminton matches", "BWF badminton", "shuttle badminton", "badminton game"],
+    "terms": ["jump smash", "Viktor Axelsen", "BWF World Tour", "All England Open", "shuttlecock", "net kill", "doubles rotation", "Lin Dan", "Sudirman Cup", "Thomas Cup", "backhand clear", "An Se-young"],
+    "examples": ["Axelsen's 400 km/h smash in the All England final", "Doubles rotation: where to stand after you serve", "Lin Dan vs Lee Chong Wei: the greatest rivalry", "How to hit a backhand clear from the baseline", "An Se-young's impossible defence", "Footwork to cover all four corners", "Thomas Cup final: deciding rubber recap", "5 deceptive net shots that win easy points"]
+  },
+  {
+    "name": "handball",
+    "aliases": ["team handball", "European handball", "Olympic handball", "EHF handball"],
+    "terms": ["EHF Champions League", "7 metre throw", "pivot line player", "wing spin shot", "handball goalkeeper", "Handball Bundesliga", "IHF World Championship", "Mikkel Hansen", "THW Kiel", "Mathias Gidsel", "Dika Mem", "EHF Euro"],
+    "examples": ["Denmark vs France: World Championship final recap", "The craziest goalkeeper saves of the EHF season", "Spin shots from the wing that should be illegal", "How the 7 metre throw works", "THW Kiel vs Barcelona: Final Four thriller", "Mikkel Hansen's best back court rockets", "Handball rules in 5 minutes for new fans", "Pivot play: screens, turns and finishes"]
+  },
+  {
+    "name": "lacrosse",
+    "aliases": ["lax", "field lacrosse", "lacrosse games"],
+    "terms": ["Premier Lacrosse League", "FOGO faceoff", "lacrosse stick tricks", "behind the back goal", "attackman", "long pole defender", "NCAA lacrosse championship", "stringing a head", "wall ball routine", "Paul Rabil", "split dodge", "box lacrosse"],
+    "examples": ["Behind the back goals that broke the internet", "How to win more faceoffs", "Stringing a head with a mid-high pocket", "PLL championship: full game recap", "10 minute wall ball routine for better hands", "Dodging from X: an attackman's guide", "Long pole takeaway checks that actually work", "Notre Dame vs Maryland: title game recap"]
+  },
+  {
+    "name": "pickleball",
+    "aliases": ["pickle ball", "pickle-ball", "pickleball game"],
+    "terms": ["dink rally", "kitchen line", "third shot drop", "Ben Johns", "PPA Tour", "pickleball paddle", "erne", "Anna Leigh Waters", "DUPR rating", "doubles stacking", "Major League Pickleball", "non-volley zone"],
+    "examples": ["The third shot drop finally made simple", "Stop losing dink rallies at the kitchen line", "Ben Johns vs Tyson McGuffin: gold medal match", "I tested 5 paddles so you don't have to", "How to hit an erne without faulting", "From 3.0 to 4.5 DUPR in six months", "Stacking explained for doubles teams", "When to speed up and when to reset"]
+  },
+  {
+    "name": "sports highlights",
+    "aliases": ["game highlights", "match highlights", "sports recap", "sports clips", "best plays"],
+    "terms": ["extended highlights", "full game recap", "top 10 plays", "plays of the week", "all goals", "condensed game", "buzzer beater", "full game highlights", "game winning shot", "SportsCenter Top 10", "full match replay", "every touchdown"],
+    "examples": ["Top 10 plays of the night", "All goals from the weekend in 9 minutes", "Condensed game: Dodgers at Padres", "Buzzer beaters and walk-offs: wildest finishes this week", "Every touchdown from week 12", "Final 3 minutes of an instant classic", "Plays of the month: November", "Extended cut: Liverpool vs Tottenham"]
+  },
+  {
+    "name": "sports fails",
+    "aliases": ["sports bloopers", "sports fail compilation", "funny sports moments", "sports funny moments", "sports blunders"],
+    "terms": ["blooper reel", "Shaqtin' a Fool", "Not Top 10", "open goal miss", "celebrated too early", "own goal howler", "mascot fails", "airball", "flop compilation", "referee blunders", "funniest sports moments", "embarrassing sports moments"],
+    "examples": ["He celebrated too early and got tackled at the 1 yard line", "The worst open goal misses you will ever see", "Try not to laugh: bloopers from this month", "Goalkeeper howlers that cost their team everything", "Mascots having a terrible day", "Flops so bad the referee laughed", "Airballs, butt fumbles and own goals: a compilation", "20 times athletes forgot the rules"]
+  },
+  {
+    "name": "trick shots",
+    "aliases": ["trickshots", "trick shot videos", "trick shot compilation", "sports trick shots"],
+    "terms": ["Dude Perfect", "How Ridiculous", "water bottle flip", "impossible shot", "full court shot", "one in a million", "blindfolded shot", "trick shot battle", "ping pong trick shots", "golf trick shots", "rooftop basketball shot", "Guinness record shot"],
+    "examples": ["We sank a basketball from a 200 metre tower", "Ping pong ball bounces off 12 pans into a cup", "It took 3 days and 1,947 tries to hit this", "Dude Perfect vs How Ridiculous: who lands it first?", "Blindfolded half court swish on the first try", "Golf ball, trampoline, bucket: real or fake?", "One in a million shots caught on camera", "Trick shot battle against a pro quarterback"]
+  },
+  {
+    "name": "sports talk shows",
+    "aliases": ["sports debate shows", "sports hot takes", "sports talk", "sports debate", "sports talk radio"],
+    "terms": ["Stephen A. Smith", "First Take", "Skip Bayless", "Pat McAfee Show", "Shannon Sharpe", "Undisputed", "Colin Cowherd", "Get Up", "The Herd", "Nightcap", "Pardon the Interruption", "talkSPORT"],
+    "examples": ["Stephen A. GOES OFF on the Cowboys again", "Is LeBron washed? The panel gets heated", "Shannon Sharpe and Ochocinco react to Sunday's games", "Cowherd: the Lakers are frauds and here's why", "First Take debates the MVP and nobody agrees", "McAfee loses it over that fourth down call", "Hot take or not: Mahomes is already the GOAT", "Skip Bayless doubles down after getting it wrong"]
+  },
+  {
+    "name": "sports fan reactions",
+    "aliases": ["fan reactions", "sports reaction videos", "live fan reaction", "fan reaction videos", "sports watchalongs"],
+    "terms": ["watchalong", "fan cam", "fan rage compilation", "fan meltdown", "live goal reaction", "AFTV", "fans react", "heartbroken fans", "Mark Goldbridge", "smashes TV", "rival fans react", "fan rant"],
+    "examples": ["Fans MELT DOWN after a last minute loss", "Live watchalong: the final 10 minutes were chaos", "Rival supporters react to that penalty", "Angry rant outside the stadium goes viral", "He smashed his TV after the interception", "Pub goes wild for the 96th minute winner", "Bills fans vs Chiefs fans: reaction compilation", "The moment 60,000 people went silent"]
+  },
+  {
+    "name": "sports betting",
+    "aliases": ["sports gambling", "betting picks", "sportsbook picks", "betting tips", "sports wagering"],
+    "terms": ["parlay", "point spread", "over under", "player props", "moneyline", "DraftKings", "FanDuel", "lock of the day", "same game parlay", "PrizePicks", "bankroll management", "against the spread"],
+    "examples": ["My 5 leg parlay for Sunday (+2400)", "Lock of the day: free pick for tonight", "Week 9 picks against the spread", "I turned $10 into $5,000 on one same game parlay", "Best player props for Thursday night", "Why you keep losing: bankroll management 101", "Moneyline underdogs with real value this weekend", "How sportsbooks set the line and beat you"]
+  },
+  {
+    "name": "sports documentaries",
+    "aliases": ["sports docs", "sports documentary", "sports films", "athlete documentaries"],
+    "terms": ["30 for 30", "The Last Dance", "All or Nothing", "Hard Knocks", "Welcome to Wrexham", "Sunderland 'Til I Die", "Netflix Untold", "athlete rise and fall", "forgotten sports legend", "wasted talent", "locker room access", "championship season documentary"],
+    "examples": ["The rise and fall of a can't-miss prospect", "What happened to the 2004 Pistons?", "Inside a locker room during a relegation season", "The untold story of the Miracle of Istanbul", "He was better than Jordan in high school. Then he vanished", "A season on the brink: full feature film", "How Leicester City won at 5000 to 1", "The tragic career of the fastest pitcher ever"]
+  },
+  {
+    "name": "athlete interviews",
+    "aliases": ["player interviews", "sports interviews", "interviews with athletes", "athlete interview"],
+    "terms": ["post-game press conference", "locker room interview", "sideline interview", "walk-off interview", "mic'd up", "player podcast", "New Heights", "Club Shay Shay", "The Overlap", "media day", "The Players' Tribune", "retirement announcement"],
+    "examples": ["Post-game presser: coach walks out after one question", "He opens up about injuries, doubt and the comeback", "Mic'd up: the funniest sideline moments", "Media day quotes that aged badly", "A retiring legend reflects on 20 seasons", "The Kelce brothers on that sideline argument", "One-on-one with the Finals MVP", "Rookie answers 73 questions in the locker room"]
+  },
+  {
+    "name": "sports science",
+    "aliases": ["sport science", "sports performance science", "sports biomechanics", "science of sports"],
+    "terms": ["biomechanics", "ACL injury", "load management", "athlete reaction time", "sprint mechanics", "return to play", "VO2 max testing", "force plate", "motion capture", "fast-twitch fibers", "ESPN Sport Science", "Tommy John surgery"],
+    "examples": ["The biomechanics of a 105 mph fastball", "Why ACL tears are rising in women's soccer", "How fast does a goalkeeper really react?", "Does load management actually prevent injuries?", "Inside an NFL combine performance lab", "What a force plate reveals about your jump", "The physics of a curving free kick", "How Achilles ruptures end careers and how players return"]
+  },
+  {
+    "name": "Olympics",
+    "aliases": ["Olympic Games", "the Olympics", "Summer Olympics", "Winter Olympics", "Olympic sports"],
+    "terms": ["Olympic gold medal", "opening ceremony", "medal table", "Team USA", "100m final", "Simone Biles", "Olympic record", "LA 2028", "Olympic village", "Milano Cortina 2026", "Olympic trials", "Paris 2024"],
+    "examples": ["The closest 100m final in history", "Simone Biles' gold medal floor routine", "Medal table after day 10: who's on top?", "What athletes really eat in the village", "Every world record broken in Paris", "Opening ceremony best moments", "LA 2028: new events and venues revealed", "US trials: heartbreak by one hundredth of a second"]
+  }
+]

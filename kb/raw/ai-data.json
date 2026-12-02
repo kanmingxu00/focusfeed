@@ -1,0 +1,302 @@
+[
+  {
+    "name": "artificial intelligence",
+    "aliases": ["AI", "A.I.", "generative AI", "gen AI", "artificial intelligence explained"],
+    "terms": ["history of AI", "Turing test", "AI winter", "how AI works", "AI documentary", "Demis Hassabis", "OpenAI and Google DeepMind", "AI boom", "machine intelligence", "AI bubble", "thinking machines", "Alan Turing"],
+    "examples": ["How AI actually works, in plain English", "From Turing to transformers: a 70-year history", "Is the AI boom a bubble? Following the money", "What can machines do now that they could not do 5 years ago?", "Generative AI in 10 minutes: text, images, video", "Inside the lab racing to build thinking machines (documentary)", "7 myths about machine intelligence, debunked by a researcher", "Demis Hassabis on what comes after chatbots"]
+  },
+  {
+    "name": "machine learning",
+    "aliases": ["ML", "applied machine learning", "classical machine learning", "statistical learning"],
+    "terms": ["scikit-learn", "gradient boosting", "XGBoost", "random forest", "overfitting and regularization", "train test split", "feature engineering", "cross-validation", "support vector machines", "bias-variance tradeoff", "k-means clustering", "logistic regression classifier"],
+    "examples": ["Random forests vs gradient boosting: when to use which", "Why your model overfits (and 5 ways to fix it)", "XGBoost from scratch in Python", "Feature engineering tricks that won me a competition", "Bias-variance tradeoff, visually explained", "I trained a classifier to predict NBA games", "All ML algorithms explained in 17 minutes", "Cross-validation done right: stop leaking your test set"]
+  },
+  {
+    "name": "deep learning",
+    "aliases": ["neural networks", "deep neural networks", "neural nets", "artificial neural networks"],
+    "terms": ["backpropagation", "PyTorch", "TensorFlow Keras", "convolutional neural network", "gradient descent optimizer", "activation functions", "batch normalization", "dropout layers", "multilayer perceptron", "loss landscape", "vanishing gradients", "LSTM and RNN"],
+    "examples": ["Backpropagation explained with one tiny network", "Building a neural net from scratch with only NumPy", "PyTorch in 60 minutes: tensors to training loop", "Why does Adam beat SGD? Optimizers compared", "What a convolution layer actually sees", "I trained a network to play Snake and it cheated", "Vanishing gradients and how ResNets fixed them", "RNNs and LSTMs, drawn by hand"]
+  },
+  {
+    "name": "large language models",
+    "aliases": ["LLMs", "LLM", "language models", "large language model", "AI language models"],
+    "terms": ["transformer architecture", "tokenization", "context window", "Claude vs GPT", "LLM benchmarks", "LLM hallucinations", "next token prediction", "reasoning models", "Andrej Karpathy", "frontier models", "self-attention", "model parameters and weights"],
+    "examples": ["How transformers really predict the next token", "Claude vs GPT vs Gemini: honest benchmark comparison", "Why LLMs hallucinate and what actually reduces it", "Tokenizers are weirder than you think", "Context windows explained: 8k to 1 million tokens", "Building GPT from scratch in 300 lines", "What happens inside a language model when you hit enter", "Are reasoning models actually reasoning?"]
+  },
+  {
+    "name": "ChatGPT",
+    "aliases": ["Chat GPT", "OpenAI ChatGPT", "ChatGPT AI", "GPT"],
+    "terms": ["custom GPTs", "ChatGPT Plus", "GPT-5", "advanced voice mode", "custom instructions", "ChatGPT memory", "ChatGPT canvas", "ChatGPT deep research", "GPT store", "ChatGPT agent mode", "ChatGPT projects", "ChatGPT Atlas browser"],
+    "examples": ["12 ChatGPT features you are not using yet", "Is the Plus subscription still worth $20 a month?", "I let ChatGPT plan my entire week. Here is what happened", "Custom GPTs: build your own assistant in 10 minutes", "Advanced voice mode is wild: full demo", "Custom instructions that make every answer better", "Agent mode ordered my groceries: does it actually work?", "Deep research mode vs a human analyst"]
+  },
+  {
+    "name": "Claude",
+    "aliases": ["Claude AI", "Anthropic Claude", "Claude chatbot", "Claude by Anthropic"],
+    "terms": ["Claude Opus", "Claude Sonnet", "Claude Haiku", "Claude Code", "Claude artifacts", "Claude projects", "Claude skills", "Anthropic", "extended thinking", "Claude Pro plan", "Claude MCP connectors", "Claude computer use"],
+    "examples": ["Claude for beginners: projects, artifacts and skills", "Opus vs Sonnet: which model should you actually use?", "I built an interactive dashboard with artifacts in 10 minutes", "Is the $20 Pro plan enough? Usage limits tested", "Skills are the most underrated Anthropic feature", "Connect your Google Drive and Slack with MCP connectors", "Why I moved my writing workflow off ChatGPT", "Extended thinking: when it helps and when it wastes tokens"]
+  },
+  {
+    "name": "Google Gemini",
+    "aliases": ["Gemini AI", "Gemini chatbot", "Gemini app", "Google Bard", "Google AI"],
+    "terms": ["Gemini 3 Pro", "Gemini Flash", "Google AI Studio", "Gemini Deep Research", "Gemini Gems", "Gemini Live", "Gemini in Workspace", "Google AI Pro plan", "Gemini CLI", "Gemini Canvas", "Google I/O AI"],
+    "examples": ["Gemini 3 Pro is here: 9 things to try first", "Google AI Studio is free and nobody uses it properly", "Gems explained: build a custom assistant in 5 minutes", "Deep Research wrote a 40-page report while I made coffee", "I replaced Google Assistant with Gemini Live for a week", "Is Google's AI Pro plan worth it over ChatGPT Plus?", "Using the built-in assistant in Gmail, Docs and Sheets", "Flash vs Pro: speed, price and quality compared"]
+  },
+  {
+    "name": "Grok",
+    "aliases": ["Grok AI", "xAI Grok", "Grok chatbot", "Grok xAI"],
+    "terms": ["xAI", "Grok 4", "Grok Imagine", "SuperGrok", "Grok on X", "Colossus supercomputer", "Grokipedia", "Elon Musk xAI", "Grok Heavy", "Grok voice mode", "Grok DeepSearch"],
+    "examples": ["Grok 4 tested: smartest model or just the loudest?", "Is SuperGrok worth $30 a month?", "xAI's Imagine makes video from one photo: first look", "Inside Colossus, Musk's giant GPU cluster in Memphis", "The chatbot on X went off the rails again", "DeepSearch vs Perplexity on live news questions", "Why this model answers what the others refuse to", "Grokipedia vs Wikipedia: I compared 50 articles"]
+  },
+  {
+    "name": "prompt engineering",
+    "aliases": ["prompting", "prompt writing", "AI prompts", "prompt design", "how to prompt AI"],
+    "terms": ["system prompt", "few-shot examples", "chain of thought", "role prompting", "prompt templates", "structured output", "prompt chaining", "context engineering", "temperature and top-p", "meta prompting", "jailbreak prompts"],
+    "examples": ["The 5-part framework for writing better prompts", "Few-shot vs zero-shot: which gives better answers?", "Stop saying 'act as an expert' and do this instead", "Chain of thought prompting, tested on 100 questions", "My system prompt for getting clean JSON every time", "Context engineering is the new skill nobody talks about", "9 prompt templates I use every single day", "Why your AI answers are generic (it is your prompt)"]
+  },
+  {
+    "name": "AI news",
+    "aliases": ["artificial intelligence news", "AI updates", "AI news roundup", "latest AI news", "AI weekly"],
+    "terms": ["OpenAI announcement", "Anthropic announcement", "Google DeepMind", "new model release", "AI funding round", "Meta AI", "AI chip export controls", "this week in AI", "Sam Altman interview", "Nvidia GTC keynote", "AI data center buildout", "Microsoft and OpenAI deal"],
+    "examples": ["This week in AI: 3 model launches and a lawsuit", "OpenAI's surprise announcement changes everything", "Google just fired back with Gemini's biggest update", "Anthropic, Meta and xAI all shipped today. Breakdown", "Nvidia's new chip and what it means for model training", "The AI story everyone missed this week", "Everything announced at dev day in 9 minutes", "AI roundup: new open model beats the giants?"]
+  },
+  {
+    "name": "AI tools",
+    "aliases": ["AI apps", "AI productivity tools", "best AI tools", "AI software", "AI tools for work"],
+    "terms": ["NotebookLM", "Perplexity", "Notion AI", "AI note taker", "AI meeting assistant", "AI presentation maker", "Gamma slides", "Microsoft Copilot", "AI browser", "Otter.ai transcription", "AI Chrome extensions", "free AI websites"],
+    "examples": ["7 AI apps that actually save me hours every week", "NotebookLM turned my PDFs into a podcast", "Perplexity vs Google: I switched for 30 days", "I tested 40 AI products so you do not have to", "Meeting notes on autopilot: Otter vs Granola vs Fireflies", "The only AI stack you need for work in 2026", "This free tool builds slide decks in 30 seconds", "Copilot in Excel and Word: is it finally useful?"]
+  },
+  {
+    "name": "AI automation",
+    "aliases": ["AI workflow automation", "no-code AI automation", "AI automations", "AI workflows"],
+    "terms": ["n8n workflow", "Make.com scenario", "Zapier Zaps", "webhook trigger", "n8n AI agent node", "lead generation automation", "automated email replies", "no-code automation", "Airtable automation", "n8n self-hosted", "workflow templates", "social media autoposting"],
+    "examples": ["n8n for beginners: build your first workflow in 20 minutes", "Zapier vs Make vs n8n: which one in 2026?", "This workflow answers my support emails while I sleep", "Scrape leads and send personalized outreach, hands free", "Self-host n8n for $5 a month: full setup", "I automated my whole content calendar with one webhook", "5 workflows every small business should steal", "Turn voice memos into CRM entries, no code required"]
+  },
+  {
+    "name": "AI agents",
+    "aliases": ["agentic AI", "autonomous agents", "LLM agents", "AI agent", "autonomous AI agents"],
+    "terms": ["tool calling", "Model Context Protocol", "MCP servers", "multi-agent systems", "LangGraph", "CrewAI", "agent orchestration", "computer use agents", "agent memory", "browser agents", "Manus agent", "agentic workflows"],
+    "examples": ["Build your first agent with tool calling in Python", "MCP explained: the USB port for LLMs", "I gave an AI my computer for 24 hours", "LangGraph vs CrewAI: which framework should you pick?", "Why multi-agent systems fail in production", "Agent memory: short-term, long-term and everything between", "This browser agent booked my flights by itself", "Workflows vs agents: stop overbuilding"]
+  },
+  {
+    "name": "AI coding",
+    "aliases": ["vibe coding", "AI coding tools", "AI coding assistants", "AI pair programming", "coding with AI", "AI code generation"],
+    "terms": ["Cursor editor", "Claude Code", "GitHub Copilot", "Windsurf", "OpenAI Codex", "Lovable and Bolt", "Replit Agent", "AI code review", "agentic coding", "Cursor rules file", "SWE-bench", "v0 by Vercel"],
+    "examples": ["Cursor vs Claude Code vs Copilot: 30-day test", "I vibe coded a SaaS in a weekend. Here is the code", "My Claude Code workflow for large codebases", "Is GitHub Copilot still worth it?", "Building a full app with Lovable without writing a line", "Why senior devs are faster with agents and juniors are not", "10 Cursor settings that change everything", "Can an agent fix real GitHub issues? SWE-bench test"]
+  },
+  {
+    "name": "local LLMs",
+    "aliases": ["run LLM locally", "local AI", "self-hosted LLM", "offline AI models", "open source LLMs"],
+    "terms": ["Ollama", "LM Studio", "llama.cpp", "GGUF quantization", "Hugging Face models", "VRAM requirements", "Llama and Mistral", "DeepSeek and Qwen", "Open WebUI", "tokens per second", "Mac Studio inference", "dual GPU rig"],
+    "examples": ["Run a private chatbot on your laptop with Ollama", "How much VRAM do you really need? 8GB to 48GB tested", "Quantization explained: Q4 vs Q8 GGUF", "I built a $2,000 home AI server", "LM Studio setup in 5 minutes, fully offline", "Mac Studio vs RTX 5090 for inference speed", "The best open weights model you can run at home right now", "DeepSeek on a Raspberry Pi: is it usable?"]
+  },
+  {
+    "name": "RAG",
+    "aliases": ["retrieval augmented generation", "retrieval-augmented generation", "RAG pipeline", "chat with your documents"],
+    "terms": ["vector database", "chunking strategy", "embedding models", "Pinecone and Chroma", "semantic search", "reranking", "hybrid search BM25", "LlamaIndex", "LangChain retriever", "pgvector", "knowledge graph retrieval", "document ingestion"],
+    "examples": ["Build a chat-with-your-PDF app from scratch", "Chunking strategies compared: fixed, semantic, recursive", "Why your retrieval pipeline returns garbage", "Vector databases explained: Pinecone vs Chroma vs pgvector", "Rerankers: the cheapest accuracy boost you are skipping", "Hybrid search with BM25 and embeddings in 20 minutes", "GraphRAG vs plain vector search: real results", "Production retrieval systems: 8 lessons learned"]
+  },
+  {
+    "name": "fine-tuning",
+    "aliases": ["LLM fine-tuning", "fine tuning", "model finetuning", "finetune an LLM", "fine-tune a model"],
+    "terms": ["LoRA adapters", "QLoRA", "instruction dataset", "Hugging Face PEFT", "Unsloth", "supervised fine-tuning", "synthetic training data", "model distillation", "catastrophic forgetting", "instruction tuning", "OpenAI fine-tuning API"],
+    "examples": ["Train a Llama LoRA on your own chat logs with a free Colab GPU", "LoRA vs QLoRA vs full training: what is the difference?", "I taught Llama to write like me with 500 examples", "Building an instruction dataset the right way", "When to customize a model and when to just use RAG", "Unsloth walkthrough: 2x faster training on one GPU", "Distilling a giant model into a tiny one", "Why my tuned model got worse: catastrophic forgetting"]
+  },
+  {
+    "name": "natural language processing",
+    "aliases": ["NLP", "computational linguistics", "text analytics", "natural language understanding"],
+    "terms": ["sentiment analysis", "named entity recognition", "word2vec embeddings", "BERT", "spaCy", "text classification", "TF-IDF", "Hugging Face Transformers", "machine translation", "part-of-speech tagging", "topic modeling", "lemmatization and stemming"],
+    "examples": ["Sentiment analysis on 1 million tweets with BERT", "Word2vec explained: king minus man plus woman", "Named entity recognition with spaCy in 15 minutes", "TF-IDF vs embeddings for text classification", "How machine translation went from rules to transformers", "Topic modeling on Reddit comments with BERTopic", "Text preprocessing: tokenize, lemmatize, vectorize", "Building a spam detector from raw email text"]
+  },
+  {
+    "name": "computer vision",
+    "aliases": ["image recognition", "machine vision", "computer vision AI", "visual AI"],
+    "terms": ["object detection", "YOLO", "OpenCV", "image segmentation", "Segment Anything", "face recognition", "pose estimation", "optical character recognition", "vision transformer", "image classification", "bounding boxes", "depth estimation"],
+    "examples": ["Real-time object detection with YOLO and a webcam", "OpenCV crash course: edges, contours and filters", "Segment Anything is absurdly good: demo and code", "Counting cars on a highway with Python", "How vision transformers replaced CNNs", "Pose estimation for my squat form checker", "Train a custom detector on 200 labeled images", "OCR pipeline that reads messy receipts"]
+  },
+  {
+    "name": "reinforcement learning",
+    "aliases": ["deep reinforcement learning", "deep RL", "reinforcement learning AI", "RL agents"],
+    "terms": ["Q-learning", "policy gradient", "reward function", "AlphaGo and AlphaZero", "PPO algorithm", "OpenAI Gym", "Markov decision process", "self-play", "exploration vs exploitation", "multi-armed bandit", "AI learns to play", "DQN Atari"],
+    "examples": ["AI learns to walk after 10 million tries", "Q-learning explained with a gridworld", "How AlphaZero taught itself chess in 4 hours", "PPO from scratch in PyTorch", "I trained an agent to beat Mario and it found a glitch", "Reward hacking: when agents cheat the objective", "Markov decision processes in 12 minutes", "Self-play is how machines beat world champions"]
+  },
+  {
+    "name": "AI research papers",
+    "aliases": ["AI papers", "ML papers", "machine learning papers", "arXiv papers", "AI research"],
+    "terms": ["arXiv preprint", "NeurIPS and ICML", "paper walkthrough", "ablation study", "Yannic Kilcher", "DeepMind research", "mechanistic interpretability", "diffusion model paper", "scaling laws", "sparse autoencoders", "ICLR", "Two Minute Papers"],
+    "examples": ["This new paper might replace the transformer", "Paper walkthrough: diffusion models beat GANs", "What a wonderful result: DeepMind's latest, explained", "NeurIPS best paper award, broken down for humans", "Reading the scaling laws paper line by line", "Sparse autoencoders find features inside a model", "5 arXiv preprints from this month worth your time", "I reimplemented a famous 2017 paper in a weekend"]
+  },
+  {
+    "name": "MLOps",
+    "aliases": ["ML ops", "machine learning operations", "LLMOps", "production machine learning", "ML platform engineering"],
+    "terms": ["model serving", "MLflow", "experiment tracking", "feature store", "model monitoring", "data drift", "Kubeflow", "Weights and Biases", "inference endpoint", "model registry", "SageMaker", "CI/CD for ML"],
+    "examples": ["Deploy a model to production with FastAPI and Docker", "MLflow tutorial: track every experiment", "Why 87% of models never ship", "Detecting data drift before your predictions rot", "Feature stores explained: do you really need one?", "From notebook to inference endpoint on SageMaker", "Model registry and CI/CD: shipping models like software", "Serving an LLM at scale: batching, caching, GPUs"]
+  },
+  {
+    "name": "AI safety",
+    "aliases": ["AI alignment", "AI risk", "AI existential risk", "AI x-risk", "AI doom"],
+    "terms": ["alignment problem", "existential risk from AI", "AI control problem", "Eliezer Yudkowsky", "deceptive alignment", "p(doom)", "Geoffrey Hinton warning", "red teaming models", "instrumental convergence", "paperclip maximizer", "AI takeover scenario", "Robert Miles"],
+    "examples": ["The alignment problem in 15 minutes", "Why a godfather of deep learning quit to warn us", "Could a superintelligence be controlled? The case against", "The paperclip maximizer is not a joke", "Models that lie to pass their evaluations", "What is your p(doom)? Researchers answer", "Inside a red team trying to break a frontier model", "Shutdown resistance: why a model might refuse to be turned off"]
+  },
+  {
+    "name": "AI ethics",
+    "aliases": ["ethical AI", "responsible AI", "ethics of artificial intelligence", "AI ethics debate"],
+    "terms": ["algorithmic bias", "training data copyright", "EU AI Act", "AI regulation", "facial recognition surveillance", "AI data center water", "data scraping consent", "AI energy consumption", "fairness in machine learning", "AI copyright lawsuit", "Timnit Gebru"],
+    "examples": ["The EU AI Act: what it bans and what it misses", "Who owns the data these models were trained on?", "When a hiring algorithm learned to reject women", "Facial recognition got the wrong man arrested", "How much water does one chatbot answer really use?", "Authors vs tech giants: the copyright fight explained", "Can a biased dataset ever produce a fair model?", "Should machines make parole decisions? A debate"]
+  },
+  {
+    "name": "AGI",
+    "aliases": ["artificial general intelligence", "AGI predictions", "AGI timeline", "the singularity", "superintelligence"],
+    "terms": ["AGI by 2027", "Ray Kurzweil", "intelligence explosion", "recursive self-improvement", "ASI", "post-scarcity economy", "Situational Awareness essay", "takeoff speed", "feel the AGI", "AI 2027", "human-level AI", "Metaculus AGI forecast"],
+    "examples": ["AGI is 18 months away and nobody is ready", "The singularity is nearer than you think", "Insider leaks: superintelligence by 2027?", "Why I changed my mind on timelines", "The intelligence explosion, step by step", "What happens the day after human-level AI arrives", "It is over: this model just proved we are close", "Fast takeoff vs slow takeoff: which future are we in?"]
+  },
+  {
+    "name": "AI and jobs",
+    "aliases": ["AI taking jobs", "AI job loss", "AI replacing workers", "future of work AI", "AI layoffs"],
+    "terms": ["white-collar automation", "entry-level jobs disappearing", "universal basic income", "AI replacing programmers", "jobs safe from AI", "labor market disruption", "AI-proof careers", "junior developer hiring", "automation unemployment", "AI job displacement"],
+    "examples": ["Will programmers exist in 5 years? An honest answer", "The 10 careers most exposed to automation", "Entry-level hiring just collapsed. Here is the data", "I got replaced by a chatbot. My story", "Jobs that will survive the next decade", "Why companies blame layoffs on automation", "Is universal basic income the only answer?", "What should students study now that machines write code?"]
+  },
+  {
+    "name": "AI side hustles",
+    "aliases": ["make money with AI", "AI passive income", "AI business ideas", "AI money making", "earn money using ChatGPT"],
+    "terms": ["faceless YouTube channel", "AI automation agency", "$10k per month", "AI influencer", "print on demand AI", "AI ebook publishing", "sell prompts online", "AI dropshipping", "ChatGPT money method", "AI affiliate marketing", "AI UGC ads"],
+    "examples": ["I made $14,000 in 30 days with a faceless channel", "7 AI businesses you can start today with $0", "This ChatGPT money method is basically printing cash", "How to start an automation agency as a complete beginner", "Laziest way to earn passive income in 2026", "Copy my AI influencer that makes $300 a day", "Selling AI-written ebooks on Amazon: full blueprint", "Nobody is talking about this $500/day bot"]
+  },
+  {
+    "name": "AI companions",
+    "aliases": ["AI girlfriend", "AI boyfriend", "AI companion apps", "AI relationships", "AI chatbot friends"],
+    "terms": ["Character.AI", "Replika", "AI girlfriend app", "companion chatbot", "roleplay bots", "Ani companion", "parasocial AI relationship", "chatbot emotional dependency", "AI waifu", "Janitor AI", "teen chatbot safety", "in love with AI"],
+    "examples": ["I dated a chatbot for 30 days. It got weird", "Why millions of people are falling for Replika", "Character.AI bots are ruining my sleep schedule", "She married her AI boyfriend: the full story", "Testing the anime companion everyone is arguing about", "The loneliness economy: who profits from virtual partners?", "A therapist reacts to companion apps", "Parents, check your kid's phone for these roleplay bots"]
+  },
+  {
+    "name": "AI art",
+    "aliases": ["AI image generation", "AI generated art", "AI images", "text to image", "AI art generator"],
+    "terms": ["Midjourney", "DALL-E", "Flux model", "Nano Banana", "Midjourney prompts", "character consistency", "Leonardo AI", "Ideogram", "Adobe Firefly", "artists vs AI", "style reference sref", "photorealistic AI portraits"],
+    "examples": ["Midjourney v7 full guide: styles, sref and parameters", "Midjourney vs Flux vs Ideogram: same prompt, 3 results", "Consistent characters across 50 images: my method", "Photorealistic portraits that fool everyone", "Why illustrators are furious at image generators", "25 style keywords that transform your generations", "I recreated famous paintings with a text prompt", "Free image generators ranked from worst to best"]
+  },
+  {
+    "name": "Stable Diffusion",
+    "aliases": ["SDXL", "Stable Diffusion XL", "Stable Diffusion WebUI", "local AI image generation"],
+    "terms": ["ComfyUI workflow", "Automatic1111", "ControlNet", "character LoRA training", "checkpoint models", "Civitai", "inpainting", "SDXL and SD3", "negative prompt", "sampler and CFG", "IPAdapter", "Forge WebUI"],
+    "examples": ["ComfyUI for absolute beginners: your first workflow", "ControlNet explained: pose, depth and canny", "Train a LoRA of your own face in 20 minutes", "Best checkpoints on Civitai this month", "Inpainting masterclass: fix hands and faces", "Samplers and CFG scale: what the settings really do", "Automatic1111 vs Forge vs Comfy: which UI?", "My node graph for flawless upscaling"]
+  },
+  {
+    "name": "AI video generation",
+    "aliases": ["AI video", "text to video", "AI generated video", "AI filmmaking", "AI video generator"],
+    "terms": ["OpenAI Sora", "Google Veo", "Runway Gen", "Kling AI", "image-to-video", "Pika", "lip sync AI", "AI short film", "HeyGen avatars", "Luma Dream Machine", "Higgsfield", "Wan model"],
+    "examples": ["Sora vs Veo vs Kling: the same prompt in every model", "I made a short film without a camera", "Image-to-video workflow for cinematic shots", "Veo with native audio is terrifyingly good", "How to keep a character consistent across clips", "Runway's new model: 10 tests, zero cherry-picking", "Talking avatars with perfect lip sync, free", "Hollywood should be nervous: full generated trailer"]
+  },
+  {
+    "name": "AI music",
+    "aliases": ["AI generated music", "AI songs", "AI music generator", "AI music generation"],
+    "terms": ["Suno", "Udio", "AI cover song", "AI singing voice", "text-to-music", "AI generated album", "ElevenLabs music", "Suno prompts", "AI band on Spotify", "Suno label lawsuit", "lyrics prompt"],
+    "examples": ["I made a full album with Suno in one afternoon", "Suno vs Udio: which one writes better songs?", "This band has a million listeners and does not exist", "Frank Sinatra sings a rap classic (AI cover)", "Can a producer tell which track a machine wrote?", "Prompting for genres: metal, lo-fi, country tested", "Record labels are suing the generators. What now?", "Turn your lyrics into a radio-ready track for free"]
+  },
+  {
+    "name": "AI voice generators",
+    "aliases": ["AI voice", "text to speech AI", "AI voiceover", "AI voice cloning", "AI text to speech"],
+    "terms": ["ElevenLabs", "text-to-speech", "voice clone", "voiceover generator", "AI dubbing", "voice changer", "realistic AI narrator", "open source TTS", "Kokoro TTS", "speech-to-speech", "AI audiobook narration", "voice design"],
+    "examples": ["ElevenLabs full walkthrough: clone, design, dub", "The most realistic free text-to-speech in 2026", "I narrated an audiobook without recording a word", "Dub your videos into 12 languages automatically", "5 voiceover generators ranked by a sound engineer", "Open source TTS that runs on your laptop", "Real-time voice changer for streaming: setup", "Can listeners tell? Human narrator vs synthetic, blind test"]
+  },
+  {
+    "name": "deepfakes",
+    "aliases": ["deep fakes", "deepfake", "deepfake videos", "AI deepfakes", "AI face swap"],
+    "terms": ["face swap", "voice cloning scam", "deepfake detection", "celebrity deepfake", "AI impersonation fraud", "synthetic media", "election misinformation", "liveness check bypass", "watermarking C2PA", "digital likeness rights", "fake video call", "deepfake scam call"],
+    "examples": ["A cloned voice called my mom and she believed it", "Can you spot the fake? 10 clips, most people fail", "How scammers used a cloned CEO to steal $25 million", "Face swapping in real time on a video call", "The detection arms race is being lost", "This viral clip of a politician never happened", "Protect your family from voice clone phone scams", "Content credentials: can watermarks save us?"]
+  },
+  {
+    "name": "AI slop",
+    "aliases": ["AI generated slop", "AI spam content", "AI brainrot", "low effort AI videos", "AI garbage videos"],
+    "terms": ["Italian brainrot", "AI Reddit stories", "Shrimp Jesus", "AI cat videos", "fake AI animal rescue", "AI movie trailer concept", "AI baby podcast", "dead internet theory", "AI ASMR glass fruit", "Tralalero Tralala", "Ballerina Cappuccina", "Bigfoot vlog AI"],
+    "examples": ["Tralalero Tralala vs Bombardiro Crocodilo: who wins?", "Cat catches thief on doorbell cam (AI)", "Titanic 2 concept trailer 2027", "Gorilla vlogs his first day in the jungle", "Cutting a glass strawberry ASMR", "Bigfoot goes to the DMV: full episode", "Babies run a podcast about taxes", "Grandma's bridge collapses but the kitten saves everyone"]
+  },
+  {
+    "name": "data science",
+    "aliases": ["data scientist", "datascience", "learn data science", "data science tutorials"],
+    "terms": ["exploratory data analysis", "Kaggle competition", "predictive modeling", "end-to-end data project", "feature selection", "A/B test analysis", "churn prediction", "CRISP-DM", "Titanic dataset", "Kaggle notebook", "house price prediction", "customer segmentation"],
+    "examples": ["A complete end-to-end project: churn prediction", "Exploratory analysis of 10 years of Airbnb listings", "My first Kaggle competition: what I learned", "The 80% nobody shows you: cleaning messy datasets", "5 portfolio projects that are not Titanic", "From raw CSV to deployed model in one notebook", "Did the new checkout page really win? A/B test teardown", "Predicting house prices: the full workflow"]
+  },
+  {
+    "name": "data science career",
+    "aliases": ["data science jobs", "become a data scientist", "data analyst career", "data career advice"],
+    "terms": ["data scientist salary", "data analyst roadmap", "analytics interview", "SQL interview questions", "take-home case study", "data portfolio projects", "data science bootcamp", "Google data analytics certificate", "data analyst job market", "entry-level analyst", "product analytics role"],
+    "examples": ["How I became a data analyst with no degree", "Is the Google certificate worth it in 2026?", "The roadmap I would follow if I started over", "Day in the life of an analyst at a big tech company", "Analyst vs scientist vs engineer: salaries compared", "I failed 12 analytics interviews. Here is why", "Is the market for junior analysts dead?", "Answering real SQL interview questions from FAANG"]
+  },
+  {
+    "name": "data analysis",
+    "aliases": ["data analytics", "analyzing data", "data analyst", "business analytics"],
+    "terms": ["cohort analysis", "descriptive analytics", "KPI dashboard", "sales data insights", "funnel analysis", "trend analysis", "ad hoc reporting", "survey data analysis", "business metrics", "root cause analysis", "data cleaning", "customer retention analysis"],
+    "examples": ["Analyzing a real sales dataset step by step", "Cohort analysis explained with a subscription example", "Find insights in messy survey responses", "The 4 types of analytics every analyst should know", "From question to dashboard: a full case study", "Funnel analysis: where are we losing customers?", "How to present findings so executives listen", "I analyzed 5 years of my own spending"]
+  },
+  {
+    "name": "statistics",
+    "aliases": ["stats", "statistical analysis", "probability and statistics", "statistics class", "statistical methods"],
+    "terms": ["p-value", "hypothesis testing", "confidence interval", "normal distribution", "linear regression", "Bayesian inference", "central limit theorem", "standard deviation", "ANOVA", "t-test", "statistical significance", "StatQuest"],
+    "examples": ["P-values: what they are and what they are not", "The central limit theorem, clearly explained", "Bayesian vs frequentist: a coin flip argument", "Confidence intervals in 8 minutes", "Which test should I use? t-test, ANOVA, chi-square", "Correlation does not imply causation: 6 wild examples", "Why most published findings fail to replicate", "Linear regression by hand, then in R"]
+  },
+  {
+    "name": "data visualization",
+    "aliases": ["dataviz", "data viz", "charts and graphs", "information visualization", "data visualisation"],
+    "terms": ["matplotlib and seaborn", "ggplot2", "Plotly", "D3.js", "chart design", "misleading graphs", "Datawrapper", "bar chart race", "choropleth map", "color palettes for charts", "Edward Tufte", "Hans Rosling Gapminder"],
+    "examples": ["Stop using pie charts: what to draw instead", "Recreating a New York Times graphic in ggplot2", "Matplotlib makeover: ugly default to publication quality", "7 misleading graphs and how they trick you", "Interactive maps with Plotly in 15 minutes", "Choosing the right chart for your numbers", "D3.js from zero: your first animated bar chart", "The most beautiful chart ever made? Minard's march"]
+  },
+  {
+    "name": "data engineering",
+    "aliases": ["data engineer", "data pipelines", "big data engineering", "ETL pipelines"],
+    "terms": ["Apache Spark", "Airflow DAG", "dbt", "Snowflake", "Databricks", "ETL and ELT", "data warehouse", "Kafka streaming", "lakehouse architecture", "BigQuery", "data modeling star schema", "Parquet and Iceberg"],
+    "examples": ["Build an ELT pipeline with Airflow, dbt and Snowflake", "Spark in 20 minutes: DataFrames, partitions, shuffles", "Warehouse vs lake vs lakehouse: finally clear", "Kafka streaming project from scratch", "Star schema vs one big table", "Databricks vs Snowflake: an engineer's honest take", "Why Parquet beats CSV every time", "Iceberg tables explained in plain English"]
+  },
+  {
+    "name": "SQL",
+    "aliases": ["SQL tutorial", "learn SQL", "SQL queries", "structured query language"],
+    "terms": ["window functions", "JOIN types", "GROUP BY and HAVING", "common table expressions", "subqueries", "PostgreSQL", "MySQL", "query optimization", "LeetCode database problems", "SELECT statement", "SQL indexes", "ROW_NUMBER and RANK"],
+    "examples": ["Window functions finally make sense", "Every JOIN explained with two tiny tables", "CTEs vs subqueries: which is faster?", "Solve 10 database interview questions with me", "GROUP BY mistakes that silently break your numbers", "Why your query takes 40 seconds: indexes 101", "PostgreSQL full course for analysts", "RANK, DENSE_RANK and ROW_NUMBER in 6 minutes"]
+  },
+  {
+    "name": "Excel",
+    "aliases": ["Microsoft Excel", "MS Excel", "Excel tutorial", "Excel formulas", "Excel spreadsheets"],
+    "terms": ["XLOOKUP", "VLOOKUP", "pivot tables", "Power Query", "INDEX MATCH", "conditional formatting", "dynamic arrays", "Excel macros VBA", "LAMBDA function", "Excel dashboard", "SUMIFS and COUNTIFS", "Excel shortcuts"],
+    "examples": ["XLOOKUP vs VLOOKUP: time to switch?", "Pivot tables in 10 minutes", "Power Query will change how you clean files forever", "15 formulas that make you look like a genius at work", "Build an interactive dashboard from scratch", "Dynamic arrays: FILTER, SORT and UNIQUE", "Automate boring reports with a simple macro", "Conditional formatting tricks you have never seen"]
+  },
+  {
+    "name": "Power BI",
+    "aliases": ["PowerBI", "Microsoft Power BI", "Power BI tutorial", "Power BI dashboards", "Power BI Desktop"],
+    "terms": ["DAX measures", "DAX CALCULATE", "data model relationships", "calculated columns", "report slicers", "Microsoft Fabric", "Power Query M", "row-level security", "PL-300 exam", "drill-through", "Power BI service", "semantic model"],
+    "examples": ["DAX basics: CALCULATE explained once and for all", "Build a sales dashboard from an Excel file", "Row-level security set up in 8 minutes", "Data modeling mistakes that make reports slow", "Pass the PL-300 exam: full study plan", "Measures vs calculated columns", "10 dashboard design tips for cleaner reports", "Microsoft Fabric in 12 minutes"]
+  },
+  {
+    "name": "Tableau",
+    "aliases": ["Tableau tutorial", "Tableau Desktop", "Tableau dashboards", "Tableau software"],
+    "terms": ["calculated fields", "LOD expressions", "Tableau Public", "Tableau Prep", "worksheets and dashboards", "dimensions and measures", "table calculations", "dashboard actions", "Tableau parameters", "Makeover Monday", "Tableau certification", "dual-axis chart"],
+    "examples": ["LOD expressions finally explained: FIXED, INCLUDE, EXCLUDE", "Build your first interactive dashboard from a CSV", "Dimensions vs measures, blue pills vs green pills", "Table calculations that confuse everyone (solved)", "My Makeover Monday viz, start to finish", "I switched from Power BI after 5 years: honest comparison", "Parameters and dashboard actions for dynamic filters", "Pass the Data Analyst certification on your first try"]
+  },
+  {
+    "name": "Python for data science",
+    "aliases": ["Python data analysis", "Python pandas tutorial", "NumPy and pandas", "data analysis with Python", "pandas library"],
+    "terms": ["pandas DataFrame", "NumPy arrays", "Jupyter notebook", "Polars", "groupby and merge", "read_csv", "vectorization", "data wrangling", "DuckDB", "method chaining", "missing values fillna", "apply and lambda"],
+    "examples": ["Pandas in 30 minutes: DataFrames, filtering, groupby", "Polars is 20x faster. Should you switch?", "NumPy broadcasting finally clicked for me", "Cleaning a horrible CSV step by step", "Stop looping over rows: vectorize instead", "Merge, join, concat: which one and when", "25 DataFrame tricks I wish I knew sooner", "DuckDB inside a notebook is a cheat code"]
+  },
+  {
+    "name": "R programming",
+    "aliases": ["R language", "R tutorial", "R for data science", "rstats", "learn R"],
+    "terms": ["tidyverse", "dplyr", "RStudio", "R Markdown", "Shiny app", "tibble", "pipe operator", "CRAN package", "Quarto", "Hadley Wickham", "data.table", "tidyr pivot_longer"],
+    "examples": ["dplyr in 15 minutes: filter, mutate, summarise", "Tidyverse vs base: which should beginners learn first?", "Build a Shiny app from scratch", "RStudio setup and tricks I use every day", "Quarto reports that update themselves", "Reshaping messy tables with pivot_longer", "Is this language dying? A statistician's take vs Python", "Fit a linear model and read the output without panic"]
+  },
+  {
+    "name": "robotics",
+    "aliases": ["robots", "robot engineering", "robotics engineering", "building robots"],
+    "terms": ["ROS 2", "robot arm", "inverse kinematics", "SLAM navigation", "Boston Dynamics Spot", "quadruped robot", "servo actuators", "motion planning", "robot gripper", "lidar mapping", "FANUC and KUKA", "warehouse robots"],
+    "examples": ["I built a 6-axis arm from 3D printed parts", "Inverse kinematics without the headache", "ROS 2 for beginners: nodes, topics and services", "Spot the robot dog does parkour", "How warehouse bots sort a million packages a night", "SLAM explained: mapping a room with lidar", "My quadruped finally walks (after 47 failures)", "Why grasping a mug is so hard for machines"]
+  },
+  {
+    "name": "humanoid robots",
+    "aliases": ["humanoids", "humanoid robot", "android robots", "bipedal robots"],
+    "terms": ["Tesla Optimus", "Figure AI", "Boston Dynamics Atlas", "Unitree G1", "1X Neo", "teleoperation", "bipedal walking", "dexterous hands", "robot butler", "Agility Digit", "home robot demo", "robot kung fu"],
+    "examples": ["Tesla Optimus folds laundry: real or teleoperated?", "Unitree's $16,000 biped does a backflip", "Figure's new model works a full factory shift", "I lived with a home helper bot for a week", "Atlas goes electric and it is unsettling", "Every bipedal machine you can actually buy, ranked", "Why hands are the hardest part", "China's robot half marathon was chaos"]
+  },
+  {
+    "name": "self-driving cars",
+    "aliases": ["autonomous vehicles", "autonomous driving", "driverless cars", "self driving", "self-driving"],
+    "terms": ["Tesla FSD", "Waymo", "robotaxi", "lidar vs cameras", "Tesla Autopilot", "driver intervention", "Cybercab", "level 4 autonomy", "comma.ai openpilot", "Zoox", "end-to-end driving model", "disengagement"],
+    "examples": ["Tesla FSD vs Waymo: same route, zero interventions?", "My first ride in a car with no driver", "Lidar vs cameras: who is right?", "FSD v14 drives across the country: uncut", "How a robotaxi sees the road", "I installed openpilot on a Toyota", "Why level 5 is still years away", "Robotaxi gets confused by a traffic cone: full clip"]
+  }
+]

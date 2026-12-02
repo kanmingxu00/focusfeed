@@ -1,0 +1,302 @@
+[
+  {
+    "name": "true crime",
+    "aliases": ["true crime stories", "true crime documentaries", "true crime cases", "real crime cases", "crime documentaries"],
+    "terms": ["murder investigation", "homicide detectives", "crime scene evidence", "prime suspect", "life insurance motive", "family annihilator", "murder-for-hire plot", "Dateline NBC", "Murder Mystery and Makeup", "killer spouse", "small town murder", "true crime podcast"],
+    "examples": ["The Perfect Husband Who Poisoned His Wife's Smoothies", "She Vanished After Her Night Shift. Her Coworker Knew Why", "How a Fitbit Exposed a Murderer's Alibi", "The Case That Still Haunts This Small Ohio Town", "Detectives Find a Second Phone and Everything Unravels", "3 Killers Who Called 911 on Themselves", "A Family Annihilated: Timeline of the Lakeside Murders", "Get Ready With Me While I Tell You About the Babysitter Case"]
+  },
+  {
+    "name": "cold cases",
+    "aliases": ["cold case files", "cold case investigations", "solved cold cases", "unsolved murders", "decades-old murders"],
+    "terms": ["genetic genealogy", "familial DNA", "GEDmatch", "Othram", "DNA Doe Project", "CeCe Moore", "Jane Doe identified", "unidentified remains", "reopened investigation", "decades later arrest", "evidence retested", "cold case detectives"],
+    "examples": ["Solved After 41 Years: The Cigarette Butt That Caught Him", "Who Was the Lady of the Dunes? DNA Finally Answers", "A Discarded Coffee Cup Cracked This 1987 Murder", "5 Unsolved Killings That Could Be Cracked Tomorrow", "Genetic Genealogy Just Named a Killer Who Died in 1999", "The Detective Who Never Stopped Looking for Her", "Unidentified for 30 Years: Giving a Jane Doe Her Name Back"]
+  },
+  {
+    "name": "serial killers",
+    "aliases": ["serial murderers", "serial killer documentaries", "serial killer cases", "notorious killers"],
+    "terms": ["Ted Bundy", "Jeffrey Dahmer", "BTK killer", "John Wayne Gacy", "Zodiac Killer", "Ed Kemper", "Green River Killer", "Richard Ramirez", "Israel Keyes", "FBI profiler", "victimology", "Mindhunter interviews"],
+    "examples": ["Inside the Mind of Ed Kemper: The Co-Ed Killer Interviews", "How BTK Got Caught Because of a Floppy Disk", "The Night Ted Bundy Escaped From a Colorado Jail", "FBI Profiler Breaks Down What Makes a Repeat Murderer", "Dahmer's Neighbor Tells What She Heard Through the Wall", "7 Killers Who Hid in Plain Sight for Decades", "Was the Zodiac Finally Identified? Examining the New Suspect", "The Long Island Murders: How Rex Heuermann Was Tracked"]
+  },
+  {
+    "name": "missing persons",
+    "aliases": ["missing people", "disappearances", "missing person cases", "unexplained disappearances", "vanished without a trace"],
+    "terms": ["last seen alive", "Missing 411", "national park disappearances", "Amber Alert", "found alive", "abandoned car found", "last known footage", "Maura Murray", "Madeleine McCann", "Adventures With Purpose", "NamUs database", "final phone ping"],
+    "examples": ["She Walked Into the Woods at Dusk and Was Never Seen Again", "The Last CCTV Footage of Lars Mittank Makes No Sense", "Divers Find a Car in a Pond 23 Years After He Vanished", "5 Hikers Who Disappeared in National Parks Without a Trace", "What Really Happened to Brian Shaffer?", "Found Alive After 12 Years: Where Had She Been?", "Her Phone Pinged Once More, 40 Miles From Home"]
+  },
+  {
+    "name": "court trials",
+    "aliases": ["courtroom footage", "courtroom videos", "trial coverage", "court cases", "court cam", "live trial streams"],
+    "terms": ["jury verdict", "cross-examination", "sentencing hearing", "defendant takes stand", "closing arguments", "victim impact statement", "Zoom court hearing", "Court TV", "Law and Crime Network", "prosecution rests", "plea deal", "courtroom outburst"],
+    "examples": ["Defendant Realizes the Jury Isn't Buying It", "Judge Hands Down Life Without Parole as Killer Smirks", "Full Cross-Examination: Prosecutor Dismantles the Alibi", "Verdict Watch LIVE: Jurors Enter Day 4 of Deliberations", "Mother's Victim Impact Statement Leaves Courtroom in Tears", "He Fired His Lawyer Mid-Trial. It Went Badly", "Closing Arguments in the Daybell Case, Explained by a Lawyer", "Judge Spots Suspended Driver Behind the Wheel on a Zoom Hearing"]
+  },
+  {
+    "name": "police interrogations",
+    "aliases": ["interrogation videos", "interrogation footage", "interrogation analysis", "suspect interviews", "police interviews"],
+    "terms": ["interrogation room", "Reid technique", "suspect body language", "confession tape", "Miranda rights", "detective bluff", "suspect lawyers up", "JCS Criminal Psychology", "Explore With Us", "false alibi", "polygraph test", "Russell Williams confession"],
+    "examples": ["The Moment a Killer Realizes the Detectives Know Everything", "What Faking Innocence Looks Like to a Trained Detective", "Detective Leaves the Room. Watch What the Suspect Does", "Psychologist Breaks Down Chris Watts' Polygraph", "17 Hours in the Box: How a Confession Was Extracted", "When the Suspect Is Smarter Than the Detectives", "He Thought He Was Just a Witness"]
+  },
+  {
+    "name": "police bodycam",
+    "aliases": ["bodycam footage", "body cam videos", "police body cam", "body camera footage", "dashcam police videos"],
+    "terms": ["traffic stop", "DUI arrest", "field sobriety test", "police chase", "PIT maneuver", "officer-involved shooting", "entitled suspect arrested", "sovereign citizen", "resisting arrest", "dashcam pursuit", "Code Blue Cam", "welfare check"],
+    "examples": ["Entitled Teen Tells Cop Her Dad Is a Lawyer. Instant Regret", "Sovereign Citizen Refuses to Roll Down Window, Gets Tased", "Trooper's 140 MPH Pursuit Ends With a Perfect PIT", "Drunk Driver Fails Every Sobriety Test and Blames the Shoes", "Routine Traffic Stop Turns Into a Felony Arrest", "Welfare Check Reveals Something the Officers Didn't Expect", "When Karens Get Arrested: 40 Minutes of Instant Karma"]
+  },
+  {
+    "name": "First Amendment audits",
+    "aliases": ["1st amendment audits", "first amendment auditors", "auditor videos", "police audits", "cop watch videos"],
+    "terms": ["right to film police", "ID refusal", "Audit the Audit", "Long Island Audit", "public photography rights", "stop and identify laws", "post office audit", "qualified immunity", "trespass warning", "Fourth Amendment violation", "filming public lobby", "am I being detained"],
+    "examples": ["Officer Demands ID, Gets a Lesson in State Law Instead", "Filming a Police Station Lobby: Sergeant Loses His Cool", "Post Office Manager Calls the Cops on a Camera", "Graded: Did These Deputies Violate His Rights? (D-)", "City Pays $150,000 After Unlawful Arrest of Photographer", "Am I Being Detained? The Stop That Cost a Cop His Job", "Tyrant Clerk Owned by Calm Citizen With a Tripod", "Why Auditors Film Government Buildings, Explained by a Lawyer"]
+  },
+  {
+    "name": "911 calls",
+    "aliases": ["911 call recordings", "real 911 calls", "disturbing 911 calls", "911 call analysis", "emergency calls"],
+    "terms": ["911 dispatcher", "emergency dispatch audio", "911 call taker", "chilling 911 audio", "dispatcher stays on line", "caller whispers for help", "pizza order 911 call", "911 statement analysis", "guilty caller indicators", "dispatch recording released", "police scanner audio", "what's your emergency"],
+    "examples": ["Dispatcher Realizes the Pizza Order Is a Cry for Help", "The Call a 7-Year-Old Made That Saved Her Mom", "Analyzing a Husband's Call: 12 Red Flags in 4 Minutes", "5 Emergency Calls With Endings Nobody Expected", "Operator Hears Breathing, Then a Door Opening", "Veteran Dispatcher Shares the Call She Can't Forget", "Full 911 Audio Released in the Lake House Shooting", "Why Guilty Callers Say Please and Sorry to the Operator"]
+  },
+  {
+    "name": "forensics",
+    "aliases": ["forensic science", "forensic investigation", "crime scene investigation", "criminal forensics"],
+    "terms": ["Forensic Files", "blood spatter analysis", "fingerprint analysis", "forensic pathologist", "autopsy findings", "ballistics matching", "forensic anthropology", "luminol", "trace evidence", "forensic entomology", "body farm", "toxicology report"],
+    "examples": ["How Blood Spatter Tells Investigators Where the Killer Stood", "Medical Examiner Explains What an Autopsy Actually Reveals", "The Carpet Fiber That Convicted Wayne Williams", "Inside the Body Farm Where Scientists Study Decomposition", "Can You Really Lift Fingerprints Off a Wet Glass?", "Forensic Scientist Rates 9 Crime Scenes in TV Shows", "How Maggots Help Determine Time of Death", "Why Bite Mark Analysis Is Being Thrown Out of Court"]
+  },
+  {
+    "name": "wrongful convictions",
+    "aliases": ["exonerations", "innocent people in prison", "miscarriages of justice", "wrongly convicted"],
+    "terms": ["Innocence Project", "exonerated after decades", "false confession", "coerced confession", "death row exoneree", "Central Park Five", "junk forensic science", "eyewitness misidentification", "West Memphis Three", "prosecutorial misconduct", "conviction overturned", "jailhouse informant"],
+    "examples": ["He Spent 28 Years in Prison for a Crime That Never Happened", "The Bite Mark Evidence That Sent an Innocent Man to Death Row", "Freed After 37 Years: His First Day Outside", "How Detectives Got a Teenager to Confess to Something He Didn't Do", "Did Texas Execute an Innocent Man? The Willingham Fire", "5 People Cleared by DNA After Decades Behind Bars", "The Prosecutor Hid the Evidence. Nobody Was Punished"]
+  },
+  {
+    "name": "prison life",
+    "aliases": ["prison stories", "prison documentaries", "life in prison", "jail stories", "inside prison"],
+    "terms": ["maximum security prison", "ADX Florence supermax", "solitary confinement", "ex-con explains", "prison gangs", "commissary haul", "prison cell tour", "first day in prison", "prison slang", "Lockup documentary", "correctional officer stories", "60 Days In"],
+    "examples": ["Ex-Con Explains the Unwritten Rules of the Yard", "What $60 of Commissary Actually Buys You", "23 Hours a Day Alone: Inside a Supermax Cell", "My First Night in County Jail", "Former Correctional Officer Answers Your Questions", "How Inmates Cook a Full Meal With a Trash Bag and Hot Water", "The World's Toughest Prisons: El Salvador's CECOT", "10 Slang Terms You Should Never Misuse Behind Bars"]
+  },
+  {
+    "name": "organized crime",
+    "aliases": ["the mafia", "the mob", "mob documentaries", "gangsters", "crime syndicates"],
+    "terms": ["Five Families", "Cosa Nostra", "John Gotti", "Sinaloa cartel", "El Chapo", "Pablo Escobar", "yakuza", "mob informant", "RICO indictment", "Sammy the Bull", "made man", "Al Capone"],
+    "examples": ["Former Gambino Underboss Explains How a Hit Was Ordered", "How El Chapo Escaped a Maximum Security Prison Twice", "The Rise and Fall of the Five Families", "Ex-Mobster Rates Mafia Movie Scenes for Realism", "Why the Yakuza Is Dying Out in Japan", "Inside Medellin at the Height of Escobar's Empire", "The FBI Bug That Brought Down John Gotti"]
+  },
+  {
+    "name": "predator catchers",
+    "aliases": ["predator stings", "predator hunters", "catching predators", "predator sting videos", "predator catching"],
+    "terms": ["To Catch a Predator", "Chris Hansen", "Takedown with Chris Hansen", "decoy chat logs", "sting house", "Skeeter Jean", "have a seat", "online decoy", "citizen sting operation", "Dads Against Predators", "Predator Poachers", "vigilante catchers"],
+    "examples": ["He Drove 4 Hours to Meet a Decoy. Chris Hansen Was Waiting", "Youth Pastor Confronted in Grocery Store Parking Lot", "Why Don't You Have a Seat: The Most Unhinged Excuses", "Decoy Reads the Chat Logs Back to Him Line by Line", "Police Arrive Mid-Confrontation and He Tries to Run", "The Messy Ethics of YouTube Vigilante Catchers", "Teacher Shows Up at Sting House With a Six-Pack"]
+  },
+  {
+    "name": "scambaiting",
+    "aliases": ["scam baiting", "scambaiters", "scam baiter videos", "scam call videos", "trolling scammers"],
+    "terms": ["Indian call center", "refund scam", "tech support scam", "gift card scam", "Kitboga", "Jim Browning", "Scammer Payback", "scammer rage", "hacked scammer CCTV", "remote access trick", "syskey lock", "glitter bomb package"],
+    "examples": ["I Hacked the Call Center's CCTV and Called Them by Name", "Scammer Loses It After I Redeem the Gift Cards Myself", "Wasting a Refund Scammer's Entire Workday as Grandma Edna", "Deleting a Fake Tech Support Company's Files While They Watch", "He Thought He Was in My Bank Account. It Was Mine All Along", "Spying on a Scam Boss as His Operation Gets Raided", "Glitter Bomb vs Phone Fraud Ring"]
+  },
+  {
+    "name": "financial fraud",
+    "aliases": ["fraud documentaries", "scam exposes", "financial scams", "white collar crime", "corporate fraud", "con artists"],
+    "terms": ["Bernie Madoff", "Ponzi scheme", "Theranos", "Elizabeth Holmes", "Sam Bankman-Fried", "MLM expose", "crypto rug pull", "Enron collapse", "Wirecard", "Fyre Festival", "Coffeezilla investigation", "embezzlement"],
+    "examples": ["How Bernie Madoff Fooled Wall Street for 40 Years", "The Blood Test That Never Worked: Theranos Unraveled", "I Tracked Down the Influencers Behind a $30M Rug Pull", "Enron: The Smartest Guys in the Room Got It All Wrong", "Why Every MLM Is Mathematically Doomed", "The Fake Heiress Who Conned New York's Elite", "Inside the Collapse of FTX, Minute by Minute", "This Guru's Course Is a Pyramid With Extra Steps"]
+  },
+  {
+    "name": "cults",
+    "aliases": ["cult documentaries", "cult stories", "religious cults", "cult leaders", "high-control groups"],
+    "terms": ["Jonestown", "Heaven's Gate", "NXIVM", "Scientology", "Branch Davidians", "Waco siege", "FLDS", "Warren Jeffs", "Children of God", "brainwashing tactics", "Manson Family", "Aum Shinrikyo"],
+    "examples": ["I Grew Up in the FLDS. Here's What Leaving Was Like", "The Final 48 Hours at Jonestown", "How NXIVM Recruited Hollywood Actresses", "Heaven's Gate: The Website Is Still Online", "Ex-Scientologist Explains the Sea Org Contract", "51 Days at Waco: What Actually Happened", "7 Warning Signs You're in a High-Control Group", "Love Has Won: The Strange Death of Mother God"]
+  },
+  {
+    "name": "heists",
+    "aliases": ["robberies", "famous heists", "bank robberies", "heist documentaries", "biggest robberies"],
+    "terms": ["Antwerp diamond heist", "Gardner Museum theft", "D.B. Cooper", "bank vault tunnel", "armored truck robbery", "Pink Panthers gang", "Hatton Garden", "stolen masterpieces", "Great Train Robbery", "Louvre jewel heist", "jewel thieves", "Lufthansa heist"],
+    "examples": ["How Thieves Tunneled Into a Brazilian Bank and Took $70 Million", "The $500 Million Art Theft Nobody Has Ever Solved", "They Beat 10 Layers of Vault Security With Hairspray", "Old Men, One Drill: The Hatton Garden Job", "D.B. Cooper Jumped From a 727 and Was Never Found", "5 Robberies So Clever the Police Were Impressed", "The Pink Panthers: The World's Best Jewel Thieves"]
+  },
+  {
+    "name": "unsolved mysteries",
+    "aliases": ["unexplained mysteries", "unsolved cases", "strange unsolved cases", "bizarre mysteries", "mystery documentaries"],
+    "terms": ["Dyatlov Pass", "Bermuda Triangle", "Voynich manuscript", "Somerton Man", "Mary Celeste", "Roanoke colony", "Oak Island", "Flight MH370", "Elisa Lam", "Sodder children", "Isdal Woman", "Hinterkaifeck murders"],
+    "examples": ["Nine Hikers Fled Their Tent Barefoot in the Snow. Why?", "The Ship Found Sailing With Nobody Aboard", "A Dead Man on a Beach and a Code Nobody Can Crack", "Where Did MH370 Actually Go? New Drift Analysis", "The Hotel Elevator Footage That Still Can't Be Explained", "6 Cases Science Has No Answer For", "An Entire Colony Disappeared and Left One Word Carved in a Tree", "Is There Really Treasure on Oak Island?"]
+  },
+  {
+    "name": "internet mysteries",
+    "aliases": ["online mysteries", "web mysteries", "internet rabbit holes", "unsolved internet mysteries", "creepy internet mysteries"],
+    "terms": ["Cicada 3301", "Lake City Quiet Pills", "Markovian Parallax Denigrate", "Unfavorable Semicircle", "Webdriver Torso", "numbers stations", "A858 subreddit", "John Titor", "Reddit rabbit hole", "cryptic YouTube channel", "mysterious 4chan post", "Nexpo"],
+    "examples": ["The Puzzle That Recruited the Smartest People Online", "This Channel Uploaded 80,000 Videos of Red and Blue Rectangles", "A Reddit User Died and His Account Revealed Something Dark", "Who Is Behind These Cryptic Shortwave Broadcasts?", "The Forum Post From 1996 Nobody Can Decipher", "I Spent a Month Chasing a Dead Website's Owner", "The Self-Proclaimed Time Traveler Who Posted in 2000"]
+  },
+  {
+    "name": "iceberg videos",
+    "aliases": ["iceberg explained", "iceberg charts", "iceberg tier videos", "icebergs explained"],
+    "terms": ["iceberg chart explained", "iceberg tiers", "disturbing iceberg", "conspiracy iceberg", "bottom of the iceberg", "tier by tier breakdown", "every entry explained", "Wendigoon iceberg", "internet iceberg", "iceberg meme chart", "obscure rabbit holes", "deepest tier entries"],
+    "examples": ["The Conspiracy Theory Iceberg, Fully Explained (4 Hours)", "Every Entry on the Disturbing Movies Chart, Tier by Tier", "The Lost Media Iceberg: Levels 1 Through 8", "I Researched All 212 Entries So You Don't Have To", "The Deepest Tier of the SpongeBob Chart Is Unhinged", "From Surface Level to the Abyss: 90 Obscure True Crime Entries", "The Video Game Mysteries Iceberg Explained", "Why Is Everything an Iceberg Chart Now?"]
+  },
+  {
+    "name": "lost media",
+    "aliases": ["lost episodes", "lost films", "missing media", "lost media search", "lost footage"],
+    "terms": ["Lost Media Wiki", "missing episode", "unaired pilot", "Most Mysterious Song", "wiped tapes", "banned episode", "VHS recording surfaces", "Clockman search", "lostwave", "partially found", "London After Midnight", "blameitonjorge"],
+    "examples": ["The Cartoon Short Everyone Remembered but Nobody Could Find", "Found After 17 Years: The Song With No Name", "Why 97 Doctor Who Episodes No Longer Exist", "Someone Had the Unaired Pilot on a VHS the Whole Time", "The Hunt for a Banned Sesame Street Episode", "10 Films That Are Gone Forever", "Lostwave: Tracking Down Songs Nobody Can Identify", "How a Reddit Thread Recovered a Vanished Nickelodeon Bumper"]
+  },
+  {
+    "name": "paranormal",
+    "aliases": ["the paranormal", "supernatural phenomena", "paranormal activity", "paranormal stories", "the supernatural"],
+    "terms": ["poltergeist activity", "haunted house", "shadow figures", "Skinwalker Ranch", "Ed and Lorraine Warren", "haunted doll", "Annabelle doll", "apparition sighting", "Enfield Poltergeist", "cursed objects", "Ouija board session", "Bell Witch haunting"],
+    "examples": ["The Enfield Poltergeist: Hoax or the Real Thing?", "My Family Lived in a Haunted Farmhouse for 3 Years", "The Warrens' Occult Museum Is Stranger Than the Movies", "We Used a Ouija Board in a Funeral Home at 3AM", "5 Cursed Objects You Should Never Bring Home", "What Is Actually Going On at Skinwalker Ranch?", "Shadow People: Why Thousands Report Seeing the Same Figure"]
+  },
+  {
+    "name": "ghost hunting",
+    "aliases": ["paranormal investigation", "ghost hunters", "ghost hunting videos", "paranormal investigators", "haunted investigations"],
+    "terms": ["EVP session", "spirit box", "EMF meter", "REM pod", "Estes method", "overnight lockdown", "Sam and Colby", "Ghost Adventures", "Waverly Hills Sanatorium", "thermal camera", "SLS camera", "Zak Bagans"],
+    "examples": ["Overnight in America's Most Haunted Sanatorium", "The Spirit Box Said My Name Twice", "We Tried the Estes Method in the Conjuring House", "24 Hours Locked Inside Eastern State Penitentiary", "Our REM Pod Went Off in an Empty Room", "The EVP We Captured at the Villisca Axe House", "A Week Alone in the Sallie House: Night 3"]
+  },
+  {
+    "name": "haunted places",
+    "aliases": ["haunted locations", "most haunted places", "haunted houses", "hauntings", "real haunted houses"],
+    "terms": ["Winchester Mystery House", "Amityville Horror house", "Stanley Hotel", "Myrtles Plantation", "LaLaurie Mansion", "Borley Rectory", "Tower of London ghosts", "Gettysburg battlefield ghosts", "Poveglia Island", "Edinburgh Vaults", "Queen Mary ship", "history of the haunting"],
+    "examples": ["The Dark History of the Winchester Mystery House", "10 Most Haunted Hotels You Can Actually Book", "What Really Happened at 112 Ocean Avenue?", "Inside the LaLaurie Mansion, New Orleans' Most Feared Address", "Poveglia: The Plague Island Italy Won't Let You Visit", "The Ghosts of the Tower of London, Explained by a Historian", "Why the Stanley Hotel Inspired The Shining", "I Toured the Queen Mary's Infamous Stateroom B340"]
+  },
+  {
+    "name": "demonic possession",
+    "aliases": ["exorcisms", "exorcism", "exorcism stories", "possession cases", "demon possession"],
+    "terms": ["Anneliese Michel", "Catholic exorcist", "rite of exorcism", "demonologist", "Emily Rose true story", "Roland Doe", "holy water reaction", "Father Gabriele Amorth", "deliverance ministry", "exorcism tapes", "Latoya Ammons case", "oppression and infestation"],
+    "examples": ["The Real Tapes Behind The Exorcism of Emily Rose", "Vatican Exorcist Describes His Most Disturbing Case", "The Boy Whose Story Inspired The Exorcist", "A Demonologist Explains the Stages Before Full Possession", "Police Witnessed a Child Walk Backwards Up a Wall", "Psychiatrist vs Priest: Is It Mental Illness or Something Else?", "67 Rites in 10 Months: What Happened to Anneliese"]
+  },
+  {
+    "name": "psychic mediums",
+    "aliases": ["psychics", "mediums", "psychic readings", "clairvoyants", "spirit mediums"],
+    "terms": ["mediumship reading", "messages from spirit", "Tyler Henry", "Theresa Caputo", "Long Island Medium", "John Edward", "clairvoyant predictions", "psychic predictions", "channeling session", "psychic detective", "Baba Vanga prophecy", "remote viewing"],
+    "examples": ["Medium Brings Through a Message From a Skeptic's Late Father", "Psychic Predictions for 2027: What I'm Seeing", "Hollywood Medium Leaves Actor Speechless", "I Visited 5 Psychics With the Same Question", "Did Baba Vanga Really Foresee This Year?", "Can a Clairvoyant Help Detectives Find a Missing Girl?", "Live Audience Readings: Spirit Came Through Strong Tonight", "CIA Remote Viewers Describe a Target They've Never Seen"]
+  },
+  {
+    "name": "urban legends",
+    "aliases": ["urban myths", "scary urban legends", "creepy urban legends", "modern folklore"],
+    "terms": ["Bloody Mary ritual", "Kuchisake-onna", "the Hook Man", "vanishing hitchhiker", "Teke Teke", "Bunny Man Bridge", "Black-Eyed Children", "Cropsey", "La Llorona", "Japanese urban legends", "killer in the backseat", "Charlie Charlie challenge"],
+    "examples": ["The Slit-Mouthed Woman: Japan's Most Feared Legend", "Is the Babysitter and the Man Upstairs Based on a Real Case?", "Every US State's Creepiest Local Legend", "We Tested the Bloody Mary Ritual So You Don't Have To", "Cropsey: The Staten Island Boogeyman Who Turned Out to Be Real", "5 Urban Legends That Turned Out to Be True", "La Llorona: Why Every Kid Feared the River at Night", "Where the Vanishing Hitchhiker Tale Actually Comes From"]
+  },
+  {
+    "name": "scary stories",
+    "aliases": ["horror stories", "true scary stories", "true horror stories", "horror narration", "creepy stories", "scary story narrations"],
+    "terms": ["Mr. Nightmare", "Lets Read podcast", "Lazy Masquerade", "rain sounds narration", "camping horror stories", "night shift stories", "stalker stories", "r/LetsNotMeet", "home alone encounters", "skinwalker stories", "park ranger stories", "sleepover stories"],
+    "examples": ["3 Disturbing True Trailhead Parking Lot Stories", "I Was a Night Guard at a Rural Hospital. Never Again", "7 True Uber Driver Encounters That Went Wrong", "The Man at My Window Kept Coming Back", "2 Hours of True Stories for a Rainy Night", "Park Rangers Share What They Found in the Backcountry", "Allegedly True Skinwalker Encounters From the Navajo Nation", "My Babysitting Job Ended With a Call to the Sheriff"]
+  },
+  {
+    "name": "creepypasta",
+    "aliases": ["creepypastas", "creepypasta narration", "creepypasta readings", "nosleep stories", "internet horror fiction"],
+    "terms": ["Slender Man", "Jeff the Killer", "r/nosleep", "Ben Drowned", "Smile Dog", "The Russian Sleep Experiment", "CreepsMcPasta", "MrCreepyPasta", "Candle Cove", "Squidward's Suicide", "haunted game cartridge", "Borrasca"],
+    "examples": ["The Russian Sleep Experiment, Read in the Dark", "I Keep a Lighthouse Nobody Built (NoSleep Narration)", "Ben Drowned: The Haunted Majora's Mask Cartridge", "Why Jeff the Killer Hasn't Aged Well", "Candle Cove and the Kids' Show That Never Existed", "Borrasca: Full Narration With Cast", "The Rise and Fall of Slender Man", "Ranking Classic Haunted Cartridge Tales From Worst to Best"]
+  },
+  {
+    "name": "SCP Foundation",
+    "aliases": ["SCP", "SCPs", "SCP stories", "SCP explained", "SCP wiki"],
+    "terms": ["SCP-173", "SCP-096", "SCP-682", "containment breach", "Keter class", "Euclid class", "D-class personnel", "Site-19", "O5 Council", "anomalous object", "Mobile Task Force", "SCP-3008"],
+    "examples": ["The Statue That Moves When You Blink", "Why Nobody Is Allowed to See Shy Guy's Face", "SCP-682 Termination Attempts, Animated", "The Infinite IKEA and the Staff That Come Out at Night", "Object Classes: Safe, Euclid, Keter and Thaumiel", "What Do D-Class Personnel Actually Do All Day?", "The Stairwell With No Bottom: Exploration Logs Read Aloud", "Who Are the O5 Council?"]
+  },
+  {
+    "name": "the Backrooms",
+    "aliases": ["backrooms", "backrooms explained", "backrooms found footage", "backrooms lore"],
+    "terms": ["noclip out of reality", "Level 0 lobby", "Kane Pixels", "liminal spaces", "yellow wallpaper hallways", "Async Research Institute", "backrooms entities", "Level Fun partygoers", "buzzing fluorescent lights", "Poolrooms", "Escape the Backrooms"],
+    "examples": ["I Fell Through the Floor at Work and Ended Up Here (Found Footage)", "Every Level From 0 to 100 in One Sitting", "Kane Pixels' Timeline: What Async Was Really Doing", "The Poolrooms Are Weirdly Peaceful", "Why Empty Offices and Yellow Carpet Feel So Wrong", "Entities Ranked by How Fast They'd End You", "Noclipped: A Liminal Short Film Made in Blender"]
+  },
+  {
+    "name": "analog horror",
+    "aliases": ["analogue horror", "VHS horror", "analog horror series", "analog horror explained"],
+    "terms": ["The Mandela Catalogue", "Local 58", "The Walten Files", "Gemini Home Entertainment", "emergency broadcast hijack", "The Monument Mythos", "VHS tape distortion", "Vita Carnis", "public access broadcast", "contingency message", "Kris Straub", "Greylock"],
+    "examples": ["The Mandela Catalogue Timeline in Full", "Local 58: Why You Shouldn't Look at the Moon", "Emergency Alert: Do Not Open Your Door (VHS, 1994)", "The Walten Files 3 Hidden Frames and Lore Breakdown", "Why Fake Training Tapes Are Scarier Than Jump Scares", "Ranking Every Gemini Home Entertainment Tape", "I Made a Fake 1980s Weather Channel Broadcast in After Effects", "Is Analog Horror Already Oversaturated?"]
+  },
+  {
+    "name": "ARGs",
+    "aliases": ["alternate reality games", "ARG", "ARG explained", "alternate reality game series", "unfiction"],
+    "terms": ["Marble Hornets", "Petscop", "I Love Bees", "ARG puppetmaster", "cipher solving", "Night Mind", "Daisy Brown", "EverymanHYBRID", "Welcome Home ARG", "hidden website clues", "spectrogram secret", "This House Has People"],
+    "examples": ["Petscop: Every Hidden Detail in the Lost PlayStation Game", "Marble Hornets, Summarized in 40 Minutes", "The Puppet Show Website Hiding Something Under Its Pages", "A Spectrogram of This Audio Reveals a Phone Number", "How We Cracked the Final Cipher in 6 Hours", "Daisy Brown and the Monster in Her Kitchen", "The Best Unfiction Projects You Missed This Year", "Is This Channel a Real Diary or a Staged Puzzle?"]
+  },
+  {
+    "name": "scary compilations",
+    "aliases": ["scary videos", "creepy videos", "scary video compilations", "ghost videos caught on camera", "top scary videos"],
+    "terms": ["paranormal caught on camera", "Nuke's Top 5", "Slapped Ham", "Chills countdown", "doorbell cam footage", "creepy TikToks", "ghost caught on CCTV", "security camera anomaly", "disturbing footage", "BizarreBub", "do not watch alone", "trail cam photos"],
+    "examples": ["Top 15 Scary Videos That Will Keep You Awake Tonight", "5 Ghosts Caught on Doorbell Cameras", "Creepy TikToks You Should Not Watch at Night", "10 Unsettling Trail Cam Photos Hunters Can't Explain", "Something Is Standing Behind Her in This Livestream", "Scariest Clips of the Month, Rated and Debunked", "20 Disturbing Things Caught on Security Cameras", "Viewers Sent Me Their Scariest Footage Vol. 38"]
+  },
+  {
+    "name": "dark web",
+    "aliases": ["the dark web", "deep web", "darknet", "dark web stories", "deep web stories"],
+    "terms": ["Silk Road", "Ross Ulbricht", "Tor browser", "onion sites", "red room myth", "dark web mystery box", "darknet marketplace", "Dread Pirate Roberts", "AlphaBay takedown", "hitman-for-hire scam", "Tor hidden services", "Besa Mafia"],
+    "examples": ["The Rise and Fall of Silk Road's Dread Pirate Roberts", "I Bought a $500 Mystery Box From an Onion Site", "Do Red Rooms Actually Exist? An Honest Investigation", "3 Disturbing Things I Found Browsing Tor at Night", "The Fake Hitman Site That Collected Real Kill Orders", "How the FBI Unmasked AlphaBay's Admin", "What Is Really on the Darknet? Myths vs Reality"]
+  },
+  {
+    "name": "UFOs",
+    "aliases": ["UAP", "UFO sightings", "aliens", "unidentified flying objects", "extraterrestrials", "flying saucers"],
+    "terms": ["Roswell crash", "Area 51", "Tic Tac video", "Pentagon UAP report", "David Grusch testimony", "alien abduction", "Bob Lazar", "Phoenix Lights", "Rendlesham Forest", "non-human biologics", "crop circles", "Project Blue Book"],
+    "examples": ["Navy Pilot Describes the Tic Tac Encounter in Detail", "What the Pentagon's New UAP Report Actually Says", "Bob Lazar: Was He Telling the Truth About S-4?", "Thousands Saw the Phoenix Lights. Nobody Explained Them", "Whistleblower Tells Congress About Recovered Craft", "The Betty and Barney Hill Abduction, Re-examined", "Analyzing the Gimbal Footage Frame by Frame", "Strange Lights Filmed Over Lake Michigan Last Night"]
+  },
+  {
+    "name": "ancient aliens",
+    "aliases": ["ancient astronauts", "ancient astronaut theory", "aliens built the pyramids", "paleocontact"],
+    "terms": ["Anunnaki", "Erich von Daniken", "Chariots of the Gods", "Giorgio Tsoukalos", "Nazca lines", "Puma Punku", "Zecharia Sitchin", "Nibiru", "Sumerian tablets", "Dogon tribe Sirius", "vimanas", "elongated skulls"],
+    "examples": ["Did Visitors From the Sky Engineer Humanity? The Anunnaki Story", "Puma Punku's Stone Cuts Look Machined. Here's Why", "Who Drew the Nazca Lines, and for Whom?", "Sumerian Tablets Describe Something We Can't Explain", "The Paracas Elongated Skulls: DNA Results Discussed", "Vimanas: Flying Machines in Sanskrit Epics?", "Archaeologist Reacts to the History Channel's Wildest Claims", "Were the Gods of Old Just Travelers From Nibiru?"]
+  },
+  {
+    "name": "lost civilizations",
+    "aliases": ["alternative history", "forbidden archaeology", "lost ancient civilizations", "ancient mysteries", "lost ancient technology"],
+    "terms": ["Graham Hancock", "Atlantis", "Gobekli Tepe", "Younger Dryas impact", "Ancient Apocalypse", "Richat Structure", "Sphinx water erosion", "megalithic stonework", "Randall Carlson", "Tartaria mud flood", "Great Pyramid power plant", "Baalbek megaliths"],
+    "examples": ["Was There an Advanced Culture Before the Ice Age Ended?", "Gobekli Tepe Is 11,600 Years Old and Rewrites Everything", "The Eye of the Sahara Matches Plato's Description Exactly", "Geologist Says the Sphinx Was Weathered by Heavy Rain", "How Did Anyone Move the 1,000-Ton Stones at Baalbek?", "Hancock vs Dibble: Who Actually Won the Debate?", "Tartaria: The Empire Supposedly Erased From the Maps", "Granite Vases Too Precise for Copper Tools?"]
+  },
+  {
+    "name": "cryptids",
+    "aliases": ["cryptozoology", "cryptid sightings", "cryptid encounters", "monster sightings", "legendary monsters"],
+    "terms": ["Mothman", "Loch Ness Monster", "Chupacabra", "Jersey Devil", "wendigo", "Yeti sightings", "Flatwoods Monster", "Dogman sightings", "Mokele-mbembe", "Point Pleasant", "Fresno Nightcrawler", "thunderbird sightings"],
+    "examples": ["The Winged Thing Seen Before the Silver Bridge Collapsed", "Fresno Nightcrawler: The Walking Pants Footage Analyzed", "New Sonar Contact in Loch Ness Has Researchers Talking", "Michigan Dogman: The Gable Film and Its Legacy", "Every US State's Local Monster, Ranked", "Is a Living Dinosaur Hiding in the Congo Basin?", "The Jersey Devil Panic of 1909", "Trail Cam Catches Something Tall in the Appalachians"]
+  },
+  {
+    "name": "Bigfoot",
+    "aliases": ["Sasquatch", "big foot", "Bigfoot sightings", "Bigfoot evidence", "Sasquatch encounters"],
+    "terms": ["Patterson-Gimlin film", "footprint casts", "wood knocks", "Bluff Creek", "Pacific Northwest Sasquatch", "squatching", "Skunk Ape", "Sasquatch tree structures", "Sierra Sounds", "BFRO report", "Sasquatch vocalizations", "Finding Bigfoot"],
+    "examples": ["Patterson-Gimlin Film Stabilized in 4K: Suit or Animal?", "Wood Knocks Answered Us at 2AM in the Olympic Peninsula", "Hunter Describes an 8-Foot Figure Crossing a Logging Road", "The Sierra Sounds: Linguist Analyzes the Recordings", "I Camped a Week at Bluff Creek Looking for Tracks", "Florida's Skunk Ape Photos, Explained", "Primatologist Evaluates the Best Footprint Casts", "Thermal Drone Picks Up a Huge Biped in Washington State"]
+  },
+  {
+    "name": "conspiracy theories",
+    "aliases": ["conspiracies", "conspiracy videos", "conspiracy theory explained", "conspiracy iceberg"],
+    "terms": ["JFK assassination", "moon landing hoax", "Illuminati", "New World Order", "MKUltra", "chemtrails", "QAnon", "false flag", "Denver Airport murals", "Bohemian Grove", "Paul is dead", "9/11 truthers"],
+    "examples": ["The Magic Bullet: Re-examining Dealey Plaza With New Files", "Why Do People Think Stanley Kubrick Faked Apollo 11?", "MKUltra Was Real. Here's What the CIA Admitted", "Denver Airport's Murals and the Rumors Underneath", "Are Those Really Chemtrails? An Airline Pilot Answers", "How QAnon Spread From One Anonymous Post", "The Psychology of Why Smart People Fall Down Rabbit Holes", "Did Paul McCartney Die in 1966?"]
+  },
+  {
+    "name": "Mandela effect",
+    "aliases": ["the Mandela effect", "Mandela effects", "Mandella effect", "Mandela effect examples"],
+    "terms": ["Berenstain Bears spelling", "Shazaam Sinbad movie", "Fruit of the Loom", "Monopoly Man monocle", "Pikachu black tail", "Darth Vader misquote", "false collective memory", "CERN timeline shift", "parallel universe memories", "C-3PO silver leg", "Kit Kat hyphen", "misremembered logos"],
+    "examples": ["Was It Always Spelled Berenstain? Your Childhood Says No", "The Sinbad Genie Movie Thousands Remember but Never Existed", "20 Logos You're Picturing Wrong Right Now", "Did the Fruit of the Loom Logo Ever Have a Cornucopia?", "Why Whole Crowds Misremember the Same Thing, per a Psychologist", "Darth Vader Never Said That Line. Here's What He Said", "New Mandela Effects That Will Make You Question Reality", "Did CERN Shift Us Into a Different Timeline?"]
+  },
+  {
+    "name": "flat earth",
+    "aliases": ["flat earthers", "flerfs", "flat earth theory", "flat earth debunked", "flat earth debate"],
+    "terms": ["globe earth proof", "ice wall", "firmament dome", "Behind the Curve", "Eric Dubay", "Bedford Level experiment", "ring laser gyroscope", "The Final Experiment", "24-hour Antarctic sun", "curvature test", "Mark Sargent", "globe deniers"],
+    "examples": ["They Spent $20,000 on a Gyroscope and Proved Themselves Wrong", "Flerfs Travel to Antarctica to See the 24-Hour Sun", "Why Can't You See Curvature From a Plane Window?", "Debating the Dome: Physicist vs Eric Dubay Fan", "The Ice Wall Claim, Tested With Real Flight Routes", "I Went Undercover at a Globe Denier Conference", "Boat Over the Horizon: A Simple Zoom Lens Test", "What Would Actually Happen if the Planet Were a Disc?"]
+  },
+  {
+    "name": "pseudoscience",
+    "aliases": ["pseudoscience debunking", "quackery", "junk science", "debunking videos", "skeptic channels"],
+    "terms": ["homeopathy", "anti-vaccine claims", "quantum healing", "detox myths", "healing crystals", "James Randi", "faith healer exposed", "structured water", "free energy device", "medical medium", "essential oil cures", "scientific skepticism"],
+    "examples": ["I Took 100 Homeopathic Sleeping Pills on Camera", "This Wellness Influencer Says Sunscreen Causes Cancer", "Do Healing Crystals Do Anything? A Blind Test", "The $400 Water Bottle That Supposedly Restructures H2O", "James Randi Exposes a Faith Healer's Earpiece", "Perpetual Motion Machines and Why They Never Work", "Doctor Reacts to Dangerous Celery Juice Cure Claims", "Quantum Doesn't Mean What Your Guru Thinks It Means"]
+  },
+  {
+    "name": "disasters",
+    "aliases": ["disaster documentaries", "disaster breakdowns", "engineering disasters", "man-made disasters", "catastrophes explained"],
+    "terms": ["Chernobyl meltdown", "Fascinating Horror", "Plainly Difficult", "crowd crush", "structural collapse", "Hyatt Regency walkway", "Bhopal gas leak", "Challenger explosion", "Byford Dolphin", "nightclub fire", "dam failure", "Deepwater Horizon"],
+    "examples": ["The Hotel Walkway That Fell During a Tea Dance", "Minute by Minute: Reactor 4 on the Night of April 26", "How a Crowd Becomes Deadly in 30 Seconds", "The Station Nightclub Fire: 90 Seconds to Escape", "Why the Surfside Condo Came Down at 1:22 AM", "Byford Dolphin: The Worst Decompression Accident Ever", "A Dam Engineer's Warning Was Ignored. 400 People Paid", "5 Catastrophes Caused by a Single Missing Bolt"]
+  },
+  {
+    "name": "plane crashes",
+    "aliases": ["air crash investigations", "aviation disasters", "air disasters", "plane crash documentaries", "aviation accidents"],
+    "terms": ["black box recording", "cockpit voice recorder", "NTSB investigation", "Mayday Air Disaster", "Tenerife collision", "pilot error", "Mentour Pilot breakdown", "ATC audio", "controlled flight into terrain", "Air France 447", "engine failure after takeoff", "flight data recorder"],
+    "examples": ["The Captain Pulled Up for 4 Minutes and Nobody Noticed", "Two 747s on One Foggy Runway: Tenerife Reconstructed", "Final Words on the Cockpit Voice Recorder (With ATC Audio)", "How a Piece of Tape Brought Down a Boeing 757", "NTSB Preliminary Report on the Midair Over the Potomac", "Both Engines Out at 41,000 Feet: The Gimli Glider", "Airline Pilot Explains What Went Wrong on Flight 3407", "The Door Plug That Blew Out at 16,000 Feet"]
+  },
+  {
+    "name": "shipwrecks",
+    "aliases": ["maritime disasters", "sinking ships", "ship sinkings", "shipwreck documentaries", "ship disasters"],
+    "terms": ["Titanic sinking", "Titan submersible", "OceanGate", "Edmund Fitzgerald", "MS Estonia", "wreck dive footage", "Lusitania", "real-time sinking animation", "Costa Concordia", "ROV wreck exploration", "Sewol ferry", "Britannic"],
+    "examples": ["How the Lusitania Went Down in Just 18 Minutes", "What Happened Inside the Titan Sub in Its Final Seconds", "The Ferry That Lost Its Bow Door in a Baltic Storm", "The Edmund Fitzgerald Vanished From Radar in 10 Minutes", "ROV Footage From 12,000 Feet Shows the Grand Staircase Gap", "Why the Captain of the Costa Concordia Left First", "Oceanos: The Guitarist Who Ran the Evacuation", "5 Wrecks Divers Are Forbidden to Enter"]
+  },
+  {
+    "name": "Titanic",
+    "aliases": ["RMS Titanic", "the Titanic", "Titanic documentaries", "Titanic sinking", "Titanic history"],
+    "terms": ["White Star Line", "1912 iceberg collision", "Captain Edward Smith", "Thomas Andrews", "Carpathia rescue", "lifeboat shortage", "Olympic-class liners", "Robert Ballard discovery", "Titanic wreck scan", "Titanic survivor testimony", "SS Californian controversy", "watertight compartments"],
+    "examples": ["The Sinking Recreated Minute by Minute in Real Time", "Why Didn't the Californian Come to the Rescue?", "New 3D Scan of the Wreck Reveals an Open Boiler Room Valve", "Could the Lookouts Have Seen the Berg With Binoculars?", "A Survivor's Account of the Night in Lifeboat 13", "Titanic's Coal Bunker Fire: Did It Doom the Ship?", "Thomas Andrews' Final Hours Aboard His Own Design", "Olympic, Titanic, Britannic: Three Sisters, Three Fates"]
+  },
+  {
+    "name": "survival stories",
+    "aliases": ["true survival stories", "real survival stories", "survival against the odds", "wilderness survival stories", "outdoor disaster stories"],
+    "terms": ["Andes flight disaster", "lost at sea", "1996 Everest disaster", "Nutty Putty Cave", "Aron Ralston", "cave diving accidents", "Juliane Koepcke", "Thai cave rescue", "mountaineering tragedy", "death zone", "Scary Interesting", "Touching the Void"],
+    "examples": ["76 Days Adrift in a Rubber Raft in the Atlantic", "The Cave Passage That Became a Tomb: Nutty Putty", "How 16 People Lived 72 Days in the Andes After a Crash", "He Cut Off His Own Arm to Get Out of a Canyon", "What Went Wrong on Everest in May 1996", "Trapped 4 Kilometers Inside a Flooded Thai Cave", "Diver Loses His Guideline in Zero Visibility", "Lost in the Amazon for 3 Weeks With No Supplies"]
+  }
+]

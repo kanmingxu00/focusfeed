@@ -1,0 +1,302 @@
+[
+  {
+    "name": "Minecraft",
+    "aliases": ["Minecraft gameplay", "Minecraft videos", "Minecraft let's play", "Mine craft"],
+    "terms": ["redstone contraption", "Creeper", "Ender Dragon", "netherite armor", "Minecraft SMP", "villager trading hall", "Nether portal", "Hypixel Bedwars", "Mojang", "diamond pickaxe", "Java and Bedrock", "Create mod"],
+    "examples": ["I Survived 100 Days in Hardcore and Here's What Happened", "Building an automatic iron farm in my survival world", "This redstone door took me 40 hours", "Beating the Ender Dragon with no armor", "Every new mob in the next update, ranked", "We started an SMP and it went wrong immediately", "Why does my villager keep changing trades?", "Minecraft speedrun world record attempt gone wrong"]
+  },
+  {
+    "name": "Fortnite",
+    "aliases": ["Fortnite Battle Royale", "Fortnite gameplay", "Fortnite BR", "Fortnight game"],
+    "terms": ["Victory Royale", "V-Bucks", "Battle Bus", "Item Shop", "Zero Build", "box fights", "LEGO Fortnite", "Epic Games", "Creative map code", "Tilted Towers", "FNCS", "Reload mode"],
+    "examples": ["I got a Victory Royale using only gray weapons", "Everything in the new Battle Pass (all skins and emotes)", "Item Shop tonight: rare skin returns after 900 days", "Zero Build ranked to Unreal in one stream", "Best edit course map codes for controller players", "The live event just leaked and it is insane", "Why is everyone landing at Tilted again?", "FNCS grand finals highlights"]
+  },
+  {
+    "name": "Roblox",
+    "aliases": ["Roblox games", "Roblox gameplay", "Roblox videos"],
+    "terms": ["Robux", "obby", "Adopt Me", "Blox Fruits", "Brookhaven RP", "Roblox Studio", "Roblox Doors", "Dress to Impress", "Bloxburg", "Grow a Garden", "Pet Simulator 99", "Steal a Brainrot"],
+    "examples": ["I spent 100,000 Robux to beat this tycoon", "Brookhaven but my family is secretly evil", "Hardest obby ever made (99% rage quit)", "Trading up from a common pet to a mega neon in Adopt Me", "Blox Fruits: fastest way to level 2550", "Making my first game in Studio with zero scripting", "Doors floor 2 full walkthrough, no deaths", "Is this the scariest game on the platform?"]
+  },
+  {
+    "name": "Grand Theft Auto",
+    "aliases": ["GTA", "GTA 5", "GTA V", "GTA 6", "GTA VI", "Grand Theft Auto V"],
+    "terms": ["Los Santos", "GTA Online", "GTA RP", "FiveM server", "Cayo Perico heist", "Vice City", "Trevor Franklin Michael", "five star wanted level", "San Andreas", "NoPixel", "Leonida", "Jason and Lucia"],
+    "examples": ["GTA 6 trailer breakdown: 97 details you missed", "Solo Cayo Perico heist money guide after the nerf", "I joined a hardcore RP server as a cop", "Surviving a five star wanted level for 24 hours", "Replacing Franklin with 500 chaos mods", "Why San Andreas still holds up 20 years later", "Fastest cars in Los Santos, tested on the drag strip", "Vice City then vs now: every location compared"]
+  },
+  {
+    "name": "Call of Duty",
+    "aliases": ["COD", "CoD game", "Call of Duty gameplay", "Call of Duty multiplayer"],
+    "terms": ["Warzone loadout", "Zombies easter egg", "Black Ops 7", "Modern Warfare 3", "Verdansk", "Nuketown", "Rebirth Island", "Search and Destroy", "Call of Duty League", "mastery camo", "killstreak", "Prestige Master"],
+    "examples": ["The new meta loadout has zero recoil in Warzone", "Zombies main easter egg solo guide, every step", "Dropping a 40 kill game on Verdansk", "Best class setups for Ranked Play this season", "Unlocking the mastery camo in one sitting", "Is this the worst launch in Black Ops history?", "Nuke on Nuketown with the starter pistol", "CDL champs grand final: full map 5 round 11"]
+  },
+  {
+    "name": "League of Legends",
+    "aliases": ["LoL", "LoL gameplay", "League of Legends gameplay", "LoL game"],
+    "terms": ["Summoner's Rift", "jungle pathing", "ADC and support", "Baron Nashor", "Faker and T1", "Worlds finals", "LCK and LEC", "champion rework", "ARAM", "pentakill", "Challenger solo queue", "Yasuo mid"],
+    "examples": ["How to climb out of Gold as a jungler", "Faker's Azir shuffle that won the series", "Patch notes rundown: who got buffed and nerfed", "Iron to Challenger on mid lane only, episode 12", "Why your ADC positioning loses you every teamfight", "Worlds finals game 5 full VOD with casters", "This champion rework is completely broken", "1v5 pentakill at Baron pit"]
+  },
+  {
+    "name": "Valorant",
+    "aliases": ["Valo", "Valorant gameplay", "Valorent", "Valorant game"],
+    "terms": ["Jett and Reyna", "Spike plant", "Radiant rank", "VCT Champions", "agent lineups", "Vandal vs Phantom", "Valorant crosshair codes", "Ascent and Haven", "TenZ", "Sova recon dart", "Killjoy setups", "Riot Vanguard"],
+    "examples": ["10 Viper lineups you need on Ascent", "Radiant coach reviews my Silver gameplay", "The new duelist is busted: full ability breakdown", "Pro crosshair codes and sensitivity settings", "1v4 clutch with a Sheriff on eco round", "VCT Champions grand final highlights", "Vandal or Phantom? The answer finally settled", "Why you are hardstuck Platinum"]
+  },
+  {
+    "name": "Counter-Strike",
+    "aliases": ["CS2", "CSGO", "CS:GO", "Counter-Strike 2", "Counter Strike", "CS GO"],
+    "terms": ["AWP flick", "Dust 2", "Mirage smokes", "CS2 case opening", "knife skin", "FACEIT level 10", "CS2 Major", "s1mple and ZywOo", "Inferno and Nuke", "AK-47 spray control", "Premier rating", "trade up contract"],
+    "examples": ["Every Mirage smoke you need in under 5 minutes", "I opened 500 cases and got a knife", "s1mple's most ridiculous AWP flicks", "Major grand final: Vitality vs NAVI map 3", "From 5k to 20k Premier rating: what I changed", "Trade up contract gamble for a red skin", "Spray control guide for the AK-47 and M4", "Is the cheater problem on Dust 2 getting worse?"]
+  },
+  {
+    "name": "Pokemon",
+    "aliases": ["Pokemon games", "Pokemon gameplay", "Pocket Monsters", "Pokemon video games"],
+    "terms": ["shiny hunting", "Nuzlocke challenge", "Pikachu and Charizard", "Pokedex", "Game Freak", "VGC competitive", "gym leader", "Scarlet and Violet", "legendary Pokemon", "Pokemon GO raids", "starter Pokemon", "Pokemon Legends Z-A"],
+    "examples": ["I finally found a shiny after 12,000 encounters", "Hardcore Nuzlocke with only Bug types", "Every starter evolution ranked from worst to best", "Can you beat Emerald with just a Magikarp?", "World champion VGC team explained", "Catching every legendary in one sitting", "Which gym leader has the hardest team?", "Full Pokedex completion: all 1000+ in one save"]
+  },
+  {
+    "name": "The Legend of Zelda",
+    "aliases": ["Zelda", "Legend of Zelda", "Zelda games", "LoZ", "TLOZ"],
+    "terms": ["Tears of the Kingdom", "Breath of the Wild", "Ocarina of Time", "Link and Ganondorf", "Hyrule", "Master Sword", "Korok seeds", "Echoes of Wisdom", "Zelda timeline", "Majora's Mask", "Ultrahand builds", "Triforce"],
+    "examples": ["I found all 1000 Korok seeds so you don't have to", "The Zelda timeline finally makes sense", "Ultrahand builds that break Tears of the Kingdom", "Ocarina of Time randomizer race, full run", "Every dungeon in the series ranked", "Beating Ganondorf with only a tree branch", "Why Majora's Mask is the darkest entry", "Hidden shrine locations most players walk past in Hyrule"]
+  },
+  {
+    "name": "Super Mario",
+    "aliases": ["Mario", "Mario games", "Super Mario Bros", "Nintendo Mario"],
+    "terms": ["Mario Kart World", "Super Mario Odyssey", "Mario Maker levels", "Bowser and Luigi", "Princess Peach", "Mushroom Kingdom", "Super Mario 64", "kaizo level", "Super Mario Bros Wonder", "Mario Party minigames", "Yoshi", "Rainbow Road"],
+    "examples": ["Super Mario 64 120 star speedrun in under 1:40", "This kaizo level took 9,000 attempts to clear", "Every Rainbow Road ranked by difficulty", "Mario Party but we ruin our friendship on the last turn", "All moons in the Sand Kingdom, Odyssey 100% guide", "Is it possible to beat Wonder without touching a single coin?", "200cc shortcuts you need for online races", "The hardest ROM hack I have ever played, completely blind"]
+  },
+  {
+    "name": "Elden Ring",
+    "aliases": ["Elden Ring gameplay", "Eldenring", "Elden Ring playthrough"],
+    "terms": ["Shadow of the Erdtree", "Malenia", "the Lands Between", "Tarnished", "Starscourge Radahn", "Nightreign", "rune farming", "Ashes of War", "Let Me Solo Her", "Rivers of Blood build", "Ranni questline", "Site of Grace"],
+    "examples": ["Malenia no-hit at rune level 1", "The most overpowered bleed build after the latest patch", "Ranni's questline explained step by step", "Shadow of the Erdtree final boss, first try reaction", "The lore of the Lands Between in 30 minutes", "Nightreign solo run against every Nightlord", "Best early rune farming spot before the first boss", "Can a Tarnished win using only a shield?"]
+  },
+  {
+    "name": "Dark Souls",
+    "aliases": ["Dark Souls trilogy", "Dark Souls 3", "DS3", "Dark Souls Remastered", "Dark Souls games"],
+    "terms": ["Ornstein and Smough", "Lordran", "Anor Londo", "Estus Flask", "Firelink Shrine", "Artorias of the Abyss", "Solaire of Astora", "Nameless King", "Sister Friede", "Lothric", "SL1 run", "Drangleic"],
+    "examples": ["Ornstein and Smough at soul level 1, no rolling", "Why Anor Londo is a masterpiece of level design", "Beating the whole trilogy back to back with a broken sword", "The tragedy of Artorias, fully explained", "Nameless King first try? Blind playthrough, part 31", "Is Dark Souls 2 actually the worst one?", "Every boss in Lordran ranked from easiest to hardest", "Sister Friede no-hit with fists only"]
+  },
+  {
+    "name": "EA Sports FC",
+    "aliases": ["EA FC", "FIFA", "FC 26", "EA FC 26", "EAFC", "FIFA video game"],
+    "terms": ["Ultimate Team", "FUT pack opening", "FUT Champions", "Team of the Year", "SBC solutions", "Career Mode rebuild", "Division Rivals", "Pro Clubs", "Weekend League", "FC Points", "Icon cards"],
+    "examples": ["I opened 100 packs for Team of the Year", "20-0 in Weekend League with a budget squad", "Cheapest SBC solutions for the new Icon", "Career Mode: rebuilding a fourth division club", "The most overpowered formation and custom tactics", "Official top 100 player ratings reaction", "5 skill moves that are impossible to defend", "Road to glory episode 1: starting from nothing in FUT"]
+  },
+  {
+    "name": "NBA 2K",
+    "aliases": ["2K", "NBA 2K26", "NBA 2K27", "2K basketball", "NBA2K"],
+    "terms": ["MyCareer", "MyTeam", "best jumpshot", "VC glitch", "The City 2K", "2K Rec Center", "Hall of Fame badges", "MyPlayer build", "Pro-Am", "demigod build", "99 overall", "locker codes"],
+    "examples": ["Best jumpshot for every build this season", "This demigod point guard build is breaking The City", "From 60 to 99 overall with no money spent", "Fastest dribble moves and combos, tutorial with handcam", "MyTeam pack opening: pulling a 100 overall", "Rec Center with randoms was a mistake", "All new locker codes for free VC", "Is the shooting patch the worst change ever?"]
+  },
+  {
+    "name": "Genshin Impact",
+    "aliases": ["Genshin", "Genshin gameplay", "Genshin Impact gameplay"],
+    "terms": ["Primogems", "Spiral Abyss", "Teyvat", "HoYoverse", "artifact farming", "Archon quest", "C6 constellation", "Paimon", "wish banner", "Zhongli and Raiden", "Mondstadt and Liyue", "Fontaine and Natlan"],
+    "examples": ["I spent 300 wishes on the new banner", "Spiral Abyss floor 12 with only 4-star characters", "Should you pull? New 5-star kit and team comps", "Archon quest ending reaction (I cried)", "Free to play Primogem count for the next version", "The complete lore of Teyvat so far", "Artifact farming is ruining my life", "C0 vs C6 damage showcase"]
+  },
+  {
+    "name": "The Sims",
+    "aliases": ["Sims 4", "The Sims 4", "Sims", "Sims gameplay", "TS4"],
+    "terms": ["Sims speed build", "Create a Sim", "legacy challenge", "Sims 4 CC", "Sims expansion pack", "100 baby challenge", "Build and Buy mode", "Willow Creek", "rags to riches", "Simlish", "Bella Goth", "Project Rene"],
+    "examples": ["Building a tiny home with base game only", "100 baby challenge, part 47: chaos in the nursery", "Honest look at the new expansion pack", "Rags to riches on an empty lot, episode 1", "My legacy family is on generation 10", "50 custom content finds you need this month", "I let my Sims live with no free will for a week", "Renovating every house in Willow Creek"]
+  },
+  {
+    "name": "Apex Legends",
+    "aliases": ["Apex", "Apex gameplay", "Apex Legends gameplay"],
+    "terms": ["Wraith and Octane", "Kings Canyon", "Respawn Entertainment", "Apex Predator rank", "ALGS", "superglide", "tap strafing", "heirloom shards", "World's Edge", "R-99 and Wingman", "ImperialHal", "Pathfinder grapple"],
+    "examples": ["Solo to Apex Predator in one season", "20 kill 4k damage game on Wraith", "Movement tech guide: tap strafing and superglides", "I finally got heirloom shards after 500 packs", "ALGS championship final match point game", "New legend abilities are way too strong", "Legend tier list for ranked this season", "Hot dropping World's Edge every game for 24 hours"]
+  },
+  {
+    "name": "Overwatch",
+    "aliases": ["Overwatch 2", "OW2", "Overwatch gameplay"],
+    "terms": ["Tracer and Genji", "Play of the Game", "Mercy main", "Top 500", "Reinhardt", "King's Row", "Nano Blade", "Stadium mode", "Widowmaker", "OWCS", "Kiriko and Ana", "Doomfist"],
+    "examples": ["Top 500 Genji educational unranked to GM", "The new tank hero is absurd: abilities breakdown", "Why supports carry every single match", "Bronze players think they deserve Diamond: VOD review", "Stadium mode builds that feel illegal", "Play of the Game compilation: sextuple kills", "Mercy main tries Widowmaker for a week", "Season patch notes: every hero change explained"]
+  },
+  {
+    "name": "Dota 2",
+    "aliases": ["Dota", "Dota2", "Dota 2 gameplay", "Defense of the Ancients"],
+    "terms": ["The International", "Roshan", "Aegis of the Immortal", "carry and offlane", "Invoker combos", "MMR climb", "Black King Bar", "position 5 support", "Pudge hook", "Immortal rank", "Divine Rapier", "Anti-Mage"],
+    "examples": ["The International grand final game 5, full match", "How to carry from position 1 at 3k MMR", "Invoker combos every mid player should know", "Patch 7.40 changes: map, heroes and items", "Rapier throw turns a 40k gold lead around", "Pudge hooks that should not have landed", "Herald to Immortal: offlane only", "Why Roshan timing wins games"]
+  },
+  {
+    "name": "World of Warcraft",
+    "aliases": ["WoW", "World of Warcraft gameplay", "WoW MMO", "Warcraft MMO"],
+    "terms": ["Mythic+ dungeons", "Azeroth", "Horde and Alliance", "Classic hardcore", "Midnight expansion", "Race to World First", "Stormwind and Orgrimmar", "transmog farming", "Lich King", "WoW gold farm", "The War Within", "Mythic raid"],
+    "examples": ["Race to World First: final boss kill reaction", "Hardcore Classic death at level 59", "Best gold making farms for the new expansion", "Which class should you main? Tier list for Mythic+", "The full story of Azeroth before Midnight", "Returning player guide after 10 years away", "Healing a +20 key with a pickup group", "Is retail better than Classic in 2026?"]
+  },
+  {
+    "name": "Final Fantasy",
+    "aliases": ["Final Fantasy games", "Final Fantasy series", "FF games", "Final Fantasy gameplay"],
+    "terms": ["FF7 Rebirth", "Cloud and Sephiroth", "FFXIV", "Eorzea", "Dawntrail", "Chocobo", "Nobuo Uematsu", "Savage raid", "materia setup", "FF16", "Limit Break", "Tidus and Yuna"],
+    "examples": ["Every mainline entry ranked, from I to XVI", "FF7 Rebirth ending explained: what happened to Aerith?", "Savage raid tier first clear, healer POV", "Why FF14 has the best story in any MMO", "Sephiroth boss fight on hard mode, no damage", "The most broken materia setups in Rebirth", "Should you start with X or VII?", "Dawntrail job changes and patch notes rundown"]
+  },
+  {
+    "name": "Super Smash Bros",
+    "aliases": ["Smash Bros", "Smash Ultimate", "SSBU", "Super Smash Bros Ultimate", "Smash Melee"],
+    "terms": ["wavedashing", "Fox and Falco", "Slippi netplay", "edgeguarding", "Elite Smash", "Sakurai", "Fighters Pass", "zero to death", "Smash tier list", "MKLeo", "Melee top 8", "Captain Falcon"],
+    "examples": ["Official Ultimate tier list after the last patch", "Melee grand finals: the greatest set ever played", "How to wavedash and L-cancel in 5 minutes", "Getting every character into Elite", "Zero to death combos with Fox", "Who should be the next DLC fighter?", "Edgeguarding guide for players stuck in mid level", "Pro player vs 3 level 9 CPUs on Final Destination"]
+  },
+  {
+    "name": "Rocket League",
+    "aliases": ["Rocket League gameplay", "Rocket League game", "RocketLeague"],
+    "terms": ["aerial mechanics", "flip reset", "Grand Champion", "RLCS", "ceiling shot", "Octane and Fennec", "air dribble", "Supersonic Legend", "Psyonix", "boost management", "training pack", "speed flip"],
+    "examples": ["How to speed flip: kickoff tutorial with controller overlay", "Road to Supersonic Legend in 2v2", "Flip reset training packs that actually help", "RLCS world championship final, game 7 overtime", "I coached a Platinum to Grand Champion", "Best camera and controller settings from the pros", "Ceiling shot double tap freestyle montage", "Why your rotation is losing you games"]
+  },
+  {
+    "name": "Skyrim",
+    "aliases": ["The Elder Scrolls", "Elder Scrolls", "TES", "Elder Scrolls Skyrim", "Elder Scrolls games"],
+    "terms": ["Dragonborn", "Whiterun", "stealth archer", "Oblivion Remastered", "Tamriel", "Daedric quests", "Dark Brotherhood", "Morrowind", "Skyrim modlist", "Fus Ro Dah", "Elder Scrolls VI", "Khajiit and Argonian"],
+    "examples": ["I installed 1,500 mods and it looks like a new game", "Can you finish the main quest as a pacifist?", "Everything we know about Elder Scrolls VI", "Why everyone ends up a stealth archer", "Oblivion Remastered: 20 things to do first", "The complete history of Tamriel", "Dark Brotherhood questline with permadeath rules", "Hidden details in Whiterun after 14 years"]
+  },
+  {
+    "name": "Baldur's Gate 3",
+    "aliases": ["BG3", "Baldur's Gate", "Baldurs Gate 3", "Baldur's Gate III", "Baldurs Gate"],
+    "terms": ["Astarion", "Larian Studios", "Honour Mode", "Shadowheart", "Dark Urge", "Karlach", "Lae'zel", "Tactician difficulty", "Illithid tadpole", "Gale of Waterdeep", "Minthara", "Raphael boss fight"],
+    "examples": ["Solo Honour Mode with a level 1 bard", "The most overpowered multiclass build after patch 8", "Astarion's ending explained: spawn or ascended?", "37 things you missed in Act 1", "Dark Urge playthrough: every evil choice", "Every romance option ranked", "What happens if you kill everyone in the grove?", "Larian explains why there will be no DLC"]
+  },
+  {
+    "name": "Stardew Valley",
+    "aliases": ["Stardew", "SDV", "Stardew Valley gameplay"],
+    "terms": ["ConcernedApe", "Community Center bundles", "Pelican Town", "ancient fruit wine", "Ginger Island", "Skull Cavern", "Stardew farm layout", "Junimo", "year one perfection", "Mr. Qi challenges", "Haunted Chocolatier", "Stardew 1.6 update"],
+    "examples": ["Finishing the Community Center in the first spring", "My year 5 farm tour: 100% perfection", "Best crops for every season, profit per day", "Skull Cavern floor 100 without staircases", "Which bachelor should you marry in Pelican Town?", "Ginger Island walnut locations, all 130", "20 things I wish I knew before my first farm", "ConcernedApe gives an update on Haunted Chocolatier"]
+  },
+  {
+    "name": "Animal Crossing",
+    "aliases": ["ACNH", "Animal Crossing New Horizons", "AC New Horizons", "Animal Crossing gameplay"],
+    "terms": ["ACNH island tour", "Tom Nook", "Isabelle", "villager hunting", "Nook Miles", "island terraforming", "five star island", "turnip prices", "dream address", "Raymond villager", "Nook's Cranny", "Happy Home Paradise"],
+    "examples": ["Touring a five star cottagecore island", "Villager hunting with 300 Nook Miles tickets", "Terraforming my entrance from scratch", "My turnip prices hit 600 bells", "Building a Japanese city neighborhood, speed build", "Every villager species ranked", "Dream address tour of the creepiest town", "Returning to my abandoned island after four years"]
+  },
+  {
+    "name": "Among Us",
+    "aliases": ["Among Us gameplay", "amogus", "Among Us game", "Among Us videos"],
+    "terms": ["Impostor", "crewmate tasks", "emergency meeting", "vent kill", "sus crewmate", "The Skeld", "proximity chat", "modded roles", "Innersloth", "sabotage reactor", "Polus and Mira HQ", "Shapeshifter role"],
+    "examples": ["1000 IQ Impostor plays that fooled the whole lobby", "We added a Sheriff role with proximity chat", "Winning as a crewmate with zero tasks done", "I vented in front of everyone and still won", "Emergency meeting chaos with 15 players", "The new map has a secret room", "Hide and seek mode but the seeker is invisible", "Who is the most sus streamer in our group?"]
+  },
+  {
+    "name": "Red Dead Redemption",
+    "aliases": ["RDR2", "Red Dead Redemption 2", "Red Dead", "RDR", "Red Dead 2"],
+    "terms": ["Arthur Morgan", "Van der Linde gang", "Dutch's plan", "John Marston", "Micah Bell", "legendary animal hunting", "Saint Denis", "high honor ending", "Dead Eye", "Sadie Adler", "Blackwater", "Red Dead Online"],
+    "examples": ["Arthur Morgan's story still breaks me", "50 tiny details that prove RDR2 is unmatched", "Hunting every legendary animal in one video", "What happens if you return to Blackwater early?", "Low honor vs high honor ending compared", "Dutch never had a plan: character analysis", "Living as a trapper in the mountains, no fast travel", "Best horse in the game and where to find it"]
+  },
+  {
+    "name": "Cyberpunk 2077",
+    "aliases": ["CP2077", "Cyberpunk 2077 gameplay", "Cyberpunk 77", "Cyberpunk game"],
+    "terms": ["Night City", "Phantom Liberty", "Johnny Silverhand", "Panam Palmer", "netrunner build", "Arasaka", "cyberware", "V and Judy", "Sandevistan", "Edgerunners", "Mantis Blades", "Project Orion"],
+    "examples": ["Night City with path tracing looks unreal", "Sandevistan katana build that deletes bosses", "Every ending explained, including the secret one", "Phantom Liberty: who should you side with?", "From disaster launch to redemption: the full story", "Netrunner build that clears rooms without moving", "100 mods that turn it into a next-gen game", "What we know about the sequel, Project Orion"]
+  },
+  {
+    "name": "Destiny 2",
+    "aliases": ["Destiny", "Destiny 2 gameplay", "Destiny game", "Bungie Destiny", "Destiny2"],
+    "terms": ["Bungie", "Day One raid", "Crucible PvP", "Trials of Osiris", "Gjallarhorn", "Hunter Titan Warlock", "Grandmaster Nightfall", "god roll", "Xur location", "The Final Shape", "The Edge of Fate", "solo flawless dungeon"],
+    "examples": ["World first raid race: final encounter clear", "Solo flawless dungeon on Warlock", "Where is Xur this week and what is he selling?", "Best Titan build for Grandmaster Nightfalls", "Going flawless in Trials with randoms", "God rolls to farm before the season ends", "Is Bungie losing the player base?", "Full story recap before the next expansion"]
+  },
+  {
+    "name": "Diablo",
+    "aliases": ["Diablo 4", "Diablo IV", "D4", "Diablo games", "Diablo series"],
+    "terms": ["Lilith", "Vessel of Hatred", "Lord of Hatred", "Pit push", "Nightmare Dungeon", "Helltide", "Spiritborn", "Paragon board", "Barbarian whirlwind", "Necromancer minion build", "D2R runewords", "Duriel and Andariel"],
+    "examples": ["Fastest leveling route for the new season", "Necromancer minion build that melts Uber bosses", "Pit tier 150 clear, build and gear breakdown", "Paragon board mistakes that cost you damage", "Season tier list: best class for endgame", "Is Diablo 4 finally good after the loot rework?", "Dropping the rarest unique after 600 hours", "Lilith and the story of Sanctuary so far"]
+  },
+  {
+    "name": "Hollow Knight",
+    "aliases": ["Silksong", "Hollow Knight Silksong", "Hollow Knight gameplay", "HK Silksong"],
+    "terms": ["Hallownest", "Team Cherry", "Hornet and the Knight", "Pantheon of Hallownest", "Absolute Radiance", "charm build", "Path of Pain", "Pharloom", "nail upgrades", "Grimm Troupe", "Steel Soul", "Godhome"],
+    "examples": ["Pantheon of Hallownest with all bindings", "Silksong final boss, no damage", "The lore of Hallownest, fully explained", "Path of Pain on my first try (it took 6 hours)", "Best charm build for every boss", "112% Steel Soul speedrun", "Hornet's moveset and crests explained for new players", "Why the Radiance fight is perfect"]
+  },
+  {
+    "name": "Terraria",
+    "aliases": ["Terraria gameplay", "Terraria playthrough", "Terraria game", "Terraria 1.4"],
+    "terms": ["Moon Lord", "Calamity Mod", "Skeletron and Plantera", "Eye of Cthulhu", "Re-Logic", "Hardmode", "Wall of Flesh", "summoner class", "Zenith sword", "tModLoader", "boss arena", "NPC housing"],
+    "examples": ["Beating Moon Lord with pre-Hardmode gear", "Calamity Mod as a summoner, full playthrough", "Master Mode boss progression guide", "I crafted the Zenith and it deletes everything", "100 days in a legendary seed world", "Building a boss arena that makes every fight easy", "Can you win using only yoyos?", "Every NPC housing requirement and happiness trick"]
+  },
+  {
+    "name": "Five Nights at Freddy's",
+    "aliases": ["FNAF", "Five Nights at Freddys", "FNAF games", "FNAF series"],
+    "terms": ["Freddy Fazbear", "Chica and Foxy", "Scott Cawthon", "William Afton", "Security Breach", "Golden Freddy", "purple guy", "FNAF lore theory", "Springtrap", "Bite of 83", "FNAF fan game", "Secret of the Mimic"],
+    "examples": ["The complete timeline finally solved", "50/20 mode beaten after 200 attempts", "Who caused the Bite of 83? New theory", "Security Breach all endings and secret boss", "Every animatronic ranked by how scary it is", "This fan game is scarier than the originals", "William Afton's full story explained", "Jumpscare reactions: night 5 broke me"]
+  },
+  {
+    "name": "Resident Evil",
+    "aliases": ["Resident Evil games", "Biohazard", "Resi", "Resident Evil series", "RE games"],
+    "terms": ["Leon Kennedy", "Raccoon City", "Umbrella Corporation", "Jill Valentine", "Nemesis", "Lady Dimitrescu", "RE4 Remake", "Mercenaries mode", "Professional S+ rank", "Resident Evil Requiem", "T-Virus", "Ada Wong"],
+    "examples": ["RE4 Remake Professional S+ rank, no bonus weapons", "The entire story from Raccoon City to today", "Every mainline game ranked by how scary it is", "Nemesis chases me for 3 hours straight", "Knife only run against Mr. X", "Requiem first playthrough, part 1: this is terrifying", "Leon Kennedy's best one-liners", "Umbrella Corporation lore explained"]
+  },
+  {
+    "name": "God of War",
+    "aliases": ["God of War Ragnarok", "God of War games", "Kratos game", "God of War gameplay"],
+    "terms": ["Kratos and Atreus", "Leviathan Axe", "Santa Monica Studio", "Blades of Chaos", "Valkyrie queen", "Muspelheim trials", "Sigrun and Gna", "Berserker King", "Valhalla DLC", "Greek trilogy", "Mimir", "Thor boss fight"],
+    "examples": ["Valkyrie queen on the hardest difficulty, no damage", "Kratos full story from Sparta to Ragnarok", "Best Leviathan Axe build and runic attacks", "Valhalla DLC ending made me emotional", "Every boss fight in the Greek trilogy ranked", "Berserker King at level 1", "What is next for Atreus? Sequel theories", "All of Mimir's stories on the boat"]
+  },
+  {
+    "name": "Halo",
+    "aliases": ["Halo Infinite", "Halo games", "Halo gameplay", "Halo series"],
+    "terms": ["Master Chief", "Cortana", "Master Chief Collection", "Legendary campaign", "Covenant and Flood", "Halo Forge maps", "Noble Team", "Halo Studios", "Blood Gulch", "Energy Sword", "Halo Championship Series", "LASO run"],
+    "examples": ["Legendary all skulls on: the hardest mission in the series", "Master Chief's complete story explained", "Insane Forge maps you have to try", "Onyx ranked gameplay with pro callouts", "Why Halo 3 multiplayer was lightning in a bottle", "The Flood are the scariest enemy in any shooter", "Campaign Evolved remake: everything shown so far", "HCS world championship grand finals"]
+  },
+  {
+    "name": "Civilization",
+    "aliases": ["Civ", "Civ 6", "Civ 7", "Sid Meier's Civilization", "Civilization VII", "Civilization VI"],
+    "terms": ["Deity difficulty", "Firaxis", "science victory", "wonder rush", "district placement", "domination victory", "one more turn", "adjacency bonus", "Age transition", "Gandhi nukes", "city-state suzerain", "Sid Meier"],
+    "examples": ["Deity win with one city only", "Civ 7 Age transitions explained for returning players", "Leader tier list after the latest patch", "Perfect district placement for huge adjacency bonuses", "Fastest possible science victory, turn by turn", "I gave every AI nukes and watched", "10 opening build orders that win on any map", "Is VII better than VI yet?"]
+  },
+  {
+    "name": "Free Fire",
+    "aliases": ["Garena Free Fire", "Free Fire MAX", "Free Fire gameplay", "FreeFire"],
+    "terms": ["Garena", "Booyah", "Clash Squad", "Free Fire diamonds", "one tap headshot", "Bermuda map", "gloo wall", "Elite Pass", "DJ Alok character", "Free Fire redeem codes", "Lone Wolf mode", "Free Fire World Series"],
+    "examples": ["One tap headshot trick with the Desert Eagle", "Solo vs squad: 25 kills on Bermuda", "Fastest gloo wall settings for low-end phones", "New Elite Pass bundle and emotes, first look", "Clash Squad ranked push to Grandmaster in one day", "I gave my little brother 10,000 diamonds to spend", "Today's redeem codes: free skins and pets", "Free Fire World Series finals: last zone Booyah"]
+  },
+  {
+    "name": "PUBG",
+    "aliases": ["PUBG Mobile", "PlayerUnknown's Battlegrounds", "BGMI", "PUBG Battlegrounds", "Battlegrounds Mobile India", "PUBG gameplay"],
+    "terms": ["chicken dinner", "Erangel", "Pochinki", "Royale Pass", "Conqueror rank", "Sanhok and Miramar", "Kar98k headshots", "M416 spray", "Krafton", "PMGC", "gyroscope sensitivity", "4 finger claw"],
+    "examples": ["Solo vs squad chicken dinner with 31 kills", "Best gyroscope sensitivity for a zero recoil M416 spray", "Hot dropping Pochinki every match until I win", "Maxing out the mythic outfit in the new Royale Pass", "Road to Conqueror: day 3 of the rank push", "PMGC grand finals: last circle on Erangel", "4 finger claw handcam: how I control recoil", "Is PUBG on PC still worth playing?"]
+  },
+  {
+    "name": "Brawl Stars",
+    "aliases": ["BrawlStars", "Brawl Stars gameplay", "Brawl Stars game", "Supercell Brawl Stars"],
+    "terms": ["Starr Drops", "Brawl Pass", "hypercharge", "Spike and Leon", "Mortis", "trophy pushing", "Gem Grab", "Brawl Ball", "Solo Showdown", "legendary brawler", "Brawl Talk", "star powers and gadgets"],
+    "examples": ["Opening 200 Starr Drops for a legendary brawler", "Brawl Talk reaction: two new brawlers and a hypercharge", "Pushing Mortis to 1,500 trophies with randoms", "Best brawlers for every Gem Grab map this season", "Cursed account vs maxed account challenge", "Is the new Brawl Pass worth your gems?", "Ranked to Masters using only free-to-play picks", "Every hypercharge ranked from worst to best"]
+  },
+  {
+    "name": "Clash Royale",
+    "aliases": ["Clash Royal", "ClashRoyale", "Clash Royale gameplay", "Supercell Clash Royale"],
+    "terms": ["Hog Rider", "Mega Knight", "Log bait deck", "elixir trade", "card evolutions", "Path of Legends", "Ultimate Champion", "2.6 Hog cycle", "Pass Royale", "Grand Challenge", "Goblin Barrel", "Merge Tactics"],
+    "examples": ["This Mega Knight deck carried me to Ultimate Champion", "12 wins in a Grand Challenge with 2.6 Hog cycle", "Every card evolution ranked after the balance changes", "Why do I keep losing to Log bait?", "Opening every chest in the game at once", "Free-to-play account hits 9,000 trophies: best deck", "Top ladder gameplay: perfect elixir trades explained", "I played Clash Royale for 30 days straight"]
+  },
+  {
+    "name": "Clash of Clans",
+    "aliases": ["CoC", "ClashOfClans", "Clash of Clans gameplay", "COC game"],
+    "terms": ["Town Hall upgrade", "Clan War Leagues", "three star attack", "war base layout", "Builder Base", "Barbarian King", "Archer Queen", "hero equipment", "Legend League", "electro dragon spam", "Clan Capital", "queen charge lalo"],
+    "examples": ["Easiest three star attack strategy for every Town Hall", "Gemming a brand new account to max in one video", "Unbeatable war base layout with copy link", "Queen charge lalo explained step by step", "Clan War Leagues day 7: perfect war or heartbreak?", "Which hero equipment should you upgrade first?", "I returned to my village after 8 years away", "Legend League live attacks with electro dragons"]
+  },
+  {
+    "name": "Marvel Rivals",
+    "aliases": ["Marvel Rivals gameplay", "Marvel Rivals game", "NetEase Marvel Rivals"],
+    "terms": ["NetEase", "Vanguard Duelist Strategist", "team-up abilities", "One Above All rank", "Jeff the Land Shark", "Cloak and Dagger", "Luna Snow ult", "Celestial rank", "Magik combo", "Lord proficiency", "triple support meta", "Doctor Strange portal"],
+    "examples": ["Solo queue to One Above All as a Strategist main", "Every team-up ability ranked after the season update", "Jeff the Land Shark ult swallowed the entire enemy team", "Magik combo guide: one-shot any squishy hero", "Why triple support is ruining ranked", "New hero abilities revealed: Duelist or Vanguard?", "Spectating a Bronze lobby is painful to watch", "Is Marvel Rivals better than Overwatch now?"]
+  },
+  {
+    "name": "Fallout",
+    "aliases": ["Fallout games", "Fallout series", "Fallout 4", "Fallout gameplay"],
+    "terms": ["Pip-Boy", "New Vegas", "Brotherhood of Steel", "Nuka-Cola", "Deathclaw", "Power Armor", "Fallout 76", "Sanctuary Hills settlement", "Vault-Tec", "Fallout London", "Mojave Wasteland", "Courier Six"],
+    "examples": ["New Vegas is still the best RPG ever written", "Building a fortress settlement at Sanctuary Hills", "Can you beat Fallout 4 survival mode without Power Armor?", "Every Vault-Tec experiment explained", "Fallout London: 15 things to do first", "Killing a Deathclaw at level 1 with a switchblade", "The Brotherhood of Steel are not the good guys", "Is 76 finally worth playing in 2026?"]
+  },
+  {
+    "name": "Assassin's Creed",
+    "aliases": ["Assassins Creed", "Assassin's Creed games", "Assassin's Creed series", "Assassin's Creed gameplay"],
+    "terms": ["Ezio Auditore", "hidden blade", "leap of faith", "Animus", "Templar Order", "AC Shadows", "Naoe and Yasuke", "Black Flag", "Eivor Valhalla", "parkour stealth kills", "Desmond Miles", "Codename Hexe"],
+    "examples": ["Every game in the series ranked from worst to best", "Why Ezio is still the greatest protagonist", "Stealth kills only: clearing a castle as Naoe", "Black Flag is still the best pirate game ever made", "The modern day story finally explained", "Parkour in Unity vs Shadows: what went wrong?", "100 hours in Valhalla: was it worth it?", "The complete Assassin and Templar timeline in order"]
+  },
+  {
+    "name": "The Witcher",
+    "aliases": ["Witcher", "Witcher 3", "The Witcher 3", "Witcher games", "The Witcher 3 Wild Hunt"],
+    "terms": ["Geralt of Rivia", "Ciri", "Yennefer and Triss", "Gwent", "Blood and Wine", "Hearts of Stone", "Novigrad", "witcher contracts", "Death March difficulty", "Kaer Morhen", "Bloody Baron quest", "Skellige"],
+    "examples": ["The Bloody Baron is the best quest ever written", "Death March difficulty with no signs or potions", "Yennefer or Triss? The debate ends here", "Blood and Wine: 25 secrets hidden in Toussaint", "Everything we know about Ciri's new saga", "Best early game build for a first Wild Hunt playthrough", "I collected every Gwent card and regret nothing", "Witcher 3 next-gen mods that change everything"]
+  },
+  {
+    "name": "Rainbow Six Siege",
+    "aliases": ["R6", "R6 Siege", "Rainbow Six", "Rainbow 6 Siege", "Siege X", "R6S"],
+    "terms": ["Jynxzi", "Six Invitational", "Ash and Jager", "spawn peek", "Copper to Champion", "Clubhouse and Oregon", "Thermite and Thatcher", "roamer and anchor", "defuser plant", "reinforced walls", "operator tier list", "Ubisoft Siege"],
+    "examples": ["Copper to Champion in one stream", "Spawn peeks that still work on every map", "1v5 clutch with a pistol on Clubhouse", "Best operators for solo queue this season", "Six Invitational grand final: the greatest round ever", "New operator gadget breaks every site setup", "Is Siege X actually good for new players?", "Console Champion reacts to PC ranked lobbies"]
+  }
+]

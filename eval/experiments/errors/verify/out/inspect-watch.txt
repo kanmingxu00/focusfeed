@@ -1,0 +1,73 @@
+(node:6659) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+taus: base 2.80, kb 3.31, chan 2.88, both 3.45
+phrase                      source                  AP base/kb/chan/both          F1@global tau base/kb/chan/both   errors(fn+fp) base/kb/chan/both
+system design               lexicon                 100.0 100.0 100.0 100.0        96.0  91.7  96.0  91.7        1   2   1   2
+software architecture       lexicon                  96.1  96.1  95.2  95.2        81.3  88.9  81.3  85.7        6   3   6   4
+scalable backend systems    none                     92.9  92.9  91.2  91.2        84.6  78.3  81.5  72.7        4   5   5   6
+programming tutorials       kb:learn to code         94.8  92.8  94.8  92.8        72.7  81.8  76.2  84.2        6   4   5   3
+coding                      lexicon                  92.0  92.0  95.4  95.4        77.8  82.4  84.2  88.9        4   3   3   2
+software development        kb:programming           89.1  79.4  93.3  85.8        62.5  72.7  70.6  81.8        6   6   5   4
+tech news                   kb:tech news             83.6  91.6  83.7  91.9        71.0  87.5  73.3  83.9        9   4   8   5
+tech industry drama         kb:programming drama     70.3  69.1  71.8  70.9        43.5  57.1  43.5  48.0       13  12  13  13
+tech commentary             none                     43.4  43.4  44.4  44.4         0.0   0.0   0.0   0.0       18  18  18  18
+piano performances          lexicon                 100.0 100.0 100.0 100.0        96.8 100.0  96.8 100.0        1   0   1   0
+classical piano             lexicon                 100.0 100.0 100.0 100.0        96.8  96.8  96.8  96.8        1   1   1   1
+piano recitals              none                    100.0 100.0 100.0 100.0        96.6  96.6  96.6  96.6        1   1   1   1
+guitar                      lexicon                 100.0 100.0 100.0 100.0       100.0 100.0 100.0 100.0        0   0   0   0
+guitar lessons              lexicon                 100.0 100.0 100.0 100.0        93.8  96.6  93.8 100.0        2   1   2   0
+guitar playing              lexicon                 100.0 100.0 100.0 100.0       100.0  92.9 100.0 100.0        0   2   0   0
+Chinese language learning   none                    100.0 100.0 100.0 100.0        81.1  88.2  81.1  93.8        7   4   7   2
+learn Mandarin              kb:learn Chinese         99.6 100.0 100.0 100.0        81.1  83.3  81.1  83.3        7   6   7   6
+mandarin chinese lessons    kb:learn Chinese        100.0 100.0 100.0 100.0        78.9  83.3  76.9  85.7        8   6   9   5
+Spanish language learning   kb:learn Spanish        100.0 100.0 100.0 100.0        76.9  90.9  76.9  93.8        9   3   9   2
+learn Spanish               kb:learn Spanish        100.0 100.0 100.0 100.0       100.0  96.8 100.0  96.8        0   1   0   1
+spanish lessons             kb:learn Spanish        100.0 100.0 100.0 100.0        90.9  93.8  93.8  96.8        3   2   2   1
+personal finance            lexicon                  96.9  96.9  96.9  96.9        70.6  82.8  74.3  88.9       10   5   9   3
+investing                   lexicon                  94.3  94.3  95.6  95.6        78.8  82.8  78.8  88.9        7   5   7   3
+index fund investing        none                     70.3  70.3  71.2  71.2        52.2  47.6  64.0  50.0       11  11   9  10
+cryptocurrency              kb:cryptocurrency        99.6 100.0 100.0 100.0        96.8 100.0 100.0 100.0        1   0   0   0
+crypto trading              kb:cryptocurrency        98.1 100.0  99.6 100.0        78.9  81.1  81.1  90.9        8   7   7   3
+bitcoin                     kb:Bitcoin               96.7  92.1  96.9  93.1        89.7  85.7  85.7  85.7        3   4   4   4
+cooking                     lexicon                  89.2  89.2  87.9  87.9        83.3  73.7  78.3  73.7        4   5   5   5
+home cooking recipes        lexicon                  94.1  94.1  93.8  93.8        80.0  66.7  76.2  66.7        4   6   5   6
+recipes                     lexicon                  94.0  94.0  90.6  90.6        83.3  66.7  83.3  66.7        4   6   4   6
+mukbang                     kb:mukbang               63.1  84.5  63.5  83.5        60.9  75.0  60.9  69.6        9   6   9   7
+eating shows                kb:mukbang               70.5  89.4  71.7  89.4        12.5  78.6  12.5  76.9       14   6  14   6
+food challenges             kb:eating challenges     71.6  79.9  75.6  84.0        70.6  66.7  72.7  75.9       10   9   9   7
+basketball                  lexicon                 100.0 100.0 100.0 100.0       100.0  96.6 100.0  92.9        0   1   0   2
+NBA                         kb:NBA                   98.1  99.2  98.6  99.2        96.6  96.6  96.6  96.6        1   1   1   1
+NBA basketball              lexicon                 100.0 100.0 100.0 100.0       100.0 100.0 100.0 100.0        0   0   0   0
+GROUP lexicon  n=15  mean AP  97.1  97.1  97.0  97.0   mean F1  89.2  87.9  89.3  89.4   errors 44 40 44 34   fn 12 28 11 25  fp 32 12 33 9
+GROUP none     n=5  mean AP  81.3  81.3  81.4  81.4   mean F1  62.9  62.1  64.6  62.6   errors 41 39 40 37   fn 28 31 26 32  fp 13 8 14 5
+GROUP kb       n=16  mean AP  89.7  92.4  90.6  93.2   mean F1  74.0  83.2  75.1  84.4   errors 107 77 102 68   fn 53 35 53 38  fp 54 42 49 30
+
+flips baseline -> best.mjs: 117 (85 corrected, 32 newly wrong)
+{
+  'positive shown->hidden': 23,
+  'negative shown->hidden': 64,
+  'positive hidden->shown': 21,
+  'negative hidden->shown': 9
+}
+  [YES] shown->hidden BROKEN "system design" | you won't forget how postgres works after this — Hussein Nasser | 3.03 -> 3.10 | matched system design via distributed systems, lifted by channel (typical 3.2)
+  [no ] hidden->shown BROKEN "programming tutorials" | Big Tech Doesn't Want You Anymore — Patrick Boyle | 1.07 -> 4.02 | matched programming tutorials via career switch to tech (kb:learn to code)
+  [no ] hidden->shown BROKEN "software development" | 17 million lines of AI slop just cracked a 167-year-old math problem.. — Fireship | 2.25 -> 3.51 | matched software development via functional programming (kb:programming)
+  [no ] shown->hidden FIXED  "guitar lessons" | Python Tutorial for Beginners - Learn the basics in 20 Min — Tech With Tim | 2.96 -> 2.96 | matched guitar lessons
+  [no ] shown->hidden FIXED  "mandarin chinese lessons" | Learn Spanish in 35 minutes: The 100+ everyday Spanish sentences you n — Butterfly Spanish | 2.95 -> 2.95 | matched mandarin chinese lessons (kb:learn Chinese)
+  [no ] hidden->shown BROKEN "learn Spanish" | Easy Chinese listening Practice | My favourite book in 2025 | Intermed — Lazy Chinese - Comprehensible Input | 1.90 -> 4.34 | matched learn Spanish via Spanish comprehensible input (kb:learn Spanish)
+  [no ] shown->hidden FIXED  "investing" | BITCOIN: WATCH BEFORE THE NEXT 48 HOURS!!! #BTC Price Prediction & Cry — Road To $1 Million USD | 3.28 -> 3.28 | matched investing via stock market investing
+  [no ] shown->hidden FIXED  "crypto trading" | This Is How To Become A Millionaire: Index Fund Investing for Beginner — Mark Tilbury | 2.95 -> 3.32 | matched crypto trading via MetaMask wallet (kb:cryptocurrency)
+  [YES] shown->hidden BROKEN "home cooking recipes" | Easy Sourdough Starter Guide: Just Flour & Water! — Natashas Kitchen | 3.17 -> 3.17 | matched home cooking recipes
+  [YES] hidden->shown FIXED  "eating shows" | YUMMY Foods Mukbang | Extra Huge Lobster, King Crab, Imitation Crab, O — Sorah Mukbang | 2.15 -> 4.53 | matched eating shows via seafood boil (kb:mukbang)
+  [no ] shown->hidden FIXED  "food challenges" | I Tested Viral Clickbait Recipes — Joshua Weissman | 3.16 -> 3.27 | matched food challenges (kb:eating challenges), lifted by channel (typical 3.4)
+
+cited cases (score under best.mjs, threshold 3.45)
+  "software development" | Is it finally over? — TechLinked | base 0.00 own 3.65 typical 1.95 final 3.65 | matched software development via tech stack (kb:programming)
+  "learn Mandarin" | Learn Spanish in 10 Minutes - ALL the Basics You Need — Learn Spanish with SpanishPod101.com | base 3.61 own 3.89 typical 2.81 final 3.89 | matched learn Mandarin via Taiwanese Mandarin (kb:learn Chinese)
+  "basketball" | This Comeback Should Have Been Impossible — JxmyHighroller | base 3.73 own 3.73 typical 3.36 final 3.73 | matched basketball
+  "coding" | Rust in 100 Seconds — Fireship | base 4.28 own 4.28 typical 1.64 final 4.28 | matched coding via programming languages
+  "cooking" | Spaghetti Cacio e Pepe - Chef in Rome shares easy Pasta Reci — Aden Films | base 2.94 own 2.94 typical 2.79 final 2.94 | matched cooking via easy dinner recipes
+  "guitar" | How to Use a Talk Box — JustinGuitar | base 3.32 own 3.32 typical 4.73 final 4.03 | matched guitar via guitar tabs, lifted by channel (typical 4.7)
+  "bitcoin" | Index Fund Investing 101: The Complete Course (Beginner to R — John's Money Adventures | base 0.70 own 3.53 typical 2.91 final 3.53 | matched bitcoin via Bitcoin ETF (kb:Bitcoin)
+  "tech commentary" | Why Xbox is Dying — ColdFusion | base -0.75 own -0.75 typical -0.38 final -0.56 | matched tech commentary, lifted by channel (typical -0.4)
+  "software development" | The EASY Fix for 90% of Strumming Problems! — JustinGuitar | base 1.87 own 3.33 typical 0.05 final 3.33 | matched software development via debugging (kb:programming)

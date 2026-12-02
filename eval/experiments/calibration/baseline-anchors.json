@@ -1,0 +1,680 @@
+{
+ "lexicon": [
+  {
+   "names": [
+    "system design",
+    "software architecture"
+   ],
+   "terms": [
+    "scalability and high traffic",
+    "distributed systems",
+    "load balancing and caching",
+    "database scaling",
+    "microservices architecture",
+    "handling millions of requests"
+   ]
+  },
+  {
+   "names": [
+    "distributed systems"
+   ],
+   "terms": [
+    "consensus algorithms",
+    "replication and partitioning",
+    "message queues",
+    "fault tolerance",
+    "scaling backend services"
+   ]
+  },
+  {
+   "names": [
+    "software engineering",
+    "programming",
+    "coding"
+   ],
+   "terms": [
+    "programming languages",
+    "code review and refactoring",
+    "software testing",
+    "git and developer tools",
+    "algorithms and data structures",
+    "backend development"
+   ]
+  },
+  {
+   "names": [
+    "web development",
+    "frontend development"
+   ],
+   "terms": [
+    "JavaScript and TypeScript",
+    "React components",
+    "CSS layout",
+    "web performance",
+    "REST APIs",
+    "full stack apps"
+   ]
+  },
+  {
+   "names": [
+    "machine learning",
+    "artificial intelligence",
+    "deep learning"
+   ],
+   "terms": [
+    "neural networks",
+    "large language models",
+    "model training",
+    "transformers and attention",
+    "reinforcement learning",
+    "AI research papers"
+   ]
+  },
+  {
+   "names": [
+    "data science",
+    "data analysis"
+   ],
+   "terms": [
+    "statistics",
+    "pandas and SQL",
+    "data visualization",
+    "regression models",
+    "data pipelines"
+   ]
+  },
+  {
+   "names": [
+    "cybersecurity",
+    "information security",
+    "hacking"
+   ],
+   "terms": [
+    "penetration testing",
+    "malware analysis",
+    "network security",
+    "vulnerabilities and exploits",
+    "capture the flag"
+   ]
+  },
+  {
+   "names": [
+    "devops",
+    "cloud computing"
+   ],
+   "terms": [
+    "Kubernetes and Docker",
+    "CI/CD pipelines",
+    "AWS infrastructure",
+    "infrastructure as code",
+    "observability and monitoring"
+   ]
+  },
+  {
+   "names": [
+    "game development"
+   ],
+   "terms": [
+    "game engines",
+    "Unity and Unreal",
+    "game design",
+    "shaders and graphics programming",
+    "devlog"
+   ]
+  },
+  {
+   "names": [
+    "mathematics",
+    "math"
+   ],
+   "terms": [
+    "calculus",
+    "linear algebra",
+    "proofs and theorems",
+    "number theory",
+    "probability",
+    "geometry"
+   ]
+  },
+  {
+   "names": [
+    "physics"
+   ],
+   "terms": [
+    "quantum mechanics",
+    "relativity",
+    "classical mechanics",
+    "thermodynamics",
+    "particle physics",
+    "physics lecture"
+   ]
+  },
+  {
+   "names": [
+    "astronomy",
+    "space",
+    "space exploration"
+   ],
+   "terms": [
+    "planets and stars",
+    "telescopes",
+    "rocket launches",
+    "cosmology",
+    "NASA missions"
+   ]
+  },
+  {
+   "names": [
+    "biology",
+    "chemistry",
+    "science"
+   ],
+   "terms": [
+    "cells and genetics",
+    "evolution",
+    "chemical reactions",
+    "neuroscience",
+    "science experiments"
+   ]
+  },
+  {
+   "names": [
+    "history"
+   ],
+   "terms": [
+    "ancient civilizations",
+    "world wars",
+    "medieval history",
+    "historical documentary",
+    "empires and revolutions"
+   ]
+  },
+  {
+   "names": [
+    "philosophy"
+   ],
+   "terms": [
+    "ethics",
+    "stoicism",
+    "existentialism",
+    "philosophy of mind",
+    "political philosophy"
+   ]
+  },
+  {
+   "names": [
+    "economics"
+   ],
+   "terms": [
+    "macroeconomics",
+    "inflation and interest rates",
+    "markets and trade",
+    "economic policy",
+    "game theory"
+   ]
+  },
+  {
+   "names": [
+    "personal finance",
+    "investing",
+    "personal finance and investing"
+   ],
+   "terms": [
+    "index funds and ETFs",
+    "retirement accounts",
+    "budgeting and saving",
+    "stock market investing",
+    "mortgages and debt",
+    "compound interest"
+   ]
+  },
+  {
+   "names": [
+    "entrepreneurship",
+    "startups",
+    "business"
+   ],
+   "terms": [
+    "founders and startups",
+    "product market fit",
+    "fundraising and venture capital",
+    "marketing strategy",
+    "business case study"
+   ]
+  },
+  {
+   "names": [
+    "language learning",
+    "learning languages"
+   ],
+   "terms": [
+    "vocabulary and phrases",
+    "grammar lessons",
+    "pronunciation practice",
+    "listening comprehension",
+    "speaking practice"
+   ]
+  },
+  {
+   "names": [
+    "piano performances",
+    "piano",
+    "classical piano"
+   ],
+   "terms": [
+    "piano sonata",
+    "piano concerto",
+    "Chopin, Liszt and Rachmaninoff",
+    "piano recital",
+    "pianist live performance"
+   ]
+  },
+  {
+   "names": [
+    "classical music"
+   ],
+   "terms": [
+    "symphony orchestra",
+    "string quartet",
+    "opera",
+    "concerto",
+    "Bach, Mozart and Beethoven"
+   ]
+  },
+  {
+   "names": [
+    "guitar",
+    "guitar lessons"
+   ],
+   "terms": [
+    "guitar chords",
+    "fingerstyle",
+    "guitar solo lesson",
+    "guitar tabs",
+    "music theory for guitar"
+   ]
+  },
+  {
+   "names": [
+    "music production",
+    "music theory"
+   ],
+   "terms": [
+    "mixing and mastering",
+    "synthesizers",
+    "chord progressions",
+    "beat making",
+    "DAW workflow"
+   ]
+  },
+  {
+   "names": [
+    "cooking",
+    "recipes",
+    "home cooking and recipes"
+   ],
+   "terms": [
+    "easy dinner recipes",
+    "baking bread and pastry",
+    "cooking techniques",
+    "knife skills",
+    "meal prep"
+   ]
+  },
+  {
+   "names": [
+    "fitness",
+    "strength training",
+    "working out"
+   ],
+   "terms": [
+    "weightlifting",
+    "workout routine",
+    "bodyweight exercises",
+    "mobility and stretching",
+    "muscle building"
+   ]
+  },
+  {
+   "names": [
+    "running",
+    "cycling",
+    "endurance sports"
+   ],
+   "terms": [
+    "marathon training",
+    "running form",
+    "bike training",
+    "race report",
+    "triathlon"
+   ]
+  },
+  {
+   "names": [
+    "yoga",
+    "meditation",
+    "mindfulness"
+   ],
+   "terms": [
+    "guided meditation",
+    "yoga flow",
+    "breathing exercises",
+    "stress relief practice"
+   ]
+  },
+  {
+   "names": [
+    "basketball"
+   ],
+   "terms": [
+    "NBA highlights",
+    "basketball drills",
+    "jump shot and dribbling",
+    "playoff games",
+    "basketball film study"
+   ]
+  },
+  {
+   "names": [
+    "soccer",
+    "football"
+   ],
+   "terms": [
+    "match highlights",
+    "Premier League and Champions League",
+    "tactical analysis",
+    "goals and skills"
+   ]
+  },
+  {
+   "names": [
+    "chess"
+   ],
+   "terms": [
+    "chess openings",
+    "grandmaster games",
+    "endgames",
+    "chess tactics",
+    "tournament analysis"
+   ]
+  },
+  {
+   "names": [
+    "woodworking"
+   ],
+   "terms": [
+    "furniture building",
+    "hand tools and joinery",
+    "table saw and router",
+    "wood turning",
+    "workshop projects"
+   ]
+  },
+  {
+   "names": [
+    "DIY",
+    "home improvement"
+   ],
+   "terms": [
+    "home renovation",
+    "repairs and tools",
+    "plumbing and electrical",
+    "painting and flooring"
+   ]
+  },
+  {
+   "names": [
+    "electronics",
+    "maker projects"
+   ],
+   "terms": [
+    "Arduino and Raspberry Pi",
+    "circuit design",
+    "soldering",
+    "microcontrollers",
+    "3D printing"
+   ]
+  },
+  {
+   "names": [
+    "photography"
+   ],
+   "terms": [
+    "camera settings",
+    "composition",
+    "lenses",
+    "photo editing",
+    "portrait and landscape photography"
+   ]
+  },
+  {
+   "names": [
+    "filmmaking",
+    "video editing"
+   ],
+   "terms": [
+    "cinematography",
+    "color grading",
+    "editing workflow",
+    "camera movement",
+    "visual effects"
+   ]
+  },
+  {
+   "names": [
+    "drawing",
+    "painting",
+    "art"
+   ],
+   "terms": [
+    "sketching",
+    "digital painting",
+    "watercolor",
+    "figure drawing",
+    "art fundamentals"
+   ]
+  },
+  {
+   "names": [
+    "design",
+    "UI design",
+    "UX design",
+    "graphic design"
+   ],
+   "terms": [
+    "typography",
+    "user interface design",
+    "design systems",
+    "Figma",
+    "user research"
+   ]
+  },
+  {
+   "names": [
+    "writing",
+    "creative writing"
+   ],
+   "terms": [
+    "storytelling",
+    "novel writing",
+    "editing prose",
+    "worldbuilding",
+    "screenwriting"
+   ]
+  },
+  {
+   "names": [
+    "productivity",
+    "studying"
+   ],
+   "terms": [
+    "study techniques",
+    "note taking",
+    "time management",
+    "focus and deep work",
+    "habit building"
+   ]
+  },
+  {
+   "names": [
+    "psychology"
+   ],
+   "terms": [
+    "cognitive biases",
+    "human behavior",
+    "mental health",
+    "personality",
+    "psychology research"
+   ]
+  },
+  {
+   "names": [
+    "medicine",
+    "health"
+   ],
+   "terms": [
+    "human anatomy",
+    "nutrition science",
+    "sleep and health",
+    "medical explanation",
+    "disease and treatment"
+   ]
+  },
+  {
+   "names": [
+    "gardening"
+   ],
+   "terms": [
+    "vegetable garden",
+    "planting and pruning",
+    "soil and compost",
+    "houseplants"
+   ]
+  }
+ ],
+ "reference": [
+  "I beat the hardest boss without taking damage",
+  "Ranking every Mario game from worst to best",
+  "Fortnite season finale live event reaction",
+  "100 days in hardcore survival mode",
+  "Speedrunner breaks world record by one second",
+  "The best budget gaming PC build this year",
+  "Why this open world game flopped",
+  "A realistic day in my life as a college student",
+  "We bought an abandoned house in the countryside",
+  "Moving to a new city alone: what nobody tells you",
+  "Our wedding day vlog",
+  "What I eat in a day to stay healthy",
+  "Huge clothing haul and try on",
+  "Minimalist apartment tour",
+  "Last person to leave the circle wins $100,000",
+  "I survived 7 days on a deserted island",
+  "We tested viral life hacks so you do not have to",
+  "Giving strangers a thousand dollars if they answer correctly",
+  "Extreme hide and seek in an abandoned mall",
+  "Champions League final extended highlights",
+  "Greatest comebacks in NFL history",
+  "Post game press conference after the playoff loss",
+  "Top 10 knockouts of the year",
+  "F1 race highlights: chaos in the rain",
+  "How a tennis prodigy trains every day",
+  "Skateboarding fails and wins compilation",
+  "Official music video",
+  "Lofi hip hop beats to relax and study to",
+  "Full live concert at the stadium",
+  "Top 40 pop hits playlist",
+  "Reacting to the new rap album for the first time",
+  "Acoustic guitar cover of a classic rock song",
+  "How this producer made a hit beat in ten minutes",
+  "Best of 80s rock ballads",
+  "Gordon Ramsay style perfect scrambled eggs",
+  "Street food tour in Bangkok",
+  "I tried the spiciest noodles in the world",
+  "Easy 15 minute weeknight dinner recipes",
+  "Baking sourdough bread for beginners",
+  "Rating every fast food burger",
+  "Everyday makeup routine for beginners",
+  "Hair transformation: from brunette to platinum blonde",
+  "Skincare routine that cleared my acne",
+  "Fall fashion trends you need to know",
+  "Breaking news: election results live coverage",
+  "President gives speech on the economy",
+  "What is happening at the border explained",
+  "Debate night highlights and analysis",
+  "Evening news headlines",
+  "Stand up comedy special: full show",
+  "Try not to laugh challenge",
+  "Late night show monologue",
+  "Sketch comedy: when your boss emails you on Friday",
+  "Funniest moments from the podcast this month",
+  "New smartphone review: is it worth the upgrade?",
+  "Unboxing the latest wireless headphones",
+  "Laptop buying guide for students",
+  "Smart home gadgets that are actually useful",
+  "This foldable phone surprised me",
+  "Supercar drag race: electric versus petrol",
+  "Restoring a rusty classic car in a barn",
+  "Is this the best affordable electric car?",
+  "Off-road truck build walkaround",
+  "Flying first class on the world’s longest flight",
+  "48 hours in Tokyo travel guide",
+  "Backpacking through South America on a budget",
+  "Living in a van for a year",
+  "The most beautiful hiking trail in the Alps",
+  "How to invest your first thousand dollars",
+  "Why the stock market is falling today",
+  "Passive income ideas that actually work",
+  "How this founder built a billion dollar startup",
+  "Real estate investing for beginners",
+  "Crypto prices crash: what happens next",
+  "30 minute fat burning cardio workout",
+  "What happens to your body when you stop eating sugar",
+  "Beginner yoga flow for flexibility",
+  "How I lost 50 pounds in six months",
+  "Doctor reacts to medical drama scenes",
+  "Building a wooden desk from scratch",
+  "Bathroom renovation on a budget",
+  "How to fix a leaking tap yourself",
+  "Satisfying pressure washing compilation",
+  "Gardening tips for growing tomatoes",
+  "What would happen if the moon disappeared?",
+  "The physics of black holes explained",
+  "Why do we dream? The science of sleep",
+  "A brief history of ancient Egypt",
+  "How vaccines train your immune system",
+  "The math trick schools never teach",
+  "How bridges are engineered to survive earthquakes",
+  "World War II in under an hour",
+  "Learn Python in one hour: full beginner course",
+  "I built an app in a weekend and here is what happened",
+  "How the internet actually works",
+  "Is AI going to take programming jobs?",
+  "Linux desktop setup tour",
+  "Learn French while you sleep",
+  "English pronunciation mistakes to avoid",
+  "How I learned Japanese in a year",
+  "Study with me: 2 hour focus session",
+  "Movie trailer: official teaser",
+  "Ending explained: what the finale really means",
+  "Everything wrong with this blockbuster in 15 minutes",
+  "Best anime fights of all time",
+  "Behind the scenes of the new series",
+  "Celebrity interview on the red carpet",
+  "Nursery rhymes and kids songs",
+  "Opening a giant surprise toy box",
+  "Bedtime stories for children",
+  "Dog reunites with owner after two years",
+  "Funny cats being cats compilation",
+  "Wildlife documentary: lions of the savannah",
+  "ASMR whispering and tapping for sleep",
+  "True crime: the case that shocked a small town",
+  "Three hour podcast episode with a famous guest",
+  "Oddly satisfying videos to watch before bed",
+  "Storytime: the worst date I have ever been on",
+  "Drama explained: why everyone is angry at this creator",
+  "Meditation music for deep sleep",
+  "Chess grandmaster plays speed chess in the park",
+  "How to draw realistic portraits with pencil",
+  "Photography tips for stunning landscape photos"
+ ]
+}

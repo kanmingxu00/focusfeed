@@ -1,0 +1,302 @@
+[
+  {
+    "name": "history",
+    "aliases": ["history videos", "history documentaries", "world history", "historical documentaries"],
+    "terms": ["ancient civilizations", "fall of empires", "medieval kingdoms", "world wars", "historians", "primary sources", "animated history map", "historical documentary", "kings and emperors", "age of revolutions", "dynasties", "historical timeline"],
+    "examples": ["Why did the Bronze Age world suddenly collapse?", "How one plague ended the medieval world", "Every empire's peak on one animated map", "What did people actually eat 500 years ago?", "The year 1848: when all of Europe revolted at once", "5,000 years of civilization in 20 minutes", "A historian reacts to the most common myths about the past", "The worst jobs you could have in the 1700s"]
+  },
+  {
+    "name": "ancient Rome",
+    "aliases": ["Roman Empire", "Roman history", "the Romans", "history of Rome"],
+    "terms": ["Julius Caesar", "Augustus", "Roman legions", "Punic Wars", "Roman Republic", "Pax Romana", "fall of Rome", "gladiators", "Marcus Aurelius", "Hannibal and Carthage", "Roman aqueducts", "Praetorian Guard"],
+    "examples": ["Why did the Western Empire actually collapse?", "A day in the life of a legionary on Hadrian's Wall", "Hannibal crosses the Alps: the Second Punic War", "Every Roman emperor ranked from worst to best", "How Caesar conquered Gaul in 8 years", "The Crisis of the Third Century in 20 minutes", "What did gladiators really eat?", "How Augustus quietly ended the Republic"]
+  },
+  {
+    "name": "ancient Greece",
+    "aliases": ["Greek history", "ancient Greek history", "ancient Greeks", "Hellenic history"],
+    "terms": ["Athens and Sparta", "Peloponnesian War", "Alexander the Great", "Persian Wars", "Battle of Thermopylae", "hoplite phalanx", "Athenian democracy", "Pericles", "Greek city-states", "Hellenistic kingdoms", "Parthenon", "Philip II of Macedon"],
+    "examples": ["Why Sparta's army was not as good as you think", "Athens vs Sparta: the war that ruined both", "How Alexander conquered Persia by age 30", "What really happened at Thermopylae", "How Athenian democracy actually worked", "The Diadochi: Alexander's generals tear his empire apart", "Life in a Greek city-state, hour by hour"]
+  },
+  {
+    "name": "ancient Egypt",
+    "aliases": ["Egyptology", "Egyptian history", "pharaonic Egypt", "ancient Egyptians"],
+    "terms": ["pharaohs", "Great Pyramid of Giza", "Tutankhamun", "hieroglyphs", "Valley of the Kings", "mummification", "Ramesses II", "Old Kingdom", "Cleopatra", "Hatshepsut", "Akhenaten", "Rosetta Stone"],
+    "examples": ["How were the pyramids of Giza really built?", "Inside Tutankhamun's tomb: what Carter found", "Akhenaten: the heretic pharaoh who erased the gods", "Reading hieroglyphs for the first time", "3,000 years of pharaohs in one timeline", "What mummification did to the body, step by step", "Ramesses II and the Battle of Kadesh", "Why did the Old Kingdom fall apart?"]
+  },
+  {
+    "name": "Mesopotamia",
+    "aliases": ["ancient Mesopotamia", "Mesopotamian civilization", "ancient Near East", "cradle of civilization"],
+    "terms": ["Sumerians", "Babylon", "Assyrian Empire", "cuneiform tablets", "Epic of Gilgamesh", "Code of Hammurabi", "Bronze Age collapse", "Sargon of Akkad", "Nebuchadnezzar II", "ziggurat of Ur", "Akkadian Empire", "Tigris and Euphrates"],
+    "examples": ["The Bronze Age collapse: who were the Sea Peoples?", "Sumer: the first cities on Earth", "A complaint letter from 1750 BC about bad copper", "How the Assyrians built the first war machine", "Hammurabi's laws read line by line", "Nineveh: the greatest city in the world, then ashes", "Decoding cuneiform: the oldest writing we can read", "Sargon of Akkad: the first emperor we know by name"]
+  },
+  {
+    "name": "medieval history",
+    "aliases": ["Middle Ages", "medieval Europe", "the Dark Ages", "medieval times", "medieval period"],
+    "terms": ["feudalism", "Black Death", "Hundred Years' War", "knights and castles", "Charlemagne", "Holy Roman Empire", "Norman Conquest", "medieval peasants", "Magna Carta", "trebuchet siege", "Battle of Hastings", "Battle of Agincourt"],
+    "examples": ["What did peasants actually do all day?", "How the Black Death reshaped Europe", "Why castles looked the way they did", "1066: the Norman Conquest in 15 minutes", "Were the Dark Ages really dark?", "How much did a knight's armor cost?", "Agincourt: how longbows broke the French nobility", "Charlemagne: the king who restarted an empire"]
+  },
+  {
+    "name": "Byzantine Empire",
+    "aliases": ["Byzantium", "Eastern Roman Empire", "the Byzantines", "Byzantine history"],
+    "terms": ["Justinian and Theodora", "Constantinople", "Theodosian Walls", "Greek fire", "Belisarius", "Basil II", "Battle of Manzikert", "Komnenos dynasty", "iconoclasm", "Heraclius", "Nika riots", "Palaiologos emperors"],
+    "examples": ["Constantinople 1453: the last day of an empire", "Belisarius: the last great Roman general", "Greek fire: the secret weapon nobody can recreate", "The Nika riots: 30,000 dead in a chariot stadium", "Manzikert 1071: the day Anatolia was lost", "Basil II, the emperor they called the Bulgar Slayer", "How the Theodosian Walls held for a thousand years", "Why do we call them Byzantine when they said Roman?"]
+  },
+  {
+    "name": "Islamic history",
+    "aliases": ["history of Islam", "Islamic civilization", "Muslim history", "Islamic empires", "the caliphates"],
+    "terms": ["Rashidun Caliphate", "Umayyad Caliphate", "Abbasid Caliphate", "Islamic Golden Age", "House of Wisdom", "Al-Andalus", "Harun al-Rashid", "early Muslim conquests", "Khalid ibn al-Walid", "Fatimid Caliphate", "Battle of Yarmouk", "Sunni-Shia split"],
+    "examples": ["How the early caliphate conquered two empires in 20 years", "The House of Wisdom: Baghdad's lost library", "Al-Andalus: 700 years of Muslim Spain", "Khalid ibn al-Walid: the general who never lost", "Umayyads vs Abbasids: the revolution of 750", "Yarmouk 636: the battle that reshaped the Middle East", "Why did the Golden Age of Baghdad end?", "The Sunni-Shia split, from the very beginning"]
+  },
+  {
+    "name": "Crusades",
+    "aliases": ["the Crusades", "crusader history", "medieval Crusades", "crusaders"],
+    "terms": ["First Crusade", "Knights Templar", "Saladin", "Kingdom of Jerusalem", "Richard the Lionheart", "Siege of Acre", "Fourth Crusade", "Battle of Hattin", "Knights Hospitaller", "Outremer", "Pope Urban II", "Siege of Antioch"],
+    "examples": ["Why did the First Crusade actually succeed?", "The rise and brutal fall of the Knights Templar", "Saladin vs Richard the Lionheart", "Hattin 1187: the battle that lost Jerusalem", "How the Fourth Crusade sacked a Christian city", "Life in Outremer: a kingdom that should not have lasted", "Baldwin IV, the leper king who held the line"]
+  },
+  {
+    "name": "Vikings",
+    "aliases": ["Viking Age", "Norsemen", "Viking history", "the Vikings"],
+    "terms": ["longships", "Lindisfarne raid", "Great Heathen Army", "Ragnar Lothbrok", "Danelaw", "Harald Hardrada", "Leif Erikson", "Vinland", "Varangian Guard", "Viking raids", "Rollo of Normandy", "Cnut the Great"],
+    "examples": ["How longships let Norse raiders strike anywhere", "The Great Heathen Army invades England", "Did Ragnar Lothbrok really exist?", "Vinland: Norse settlers in America 500 years early", "What a real shield wall fight looked like", "From raiders to kings: the Danelaw story", "Stamford Bridge 1066: Hardrada's last stand", "Why the raids suddenly started in 793"]
+  },
+  {
+    "name": "Mongol Empire",
+    "aliases": ["the Mongols", "Mongol history", "Mongol conquests", "Mongolian Empire"],
+    "terms": ["Genghis Khan", "Kublai Khan", "Golden Horde", "Mongol horse archers", "Subutai", "Siege of Baghdad", "Yuan dynasty", "Khwarazmian Empire", "Pax Mongolica", "Battle of Ain Jalut", "Ilkhanate", "steppe nomads"],
+    "examples": ["How Genghis Khan united the steppe", "Subutai: the greatest general you never heard of", "The destruction of Baghdad, 1258", "Why the steppe horse archer was unbeatable", "Ain Jalut: the day the horde was finally stopped", "How the largest land empire split into four khanates", "Kublai Khan's doomed invasions of Japan"]
+  },
+  {
+    "name": "Ottoman Empire",
+    "aliases": ["the Ottomans", "Ottoman history", "Ottoman Turks", "Ottoman sultanate"],
+    "terms": ["Suleiman the Magnificent", "Mehmed the Conqueror", "Janissaries", "fall of Constantinople", "Siege of Vienna", "Topkapi Palace", "Ottoman sultans", "Battle of Lepanto", "Tanzimat reforms", "sick man of Europe", "Ataturk", "devshirme system"],
+    "examples": ["How Mehmed II took Constantinople at 21", "Janissaries: the slave soldiers who ran an empire", "Vienna 1683: the charge of the winged hussars", "Why the sick man of Europe took 200 years to die", "Suleiman the Magnificent and the golden age", "Inside the sultan's harem: politics, not fantasy", "From sultanate to republic: Ataturk's revolution"]
+  },
+  {
+    "name": "Renaissance",
+    "aliases": ["the Renaissance", "Italian Renaissance", "Renaissance history", "Renaissance Europe"],
+    "terms": ["Medici family", "Renaissance Florence", "Michelangelo", "Machiavelli", "Gutenberg printing press", "Renaissance humanism", "Borgia popes", "Brunelleschi's dome", "Protestant Reformation", "Martin Luther", "Savonarola", "Italian city-states"],
+    "examples": ["How the Medici bankrolled a golden age", "Brunelleschi's dome: the impossible build in Florence", "Machiavelli was not actually Machiavellian", "The Borgias: the most corrupt family in Rome?", "How one printing press broke the Church's monopoly", "Why did it all start in Italy?", "Savonarola and the bonfire of the vanities", "Luther's 95 theses and the split of Christendom"]
+  },
+  {
+    "name": "Age of Exploration",
+    "aliases": ["Age of Discovery", "European exploration", "voyages of discovery", "explorers and navigators"],
+    "terms": ["Christopher Columbus", "Ferdinand Magellan", "Vasco da Gama", "conquistadors", "Spanish treasure fleets", "Portuguese spice trade", "Treaty of Tordesillas", "caravels and galleons", "Captain Cook", "Henry the Navigator", "Dutch East India Company", "Northwest Passage"],
+    "examples": ["Magellan's voyage: 270 men left, 18 came back", "How Portugal built a spice empire with tiny ships", "Why scurvy killed more sailors than battle", "Columbus's first voyage: what his logbook really says", "The line that split the world between Spain and Portugal", "Vasco da Gama's brutal sea route to India", "Captain Cook's three Pacific voyages, mapped", "How the VOC became the richest company ever"]
+  },
+  {
+    "name": "French Revolution",
+    "aliases": ["the French Revolution", "revolutionary France", "1789 revolution"],
+    "terms": ["storming of the Bastille", "Robespierre", "Reign of Terror", "Louis XVI", "Marie Antoinette", "guillotine", "Jacobins and Girondins", "Estates General", "sans-culottes", "Committee of Public Safety", "Thermidorian Reaction", "Tennis Court Oath"],
+    "examples": ["How bread prices brought down the French monarchy", "Robespierre: from idealist to the Terror", "The trial and execution of Louis XVI", "What really happened at the Bastille on July 14", "Jacobins vs Girondins: the factions, simply", "Why the Terror ate its own leaders", "1789 to 1799 in 25 minutes"]
+  },
+  {
+    "name": "Napoleonic Wars",
+    "aliases": ["Napoleon", "Napoleonic era", "Napoleon Bonaparte", "Napoleonic history"],
+    "terms": ["Battle of Waterloo", "Battle of Austerlitz", "Grande Armee", "invasion of Russia 1812", "Duke of Wellington", "Battle of Trafalgar", "Peninsular War", "Marshal Ney", "Continental System", "Hundred Days", "exile to Saint Helena", "Battle of Borodino"],
+    "examples": ["Austerlitz: the perfect battle", "Why the 1812 march on Moscow was doomed", "Waterloo hour by hour", "How one Corsican officer crowned himself emperor", "Trafalgar: Nelson's final gamble", "The marshals ranked: who was the best?", "The Spanish ulcer: how guerrillas bled the Grande Armee", "Could the Hundred Days have worked?"]
+  },
+  {
+    "name": "American history",
+    "aliases": ["US history", "United States history", "history of America", "U.S. history"],
+    "terms": ["Founding Fathers", "American Revolution", "Constitutional Convention", "westward expansion", "Louisiana Purchase", "Great Depression", "civil rights movement", "George Washington", "Manifest Destiny", "Gilded Age", "US presidents", "Wild West"],
+    "examples": ["How 13 colonies beat the British Empire", "Every US president explained in one sentence", "The Louisiana Purchase: the best land deal ever?", "What the Founding Fathers really argued about", "The Dust Bowl and the Great Depression", "How the Wild West was actually pretty tame", "Lewis and Clark's journey mapped day by day", "The Gilded Age robber barons, simply"]
+  },
+  {
+    "name": "American Civil War",
+    "aliases": ["US Civil War", "the Civil War", "War Between the States", "Civil War history"],
+    "terms": ["Battle of Gettysburg", "Abraham Lincoln", "Robert E. Lee", "Ulysses S. Grant", "Union and Confederacy", "Emancipation Proclamation", "Sherman's March", "Battle of Antietam", "Fort Sumter", "Reconstruction era", "Stonewall Jackson", "Appomattox"],
+    "examples": ["Gettysburg day 3: why Pickett's Charge failed", "Grant vs Lee: who was the better general?", "How the Union blockade strangled the South", "Antietam: the bloodiest day in US history", "Sherman's March to the Sea, animated", "Why the Confederacy never had a chance", "What soldiers ate, wore and carried in 1863", "Reconstruction: the peace that was lost"]
+  },
+  {
+    "name": "World War 1",
+    "aliases": ["WW1", "WWI", "First World War", "the Great War", "World War I"],
+    "terms": ["trench warfare", "Western Front", "Battle of the Somme", "Battle of Verdun", "Archduke Franz Ferdinand", "Treaty of Versailles", "Schlieffen Plan", "Gallipoli", "no man's land", "Kaiser Wilhelm II", "poison gas", "Christmas Truce"],
+    "examples": ["How one assassination dragged Europe into war", "Life in the trenches: mud, rats and shellfire", "Verdun: 300 days of hell", "Why the Schlieffen Plan failed in 1914", "The first day on the Somme", "How tanks first appeared on the Western Front", "Was the Versailles treaty really too harsh?", "1914 to 1918 on an animated map"]
+  },
+  {
+    "name": "World War 2",
+    "aliases": ["WW2", "WWII", "Second World War", "World War II", "WW2 history"],
+    "terms": ["D-Day Normandy", "Eastern Front", "Battle of Stalingrad", "Pearl Harbor", "Nazi Germany", "Operation Barbarossa", "Battle of Britain", "Pacific theater", "Winston Churchill", "the Holocaust", "Battle of Midway", "Manhattan Project"],
+    "examples": ["Stalingrad: the turning point on the Eastern Front", "D-Day from the German perspective", "Why Operation Barbarossa failed", "Midway: five minutes that changed the Pacific", "How the Enigma code was really broken", "The fall of France in six weeks", "What if the Luftwaffe had kept bombing the airfields?", "The last days in the Berlin bunker"]
+  },
+  {
+    "name": "Cold War",
+    "aliases": ["the Cold War", "Cold War history", "US-Soviet rivalry", "Cold War era"],
+    "terms": ["Cuban Missile Crisis", "Berlin Wall", "Iron Curtain", "nuclear arms race", "Korean War", "CIA and KGB", "proxy wars", "NATO and Warsaw Pact", "mutually assured destruction", "Berlin Airlift", "Checkpoint Charlie", "U-2 spy plane"],
+    "examples": ["13 days in October: how close we came to nuclear war", "The night the Berlin Wall went up", "The spy who saved the world: Oleg Penkovsky", "Why Korea is still split at the 38th parallel", "How the Berlin Airlift fed two million people", "The man who refused to launch: Stanislav Petrov", "CIA vs KGB: the dirtiest tricks", "Every proxy war from 1947 to 1991 mapped"]
+  },
+  {
+    "name": "Vietnam War",
+    "aliases": ["the Vietnam War", "Vietnam conflict", "Second Indochina War", "Vietnam War history"],
+    "terms": ["Tet Offensive", "Viet Cong", "Ho Chi Minh Trail", "fall of Saigon", "Gulf of Tonkin", "Battle of Khe Sanh", "Dien Bien Phu", "My Lai massacre", "Agent Orange", "Huey helicopters", "tunnels of Cu Chi", "Operation Rolling Thunder"],
+    "examples": ["Why America lost in Southeast Asia", "The Tet Offensive: a defeat that won the war", "Inside the Cu Chi tunnels", "Dien Bien Phu: how France lost Indochina", "The Gulf of Tonkin incident: what really happened", "The last helicopter out of Saigon", "How the Ho Chi Minh Trail survived the bombing", "Khe Sanh: 77 days under siege"]
+  },
+  {
+    "name": "Russian history",
+    "aliases": ["history of Russia", "Russia history", "Russian Empire", "tsarist Russia", "imperial Russia"],
+    "terms": ["Romanov dynasty", "Ivan the Terrible", "Peter the Great", "Catherine the Great", "Kievan Rus", "Tsar Nicholas II", "Rasputin", "Time of Troubles", "Muscovy", "Russian serfdom", "Decembrist revolt", "Crimean War"],
+    "examples": ["Ivan the Terrible: was he really that terrible?", "How Peter the Great dragged a country into Europe", "Catherine the Great: the coup that made an empress", "Rasputin: the monk who would not die", "From Kievan Rus to Muscovy on an animated map", "The Time of Troubles: three false tsars and a famine", "The last days of the Romanovs", "Why serfdom lasted until 1861"]
+  },
+  {
+    "name": "Soviet Union",
+    "aliases": ["USSR", "Soviet history", "Soviet Russia", "history of the USSR"],
+    "terms": ["Joseph Stalin", "Russian Revolution 1917", "Bolsheviks", "Lenin", "gulag system", "Great Purge", "collectivization", "Khrushchev", "Gorbachev and perestroika", "Chernobyl disaster", "Soviet collapse 1991", "Politburo"],
+    "examples": ["How the Bolsheviks seized power in a single night", "Stalin's rise: outmaneuvering Trotsky", "What daily life was like in a 1970s kommunalka", "Why the USSR collapsed in 1991", "The Great Purge: terror at the top", "Khrushchev's secret speech changed everything", "Inside the gulag: Kolyma and the camps", "The August coup that killed a superpower"]
+  },
+  {
+    "name": "British history",
+    "aliases": ["history of Britain", "English history", "history of England", "UK history"],
+    "terms": ["Tudors", "Henry VIII", "Elizabeth I", "Wars of the Roses", "English Civil War", "Oliver Cromwell", "Anglo-Saxons", "Alfred the Great", "Plantagenets", "Victorian era", "Glorious Revolution", "Stuart kings"],
+    "examples": ["Henry VIII's six wives, explained properly", "Wars of the Roses: York vs Lancaster in 20 minutes", "Every English monarch from 1066 to today", "Cromwell: hero or tyrant?", "Alfred the Great and the kingdom that almost vanished", "What did the Anglo-Saxons actually eat?", "The Princes in the Tower: who killed them?", "A walk through Victorian London's worst slum"]
+  },
+  {
+    "name": "British Empire",
+    "aliases": ["the British Empire", "British colonialism", "British imperialism", "British colonial history"],
+    "terms": ["East India Company", "British Raj", "Queen Victoria", "Royal Navy", "Opium Wars", "Scramble for Africa", "decolonization", "Cecil Rhodes", "Boer War", "Indian Rebellion of 1857", "Suez Crisis", "Anglo-Zulu War"],
+    "examples": ["How a small island ruled a quarter of the world", "The East India Company: a corporation with an army", "The Opium Wars and the seizure of Hong Kong", "Why the empire unravelled so fast after 1945", "Rorke's Drift: 150 redcoats against 4,000 Zulu", "The 1857 rebellion that ended Company rule in India", "Suez 1956: the week Britain stopped being a superpower", "Which countries has Britain never invaded?"]
+  },
+  {
+    "name": "Chinese history",
+    "aliases": ["history of China", "China history", "Chinese dynasties", "Chinese civilization"],
+    "terms": ["Qin Shi Huang", "Han dynasty", "Three Kingdoms period", "Tang dynasty", "Ming dynasty", "Great Wall of China", "Warring States", "Qing dynasty", "Terracotta Army", "Mao Zedong", "Cultural Revolution", "Taiping Rebellion"],
+    "examples": ["All the dynasties in order, in 15 minutes", "How Qin Shi Huang unified the Warring States", "The real Three Kingdoms: Cao Cao, Liu Bei, Sun Quan", "The Taiping Rebellion: the deadliest civil war ever", "Zheng He's treasure fleet and why it stopped", "The century of humiliation, simply", "Who was buried with the Terracotta Army?", "How the Great Wall actually worked"]
+  },
+  {
+    "name": "Japanese history",
+    "aliases": ["history of Japan", "Japan history", "historical Japan"],
+    "terms": ["samurai", "Sengoku period", "Oda Nobunaga", "Tokugawa shogunate", "Meiji Restoration", "Battle of Sekigahara", "Toyotomi Hideyoshi", "Edo period", "bushido", "shogun and daimyo", "47 ronin", "Commodore Perry"],
+    "examples": ["Sekigahara: the battle that decided 250 years", "Nobunaga, Hideyoshi, Ieyasu: the three unifiers", "Were samurai really honorable?", "How Japan industrialized in one generation", "The 47 ronin: the true story", "Life in Edo, the biggest city on Earth", "When the black ships arrived in 1853", "Ninja myths vs what the records say"]
+  },
+  {
+    "name": "Indian history",
+    "aliases": ["history of India", "India history", "South Asian history", "Indian subcontinent history"],
+    "terms": ["Mughal Empire", "Maurya Empire", "Ashoka", "Indus Valley Civilization", "Partition of 1947", "Akbar the Great", "Maratha Empire", "Chola dynasty", "Gupta Empire", "Delhi Sultanate", "Indian independence movement", "Harappa and Mohenjo-daro"],
+    "examples": ["The Indus Valley: a lost civilization with plumbing", "Ashoka: the emperor who gave up conquest", "How the Mughals built the richest empire on Earth", "Partition 1947: drawing a border in five weeks", "Shivaji and the rise of the Marathas", "The Chola navy that dominated Southeast Asia", "Why the Mughal Empire fell apart after Aurangzeb", "Gandhi's Salt March, mile by mile"]
+  },
+  {
+    "name": "African history",
+    "aliases": ["history of Africa", "Africa history", "African kingdoms", "African empires"],
+    "terms": ["Mali Empire", "Mansa Musa", "Kingdom of Kush", "Great Zimbabwe", "Aksum", "Zulu Kingdom", "Shaka Zulu", "Timbuktu", "Songhai Empire", "Benin Bronzes", "trans-Saharan trade", "Ethiopian Empire"],
+    "examples": ["Mansa Musa: the richest man who ever lived?", "Great Zimbabwe: the stone city Europeans refused to credit", "How Ethiopia beat Italy at Adwa", "Kush: the Nubian pharaohs who ruled Egypt", "Timbuktu's libraries and the gold-salt trade", "Shaka and the making of the Zulu army", "The Swahili coast city-states", "Songhai: West Africa's largest empire"]
+  },
+  {
+    "name": "Aztecs and Maya",
+    "aliases": ["Mesoamerica", "Aztec Empire", "Maya civilization", "Aztecs", "Mayans", "Mesoamerican civilizations"],
+    "terms": ["Tenochtitlan", "Montezuma", "Chichen Itza", "Hernan Cortes", "Maya calendar", "Teotihuacan", "Olmecs", "chinampas", "Tikal", "Quetzalcoatl", "Mesoamerican ball game", "Maya glyphs"],
+    "examples": ["Tenochtitlan: the island city bigger than Paris", "Why did the classic Maya cities empty out?", "La Noche Triste: the night Cortes almost lost everything", "Mesoamerican ball game: rules, stakes, sacrifice", "Olmec colossal heads: who carved them, and how?", "Teotihuacan, the city even the Aztecs found ancient", "Floating farms: how chinampas fed a metropolis", "Reading Maya glyphs: the decipherment story"]
+  },
+  {
+    "name": "Inca Empire",
+    "aliases": ["the Incas", "Inca civilization", "Inca history", "Incan Empire"],
+    "terms": ["Machu Picchu", "Atahualpa", "Francisco Pizarro", "Cusco", "Inca road system", "quipu knots", "Pachacuti", "Sacsayhuaman", "Andean terraces", "Tawantinsuyu", "Sapa Inca", "Vilcabamba"],
+    "examples": ["How 168 Spaniards toppled a realm of 10 million", "Machu Picchu: who built it and why", "Knots instead of writing: how quipu recorded everything", "The 40,000 km road network built without the wheel", "Pachacuti: the ruler who turned a valley into an empire", "Atahualpa's ransom: a room filled with gold", "How were Sacsayhuaman's stones fitted so tightly?", "Vilcabamba: the last holdout in the jungle"]
+  },
+  {
+    "name": "military history",
+    "aliases": ["history of warfare", "war history", "battle history", "historical battles"],
+    "terms": ["battle tactics animated", "flanking maneuver", "order of battle", "siege warfare", "logistics and supply lines", "Battle of Cannae", "cavalry charge", "pike and shot", "double envelopment", "Sun Tzu", "Clausewitz", "decisive battles"],
+    "examples": ["Cannae: the perfect encirclement", "Why logistics wins wars, not tactics", "The 10 most one-sided battles ever fought", "How pike and shot ended the knight", "Epaminondas and the oblique order", "Why did armies fight in lines for 200 years?", "Greatest last stands, ranked", "How sieges worked before gunpowder"]
+  },
+  {
+    "name": "archaeology",
+    "aliases": ["archeology", "archaeological discoveries", "archaeological digs", "archaeology news"],
+    "terms": ["excavation dig site", "Gobekli Tepe", "Pompeii", "radiocarbon dating", "Stonehenge", "lidar survey", "burial mound", "Neolithic settlement", "Sutton Hoo", "Otzi the Iceman", "shipwreck excavation", "bog bodies"],
+    "examples": ["Gobekli Tepe: a temple older than farming", "What lidar just found under the Guatemalan jungle", "Pompeii's newest dig: a frozen fast food counter", "How do we actually date an artifact?", "The Sutton Hoo ship burial", "Who built Stonehenge, and how did they move the stones?", "Otzi the Iceman: a 5,000-year-old cold case", "Six finds this year that rewrote the textbooks"]
+  },
+  {
+    "name": "mythology",
+    "aliases": ["myths and legends", "world mythology", "mythology explained", "ancient myths", "folklore and mythology"],
+    "terms": ["Egyptian gods", "Osiris and Isis", "Celtic mythology", "Mahabharata and Ramayana", "Japanese yokai", "creation myths", "trickster gods", "flood myths", "Slavic folklore", "mythical creatures", "Anubis", "pantheon of gods"],
+    "examples": ["Osiris, Isis and Set: the murder that made the afterlife", "Every flood myth compared, from Gilgamesh to Manu", "Amaterasu hides in a cave: Japan's sun goddess", "The Morrigan and the Tuatha De Danann", "Why does every culture have a trickster god?", "Baba Yaga: the witch in the chicken-legged hut", "The Ramayana in 15 minutes", "Ranking the scariest underworlds across cultures"]
+  },
+  {
+    "name": "Greek mythology",
+    "aliases": ["Greek myths", "Greek gods", "Greek legends", "classical mythology"],
+    "terms": ["Zeus", "Olympian gods", "Hades and Persephone", "Heracles twelve labors", "the Odyssey", "Trojan War", "Titanomachy", "Perseus and Medusa", "Achilles", "Prometheus", "Theseus and the Minotaur", "the Iliad"],
+    "examples": ["The Olympians' messy family tree", "Why Zeus is the worst: a complete record", "The Odyssey, summarized properly", "Hades and Persephone: the original story", "The twelve labors of Heracles ranked by difficulty", "Medusa was the victim: the myth retold", "The Trojan War from golden apple to wooden horse", "Titans vs Olympians: the war in heaven"]
+  },
+  {
+    "name": "Norse mythology",
+    "aliases": ["Norse myths", "Norse gods", "Viking mythology", "Scandinavian mythology"],
+    "terms": ["Odin the Allfather", "Thor and Mjolnir", "Loki the trickster", "Ragnarok", "Yggdrasil", "Valhalla", "Poetic Edda", "Fenrir", "Aesir and Vanir", "Jormungandr", "Prose Edda", "nine realms"],
+    "examples": ["Ragnarok: how the gods die", "The nine realms of Yggdrasil mapped", "Loki's children: wolf, serpent and Hel", "How Odin lost his eye", "What the Eddas actually say about Valhalla", "Thor's fishing trip for the world serpent", "The binding of Fenrir", "Marvel vs the sagas: what the films changed"]
+  },
+  {
+    "name": "lost civilizations",
+    "aliases": ["lost ancient civilizations", "ancient mysteries", "forbidden archaeology", "lost ancient technology", "pseudoarchaeology"],
+    "terms": ["Atlantis", "Graham Hancock", "Younger Dryas impact", "pre-flood civilization", "pyramid power plant", "Richat Structure", "megalithic precision cuts", "suppressed history", "Tartaria mud flood", "out-of-place artifacts", "Sphinx water erosion", "Randall Carlson"],
+    "examples": ["They LIED about who built the pyramids", "Is the Richat Structure the real Atlantis?", "Machining marks that mainstream scholars can't explain", "The advanced Ice Age culture that vanished", "Tartaria: the empire erased from the record", "Proof the Sphinx is 12,000 years old?", "What they don't want you to know about Baalbek", "Hancock vs the archaeologists: who is actually right?"]
+  },
+  {
+    "name": "alternate history",
+    "aliases": ["alt history", "what if history", "counterfactual history", "alternative history scenarios"],
+    "terms": ["what if scenario", "alternate timeline", "point of divergence", "Central Powers victory", "Axis victory scenario", "surviving Roman Empire", "Confederate victory", "Napoleon wins Waterloo", "alternate map timelapse", "AlternateHistoryHub", "balkanized America", "no Columbus timeline"],
+    "examples": ["What if Germany won the First World War?", "What if Rome never fell?", "The South wins at Gettysburg: what happens next?", "A timeline where the USSR survived past 1991", "If the Library of Alexandria had never burned", "Alternate Europe 1900-2025: every year mapped", "What if the Mongols had conquered Europe?", "Carthage beats Rome: a full alternate timeline"]
+  },
+  {
+    "name": "countryballs",
+    "aliases": ["Polandball", "countryball", "country balls", "countryball animations", "countryball memes"],
+    "terms": ["Polandball comics", "Poland cannot into space", "Reichtangle", "countryhumans", "countries in a nutshell", "Germanyball", "USAball", "meet the countries", "countryball war animation", "Kazakhbrick", "history of Europe countryballs"],
+    "examples": ["Poland cannot into space (animation)", "WW2 but every nation is a ball", "Meet the Balkans in a nutshell", "Germany and France go on vacation", "History of Europe 1900-2024 ball edition", "When the UK leaves the group chat", "Reichtangle returns and nobody is ready", "USA tries to explain the imperial system"]
+  },
+  {
+    "name": "geography",
+    "aliases": ["world geography", "geography facts", "geography explained", "geography videos"],
+    "terms": ["enclaves and exclaves", "strange borders", "microstates", "landlocked countries", "population density map", "uninhabited regions", "capital cities", "continental divide", "physical geography", "island nations", "mountain ranges"],
+    "examples": ["Why 90% of Canadians live near the US border", "The weirdest borders on Earth", "Why is half of this nation completely empty?", "Every microstate in Europe, visited on a map", "Why Chile is so absurdly long", "The town that is split between two nations", "Mongolia in 10 minutes: land, people and quirks", "How landlocked states reach the sea"]
+  },
+  {
+    "name": "maps",
+    "aliases": ["cartography", "map videos", "maps explained", "mapmaking"],
+    "terms": ["Mercator projection", "map projections", "cartographers", "historical atlas", "true size of countries", "phantom islands", "topographic maps", "mappa mundi", "choropleth map", "map timelapse", "terrible maps", "Ordnance Survey"],
+    "examples": ["Why every world map you have seen is wrong", "The true size of Africa", "Phantom islands that stayed on charts for centuries", "How medieval mapmakers drew a world they never saw", "30 charts that change how you see Europe", "Who decides where the border goes on Google's version?", "Reading contour lines: topographic basics", "Why Greenland looks huge on Mercator"]
+  },
+  {
+    "name": "GeoGuessr",
+    "aliases": ["geoguesser", "geo guesser", "GeoGuessr gameplay", "GeoGuessr pro"],
+    "terms": ["Rainbolt", "Street View guessing", "no moving challenge", "country streak", "GeoGuessr World Cup", "bollard meta", "Google car meta", "NMPZ", "ranked duels", "5K guess", "GeoWizard", "blink mode"],
+    "examples": ["I guessed this location in 0.1 seconds", "Pro identifies the country from dirt alone", "Can I get a perfect 25,000 score with no moving?", "Learn every bollard in Europe in 10 minutes", "World Cup grand final: full match", "He found my house from one blurry photo", "100 country streak attempt (it gets painful)", "GeoGuessr but I can only see the sky"]
+  },
+  {
+    "name": "flags",
+    "aliases": ["vexillology", "flag design", "world flags", "national flags", "fun with flags"],
+    "terms": ["flag redesign", "tricolor", "Union Jack", "Nordic cross", "pan-African colors", "state flags ranked", "flag symbolism", "seal on a bedsheet", "flag tier list", "canton and field", "flag quiz"],
+    "examples": ["Every US state flag ranked from worst to best", "Why do so many nations use red, white and blue?", "I redesigned the ugliest city banners in America", "The five rules of good vexillology", "Can you name the country from its colors alone?", "The story behind the Nordic cross", "Why Nepal's flag is not a rectangle", "Seals on bedsheets: a design crime"]
+  },
+  {
+    "name": "geopolitics",
+    "aliases": ["geopolitical analysis", "geostrategy", "global power politics", "geopolitics explained"],
+    "terms": ["strategic chokepoints", "Strait of Hormuz", "South China Sea", "great power competition", "Belt and Road Initiative", "sphere of influence", "Taiwan Strait", "buffer states", "Heartland theory", "Malacca dilemma", "warm-water ports", "Peter Zeihan"],
+    "examples": ["Why Russia is obsessed with warm-water ports", "The Strait of Malacca: China's biggest weakness", "How geography doomed Afghanistan to invasion", "Why the Arctic is the next great power contest", "America's geography is basically a cheat code", "Who really controls the South China Sea?", "Egypt's Nile problem with Ethiopia's dam", "Why Turkey holds the keys to the Black Sea"]
+  },
+  {
+    "name": "urban planning",
+    "aliases": ["urbanism", "city planning", "urban design", "town planning"],
+    "terms": ["zoning laws", "car dependency", "stroads", "suburban sprawl", "missing middle housing", "protected bike lanes", "parking minimums", "15-minute city", "mixed-use development", "Strong Towns", "Dutch street design", "induced demand"],
+    "examples": ["Why American suburbs are financially insolvent", "Stroads are ugly, expensive and dangerous", "How the Dutch got their cycle paths", "One more lane will not fix traffic", "The housing type that zoning made illegal", "Why European streets feel so different", "Parking minimums quietly ruined downtown", "I tried living car-free in Houston"]
+  },
+  {
+    "name": "public transit",
+    "aliases": ["public transport", "mass transit", "public transportation", "transit systems"],
+    "terms": ["subway lines", "light rail", "bus rapid transit", "metro line extension", "metro map", "tram network", "transit ridership", "commuter rail", "platform screen doors", "bus headways", "transit-oriented development", "fare capping"],
+    "examples": ["Why Tokyo's rail network is always on time", "Why US subway construction costs 5x more than Europe", "Riding every line of the London Underground in a day", "The bus lane that moves more people than a freeway", "Trams vs buses: which moves more people?", "The best new metro lines opening this year", "How Paris is building 200 km of automated subway", "Why your bus is always bunched up"]
+  },
+  {
+    "name": "megaprojects",
+    "aliases": ["infrastructure megaprojects", "mega engineering projects", "giant construction projects", "megastructures", "mega projects"],
+    "terms": ["NEOM The Line", "Three Gorges Dam", "Channel Tunnel", "Panama Canal expansion", "megaproject cost overruns", "world's longest bridge", "new capital city", "Burj Khalifa", "land reclamation", "tunnel boring machine", "Hoover Dam", "supertall skyscraper"],
+    "examples": ["Saudi Arabia's 170 km city: is it actually happening?", "How the Channel Tunnel was dug from both ends", "The $100 billion airport nobody asked for", "Building the tallest tower on Earth", "Why Egypt is moving its capital into the desert", "The dam so big it slowed the planet's rotation", "Inside the world's longest sea crossing", "Why big builds always blow the budget"]
+  },
+  {
+    "name": "architecture history",
+    "aliases": ["history of architecture", "architectural history", "architectural styles", "historic architecture"],
+    "terms": ["Gothic cathedrals", "flying buttress", "Brutalism", "Art Deco", "Frank Lloyd Wright", "Le Corbusier", "Bauhaus", "Roman concrete dome", "Baroque churches", "Hagia Sophia", "classical orders", "Gaudi Sagrada Familia"],
+    "examples": ["How medieval masons built cathedrals without math", "Why does everyone hate Brutalism?", "The Pantheon's dome is still a mystery", "Gothic vs Romanesque: spot the difference", "Why don't we build beautiful buildings anymore?", "Frank Lloyd Wright's Fallingwater is falling apart", "Sagrada Familia: 140 years under construction", "Doric, Ionic, Corinthian in five minutes"]
+  },
+  {
+    "name": "historical biographies",
+    "aliases": ["historical figures", "history biographies", "famous people in history", "biographies of historical figures"],
+    "terms": ["biography documentary", "Joan of Arc", "Leonardo da Vinci", "Theodore Roosevelt", "Otto von Bismarck", "Nikola Tesla", "Benjamin Franklin", "Marie Curie", "Harriet Tubman", "Simon Bolivar", "Florence Nightingale", "Frederick the Great"],
+    "examples": ["The insane life of Theodore Roosevelt", "Joan of Arc: from farm girl to the stake", "Bismarck: the man who forged Germany", "Who was the real Cleopatra?", "Leonardo's notebooks and the mind behind them", "The short, violent life of Alexander Hamilton", "Tesla: the genius who died broke in a hotel room", "Harriet Tubman's 13 trips back into slave country"]
+  }
+]

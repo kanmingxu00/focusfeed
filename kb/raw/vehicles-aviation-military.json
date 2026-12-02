@@ -1,0 +1,302 @@
+[
+  {
+    "name": "cars",
+    "aliases": ["automobiles", "car videos", "automotive", "car content", "car culture", "autos"],
+    "terms": ["horsepower", "turbocharged engine", "sports car", "test drive", "V8 engine", "manual transmission", "car enthusiast", "project car", "Porsche 911", "BMW M3", "hot hatch", "exhaust sound"],
+    "examples": ["Why the manual transmission refuses to die", "I bought the cheapest BMW M3 in the country", "The 10 most reliable sedans ever built", "What happened to affordable sports cars?", "Turbo vs supercharger: what actually makes more power?", "Rebuilding a wrecked Porsche 911 in my garage", "We raced a hot hatch against a V8 coupe", "Every generation of the Corvette, driven back to back"]
+  },
+  {
+    "name": "car reviews",
+    "aliases": ["new car reviews", "auto reviews", "car test drives", "vehicle reviews"],
+    "terms": ["first drive impressions", "0-60 time", "POV test drive", "trim levels", "infotainment system", "cargo space", "MSRP", "midsize SUV comparison", "long-term ownership", "ride and handling", "mid-cycle refresh", "crossover SUV"],
+    "examples": ["2027 Toyota RAV4 Hybrid: one week behind the wheel", "Is the new Honda Civic still the compact to beat?", "Mazda CX-50 vs Subaru Outback: which one would I buy?", "POV drive in the cheapest new sedan in America", "5 things I hate about the redesigned Kia Sportage", "This $28,000 hatchback embarrasses luxury cars", "Three-row family SUV shootout: Telluride, Palisade, Pilot", "Living with a Corolla Cross for 10,000 miles"]
+  },
+  {
+    "name": "electric vehicles",
+    "aliases": ["EVs", "electric cars", "EV", "battery electric vehicles"],
+    "terms": ["EV range test", "DC fast charging", "kWh battery pack", "public charging network", "NACS connector", "Electrify America", "regenerative braking", "Rivian R1S", "Hyundai Ioniq 5", "BYD", "solid-state battery", "range anxiety"],
+    "examples": ["We drove 6 EVs until they died at 70 mph", "Road tripping 1,000 miles on public chargers: what went wrong", "Is BYD about to crush legacy automakers?", "Ioniq 5 vs Mustang Mach-E winter range comparison", "How much does charging at home actually cost?", "Solid-state batteries: hype or the real breakthrough?", "Why my Rivian lost 30% of its range in the cold", "The cheapest electric cars you can buy right now"]
+  },
+  {
+    "name": "Tesla",
+    "aliases": ["Tesla cars", "Tesla Motors", "Teslas", "Tesla vehicles"],
+    "terms": ["Model Y", "Model 3 Highland", "Cybertruck", "Full Self-Driving", "FSD Supervised", "Supercharger network", "Tesla Autopilot", "Giga Texas", "Tesla Robotaxi", "Tesla software update", "Model S Plaid", "Sentry Mode"],
+    "examples": ["FSD drove me across Los Angeles with zero interventions", "Cybertruck after one year: the honest ownership report", "Model Y Juniper vs the old one: every change", "Everything in the new holiday software update", "Is a used Model 3 the bargain of the decade?", "Plaid vs Lucid Sapphire quarter mile showdown", "10 hidden settings every new Tesla owner should change", "Giga Texas flyover: new expansion spotted"]
+  },
+  {
+    "name": "self-driving cars",
+    "aliases": ["autonomous vehicles", "self driving cars", "driverless cars", "autonomous driving", "robotaxis"],
+    "terms": ["Waymo", "lidar sensor", "Zoox", "Level 4 autonomy", "driverless ride", "Cruise robotaxi", "disengagement", "Mobileye", "geofenced service area", "Baidu Apollo Go", "safety driver", "Tesla Cybercab"],
+    "examples": ["I took 50 Waymo rides in a week: here is what broke", "Lidar vs cameras: who is right about autonomy?", "No one in the front seat: riding through downtown Phoenix", "Why Cruise shut down its driverless program", "China's robotaxis are already cheaper than a cab", "Levels 0 to 5 of driving automation, clearly explained", "Zoox has no steering wheel. We rode in it", "Can a driverless car handle a snowstorm?"]
+  },
+  {
+    "name": "supercars",
+    "aliases": ["hypercars", "exotic cars", "super cars", "exotics"],
+    "terms": ["Lamborghini Revuelto", "Ferrari SF90", "McLaren 750S", "Bugatti Chiron", "Koenigsegg Jesko", "Pagani Huayra", "naturally aspirated V12", "Porsche 911 GT3 RS", "Aston Martin Valkyrie", "carbon fiber monocoque", "Nurburgring lap time", "car collection tour"],
+    "examples": ["Driving the 1,001 hp Lamborghini Revuelto on track", "Inside a $50 million private garage in Dubai", "Why the Koenigsegg Jesko is an engineering miracle", "Ferrari 296 GTB vs McLaren Artura: hybrid V6 battle", "I bought the cheapest Aventador in the country", "The V12 is not dead: Pagani Utopia first look", "Chiron Super Sport hits 250 mph on the autobahn", "What it really costs to own a McLaren for a year"]
+  },
+  {
+    "name": "muscle cars",
+    "aliases": ["American muscle", "muscle car", "American muscle cars", "V8 muscle"],
+    "terms": ["Dodge Challenger Hellcat", "Chevelle SS 454", "Pontiac GTO", "Hemi Cuda", "Mustang Boss 429", "Mopar", "big block V8", "Camaro ZL1", "Shelby GT500", "Plymouth Road Runner", "supercharged Hemi", "Dodge Charger R/T"],
+    "examples": ["Chevelle SS 454 vs Hemi Cuda: 1970's heavyweight fight", "The last Hellcat ever built rolls off the line", "Why the Pontiac GTO started it all", "Is the electric Charger Daytona a real Mopar?", "Dark Horse vs ZL1 1LE: the final V8 showdown", "10 forgotten big block bruisers of the 1960s", "Cold start: 426 Hemi Road Runner with open headers", "I daily drove a 1969 Boss 429 for a week"]
+  },
+  {
+    "name": "car modification",
+    "aliases": ["car mods", "car tuning", "modified cars", "tuner cars", "car builds"],
+    "terms": ["coilovers", "ECU tune", "turbo kit", "cold air intake", "dyno pull", "widebody kit", "catback exhaust", "stance and fitment", "aftermarket wheels", "big brake kit", "air suspension", "bolt-on mods"],
+    "examples": ["My GTI makes 400 whp on a stage 2 tune", "Installing coilovers in the driveway: full walkthrough", "First 5 mods I do to every project", "Is a cold air intake actually worth it? Dyno tested", "Widebody BRZ build ep. 7: cutting the fenders", "Bagged or static? Settling the stance debate", "Big turbo WRX hits the dyno and something breaks", "Cheap wheels vs forged wheels: can you tell the difference?"]
+  },
+  {
+    "name": "JDM cars",
+    "aliases": ["JDM", "Japanese domestic market cars", "Japanese sports cars", "JDM imports"],
+    "terms": ["Nissan Skyline GT-R", "Toyota Supra MK4", "Mazda RX-7", "2JZ engine", "RB26", "Honda Civic Type R", "rotary engine", "Silvia S15", "kei cars", "25-year import rule", "Daikoku parking area", "Honda NSX"],
+    "examples": ["Importing an R34 Skyline: the full cost breakdown", "Why the 2JZ can handle 1,000 horsepower", "A night at Daikoku PA, Japan's wildest car meet", "I bought a kei truck from a Japanese auction", "RX-7 FD rotary rebuild: apex seals and all", "The MK4 Supra is overrated. Change my mind", "Every Type R generation ranked", "S15 Silvia finally legal in the US: is it worth it?"]
+  },
+  {
+    "name": "drifting",
+    "aliases": ["drift", "drift cars", "car drifting", "drift racing"],
+    "terms": ["Formula Drift", "tandem drift", "Nissan 240SX", "angle kit", "hydro handbrake", "clutch kick", "Ebisu Circuit", "drift missile", "welded diff", "Drift Masters", "touge", "D1 Grand Prix"],
+    "examples": ["Learning to link a full lap in a $3,000 E36", "Door-to-door tandems at Ebisu's Minami course", "Welded diff vs LSD: what a beginner really needs", "Formula Drift Long Beach: top 16 battles", "My S13 missile car finally died mid-run", "How to clutch kick without spinning out", "1,000 hp Supra shreds a set of tires in 40 seconds", "First skid pad day: everything I broke"]
+  },
+  {
+    "name": "engine builds",
+    "aliases": ["engine building", "engine rebuilds", "engine swaps", "motor builds"],
+    "terms": ["LS swap", "forged pistons", "cylinder head porting", "camshaft upgrade", "crate engine", "short block assembly", "small block Chevy", "Coyote V8", "engine dyno", "bearing clearances", "stroker kit", "engine teardown"],
+    "examples": ["Junkyard 5.3 LS teardown: is it worth rebuilding?", "Building a 600 hp small block on a budget", "K-swapping a Miata: everything you need to know", "What killed this engine? Spun bearing autopsy", "Cam swap on the Coyote: before and after dyno numbers", "Assembling a short block: clearances, rings and torque specs", "We put a 408 stroker on the dyno and it screamed", "Barra swap into a Fox body Mustang, part 3"]
+  },
+  {
+    "name": "auto repair",
+    "aliases": ["car repair", "auto mechanics", "car maintenance", "DIY car repair", "mechanic videos"],
+    "terms": ["check engine light", "OBD2 scanner", "brake pad replacement", "head gasket", "timing belt", "diagnostic trouble code", "spark plugs", "transmission fluid change", "wheel bearing", "misfire diagnosis", "serpentine belt", "customer states"],
+    "examples": ["P0300 random misfire: how I tracked it down", "Replacing front brake pads and rotors at home", "Customer states car makes a noise. It was this", "Never change your transmission fluid? A mechanic answers", "Blown head gasket symptoms and what the fix costs", "The dealer quoted $2,400. I did it for $180", "7 maintenance jobs you should stop paying a shop for", "Parasitic battery drain diagnosis with a multimeter"]
+  },
+  {
+    "name": "car detailing",
+    "aliases": ["auto detailing", "detailing", "car cleaning", "car wash videos"],
+    "terms": ["ceramic coating", "paint correction", "clay bar", "foam cannon", "dual action polisher", "two bucket wash", "car interior detailing", "swirl marks", "disaster detail", "headlight restoration", "iron fallout remover", "paint decontamination"],
+    "examples": ["Deep cleaning the dirtiest minivan I have ever seen", "Paint correction on a black BMW: swirls be gone", "Ceramic coating at home: the mistakes that ruin it", "Satisfying foam cannon wash on a muddy truck", "First wash in 12 years: barn find disaster detail", "Stop washing your car like this", "Extracting 10 years of stains from cloth seats", "Clay bar vs clay mitt: which leaves a smoother finish?"]
+  },
+  {
+    "name": "classic cars",
+    "aliases": ["vintage cars", "old cars", "antique cars", "collector cars", "classic automobiles"],
+    "terms": ["Jaguar E-Type", "Mercedes 300SL Gullwing", "air-cooled Porsche 911", "Pebble Beach Concours", "Bring a Trailer", "Mecum auction", "Barrett-Jackson", "Jay Leno's Garage", "Ferrari 250 GTO", "numbers matching", "Shelby Cobra", "Volkswagen Beetle"],
+    "examples": ["Driving a 1961 E-Type through the Cotswolds", "The $70 million Ferrari nobody is allowed to drive", "Why air-cooled 911 prices went insane", "Best of show at Pebble Beach: every winner walkaround", "10 collector cars you can still buy for under $20,000", "What it is like to daily a 1965 Beetle", "Mecum Kissimmee: the biggest sales of the week", "A 300SL Gullwing that has never been restored"]
+  },
+  {
+    "name": "classic car restoration",
+    "aliases": ["car restoration", "vintage car restoration", "old car restoration", "classic car rebuilds", "restoring old cars"],
+    "terms": ["barn find", "frame-off restoration", "rust repair", "floor pan replacement", "media blasting", "first start in decades", "carburetor rebuild", "will it run", "patina", "rotisserie restoration", "restomod", "abandoned car rescue"],
+    "examples": ["Will it run after 40 years in a field? 1968 Charger", "Cutting out rusted floor pans and welding new steel", "Abandoned Porsche 356 found in a collapsed barn", "Frame-off rebuild of a 1957 Bel Air in 20 minutes", "Rebuilding a seized carburetor from a forgotten Mustang", "We saved a Datsun 240Z from the crusher", "Restomod or keep it original? The 69 Camaro dilemma", "Media blasting reveals what the seller hid"]
+  },
+  {
+    "name": "car buying",
+    "aliases": ["car buying advice", "car buying tips", "buying a car", "used car buying", "car shopping"],
+    "terms": ["dealer markup", "used car market", "out-the-door price", "car depreciation", "leasing vs buying", "auto loan interest", "reliability rankings", "extended warranty", "pre-purchase inspection", "dealer add-ons", "certified pre-owned", "upside down car loan"],
+    "examples": ["Never say these 5 things to a car salesman", "Used car prices are finally crashing. Should you wait?", "Most reliable SUVs under $15,000", "Why an $800 a month car payment is financial suicide", "How I negotiated $6,000 off sticker by email", "Lease or finance? The math nobody shows you", "Cars a mechanic would never buy", "Dealer add-ons you should always refuse"]
+  },
+  {
+    "name": "drag racing",
+    "aliases": ["drag races", "quarter mile racing", "street racing", "drag race videos", "dragstrip racing"],
+    "terms": ["quarter mile", "drag strip", "NHRA", "Top Fuel dragster", "no prep racing", "Street Outlaws", "roll race", "trap speed", "60-foot time", "drag radials", "nitrous", "Pro Mod"],
+    "examples": ["Hellcat vs Plaid vs GT500: who wins the quarter mile?", "No prep kings: the wildest passes of the weekend", "11,000 horsepower Top Fuel run from inside the cockpit", "Sleeper minivan gaps a Corvette from a roll", "My first 9-second pass ended in the wall", "Small tire grudge night: $10,000 on the line", "Why Pro Mod cars are so hard to keep straight", "Turbo Civic shocks the V8 guys at test and tune"]
+  },
+  {
+    "name": "street takeovers",
+    "aliases": ["sideshows", "car takeovers", "intersection takeovers", "street sideshows", "car sideshows"],
+    "terms": ["Oakland sideshow", "intersection takeover", "burnouts and donuts", "leaving car meet", "Cars and Coffee crash", "Mustang hits crowd", "sliding the pit", "takeover spectators", "takeover bust", "impounded cars", "rev battle", "2-step flames"],
+    "examples": ["Mustang loses it leaving Cars and Coffee again", "Police shut down massive intersection sideshow", "Charger does donuts on the freeway and instantly regrets it", "Worst car meet exits of the month", "Takeover goes wrong: spectators nearly hit", "Helicopter tracks swingers back to their driveway", "200 cars impounded after weekend sideshow crackdown", "Hellcat revs at cops and gets the ticket of a lifetime"]
+  },
+  {
+    "name": "dashcam crashes",
+    "aliases": ["car crash compilations", "dash cam videos", "dashcam compilations", "bad drivers", "road rage videos", "car crashes"],
+    "terms": ["dashcam compilation", "brake check", "road rage", "instant karma", "red light runner", "crash for cash", "near miss", "idiots in cars", "hit and run", "wrong way driver", "semi truck crash", "merge fail"],
+    "examples": ["Bad drivers and instant karma: weekly compilation #212", "Brake check goes horribly wrong for BMW driver", "Road rage ends with both of them in handcuffs", "Wrong-way driver on the interstate caught on camera", "Idiots in cars: winter edition", "Insurance scammer did not know I had a camera", "Close calls that will make your palms sweat", "Trucker saves the day with split-second reaction"]
+  },
+  {
+    "name": "police chases",
+    "aliases": ["police pursuits", "car chases", "high speed chases", "cop chase videos"],
+    "terms": ["PIT maneuver", "Arkansas State Police", "high speed pursuit", "spike strips", "news helicopter chase", "stolen vehicle pursuit", "trooper dashcam", "suspect flees", "tactical vehicle intervention", "pursuit termination", "Georgia State Patrol", "foot bailout"],
+    "examples": ["Trooper ends 140 mph pursuit with perfect PIT", "Stolen Hellcat tries to outrun the helicopter", "Arkansas State Police do not play: 10 wild chases", "Motorcycle flees at 180 mph and runs out of gas", "Spike strips stop wrong-way pickup on I-40", "Suspect bails on foot after 50-mile chase", "Dashcam: teen in stolen Kia vs state patrol", "The longest televised pursuit in LA history"]
+  },
+  {
+    "name": "off-roading",
+    "aliases": ["offroading", "4x4", "off-road", "four wheeling", "4wd", "off road driving"],
+    "terms": ["rock crawling", "Jeep Wrangler Rubicon", "locking differential", "Moab", "lift kit", "35 inch tires", "winch recovery", "mud bogging", "Toyota 4Runner", "approach angle", "airing down", "Rubicon Trail"],
+    "examples": ["Stock Bronco vs Hell's Revenge in Moab", "Stuck for 6 hours: the winch recovery from hell", "Lockers vs traction control: do you really need them?", "Building a budget 4Runner trail rig, part 1", "We rolled the Jeep on the Rubicon Trail", "Land Cruiser vs Defender on the same muddy climb", "Why you should air down before the dirt", "Mud bog fails and saves from the weekend"]
+  },
+  {
+    "name": "pickup trucks",
+    "aliases": ["trucks", "pickups", "truck reviews", "pick-up trucks"],
+    "terms": ["Ford F-150", "Ram 2500", "Chevy Silverado", "Toyota Tacoma", "Cummins diesel", "Duramax", "Power Stroke", "towing capacity", "payload rating", "fifth wheel towing", "lifted truck", "Raptor R"],
+    "examples": ["F-150 vs Silverado vs Ram: the ultimate half-ton test", "Towing 15,000 lbs up the Ike Gauntlet", "Cummins, Duramax or Power Stroke: which diesel lasts?", "New Tacoma after 20,000 miles: regrets?", "Why half-tons now cost $80,000", "Deleted and tuned Ram 3500 rolls coal on the dyno", "Maverick hybrid: the small pickup everyone actually needs", "Raptor R vs TRX: desert jump test"]
+  },
+  {
+    "name": "trucking",
+    "aliases": ["semi trucks", "truck driving", "truckers", "18 wheelers", "big rigs"],
+    "terms": ["owner operator", "CDL", "Peterbilt 389", "Kenworth W900", "Freightliner Cascadia", "dry van", "flatbed load", "rate per mile", "truck stop", "sleeper cab", "hours of service", "backing a trailer"],
+    "examples": ["A day in the life of an over-the-road driver", "How much I made as an owner operator this month", "Backing a 53-foot trailer into an impossible dock", "Peterbilt 389 custom sleeper tour", "Why new CDL holders quit in the first year", "Donner Pass in a blizzard with a loaded flatbed", "Freight rates are collapsing: what it means for drivers", "Cooking dinner in a Kenworth at a Love's parking lot"]
+  },
+  {
+    "name": "motorcycles",
+    "aliases": ["motorbikes", "motorcycle reviews", "motorcycling", "motos", "motorcycle videos"],
+    "terms": ["Yamaha R1", "Ducati Panigale", "Harley-Davidson", "naked bike", "adventure bike", "BMW GS", "cafe racer", "liter bike", "quickshifter", "countersteering", "Royal Enfield", "Kawasaki Ninja 400"],
+    "examples": ["Ducati Panigale V4 S: too much for the street?", "The 7 best first bikes for new riders", "Why I sold my Harley for a Royal Enfield", "MT-09 vs Street Triple: middleweight naked showdown", "Building a CB750 cafe racer in a one-car garage", "Countersteering finally makes sense", "Africa Twin vs GS 1300: adventure heavyweight fight", "Is a 600 really too much for a beginner?"]
+  },
+  {
+    "name": "motovlogs",
+    "aliases": ["motovlogging", "motorcycle vlogs", "moto vlog", "biker vlogs"],
+    "terms": ["helmet cam", "motorcycle close calls", "lane splitting", "wheelie fail", "motorcycle road rage", "cop pulls over biker", "group ride", "GoPro chin mount", "canyon carving", "biker vs driver", "lowside crash", "pure sound ride"],
+    "examples": ["Driver merges into me on the highway (helmet cam)", "Cop pulls me over and loves the bike", "Lane splitting through LA rush hour traffic", "My first crash: what I did wrong", "Angry Karen blocks 30 riders on a group ride", "Sunday canyon run gets sketchy", "Stranger on a Grom challenges my R6", "Riding home at 2 am: raw sound, no talking"]
+  },
+  {
+    "name": "dirt bikes",
+    "aliases": ["dirtbikes", "motocross", "dirt biking", "off-road motorcycles", "MX bikes"],
+    "terms": ["KTM 450 SX-F", "Yamaha YZ250", "two-stroke vs four-stroke", "hard enduro", "Honda CRF450R", "supercross", "pit bike", "single track", "whoops section", "Erzberg Rodeo", "holeshot", "enduro trail ride"],
+    "examples": ["YZ250 two-stroke: still the most fun you can have?", "First time on a motocross track: humbled in 3 laps", "Hard enduro hill climb fails and saves", "Top end rebuild on a CRF450R in 30 minutes", "KTM vs Husqvarna vs GasGas: are they really the same?", "Supercross whoops technique explained by a pro", "Best trail machines for beginners under $5,000", "Raw 125 two-stroke sound through the woods"]
+  },
+  {
+    "name": "cycling",
+    "aliases": ["bicycles", "bike tech", "biking", "bicycling", "bike riding"],
+    "terms": ["gravel bike", "Shimano Di2", "SRAM AXS", "carbon frameset", "tubeless tires", "power meter", "bikepacking", "Specialized Tarmac", "full suspension MTB", "bike fit", "derailleur adjustment", "Strava"],
+    "examples": ["$1,500 gravel bike vs $12,000 superbike: how much faster?", "Indexing your rear derailleur in 5 minutes", "Tubeless setup without the mess", "I rode 300 km in one day and this happened", "Hardtail or full suspension for your first MTB?", "Di2 vs AXS: electronic shifting compared", "Why your saddle hurts: bike fit basics", "Bikepacking the Great Divide: gear list and lessons"]
+  },
+  {
+    "name": "e-bikes",
+    "aliases": ["electric bikes", "ebikes", "electric bicycles", "e bikes", "pedal assist bikes"],
+    "terms": ["hub motor", "mid-drive motor", "Bosch motor", "class 3 e-bike", "Sur-Ron", "fat tire e-bike", "torque sensor", "pedal assist", "Specialized Turbo Levo", "cargo e-bike", "Rad Power Bikes", "Aventon"],
+    "examples": ["Mid-drive vs hub motor: which should you buy?", "I replaced my car with a cargo bike for a year", "Sur-Ron Light Bee after a controller swap: how fast now?", "The $999 fat tire commuter everyone is buying", "Why cheap battery packs keep catching fire", "Class 1, 2 or 3? The laws you need to know", "60-mile real world range test on a single charge", "Torque sensor vs cadence sensor: the difference you feel"]
+  },
+  {
+    "name": "aviation",
+    "aliases": ["planes", "airplanes", "aircraft", "avgeek", "aviation videos", "aeroplanes"],
+    "terms": ["Boeing 747", "Airbus A320", "light aircraft", "jet engine", "flight deck", "air traffic control", "takeoff and landing", "airshow flyby", "Concorde", "turboprop", "airline pilot", "aircraft walkaround"],
+    "examples": ["Why planes cruise at 36,000 feet", "How pilots land in zero visibility", "Concorde: why supersonic travel died", "What every button in an A320 cockpit does", "The strange reason jet engines have spirals painted on them", "Blue Angels cockpit cam: full demo at 700 mph", "From student pilot to captain: how long it really takes", "Why the 747 has a hump"]
+  },
+  {
+    "name": "airliners",
+    "aliases": ["commercial aviation", "airlines", "passenger planes", "commercial aircraft", "passenger jets"],
+    "terms": ["Boeing 737 MAX", "Airbus A350", "Boeing 787 Dreamliner", "Airbus A380", "widebody", "turbofan engine", "ETOPS", "narrowbody", "Boeing 777X", "airline fleet", "A321XLR", "aircraft order backlog"],
+    "examples": ["Why the A380 failed and why airlines want it back", "777X delays: what is really going on at Boeing?", "The A321XLR is quietly changing long-haul flying", "How a turbofan engine actually works", "Why planes do not fly straight across the Pacific", "The rise and fall of the Boeing 747", "Inside the factory where Airbus builds the A350", "Airbus vs Boeing: who is winning the order war?"]
+  },
+  {
+    "name": "pilot vlogs",
+    "aliases": ["pilot life", "flying vlogs", "cockpit videos", "pilot vlog", "aviation vlogs"],
+    "terms": ["cockpit view", "ATC audio", "Cessna 172", "private pilot license", "checkride", "IFR flight", "first solo", "student pilot", "airline first officer", "Cirrus SR22", "instrument rating", "bush flying"],
+    "examples": ["My first solo flight at 17 (full ATC audio)", "A day in the life of an airline first officer", "Flying a Cessna 172 into the busiest airport in America", "I failed my checkride. Here is what happened", "IFR in actual IMC: approach down to minimums", "Gusty crosswind landing from the cockpit", "How much it really cost me to get my PPL", "Backcountry strip in a Super Cub: 400 feet of gravel"]
+  },
+  {
+    "name": "flight simulators",
+    "aliases": ["flight sim", "flight simulation", "flight sims", "flightsim", "flight simulator games"],
+    "terms": ["Microsoft Flight Simulator 2024", "X-Plane 12", "DCS World", "VATSIM", "PMDG 737", "Fenix A320", "home cockpit", "HOTAS", "yoke and throttle quadrant", "study-level aircraft", "Honeycomb Alpha", "head tracking"],
+    "examples": ["Full flight London to New York in the PMDG 777", "Real airline pilot tries VATSIM for the first time", "My $5,000 home cockpit build tour", "MSFS 2024 vs X-Plane 12: which looks more real?", "Fenix A320 cold and dark startup walkthrough", "Landing at Lukla in a storm with live ATC", "DCS F/A-18 carrier trap: case 1 recovery practice", "Best budget yoke and rudder pedals this year"]
+  },
+  {
+    "name": "air crash investigations",
+    "aliases": ["plane crashes", "aviation accidents", "air disasters", "plane crash documentaries", "aviation incidents"],
+    "terms": ["NTSB report", "cockpit voice recorder", "black box", "Mayday Air Disaster", "controlled flight into terrain", "pilot error", "Tenerife disaster", "MCAS", "flight data recorder", "crew resource management", "rapid decompression", "uncontained engine failure"],
+    "examples": ["What really happened to Air France 447", "The final 90 seconds: cockpit voice recorder analysis", "How one missing bolt brought down a jet", "Tenerife: the deadliest runway collision ever", "Preliminary NTSB findings on last week's midair", "The pilot who landed with no engines and no hydraulics", "Why MCAS doomed two 737 MAX flights", "Lost over the ocean: the search for MH370"]
+  },
+  {
+    "name": "plane spotting",
+    "aliases": ["planespotting", "aircraft spotting", "airport spotting", "plane landings"],
+    "terms": ["heavy jet arrivals", "crosswind arrivals", "St Maarten Maho Beach", "Heathrow 27L", "airport livestream", "A380 takeoff", "go-around", "close-up takeoffs", "Antonov An-124", "special livery", "LAX arrivals", "storm landings"],
+    "examples": ["Storm Kathleen at Heathrow: sideways arrivals and go-arounds", "2 hours of heavies at LAX in 4K", "A380 takeoff so close you feel the wake", "Low landings over Maho Beach compilation", "Rare Antonov An-124 visits Manchester", "Hard touchdown or butter? Rating 20 arrivals", "Morning rush at Frankfurt: 60 departures", "Every special livery I caught this year"]
+  },
+  {
+    "name": "helicopters",
+    "aliases": ["rotorcraft", "choppers", "helicopter flying", "helicopter pilots"],
+    "terms": ["Robinson R44", "autorotation", "Black Hawk", "Apache AH-64", "Chinook", "tail rotor failure", "collective and cyclic", "hover practice", "long line external load", "rotor blades", "Bell 407", "swashplate"],
+    "examples": ["Engine failure at 500 feet: autorotation to the ground", "Why hovering is the hardest thing I have ever learned", "Chinook pinnacle landing on a mountain ridge", "R44 preflight and startup from the left seat", "Long line pilot sets air conditioners on a skyscraper", "Apache vs Ka-52: attack rotorcraft compared", "How the swashplate actually steers the aircraft", "Medevac crew lands on a highway at night"]
+  },
+  {
+    "name": "trains",
+    "aliases": ["railways", "railroads", "railfanning", "train videos", "trains and railways"],
+    "terms": ["steam locomotive", "high-speed rail", "Shinkansen", "Union Pacific Big Boy", "freight train", "train cab ride", "Amtrak", "TGV", "sleeper train", "railfan", "level crossing", "diesel locomotive"],
+    "examples": ["Big Boy 4014 thunders through Wyoming", "Why America has no real high-speed rail", "Driver's eye view: Bergen to Oslo in winter", "48 hours on Amtrak's California Zephyr in a roomette", "How the Shinkansen stays on time to the second", "Three-mile freight climbs Tehachapi Loop", "The engineering behind Swiss mountain lines", "Restoring a 1920s steam engine to working order"]
+  },
+  {
+    "name": "ships",
+    "aliases": ["merchant ships", "maritime", "commercial shipping", "big ships", "ship videos"],
+    "terms": ["container ship", "oil tanker", "bulk carrier", "Suez Canal", "Panama Canal", "shipbreaking", "Maersk", "tugboat", "ship launch", "ocean liner", "rough seas", "ship engine room"],
+    "examples": ["How a 400-meter container vessel squeezes through Panama", "Life as a deck officer on an oil tanker", "Monster waves in the North Sea from the bridge", "Why the Ever Given got stuck in the Suez", "Inside the engine room of the world's largest box carrier", "Where giant vessels go to die: Alang shipbreaking yard", "Sideways launch of a 5,000-ton hull goes wrong", "Why Titanic's sister never became famous"]
+  },
+  {
+    "name": "boats",
+    "aliases": ["boating", "powerboats", "motorboats", "boat videos", "boats and yachts"],
+    "terms": ["center console", "outboard motor", "Haulover Inlet", "superyacht tour", "pontoon boat", "bass boat", "boat ramp fails", "Mercury Verado", "marina docking", "wakeboard boat", "cabin cruiser", "jet ski"],
+    "examples": ["Haulover Inlet: center consoles vs big swell", "Ramp fails: holiday weekend edition", "Inside a $90 million superyacht with a helipad", "Twin 400 Verados on a 32-footer: how fast will it go?", "Pontoon or deck boat for a family lake day?", "Docking in a crosswind with a single engine", "Buying my first bass rig: what I wish I knew", "We raised and restored a sunken 1980s cabin cruiser"]
+  },
+  {
+    "name": "sailing",
+    "aliases": ["sailboats", "sailing vlogs", "sailboat cruising", "yacht sailing", "sail boats"],
+    "terms": ["catamaran", "liveaboard", "bluewater cruising", "monohull", "Atlantic crossing", "reefing the mainsail", "sailboat refit", "heavy weather sailing", "single-handed sailing", "spinnaker", "haul out", "Vendee Globe"],
+    "examples": ["We sold everything to live on a 40-foot catamaran", "Crossing the Atlantic with two kids: day 14", "Refitting a neglected sloop we bought for $5,000", "Caught in a 50-knot squall at anchor", "Catamaran or monohull? What five years taught us", "Solo around Cape Horn: 60 days alone at sea", "How to reef before the wind makes you", "Our mast came down 300 miles from land"]
+  },
+  {
+    "name": "heavy machinery",
+    "aliases": ["heavy equipment", "construction equipment", "construction machinery", "earthmoving machines", "heavy machines"],
+    "terms": ["excavator", "Caterpillar D11", "bulldozer", "wheel loader", "mining haul truck", "crane lift", "skid steer", "Komatsu", "bucket wheel excavator", "motor grader", "feller buncher", "demolition excavator"],
+    "examples": ["Operating a 100-ton excavator for the first time", "Cat D11 pushing an entire hillside", "Bagger 293: the largest land machine ever built", "Digging a pond with a mini ex in one day", "Tower crane collapse: what went wrong?", "Stuck dozer recovery in deep mud", "How a 400-ton haul truck gets its tires changed", "Cutting a road with a motor grader: operator POV"]
+  },
+  {
+    "name": "military",
+    "aliases": ["armed forces", "the military", "army", "military videos", "military content"],
+    "terms": ["US Army", "Marine Corps", "Navy SEALs", "basic training", "special forces", "boot camp", "Air Force", "infantry", "live-fire exercise", "deployment", "NATO", "drill instructor"],
+    "examples": ["What Marine boot camp is really like: all 13 weeks", "Navy SEAL explains Hell Week", "How the US Army moves a brigade across an ocean", "Every branch's fitness test, ranked by difficulty", "A day in the life of an infantry platoon in the field", "NATO's largest live-fire exercise in decades", "Why the Air Force is short 2,000 pilots", "Drill instructor meets new recruits: the first night"]
+  },
+  {
+    "name": "military technology",
+    "aliases": ["military tech", "defense technology", "military hardware", "weapons systems", "defense tech"],
+    "terms": ["hypersonic missile", "HIMARS", "Patriot air defense", "stealth technology", "DARPA", "electronic warfare", "loitering munition", "Lockheed Martin", "missile defense", "Javelin anti-tank missile", "railgun", "defense procurement"],
+    "examples": ["Why hypersonic missiles are so hard to stop", "How HIMARS changed the artillery game", "Inside the Patriot battery: radar to intercept", "The US Navy's failed railgun, explained", "China vs US: who leads in drone swarms?", "How electronic warfare blinds a modern army", "Why the Pentagon cannot build things on time", "Iron Dome vs David's Sling: layered air defense"]
+  },
+  {
+    "name": "fighter jets",
+    "aliases": ["military aircraft", "combat aircraft", "warplanes", "military aviation", "fighter planes"],
+    "terms": ["F-35 Lightning II", "F-22 Raptor", "Su-57", "F-16 Viper", "B-21 Raider", "dogfight", "afterburner", "thrust vectoring", "SR-71 Blackbird", "A-10 Warthog", "sixth-generation fighter", "Eurofighter Typhoon"],
+    "examples": ["F-22 vs Su-57: which stealth jet wins?", "Why the A-10 refuses to retire", "SR-71 pilot tells the story of outrunning a missile", "The F-35's biggest problem is not what you think", "Pulling 9 G in a Viper backseat", "B-21 Raider: everything we know so far", "Cobra maneuver explained by an actual aviator", "Sixth generation: what comes after stealth?"]
+  },
+  {
+    "name": "tanks",
+    "aliases": ["main battle tanks", "armored vehicles", "battle tanks", "military tanks", "armoured vehicles"],
+    "terms": ["M1 Abrams", "Leopard 2", "T-90", "Tiger tank", "M4 Sherman", "The Tank Museum", "composite armor", "APFSDS", "Challenger 2", "infantry fighting vehicle", "M2 Bradley", "T-34"],
+    "examples": ["Abrams vs Leopard 2: which would you crew?", "Inside the Chieftain's hatch: Panther walkaround", "Why the Tiger was a logistical nightmare", "How a sabot round defeats modern armor", "Bradley vs BMP-3: IFV comparison", "Top 5 worst designs of WW2 according to a curator", "Is heavy armor obsolete in the age of FPV?", "Restoring a T-34 found in a swamp"]
+  },
+  {
+    "name": "warships",
+    "aliases": ["navy ships", "naval vessels", "naval ships", "military ships", "navy vessels"],
+    "terms": ["aircraft carrier", "Ford-class carrier", "guided missile destroyer", "Arleigh Burke destroyer", "battleship Iowa", "carrier strike group", "Zumwalt destroyer", "Aegis combat system", "Type 055", "catapult launch", "Bismarck", "Yamato"],
+    "examples": ["Life aboard a nuclear-powered carrier: 5,000 sailors, one city", "Why battleships went extinct", "Flight deck operations at night: organized chaos", "Zumwalt: the $8 billion destroyer with no ammo", "China's Type 055 vs the Arleigh Burke", "The sinking of the Bismarck, hour by hour", "Could a single torpedo cripple a supercarrier?", "Touring every deck of the USS Iowa"]
+  },
+  {
+    "name": "submarines",
+    "aliases": ["subs", "submarine", "navy submarines", "submersibles"],
+    "terms": ["Virginia-class", "Ohio-class", "ballistic missile submarine", "Typhoon class", "U-boat", "sonar", "periscope depth", "crush depth", "Kursk disaster", "USS Thresher", "OceanGate Titan", "AUKUS"],
+    "examples": ["How a ballistic missile boat hides for 90 days", "What happens if you go below crush depth?", "Inside a Virginia-class attack boat: tour with the crew", "The Kursk disaster: 118 sailors, nine days", "Why the Typhoon was the largest ever built", "The Titan implosion: what the investigation found", "How sonar operators hunt in total silence", "U-boat wolfpacks and the Battle of the Atlantic"]
+  },
+  {
+    "name": "guns",
+    "aliases": ["firearms", "gun reviews", "guntube", "gun videos", "firearm reviews"],
+    "terms": ["AR-15", "Glock 19", "9mm vs .45 ACP", "concealed carry", "ballistic gel test", "suppressor", "AK-47", "precision rifle", "red dot sight", "1911", "range day", "bolt action rifle"],
+    "examples": ["Glock 19 vs Sig P365: which would I carry?", "10,000 rounds through a budget AR without cleaning", "Hollow points in ballistic gel: the results surprised me", "Ringing steel at 1,000 yards with a factory rifle", "Why the 1911 will never die", "Suppressors 101: how quiet are they really?", "5 handguns I regret selling", "Forgotten prototype: a French rifle nobody adopted"]
+  },
+  {
+    "name": "combat footage",
+    "aliases": ["war footage", "war videos", "battlefield footage", "frontline footage"],
+    "terms": ["helmet cam firefight", "FPV drone strike", "trench assault", "artillery strike", "frontline update", "ambush caught on camera", "gun camera footage", "bodycam combat", "airstrike compilation", "sniper footage", "convoy destroyed", "night vision raid"],
+    "examples": ["Helmet cam: squad pinned down in a tree line", "Kamikaze quadcopter chases armored column", "Intense trench clearing recorded on GoPro", "Apache gun camera: night engagement", "Frontline update: day 1,012 map and clips", "Artillery wipes out convoy in seconds", "Special forces night raid through NVGs", "Ambush on patrol: raw unedited clip"]
+  },
+  {
+    "name": "drones",
+    "aliases": ["quadcopters", "drone flying", "UAVs", "camera drones", "drone videos"],
+    "terms": ["DJI Mavic", "FPV freestyle", "DJI Mini", "cinewhoop", "Betaflight", "DJI Avata", "5 inch quad", "ExpressLRS", "Part 107", "long range FPV", "DJI Air 3S", "Remote ID"],
+    "examples": ["DJI Mini 5 Pro vs Air 3S: which one should you fly?", "Building my first 5-inch quad from scratch", "Diving a 2,000-foot cliff in FPV", "Betaflight setup: rates, PIDs and filters", "I lost my Mavic over a lake. Here is the footage", "Cinewhoop one-take through a bowling alley", "Do you need a license? Part 107 in plain English", "ExpressLRS explained: range for almost nothing"]
+  },
+  {
+    "name": "rocket launches",
+    "aliases": ["space launches", "rockets", "launch vehicles", "orbital launches", "rocket launch videos"],
+    "terms": ["Starship", "Falcon 9", "Super Heavy booster", "Raptor engine", "booster catch", "Starbase", "Artemis SLS", "Blue Origin New Glenn", "Rocket Lab Electron", "static fire", "stage separation", "Ariane 6"],
+    "examples": ["Starship flight 14: full replay with tower catch", "Why the Raptor 3 has almost no visible plumbing", "New Glenn finally sticks the landing", "Falcon 9 lands for the 30th time: booster onboard view", "SLS rollout to pad 39B in timelapse", "Starbase weekly: second tower stacked", "Electron vs Falcon: why small launchers still matter", "Scrubbed at T-40 seconds: what went wrong?"]
+  }
+]

@@ -1,0 +1,69 @@
+(Use `node --trace-warnings ...` to show where the warning was created)
+null cohort: 215 unlabeled videos × 300 knowledge-base topic names (seed 7)
+1. terms − name only, first  3 terms (mean 3.0): tail gap 0.22 / 0.19 / 0.18 / 0.21 → 0.099 per log2(1 + n)
+1. terms − name only, first  6 terms (mean 6.0): tail gap 0.31 / 0.29 / 0.29 / 0.31 → 0.107 per log2(1 + n)
+1. terms − name only, first 16 terms (mean 12.1): tail gap 0.42 / 0.40 / 0.40 / 0.41 → 0.109 per log2(1 + n)
+   TERM_LOG = 0.105   (final.mjs: 0.105)
+2. best watch-only text − card text: tail gap 0.31 / 0.33 / 0.31 / 0.30 → HANDICAP = 0.31   (final.mjs: 0.3)
+3. channel profile − card text: tail gap 0.56 / 0.54 / 0.50 / 0.45 → CH_BIAS = 0.51   (final.mjs: 0.5)
+4. card score of unrelated pairs: p98 2.43  p99 2.78  p99.5 3.16 → tau = p99 = 2.78   (final.mjs: 2.75; name-only topics p99 2.77)
+   transcript score with the same rank among unrelated pairs as tau has among page scores: 2.65 (tau -0.10): the upper anchor for TR_NEUTRAL
+   unrelated pairs per tier: card 1.03% at or above tau, 7.4% inside the band | card+channel 1.12% at or above tau, 7.4% inside the band | watch 1.44% at or above tau, 3.4% inside the band | watch+transcript 1.26% at or above tau, 3.4% inside the band
+   channel band: a card below tau − CH_BAND would need a profile ≥ tau + CH_BAND + CH_BIAS = 4.25 to cross; share of unrelated profiles that high: 0.15%
+5. second opinion on the unlabeled development pairs (videos × typed topics): promoted across tau / demoted across tau
+   TR_NEUTRAL = tau − 0.10: +27 / −45
+   TR_NEUTRAL = tau − 0.20: +28 / −43
+   TR_NEUTRAL = tau − 0.30: +32 / −41
+   TR_NEUTRAL = tau − 0.35: +34 / −36   ← final.mjs
+   TR_NEUTRAL = tau − 0.40: +35 / −36
+   TR_NEUTRAL = tau − 0.50: +41 / −31
+   TR_NEUTRAL = tau − 0.60: +45 / −29
+   TR_NEUTRAL = tau − 0.80: +59 / −26
+reference constants: crowd floor 0.3725 (quantile 0.25 of the crowd of the 123 reference titles)
+
+(Use `node --trace-warnings ...` to show where the warning was created)
+null cohort: 215 unlabeled videos × 300 knowledge-base topic names (seed 99)
+1. terms − name only, first  3 terms (mean 3.0): tail gap 0.22 / 0.21 / 0.20 / 0.23 → 0.108 per log2(1 + n)
+1. terms − name only, first  6 terms (mean 6.0): tail gap 0.31 / 0.30 / 0.30 / 0.32 → 0.110 per log2(1 + n)
+1. terms − name only, first 16 terms (mean 12.1): tail gap 0.42 / 0.41 / 0.43 / 0.45 → 0.115 per log2(1 + n)
+   TERM_LOG = 0.111   (final.mjs: 0.105)
+2. best watch-only text − card text: tail gap 0.31 / 0.36 / 0.33 / 0.31 → HANDICAP = 0.33   (final.mjs: 0.3)
+3. channel profile − card text: tail gap 0.53 / 0.48 / 0.38 / 0.33 → CH_BIAS = 0.43   (final.mjs: 0.5)
+4. card score of unrelated pairs: p98 2.42  p99 2.80  p99.5 3.16 → tau = p99 = 2.80   (final.mjs: 2.75; name-only topics p99 2.75)
+   transcript score with the same rank among unrelated pairs as tau has among page scores: 2.57 (tau -0.18): the upper anchor for TR_NEUTRAL
+   unrelated pairs per tier: card 1.09% at or above tau, 7.1% inside the band | card+channel 1.15% at or above tau, 7.1% inside the band | watch 1.51% at or above tau, 3.4% inside the band | watch+transcript 1.26% at or above tau, 3.4% inside the band
+   channel band: a card below tau − CH_BAND would need a profile ≥ tau + CH_BAND + CH_BIAS = 4.25 to cross; share of unrelated profiles that high: 0.17%
+5. second opinion on the unlabeled development pairs (videos × typed topics): promoted across tau / demoted across tau
+   TR_NEUTRAL = tau − 0.10: +27 / −45
+   TR_NEUTRAL = tau − 0.20: +28 / −43
+   TR_NEUTRAL = tau − 0.30: +32 / −41
+   TR_NEUTRAL = tau − 0.35: +34 / −36   ← final.mjs
+   TR_NEUTRAL = tau − 0.40: +35 / −36
+   TR_NEUTRAL = tau − 0.50: +41 / −31
+   TR_NEUTRAL = tau − 0.60: +45 / −29
+   TR_NEUTRAL = tau − 0.80: +59 / −26
+reference constants: crowd floor 0.3725 (quantile 0.25 of the crowd of the 123 reference titles)
+
+(Use `node --trace-warnings ...` to show where the warning was created)
+null cohort: 215 unlabeled videos × 300 knowledge-base topic names (seed 2024)
+1. terms − name only, first  3 terms (mean 3.0): tail gap 0.20 / 0.19 / 0.17 / 0.20 → 0.095 per log2(1 + n)
+1. terms − name only, first  6 terms (mean 6.0): tail gap 0.30 / 0.30 / 0.28 / 0.30 → 0.105 per log2(1 + n)
+1. terms − name only, first 16 terms (mean 12.2): tail gap 0.41 / 0.41 / 0.41 / 0.42 → 0.111 per log2(1 + n)
+   TERM_LOG = 0.104   (final.mjs: 0.105)
+2. best watch-only text − card text: tail gap 0.30 / 0.33 / 0.33 / 0.29 → HANDICAP = 0.31   (final.mjs: 0.3)
+3. channel profile − card text: tail gap 0.55 / 0.50 / 0.49 / 0.49 → CH_BIAS = 0.51   (final.mjs: 0.5)
+4. card score of unrelated pairs: p98 2.47  p99 2.82  p99.5 3.16 → tau = p99 = 2.82   (final.mjs: 2.75; name-only topics p99 2.80)
+   transcript score with the same rank among unrelated pairs as tau has among page scores: 2.62 (tau -0.13): the upper anchor for TR_NEUTRAL
+   unrelated pairs per tier: card 1.13% at or above tau, 7.8% inside the band | card+channel 1.25% at or above tau, 7.8% inside the band | watch 1.56% at or above tau, 3.7% inside the band | watch+transcript 1.35% at or above tau, 3.7% inside the band
+   channel band: a card below tau − CH_BAND would need a profile ≥ tau + CH_BAND + CH_BIAS = 4.25 to cross; share of unrelated profiles that high: 0.19%
+5. second opinion on the unlabeled development pairs (videos × typed topics): promoted across tau / demoted across tau
+   TR_NEUTRAL = tau − 0.10: +27 / −45
+   TR_NEUTRAL = tau − 0.20: +28 / −43
+   TR_NEUTRAL = tau − 0.30: +32 / −41
+   TR_NEUTRAL = tau − 0.35: +34 / −36   ← final.mjs
+   TR_NEUTRAL = tau − 0.40: +35 / −36
+   TR_NEUTRAL = tau − 0.50: +41 / −31
+   TR_NEUTRAL = tau − 0.60: +45 / −29
+   TR_NEUTRAL = tau − 0.80: +59 / −26
+reference constants: crowd floor 0.3725 (quantile 0.25 of the crowd of the 123 reference titles)
+

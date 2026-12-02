@@ -1,0 +1,302 @@
+[
+  {
+    "name": "learn English",
+    "aliases": ["English lessons", "ESL", "English as a second language", "learning English", "EFL", "improve my English"],
+    "terms": ["ESL listening practice", "English conversation practice", "speak English fluently", "daily English phrases", "think in English", "shadowing English", "British vs American English", "BBC Learning English", "engVid", "English with Lucy", "English small talk", "learn English with movies"],
+    "examples": ["Slow English listening practice: a day at the airport (A2)", "Why you understand English perfectly but freeze when speaking", "British or American: which accent should ESL learners copy?", "Shadow a real coffee shop conversation between two Americans", "How I went from B1 to C1 English in six months", "Sitcom scene breakdown: every phrase Ross and Rachel use", "30 minutes of everyday small talk for ESL learners", "How to stop translating in your head and think like a native"]
+  },
+  {
+    "name": "English grammar",
+    "aliases": ["English grammar lessons", "English grammar rules", "grammar in English", "ESL grammar", "grammar lessons"],
+    "terms": ["present perfect", "past simple vs continuous", "English conditionals", "articles a an the", "reported speech", "passive voice", "modal verbs", "prepositions in on at", "relative clauses", "gerunds and infinitives", "subject verb agreement", "English tenses"],
+    "examples": ["Present perfect or past simple? The rule nobody taught you", "All 12 tenses in one lesson with a timeline chart", "A, an, the or nothing: articles finally make sense", "Zero, first, second and third conditionals with a quiz", "In, on, at: the preposition mistake almost everyone makes", "Who vs whom, and when it actually matters", "Can you pass this B2 passive voice test?", "Reported speech: say, tell and the backshift of tenses"]
+  },
+  {
+    "name": "English pronunciation",
+    "aliases": ["pronunciation in English", "English accent training", "accent reduction", "how to pronounce English words", "English pronunciation practice"],
+    "terms": ["American accent training", "English IPA sounds", "schwa sound", "minimal pairs", "word stress", "connected speech", "TH sound", "English intonation", "flap T", "Received Pronunciation", "English vowel sounds", "Rachel's English"],
+    "examples": ["The schwa: the most common sound you were never taught", "Ship or sheep? Minimal pairs drill for the short and long i", "How Americans really say \"water\", \"better\" and \"city\"", "Fix your TH sound in 8 minutes", "Why native speakers sound so fast: connected speech", "Word stress mistakes that make you hard to understand", "I trained a modern RP accent for 30 days, here is the result", "Right or light? An R and L drill for Japanese and Korean speakers"]
+  },
+  {
+    "name": "English vocabulary",
+    "aliases": ["English vocabulary lessons", "vocabulary building", "English words", "vocab", "expand your vocabulary"],
+    "terms": ["phrasal verbs", "English idioms", "English collocations", "advanced English vocabulary", "C1 vocabulary", "synonyms for very", "commonly confused words", "word of the day", "English slang words", "academic word list", "affect vs effect", "vocabulary quiz"],
+    "examples": ["50 phrasal verbs native speakers use every day", "Stop saying \"very\": use these advanced words instead", "10 idioms that will make you sound like a native speaker", "Make or do? Collocations you keep getting wrong", "Can you define these 25 C2 words? Most people score under 10", "Affect vs effect, lie vs lay: confusing pairs sorted out", "30 adjectives for describing personality (beyond nice and kind)", "How I memorize 20 new words a day and actually keep them"]
+  },
+  {
+    "name": "business English",
+    "aliases": ["English for business", "professional English", "English for work", "workplace English", "corporate English"],
+    "terms": ["professional email phrases", "English for meetings", "job interview English", "English for presentations", "negotiation phrases", "office small talk", "conference call English", "corporate jargon", "business idioms", "formal vs informal English", "English for customer service"],
+    "examples": ["Stop writing \"I hope this email finds you well\"", "40 phrases for leading a meeting with confidence", "Tell me about yourself: a model answer for non-native speakers", "How to disagree politely with your boss in English", "Corporate jargon decoded: circle back, bandwidth, low-hanging fruit", "Conference call survival kit: what to say when you get lost", "Presenting slides to clients: openings, transitions, closings", "Formal or too formal? Tone mistakes in work emails"]
+  },
+  {
+    "name": "learn Spanish",
+    "aliases": ["Spanish lessons", "learning Spanish", "Spanish for beginners", "speak Spanish", "Spanish language", "aprender espanol"],
+    "terms": ["Spanish verb conjugation", "ser vs estar", "Spanish subjunctive", "por vs para", "preterite vs imperfect", "Latin American Spanish", "Castilian Spanish", "Spanish listening practice", "Mexican slang", "Spanish rolled R", "Dreaming Spanish", "Spanish comprehensible input"],
+    "examples": ["Ser vs estar: stop guessing with this one trick", "The Spanish subjunctive is not as scary as your teacher made it", "Slow conversation about my weekend in Mexico City (A1)", "Por or para? 20 sentences to test yourself", "Why you can't roll the RR in perro (and how to fix it)", "Preterite vs imperfect told through one short story", "25 Mexican slang words you won't find in a textbook", "1,000 hours of Dreaming Spanish input: my honest results"]
+  },
+  {
+    "name": "learn French",
+    "aliases": ["French lessons", "learning French", "French for beginners", "speak French", "French language"],
+    "terms": ["French verb conjugation", "passe compose", "French nasal vowels", "French liaison", "French subjunctive", "tu vs vous", "French listening practice", "Quebec French", "French R sound", "French gendered nouns", "verlan slang", "InnerFrench"],
+    "examples": ["Passe compose or imparfait? The difference in 10 minutes", "Why spoken Parisian sounds nothing like your textbook", "The French R: three exercises that actually work", "Slow listening practice: ordering at a boulangerie (A2)", "Tu or vous? How not to offend people in Paris", "20 everyday expressions the French use all the time", "Nasal vowels explained: un, on, an, in", "Le or la? Guess the gender of a noun from its ending"]
+  },
+  {
+    "name": "learn German",
+    "aliases": ["German lessons", "learning German", "German for beginners", "speak German", "German language", "Deutsch lernen"],
+    "terms": ["German cases", "der die das", "accusative and dative", "German word order", "German separable verbs", "German compound words", "Goethe Zertifikat", "Easy German", "German umlauts", "Konjunktiv II", "German listening practice", "Swiss German"],
+    "examples": ["Der, die or das? Patterns that predict the gender", "Accusative vs dative: the four German cases without the pain", "Why the verb goes to the end in a German subordinate clause", "Street interviews in Berlin: what do you do after work?", "Trennbare Verben: separable verbs with 30 examples", "I passed the B1 Goethe exam after 8 months: study plan", "Slow Deutsch story for A2 learners: a trip to Munich", "A, o and u with two dots: umlauts made easy"]
+  },
+  {
+    "name": "learn Italian",
+    "aliases": ["Italian lessons", "learning Italian", "Italian for beginners", "speak Italian", "Italian language"],
+    "terms": ["Italian verb conjugation", "passato prossimo", "Italian hand gestures", "Italian double consonants", "Italian prepositions", "congiuntivo", "Italian listening practice", "essere vs avere", "CILS exam", "Italian definite articles", "Italian dialects", "Easy Italian"],
+    "examples": ["Passato prossimo: when to use essere and when avere", "30 hand gestures every visitor to Rome should know", "Order un caffe like a local: Italian bar phrases and etiquette", "The congiuntivo in 12 minutes, no panic required", "Slow conversation: my family in Naples (A1 listening)", "Pena or penna? Why double consonants change the meaning", "Di, a, da, in, con, su: prepositions sorted out", "Sicilian vs standard Italian: is it even the same language?"]
+  },
+  {
+    "name": "learn Portuguese",
+    "aliases": ["Portuguese lessons", "learning Portuguese", "Portuguese for beginners", "speak Portuguese", "Portuguese language"],
+    "terms": ["Brazilian Portuguese", "European Portuguese", "Portuguese verb conjugation", "Portuguese nasal sounds", "ser vs estar Portuguese", "Brazilian slang", "voce vs tu", "Portuguese listening practice", "Portuguese for Spanish speakers", "CELPE-Bras", "carioca accent"],
+    "examples": ["Brazil vs Portugal: how different do they really sound?", "Nasal sounds like ao and aes: a pronunciation workout", "40 slang words you hear on the streets of Rio", "Voce or tu? It depends where in Brazil you are", "Slow listening: a morning routine in Sao Paulo (A2)", "If you speak Spanish, here is your shortcut to Portuguese", "Why Lisbon locals swallow half their vowels", "Preterito perfeito vs imperfeito told through a short story"]
+  },
+  {
+    "name": "learn Russian",
+    "aliases": ["Russian lessons", "learning Russian", "Russian for beginners", "speak Russian", "Russian language"],
+    "terms": ["Cyrillic alphabet", "Russian cases", "Russian verbs of motion", "Russian verb aspect", "Russian cursive", "soft and hard sign", "Russian pronunciation", "Russian listening practice", "TORFL exam", "Russian stress patterns", "Russian genitive plural"],
+    "examples": ["Read Cyrillic in 20 minutes", "All six Russian cases explained with one simple sentence", "Verbs of motion: idti, khodit and why learners cry", "Russian cursive is unreadable, so let's decode it", "Delat or sdelat? Perfective vs imperfective made simple", "Slow story for beginners: a walk through Saint Petersburg", "Hard and soft consonants: train your ear with the soft sign", "Why the stress jumps in Russian words and how to stop guessing"]
+  },
+  {
+    "name": "learn Ukrainian",
+    "aliases": ["Ukrainian lessons", "learning Ukrainian", "Ukrainian for beginners", "speak Ukrainian", "Ukrainian language"],
+    "terms": ["Ukrainian alphabet", "Ukrainian cases", "Ukrainian vs Russian", "Ukrainian pronunciation", "Ukrainian vocative case", "Ukrainian listening practice", "Ukrainian verb aspect", "surzhyk", "Ukrainian apostrophe rule", "basic Ukrainian phrases", "Ukrainian noun genders"],
+    "examples": ["Read the Ukrainian alphabet in 25 minutes", "How different is it from Russian, really? A Kyiv native compares", "Seven cases, starting with the one you use to call a friend", "Slow story for beginners: a morning in Lviv (A1)", "Surzhyk: the mixed speech you hear in eastern villages", "50 phrases to welcome and help newly arrived refugees", "Soft consonants and the apostrophe: a pronunciation workout", "Ordering coffee and borscht in Kyiv: restaurant phrases"]
+  },
+  {
+    "name": "learn Chinese",
+    "aliases": ["learn Mandarin", "learn Mandarin Chinese", "Mandarin lessons", "Chinese lessons", "Chinese for beginners", "putonghua"],
+    "terms": ["Mandarin tones", "pinyin", "Chinese characters", "hanzi radicals", "Chinese measure words", "Chinese stroke order", "Mandarin tone pairs", "Chinese listening practice", "simplified vs traditional Chinese", "chengyu idioms", "Taiwanese Mandarin", "Pleco"],
+    "examples": ["The four tones: a drill that finally fixes your third tone", "Pinyin in 15 minutes: every initial and final", "How I memorize 20 hanzi a day without forgetting them", "Slow conversation: ordering hot pot in Chengdu (HSK 2)", "Measure words you actually need (not just ge)", "Simplified or traditional: which should you study first?", "100 radicals that unlock thousands of characters", "Why Beijing locals add an R to everything"]
+  },
+  {
+    "name": "learn Cantonese",
+    "aliases": ["Cantonese lessons", "learning Cantonese", "Cantonese for beginners", "speak Cantonese", "Cantonese language", "Guangdonghua"],
+    "terms": ["Cantonese tones", "jyutping", "Hong Kong slang", "Cantonese sentence particles", "Cantonese vs Mandarin", "written Cantonese", "Cantonese listening practice", "yum cha phrases", "Cantonese for Mandarin speakers", "colloquial Cantonese", "Guangzhou Cantonese"],
+    "examples": ["Six tones or nine? The Cantonese tone system made simple", "Jyutping crash course for total beginners", "Order dim sum like a Hong Kong local", "Sentence-final particles: laa, lo, wo, ge explained", "Can a Mandarin speaker understand Hong Kong TV?", "20 slang phrases you only hear in Hong Kong", "Slow listening practice: taking the MTR to Mong Kok", "Why Hong Kongers write one way and speak another"]
+  },
+  {
+    "name": "learn Japanese",
+    "aliases": ["Japanese lessons", "learning Japanese", "Japanese for beginners", "speak Japanese", "Japanese language", "nihongo"],
+    "terms": ["hiragana and katakana", "kanji", "Japanese particles", "keigo", "Japanese pitch accent", "Genki textbook", "wa vs ga", "te form", "Japanese listening practice", "WaniKani", "learn Japanese with anime", "AJATT immersion"],
+    "examples": ["Hiragana in one hour with mnemonics", "Wa vs ga: the explanation that finally clicked for me", "How I learned 2,000 kanji in a year (and what I regret)", "Te form song: conjugate any verb in seconds", "Pitch accent: does it matter or is it overhyped?", "Slow conversation at a Tokyo convenience store (N5)", "Keigo for your first job interview in Japan", "Sentence mining from anime: my full Anki workflow"]
+  },
+  {
+    "name": "learn Korean",
+    "aliases": ["Korean lessons", "learning Korean", "Korean for beginners", "speak Korean", "Korean language", "hangugeo"],
+    "terms": ["hangul", "Korean particles", "Korean honorifics", "batchim", "Korean verb endings", "TTMIK", "banmal vs jondaemal", "Korean listening practice", "Sino-Korean numbers", "Korean sound change rules", "learn Korean with K-dramas", "Konglish"],
+    "examples": ["Read hangul in 30 minutes", "Batchim rules: why it is not pronounced how it is written", "Banmal or jondaemal? Politeness levels made simple", "Hana, dul, set or il, i, sam? Two number systems sorted out", "Phrases you keep hearing in K-dramas, finally explained", "Eun/neun vs i/ga: the particle question that never dies", "Slow listening: ordering at a cafe in Seoul (beginner)", "Konglish words that sound English but mean something else"]
+  },
+  {
+    "name": "learn Arabic",
+    "aliases": ["Arabic lessons", "learning Arabic", "Arabic for beginners", "speak Arabic", "Arabic language"],
+    "terms": ["Arabic alphabet", "Modern Standard Arabic", "Egyptian Arabic", "Levantine Arabic", "Arabic root system", "harakat", "Arabic letter forms", "Quranic Arabic", "ayn and ghayn", "Arabic verb forms", "sun and moon letters", "Gulf Arabic"],
+    "examples": ["All 28 Arabic letters and how they change shape in a word", "MSA or a dialect? What to study first", "The three-letter root system is a cheat code", "Egyptian vs Levantine: the same sentence, two dialects", "How to pronounce ayn, ha and qaf without hurting yourself", "Reading without harakat: how native readers do it", "Slow listening for beginners: at the market in Amman", "Sun and moon letters in five minutes"]
+  },
+  {
+    "name": "learn Hindi",
+    "aliases": ["Hindi lessons", "learning Hindi", "Hindi for beginners", "speak Hindi", "Hindi language"],
+    "terms": ["Devanagari script", "Hindi postpositions", "Hindi verb conjugation", "Hindi aspirated consonants", "Hindi retroflex sounds", "Hindi vs Urdu", "Hindi gender rules", "Hindi listening practice", "Hindi through Bollywood", "Hinglish", "Hindi matras"],
+    "examples": ["Read Devanagari in one sitting: vowels and matras", "Aspirated vs unaspirated: ka and kha, ta and tha", "Postpositions: ka, ke, ki, ko, se, mein, par", "Are Hindi and Urdu actually the same language?", "Pick up 30 phrases from classic Bollywood scenes", "Ladka, ladki: why every Hindi noun has a gender", "Slow conversation: taking an auto rickshaw in Delhi", "Retroflex ta and da: sounds your tongue has never made before"]
+  },
+  {
+    "name": "learn Turkish",
+    "aliases": ["Turkish lessons", "learning Turkish", "Turkish for beginners", "speak Turkish", "Turkish language"],
+    "terms": ["Turkish vowel harmony", "Turkish suffixes", "Turkish agglutination", "Turkish case endings", "Turkish word order", "Turkish verb tenses", "Turkish listening practice", "Istanbul Turkish", "Turkish soft g", "Turkish through dizi", "Turkish buffer letters"],
+    "examples": ["Vowel harmony: one rule that controls every Turkish suffix", "Evlerinizdeyiz: how one word can be an entire sentence", "The -mis tense: gossip, surprise and hearsay", "Phrases from your favorite dizi series, broken down", "Soft g and dotless i: sounds that trip up beginners", "Slow listening: breakfast in Istanbul (A1)", "Six Turkish case endings with a simple cheat sheet", "Why the Turkish verb always waits until the end"]
+  },
+  {
+    "name": "learn Dutch",
+    "aliases": ["Dutch lessons", "learning Dutch", "Dutch for beginners", "speak Dutch", "Dutch language", "Nederlands leren"],
+    "terms": ["de and het", "Dutch word order", "Dutch G sound", "inburgering exam", "Dutch diphthongs", "Flemish vs Dutch", "Dutch separable verbs", "Dutch listening practice", "NT2 exam", "er in Dutch", "ui and ij sounds"],
+    "examples": ["De or het? Rules that work most of the time", "The harsh Dutch G: how to make it without coughing", "Preparing for the inburgering exam: what to expect", "Ui, ij, eu: three sounds that do not exist in English", "Why Amsterdam locals answer you in English (and what to do)", "Flemish vs Netherlands speech: spot the differences", "The tiny word \"er\" and its four different jobs", "Slow conversation: at the supermarket in Utrecht (A2)"]
+  },
+  {
+    "name": "learn Swedish",
+    "aliases": ["Swedish lessons", "learning Swedish", "Swedish for beginners", "speak Swedish", "Swedish language"],
+    "terms": ["en and ett", "Swedish pitch accent", "Swedish sj sound", "Swedish V2 word order", "SFI course", "Swedish vowels", "Swedish definite suffix", "Swedish listening practice", "fika vocabulary", "Rivstart textbook", "Swedish verb groups"],
+    "examples": ["En or ett? How to stop memorizing every noun", "The Swedish sj sound: seven sick nurses tongue twister", "Anden or anden? The two Swedish tone accents", "Fika phrases for your first week in Stockholm", "Nine Swedish vowels, long and short: a pronunciation workout", "Lagom, mysig, orka: words with no English translation", "Easy listening for SFI students: my weekend in Gothenburg", "The verb is always second: V2 word order made simple"]
+  },
+  {
+    "name": "learn Norwegian",
+    "aliases": ["Norwegian lessons", "learning Norwegian", "Norwegian for beginners", "speak Norwegian", "Norwegian language", "norsk"],
+    "terms": ["Bokmal", "Nynorsk", "Norwegian pitch accent", "Norwegian dialects", "en ei et", "Norwegian word order", "Norskprove", "Norwegian listening practice", "Norwegian pronunciation", "kj and skj sounds", "Norwegian verb tenses", "Oslo dialect"],
+    "examples": ["Bokmal or Nynorsk: which one should a beginner pick?", "Why nobody in Bergen talks like your textbook", "En, ei, et: the three genders in ten minutes", "Kj, skj and the sounds English speakers always mix up", "Slow conversation: a cabin weekend in the mountains (A2)", "Passing the B1 Norskprove: what the oral part is really like", "25 everyday phrases for your first week in Oslo", "Bonder or bonner? The tone that separates farmers from beans"]
+  },
+  {
+    "name": "learn Polish",
+    "aliases": ["Polish lessons", "learning Polish", "Polish for beginners", "speak Polish", "Polish language"],
+    "terms": ["Polish cases", "Polish consonant clusters", "sz cz rz", "Polish verb aspect", "Polish nasal vowels", "Polish noun genders", "Polish tongue twisters", "Polish listening practice", "Polish instrumental case", "Polish diminutives", "Polish alphabet"],
+    "examples": ["Seven Polish cases without tears: start with these two", "Sz, cz, rz, dz: pronounce the scariest letter combos", "W Szczebrzeszynie: the beetle tongue twister, slowly", "Robic or zrobic? Perfective and imperfective verbs sorted out", "Read the Polish alphabet: every letter with a tail or a dot", "Slow conversation: buying train tickets in Krakow (A1)", "Kawa, kawka, kaweczka: why everything gets a diminutive", "Is Polish really the hardest language in Europe?"]
+  },
+  {
+    "name": "learn Greek",
+    "aliases": ["Greek lessons", "learning Greek", "Greek for beginners", "speak Greek", "Greek language"],
+    "terms": ["Greek alphabet", "Modern Greek", "Koine Greek", "Ancient Greek", "Greek verb conjugation", "Greek accent marks", "Greek articles", "Greek listening practice", "Attic Greek", "Greek digraphs", "taverna phrases"],
+    "examples": ["Read the alphabet from alpha to omega in 15 minutes", "Modern vs ancient Greek pronunciation: how different are they?", "Taverna phrases for your island holiday", "Iota, eta, upsilon: five spellings that all sound like \"ee\"", "Koine for beginners: reading the first lines of John", "Slow conversation in Athens: asking for directions (A1)", "O, i, to: the articles and their cases", "Attic first lesson: the present tense of luo"]
+  },
+  {
+    "name": "learn Hebrew",
+    "aliases": ["Hebrew lessons", "learning Hebrew", "Hebrew for beginners", "speak Hebrew", "Hebrew language", "ivrit"],
+    "terms": ["Hebrew alphabet", "aleph bet", "nikkud", "binyanim", "Hebrew root system", "Biblical Hebrew", "Modern Hebrew", "ulpan", "Hebrew cursive", "Hebrew listening practice", "sofit final letters"],
+    "examples": ["The aleph bet in 20 minutes, with the final forms", "Reading without nikkud: how do Israelis do it?", "Seven binyanim, one root: the verb system unlocked", "Biblical vs modern: can today's speakers read the Torah?", "Handwritten cursive looks nothing like print, so let's fix it", "Street interviews in Tel Aviv: what makes you happy?", "My first month in ulpan: what I wish I had known", "Chet, resh and ayin: sounds English does not have"]
+  },
+  {
+    "name": "learn Vietnamese",
+    "aliases": ["Vietnamese lessons", "learning Vietnamese", "Vietnamese for beginners", "speak Vietnamese", "Vietnamese language", "tieng Viet"],
+    "terms": ["Vietnamese tones", "Vietnamese diacritics", "Northern vs Southern Vietnamese", "Vietnamese pronouns", "Vietnamese alphabet", "Vietnamese classifiers", "Vietnamese listening practice", "Saigon accent", "Hanoi accent", "Vietnamese final consonants", "Vietnamese kinship terms"],
+    "examples": ["Six Vietnamese tones on one syllable: ma, ma, ma, ma, ma, ma", "Hanoi or Saigon accent: which should you study?", "Why Vietnamese has no simple word for \"you\"", "Hooks, hats and dots: the marks in chu Quoc ngu decoded", "Order pho and banh mi without pointing at the menu", "Slow listening: a morning at a Saigon coffee stall", "Anh, chi, em: kinship pronouns for every situation", "Final -c, -t, -p: the ending sounds foreigners never hear"]
+  },
+  {
+    "name": "learn Thai",
+    "aliases": ["Thai lessons", "learning Thai", "Thai for beginners", "speak Thai", "Thai language", "phasa Thai"],
+    "terms": ["Thai tones", "Thai script", "Thai consonant classes", "krap and ka", "Thai tone rules", "Thai vowels", "Thai classifiers", "Thai listening practice", "Isaan dialect", "Thai polite particles", "Thai romanization"],
+    "examples": ["Five tones: mai, mai, mai, mai, mai in one sentence", "Read Thai script: 44 consonants with memory tricks", "Krap or ka? Polite particles and when to drop them", "High, mid and low class consonants: tone rules simplified", "Street food phrases for your first night in Bangkok", "Why romanized spelling will ruin your Thai pronunciation", "Slow conversation: bargaining at Chatuchak market", "Khao or khaao? Long and short vowels that change the word"]
+  },
+  {
+    "name": "learn Indonesian",
+    "aliases": ["Indonesian lessons", "Bahasa Indonesia", "learning Indonesian", "speak Indonesian", "learn Bahasa", "Indonesian language"],
+    "terms": ["Indonesian prefixes", "me- and ber- verbs", "Indonesian vs Malay", "Jakarta slang", "bahasa gaul", "aku vs saya", "Indonesian listening practice", "Indonesian word order", "informal Indonesian", "Indonesian reduplication", "Bali travel phrases"],
+    "examples": ["No tenses, no genders, no cases: is Indonesian Asia's easiest?", "Me-, ber-, di-, ter-: the prefix system in one lesson", "Bali survival phrases beyond \"terima kasih\"", "Textbook vs street: how Jakarta locals really talk", "Aku, saya, gue: which \"I\" should you use and when?", "Orang-orang, anak-anak: how doubling a word makes a plural", "Slow listening: ordering nasi goreng at a warung", "30 bahasa gaul words your teacher will not tell you"]
+  },
+  {
+    "name": "learn Tagalog",
+    "aliases": ["learn Filipino", "Tagalog lessons", "learning Tagalog", "Tagalog for beginners", "speak Tagalog", "Filipino language"],
+    "terms": ["Tagalog verb focus", "mag- and um- verbs", "Taglish", "po and opo", "ang ng sa markers", "Tagalog linkers", "Tagalog pronouns", "Filipino slang", "Tagalog listening practice", "Tagalog sentence structure", "Tagalog vs Filipino", "Tagalog enclitic particles"],
+    "examples": ["Mag-, um-, -in: verb focus without the confusion", "Po and opo: sounding respectful to your in-laws", "Ang, ng, sa: three little markers that run every sentence", "Taglish: why Manila locals mix two tongues mid-sentence", "30 phrases to surprise your Filipino partner's family", "Slow conversation: riding a jeepney in Quezon City", "Is Filipino the same as Tagalog? A short history", "Na, pa, ba, naman: tiny particles with big meanings"]
+  },
+  {
+    "name": "learn Latin",
+    "aliases": ["Latin language", "Latin lessons", "Classical Latin", "lingua Latina", "study Latin"],
+    "terms": ["Latin declensions", "Lingua Latina Orberg", "Classical Latin pronunciation", "Ecclesiastical Latin", "Latin verb conjugation", "ablative absolute", "Wheelock's Latin", "De Bello Gallico", "reading Cicero in Latin", "Vulgar Latin", "spoken Latin", "ScorpioMartianus"],
+    "examples": ["Five declensions and a chant to remember them", "How did the Romans actually pronounce Caesar?", "Reading the Gallic War, book one, line by line", "Classical vs Ecclesiastical pronunciation side by side", "The ablative absolute without the headache", "I studied with Familia Romana for a year: was it worth it?", "Amo, amas, amat: all four conjugations in the present tense", "Carpe diem, et cetera: famous mottos you translate wrong"]
+  },
+  {
+    "name": "IELTS",
+    "aliases": ["IELTS preparation", "IELTS exam", "IELTS prep", "IELTS test", "International English Language Testing System"],
+    "terms": ["IELTS writing task 2", "IELTS speaking part 2", "band 9 sample answer", "IELTS listening test", "true false not given", "IELTS cue card", "IELTS academic vs general", "IELTS band descriptors", "IELTS task 1 graph", "IELTS mock test", "lexical resource"],
+    "examples": ["Band 9 essay structure for opinion questions", "Speaking part 2 cue card: describe a place you visited", "True, false or not given? Stop losing marks here", "IELTS listening mock test with answers (40 questions)", "How I jumped from band 6.5 to 8 in three weeks", "Describing a line graph: academic task 1 vocabulary you need", "Examiner reveals the mistakes that cap you at band 6", "Academic or general training: which module should you sit?"]
+  },
+  {
+    "name": "TOEFL",
+    "aliases": ["TOEFL preparation", "TOEFL iBT", "TOEFL exam", "TOEFL prep", "TOEFL test"],
+    "terms": ["TOEFL speaking templates", "TOEFL integrated writing", "TOEFL reading section", "TOEFL listening lectures", "TOEFL academic discussion", "ETS official guide", "TOEFL score 100", "TOEFL independent speaking", "TOEFL home edition", "TOEFL practice test", "TOEFL note taking"],
+    "examples": ["TOEFL speaking templates for all four tasks (score 26+)", "The academic discussion writing task: a sample high scorer", "Note-taking for campus conversations and lectures (iBT listening)", "ETS reading passages: finish with five minutes to spare", "I scored 114 on the iBT: my four-week study plan", "TOEFL home edition vs test center: what is different?", "Integrated writing: summarize the lecture step by step", "Full iBT practice test with timer and answer key"]
+  },
+  {
+    "name": "Cambridge English exams",
+    "aliases": ["Cambridge exams", "Cambridge English tests", "Cambridge exam preparation", "Cambridge English qualifications"],
+    "terms": ["B2 First FCE", "C1 Advanced CAE", "C2 Proficiency CPE", "B1 Preliminary PET", "Use of English", "key word transformations", "open cloze", "word formation exercise", "multiple-choice cloze", "FCE speaking test", "CAE writing essay", "Cambridge speaking part 2"],
+    "examples": ["Key word transformations: 20 that come up again and again", "B2 First speaking test: two candidates, full exam with scores", "Use of English part 1: multiple-choice cloze tricks", "How to write a C1 Advanced essay that scores 5 in every band", "FCE or CAE: which certificate do you actually need?", "Open cloze practice: can you fill all eight gaps?", "I passed C2 Proficiency with a grade A: my preparation", "Word formation: prefixes and suffixes the examiners love"]
+  },
+  {
+    "name": "HSK",
+    "aliases": ["HSK exam", "HSK preparation", "HSK test", "Chinese proficiency test", "Hanyu Shuiping Kaoshi"],
+    "terms": ["HSK 1 vocabulary", "HSK 4 listening", "HSK 5 reading", "HSK 6", "new HSK 3.0", "HSK standard course", "HSK mock exam", "HSKK speaking test", "HSK word list", "HSK grammar points", "HSK writing section"],
+    "examples": ["All 150 level 1 words with pinyin and example sentences", "HSK 4 listening mock exam with transcript", "The new 3.0 standard: nine levels and 11,000 words?", "Level 5 reading: finish the Chinese passages before time runs out", "From zero to level 4 Mandarin in one year: my exact schedule", "HSKK intermediate speaking test: a full sample answer", "Standard Course book 3 grammar to know before exam day", "Is level 6 actually fluent Chinese? An honest answer"]
+  },
+  {
+    "name": "JLPT",
+    "aliases": ["JLPT exam", "JLPT preparation", "Japanese Language Proficiency Test", "JLPT prep", "nihongo noryoku shiken"],
+    "terms": ["JLPT N5", "JLPT N4", "JLPT N3", "JLPT N2", "JLPT N1", "JLPT N2 grammar", "choukai listening", "dokkai reading", "Shin Kanzen Master", "N5 kanji list", "Sou Matome", "JLPT mock test"],
+    "examples": ["N5 kanji: all 100 with readings and example words", "N3 choukai listening practice with answers", "How I passed N2 in 18 months of self study", "N1 dokkai reading: speed strategies that saved me", "Shin Kanzen Master or Sou Matome: which books to buy?", "N4 grammar in two hours: every point reviewed", "December JLPT countdown: a 30-day revision plan", "Is N1 enough to work in a Tokyo office?"]
+  },
+  {
+    "name": "TOPIK",
+    "aliases": ["TOPIK exam", "TOPIK preparation", "Test of Proficiency in Korean", "TOPIK test", "Korean proficiency test"],
+    "terms": ["TOPIK I", "TOPIK II", "TOPIK level 3", "TOPIK level 6", "TOPIK writing question 54", "TOPIK reading section", "TOPIK listening practice", "TOPIK essay template", "TOPIK vocabulary list", "TOPIK mock test", "TOPIK IBT", "TOPIK past papers"],
+    "examples": ["TOPIK II writing question 54: a 700-character essay template", "How I passed level 4 Korean while working full time", "Level II reading in Korean: 50 questions, 70 minutes, my plan", "All 800 beginner words for level I with hangul and audio", "Sseugi 51 and 52: fill-in patterns that repeat every exam", "TOPIK past paper walkthrough: listening section with script", "Paper test or IBT in Seoul: which format is easier?", "From level 2 to level 5 in ten months: my Korean study routine"]
+  },
+  {
+    "name": "DELE",
+    "aliases": ["DELE exam", "DELE preparation", "DELE test", "DELE Spanish exam", "Diploma de Espanol"],
+    "terms": ["DELE B2", "DELE A2", "DELE C1", "Instituto Cervantes", "expresion oral", "comprension auditiva", "expresion escrita", "DELE oral exam", "SIELE", "DELE model exam", "Spanish citizenship exam"],
+    "examples": ["B2 oral exam in Spanish: a full simulated interview with feedback", "A2 for Spanish citizenship: what the test looks like", "How to write the formal letter in expresion escrita", "DELE C1 listening: a model exam with answers", "SIELE or the Cervantes diploma: which certificate to pick?", "I passed B2 at the Instituto Cervantes first try: my study plan", "Describing the photo in the DELE A2 oral: phrases examiners like", "Subjunctive mistakes that sink candidates in the C1 oral"]
+  },
+  {
+    "name": "DELF",
+    "aliases": ["DELF exam", "DELF DALF", "DELF preparation", "DELF test", "French proficiency exam"],
+    "terms": ["DELF B2", "DELF B1", "DELF A2", "DALF C1", "production orale", "production ecrite", "comprehension orale", "DELF oral exam", "DELF sample papers", "France Education International", "TCF Canada"],
+    "examples": ["B2 production orale: a full mock exam with examiner feedback", "How to structure the argumentative essay in production ecrite", "DELF B1 listening: three sample recordings with answers", "A2 role play in French: buying a train ticket with the examiner", "I passed DALF C1 after two years: books, tutors and mistakes", "Connecteurs logiques that lift your written score in French", "TCF Canada or the diploma: which French test for immigration?", "Monologue suivi: defend an opinion for three minutes in French"]
+  },
+  {
+    "name": "linguistics",
+    "aliases": ["linguistics explained", "language science", "study of language", "linguistics lectures"],
+    "terms": ["phonetics and phonology", "morphology and syntax", "syntax trees", "generative grammar", "universal grammar", "Proto-Indo-European", "language families", "historical linguistics", "sociolinguistics", "Sapir-Whorf hypothesis", "Great Vowel Shift", "pidgins and creoles"],
+    "examples": ["Why do all languages have nouns and verbs?", "Proto-Indo-European: reconstructing a lost mother tongue", "Does the language you speak change how you think?", "The Great Vowel Shift and why spelling is a mess", "Chomsky's universal grammar in 12 minutes", "How do new languages get born? Creoles and pidgins", "Ergativity: the grammar feature that breaks your brain", "Drawing syntax trees: an introduction for first-year students"]
+  },
+  {
+    "name": "etymology",
+    "aliases": ["word origins", "history of words", "origin of words", "word histories"],
+    "terms": ["origin of the word", "etymonline", "Latin and Greek roots", "Norman French loanwords", "cognates", "false cognates", "folk etymology", "Old Norse borrowings", "semantic shift", "Oxford English Dictionary", "etymological doublets", "eponyms"],
+    "examples": ["Why \"salary\" comes from salt (and what is actually a myth)", "Words you did not know came from Old Norse", "The surprisingly dark history of the word \"nice\"", "Where do the names of the months come from?", "Cow vs beef: how the Norman conquest split the dictionary", "12 everyday words that are secretly named after people", "False friends: cognates that fool every learner", "How \"awful\" went from wonderful to terrible"]
+  },
+  {
+    "name": "accents and dialects",
+    "aliases": ["accents", "dialects", "regional accents", "English accents", "accents of English"],
+    "terms": ["Cockney", "Scouse", "Geordie", "Southern American accent", "Australian accent", "Scottish accent", "Irish accent", "dialect coach", "accent tour", "Appalachian English", "African American English", "accent breakdown"],
+    "examples": ["A tour of 20 British accents from Cornwall to Glasgow", "Dialect coach breaks down actors doing Boston and Southern", "Why do Australians and New Zealanders sound different?", "Cockney rhyming slang: apples and pears, dog and bone", "The Appalachian dialect that preserves older speech", "Can you tell Scouse from Geordie? Take the quiz", "Where did the American accent come from?", "How to do a convincing Irish lilt for a role"]
+  },
+  {
+    "name": "ancient languages",
+    "aliases": ["dead languages", "extinct languages", "old languages", "historical languages", "ancient tongues"],
+    "terms": ["Old English", "Old Norse", "Sanskrit", "Sumerian", "Akkadian", "Middle Egyptian", "Proto-Germanic", "Gothic language", "Hittite", "Beowulf in Old English", "reconstructed pronunciation", "Middle English"],
+    "examples": ["What did Old English sound like? Beowulf read aloud", "Can modern Icelanders read an Old Norse saga?", "Sanskrit for beginners: your first sutra, word by word", "The oldest written joke: reading Sumerian with a scholar", "Speaking Akkadian for the first time in 2,000 years", "Chaucer's Middle English in its original pronunciation", "Why did Gothic vanish? The lost tongue of the Goths", "Could you talk to a medieval peasant? A time traveler's guide"]
+  },
+  {
+    "name": "language learning",
+    "aliases": ["language learning tips", "how to learn a language", "language learning methods", "language acquisition", "learning languages", "second language acquisition"],
+    "terms": ["comprehensible input", "spaced repetition", "Anki flashcards", "Stephen Krashen", "language immersion", "shadowing technique", "extensive reading", "language exchange partner", "CEFR levels", "sentence mining", "intermediate plateau", "Refold method"],
+    "examples": ["Comprehensible input: why I stopped studying grammar", "Graded readers: the laziest way to grow your vocabulary", "How to escape the intermediate plateau", "My Anki settings for remembering vocabulary forever", "Krashen was right: what the research on acquisition says", "The shadowing technique, step by step", "A1 to C2: what each level really feels like", "How to build an immersion routine without moving abroad"]
+  },
+  {
+    "name": "language learning apps",
+    "aliases": ["language apps", "apps to learn languages", "language learning software", "language app reviews"],
+    "terms": ["Duolingo", "Babbel", "Rosetta Stone", "Pimsleur", "Busuu", "Memrise", "Duolingo streak", "Duolingo owl", "LingQ", "italki tutors", "HelloTalk", "Lingoda sprint"],
+    "examples": ["Is a 1,000-day Duolingo streak worth anything?", "Babbel vs Pimsleur vs Rosetta Stone: I paid for all three", "I finished the entire Spanish tree: can I hold a conversation?", "Why the green owl guilt-trips you (and why it works)", "Busuu honest review after 90 days, not sponsored", "Stop paying for subscriptions: free tools that teach more", "LingQ or Memrise for vocabulary? A side-by-side test", "I took 30 italki lessons in 30 days: was it worth the money?"]
+  },
+  {
+    "name": "polyglots",
+    "aliases": ["polyglot", "hyperpolyglot", "multilingual people", "polyglot videos", "speaking many languages"],
+    "terms": ["polyglot shocks locals", "speaking 10 languages", "surprising native speakers", "Xiaomanyc", "Steve Kaufmann", "Luca Lampariello", "Polyglot Gathering", "Wouter Corduwener", "Benny Lewis", "white guy speaks Chinese", "fake polyglot", "language challenge"],
+    "examples": ["Clueless tourist suddenly orders in perfect Mandarin", "I spoke their rare dialect and the whole market froze", "One man, 12 tongues: switching every 30 seconds", "Are YouTube polyglots faking it? An honest investigation", "They were talking about me, then I answered back", "How a 78-year-old who speaks 20 languages still studies daily", "Video chat strangers stunned when I switch to their mother tongue", "I tried to reach conversational level in 7 days"]
+  },
+  {
+    "name": "language comparisons",
+    "aliases": ["language comparison videos", "languages compared", "comparing languages", "language differences"],
+    "terms": ["mutual intelligibility", "word differences by country", "one word many languages", "Romance languages compared", "Slavic languages compared", "Germanic languages compared", "Ecolinguist", "World Friends", "Langfocus", "hardest languages ranked", "language tier list", "similarities between languages"],
+    "examples": ["American, British and Australian say the same 20 words", "Can Spanish, Italian and Portuguese speakers follow each other?", "\"Butterfly\" in 30 countries, and then there is German", "Ranking the hardest tongues for English speakers (tier list)", "Polish vs Czech vs Ukrainian: how much is shared?", "Six Europeans react to how each other count to ten", "Which one sounds the most beautiful? Strangers vote", "Hindi and Persian speakers discover the words they share"]
+  },
+  {
+    "name": "sign language",
+    "aliases": ["ASL", "American Sign Language", "learn sign language", "learn ASL", "sign language lessons"],
+    "terms": ["ASL alphabet", "fingerspelling", "British Sign Language", "Deaf culture", "ASL interpreter", "basic ASL signs", "Deaf community", "ASL grammar", "baby sign language", "facial expressions in ASL", "CODA", "Bill Vicars"],
+    "examples": ["Fingerspelling the alphabet: slow, then at real speed", "100 basic signs every beginner should know", "Why facial expressions are grammar, not decoration", "A Deaf creator answers the questions hearing people ask", "ASL vs BSL: two completely different systems", "How concert interpreters perform rap lyrics", "First signs to teach your baby: milk, more, all done", "Growing up CODA: life between two worlds"]
+  },
+  {
+    "name": "translation",
+    "aliases": ["translating", "translation and interpreting", "translators and interpreters", "interpreting"],
+    "terms": ["simultaneous interpreting", "conference interpreter", "literary translation", "machine translation", "Google Translate fails", "untranslatable words", "subtitling", "game localization", "CAT tools", "DeepL", "freelance translator", "consecutive interpreting"],
+    "examples": ["How UN interpreters listen and speak at the same time", "A day in the life of a freelance translator", "15 untranslatable words English badly needs", "Will machine translation replace human linguists?", "Why anime subtitles and dubs say different things", "Translating poetry: what gets lost and what survives", "I ran a song through Google Translate 50 times", "Consecutive vs simultaneous: an interpreter demonstrates both"]
+  },
+  {
+    "name": "conlangs",
+    "aliases": ["constructed languages", "conlanging", "invented languages", "fictional languages", "artificial languages"],
+    "terms": ["Esperanto", "Klingon", "Dothraki", "High Valyrian", "toki pona", "Na'vi", "David J. Peterson", "Tolkien's Elvish languages", "conlang showcase", "Biblaridion", "naturalistic conlang", "Lojban"],
+    "examples": ["I invented a language from scratch: phonology and grammar", "How the Dothraki and High Valyrian tongues were built", "Toki pona: a whole vocabulary of 120 words", "Is Esperanto worth studying in this decade?", "Tolkien's Elvish: Quenya and Sindarin compared", "Designing a sound inventory that feels natural", "Speaking only Klingon for a day", "Evolving a proto-tongue into three daughter dialects"]
+  },
+  {
+    "name": "writing systems",
+    "aliases": ["scripts and alphabets", "alphabets", "history of writing", "writing scripts", "world scripts"],
+    "terms": ["history of the alphabet", "cuneiform", "Egyptian hieroglyphs", "abjad and abugida", "Phoenician alphabet", "oracle bone script", "Linear B decipherment", "undeciphered scripts", "Rosetta Stone decipherment", "Elder Futhark runes", "Hangul invention", "Cherokee syllabary"],
+    "examples": ["How the letter A started as an ox head", "Alphabet, abjad, abugida, syllabary: what is the difference?", "Deciphering Linear B: the amateur who cracked it", "Why is Hangul called the most logical script ever made?", "Five undeciphered scripts nobody can read", "From oracle bones to modern hanzi in 3,000 years", "How hieroglyphs were finally read after 1,400 years", "Reading runes: the Elder Futhark for beginners"]
+  }
+]

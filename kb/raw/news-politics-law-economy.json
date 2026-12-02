@@ -1,0 +1,1687 @@
+[
+  {
+    "name": "news",
+    "aliases": [
+      "daily news",
+      "current events",
+      "news today",
+      "news headlines",
+      "news coverage",
+      "the news"
+    ],
+    "terms": [
+      "top headlines",
+      "evening newscast",
+      "morning news roundup",
+      "news bulletin",
+      "PBS NewsHour",
+      "BBC News",
+      "ABC World News Tonight",
+      "NBC Nightly News",
+      "CBS Evening News",
+      "Al Jazeera English",
+      "DW News",
+      "Sky News"
+    ],
+    "examples": [
+      "Top stories this morning: storms, strikes and a surprise resignation",
+      "Full evening broadcast - Tuesday, March 4",
+      "What happened today in 10 minutes",
+      "The 5 biggest stories you missed this week",
+      "Correspondent reports from the flood zone as waters rise",
+      "Morning rundown: markets slide, summit begins, wildfire spreads",
+      "Nightly News Full Episode - Friday"
+    ]
+  },
+  {
+    "name": "breaking news",
+    "aliases": [
+      "live news",
+      "breaking news live",
+      "news alerts",
+      "breaking story",
+      "live breaking news"
+    ],
+    "terms": [
+      "breaking news alert",
+      "happening now",
+      "live press conference",
+      "developing story",
+      "state of emergency declared",
+      "evacuation order",
+      "live helicopter footage",
+      "officials give update",
+      "special report",
+      "just in",
+      "tsunami warning issued",
+      "active shooter situation"
+    ],
+    "examples": [
+      "LIVE: Officials hold press conference after downtown explosion",
+      "BREAKING: Major earthquake strikes off the coast, tsunami warning issued",
+      "Happening now: thousands evacuated as wildfire jumps highway",
+      "WATCH LIVE: Prime minister addresses the nation",
+      "Just in: airport shut down after security incident",
+      "Live aerial footage of the bridge collapse",
+      "Developing: governor declares state of emergency"
+    ]
+  },
+  {
+    "name": "politics",
+    "aliases": [
+      "political news",
+      "politics news",
+      "political videos",
+      "political commentary",
+      "government and politics"
+    ],
+    "terms": [
+      "lawmakers",
+      "legislation",
+      "political party",
+      "governing coalition",
+      "opposition leader",
+      "head of state",
+      "cabinet reshuffle",
+      "campaign promises",
+      "political scandal",
+      "vote of no confidence",
+      "partisan divide",
+      "policy agenda"
+    ],
+    "examples": [
+      "Why politicians never answer the question",
+      "Opposition leader calls for snap vote after budget defeat",
+      "The week in politics: scandals, resignations and a surprise deal",
+      "Left vs right: where the dividing lines actually are now",
+      "Cabinet reshuffle: who's in and who's out",
+      "Lawmakers trade insults as landmark bill passes by one vote",
+      "How lobbying really shapes legislation",
+      "5 scandals that brought down governments"
+    ]
+  },
+  {
+    "name": "US politics",
+    "aliases": [
+      "American politics",
+      "Washington politics",
+      "US political news",
+      "politics USA",
+      "DC politics"
+    ],
+    "terms": [
+      "White House",
+      "Capitol Hill",
+      "Congress",
+      "House Republicans",
+      "Senate Democrats",
+      "executive order",
+      "government shutdown",
+      "filibuster",
+      "Speaker of the House",
+      "State of the Union",
+      "White House press secretary",
+      "GOP"
+    ],
+    "examples": [
+      "Senate passes spending bill hours before shutdown deadline",
+      "Why Congress can't get anything done",
+      "White House press secretary grilled over new executive order",
+      "The filibuster fight, explained in 8 minutes",
+      "House Speaker faces revolt from his own party",
+      "5 takeaways from the State of the Union",
+      "Inside the chaotic vote that almost shut down the government",
+      "Democrats and Republicans both claim victory after budget deal"
+    ]
+  },
+  {
+    "name": "Trump",
+    "aliases": [
+      "Donald Trump",
+      "Trump news",
+      "President Trump",
+      "Trump administration"
+    ],
+    "terms": [
+      "MAGA",
+      "Mar-a-Lago",
+      "Truth Social",
+      "Trump rally",
+      "Trump indictment",
+      "Trump executive order",
+      "Melania Trump",
+      "JD Vance",
+      "Trump press conference",
+      "Karoline Leavitt",
+      "Trump cabinet",
+      "Trump speech"
+    ],
+    "examples": [
+      "Trump's Truth Social post sends the internet into meltdown",
+      "Full MAGA rally speech in Pennsylvania",
+      "The president's latest executive orders: what they actually do",
+      "He just said WHAT in the Oval Office?",
+      "Mar-a-Lago insiders reveal what happened behind closed doors",
+      "Reporter confronts the president and it gets heated",
+      "JD Vance defends the administration's record",
+      "Trump vs the judges: every case still pending"
+    ]
+  },
+  {
+    "name": "elections",
+    "aliases": [
+      "election coverage",
+      "election news",
+      "election analysis",
+      "election season",
+      "election results"
+    ],
+    "terms": [
+      "swing states",
+      "electoral college",
+      "polling averages",
+      "primary results",
+      "election night",
+      "voter turnout",
+      "midterms",
+      "exit polls",
+      "campaign trail",
+      "ballot count",
+      "battleground map",
+      "gerrymandering"
+    ],
+    "examples": [
+      "Election night LIVE: results as they come in",
+      "The 7 swing states that will decide everything",
+      "New polls show the race tightening in Pennsylvania",
+      "How the electoral college actually works",
+      "Why the pollsters got it so wrong again",
+      "Midterms preview: can the Senate flip?",
+      "Exit polls reveal a huge shift among young voters",
+      "Gerrymandering explained with one map"
+    ]
+  },
+  {
+    "name": "conservative commentary",
+    "aliases": [
+      "right wing commentary",
+      "conservative news",
+      "right wing news",
+      "conservative pundits",
+      "conservative talk shows",
+      "republican commentary"
+    ],
+    "terms": [
+      "Ben Shapiro",
+      "Daily Wire",
+      "Tucker Carlson",
+      "Matt Walsh",
+      "Fox News",
+      "Candace Owens",
+      "Charlie Kirk",
+      "radical left",
+      "Megyn Kelly",
+      "liberal media bias",
+      "PragerU",
+      "Steven Crowder"
+    ],
+    "examples": [
+      "Ben Shapiro reacts to the most insane woke TikToks",
+      "The radical left just went too far",
+      "Tucker: what the media won't tell you about the border",
+      "Matt Walsh dismantles a gender studies professor",
+      "Liberal host left SPEECHLESS by one simple question",
+      "Jesse Watters: the left's worst week yet",
+      "Megyn Kelly on the collapse of legacy media"
+    ]
+  },
+  {
+    "name": "progressive commentary",
+    "aliases": [
+      "left wing commentary",
+      "liberal commentary",
+      "leftist commentary",
+      "left wing news",
+      "progressive news",
+      "liberal news"
+    ],
+    "terms": [
+      "MeidasTouch",
+      "The Young Turks",
+      "Hasan Piker",
+      "David Pakman",
+      "Brian Tyler Cohen",
+      "MSNBC",
+      "Bernie Sanders",
+      "AOC",
+      "Sam Seder",
+      "Pod Save America",
+      "Secular Talk",
+      "MAGA meltdown"
+    ],
+    "examples": [
+      "Republican gets HUMILIATED on live TV by his own words",
+      "MeidasTouch: bombshell filing drops and it's bad for the GOP",
+      "Bernie Sanders tears into billionaire tax loopholes",
+      "AOC shuts down heckler at town hall",
+      "Sam Seder debates libertarian caller who instantly regrets it",
+      "Fox host accidentally admits the truth on air",
+      "David Pakman: the MAGA movement is fracturing"
+    ]
+  },
+  {
+    "name": "culture war",
+    "aliases": [
+      "culture wars",
+      "woke debate",
+      "anti-woke",
+      "wokeness",
+      "woke culture",
+      "culture war politics"
+    ],
+    "terms": [
+      "woke ideology",
+      "cancel culture",
+      "DEI backlash",
+      "gender ideology",
+      "pronouns controversy",
+      "go woke go broke",
+      "brand boycott backlash",
+      "critical race theory",
+      "trans athletes debate",
+      "identity politics",
+      "free speech on campus",
+      "drag queen story hour"
+    ],
+    "examples": [
+      "Company goes woke, loses billions overnight",
+      "Professor fired over pronouns speaks out",
+      "School board meeting ERUPTS over library books",
+      "The DEI era is ending and here's why",
+      "Brand faces massive boycott after controversial ad",
+      "Is cancel culture finally dead?",
+      "Parents clash over trans athletes at heated town hall"
+    ]
+  },
+  {
+    "name": "political debates",
+    "aliases": [
+      "debates",
+      "debate videos",
+      "political debate",
+      "debate clips",
+      "politics debates"
+    ],
+    "terms": [
+      "presidential debate",
+      "vice presidential debate",
+      "leaders' debate",
+      "Jubilee Surrounded",
+      "Middle Ground",
+      "debate moderator",
+      "Oxford Union",
+      "Munk Debate",
+      "Intelligence Squared",
+      "Piers Morgan Uncensored",
+      "heated panel debate",
+      "Destiny debates"
+    ],
+    "examples": [
+      "1 conservative vs 20 liberal college students",
+      "Full presidential debate: every question, uncut",
+      "Can 25 Trump voters be changed by one progressive?",
+      "Oxford Union: this house believes capitalism has failed",
+      "Panel descends into chaos on Piers Morgan",
+      "Moderator fact-checks candidate live and the crowd gasps",
+      "Socialist vs capitalist: 90 minutes, no moderator",
+      "The best rebuttal of the night"
+    ]
+  },
+  {
+    "name": "campus debates",
+    "aliases": [
+      "change my mind",
+      "college campus debates",
+      "college debates",
+      "prove me wrong",
+      "campus debate clips"
+    ],
+    "terms": [
+      "Change My Mind",
+      "Prove Me Wrong table",
+      "college student owned",
+      "open mic Q&A",
+      "Turning Point USA",
+      "Charlie Kirk campus tour",
+      "student confronts speaker",
+      "campus Q&A line",
+      "college students debate",
+      "campus speaking tour",
+      "Ben Shapiro campus Q&A"
+    ],
+    "examples": [
+      "College student tries to stump speaker and it backfires",
+      "Prove Me Wrong: socialism has never worked",
+      "Student storms off after 30 seconds at the Q&A mic",
+      "Professor joins the Q&A line and changes the whole room",
+      "Freshman vs veteran debater on abortion at open mic",
+      "I set up a table at Berkeley and this happened",
+      "Smug heckler gets fact-checked in front of 2,000 people"
+    ]
+  },
+  {
+    "name": "congressional hearings",
+    "aliases": [
+      "Senate hearings",
+      "House hearings",
+      "Congress hearings",
+      "congressional testimony",
+      "hearing clips"
+    ],
+    "terms": [
+      "Senate Judiciary Committee",
+      "House Oversight Committee",
+      "confirmation hearing",
+      "sworn testimony",
+      "reclaiming my time",
+      "C-SPAN",
+      "subpoena",
+      "contempt of Congress",
+      "ranking member",
+      "Senator Kennedy",
+      "Jasmine Crockett",
+      "CEO grilled by senators"
+    ],
+    "examples": [
+      "Senator Kennedy leaves nominee speechless with one question",
+      "CEO grilled for five straight minutes over price hikes",
+      "Reclaiming my time: the exchange that went viral",
+      "Nominee dodges yes-or-no question six times in a row",
+      "Full Oversight Committee session on the FAA failures",
+      "Witness refuses to answer, chairman threatens contempt",
+      "Committee meeting descends into chaos after personal insult",
+      "Tech executives testify before the Judiciary Committee - LIVE"
+    ]
+  },
+  {
+    "name": "UK politics",
+    "aliases": [
+      "British politics",
+      "Westminster politics",
+      "UK political news",
+      "politics UK"
+    ],
+    "terms": [
+      "Prime Minister's Questions",
+      "Keir Starmer",
+      "House of Commons",
+      "Labour Party",
+      "Tories",
+      "Nigel Farage",
+      "Reform UK",
+      "Downing Street",
+      "Brexit",
+      "Chancellor's budget",
+      "NHS waiting lists",
+      "Lib Dems"
+    ],
+    "examples": [
+      "PMQs in full: Starmer clashes with opposition leader",
+      "Farage's Reform surges in new poll",
+      "What the Chancellor's budget means for your wallet",
+      "Tory leadership race descends into infighting",
+      "Was Brexit worth it? Ten years on",
+      "Labour MPs rebel over welfare cuts",
+      "Speaker loses patience as Commons erupts"
+    ]
+  },
+  {
+    "name": "Indian politics",
+    "aliases": [
+      "India politics",
+      "politics of India",
+      "Indian political news",
+      "India political analysis"
+    ],
+    "terms": [
+      "Narendra Modi",
+      "BJP",
+      "Congress party",
+      "Rahul Gandhi",
+      "Lok Sabha",
+      "Arvind Kejriwal",
+      "Aam Aadmi Party",
+      "Rajya Sabha",
+      "state assembly elections",
+      "Amit Shah",
+      "Election Commission of India",
+      "Union Budget"
+    ],
+    "examples": [
+      "Lok Sabha erupts as Rahul Gandhi takes on Modi government",
+      "BJP vs Congress: who wins Maharashtra?",
+      "Union Budget 2026 highlights in 10 minutes",
+      "Amit Shah's fiery speech in Parliament",
+      "Exit poll results: big upset in Bihar?",
+      "Kejriwal's AAP faces its biggest test yet",
+      "Why the opposition alliance keeps falling apart"
+    ]
+  },
+  {
+    "name": "Canadian politics",
+    "aliases": [
+      "Canada politics",
+      "politics of Canada",
+      "Canadian political news",
+      "cdnpoli"
+    ],
+    "terms": [
+      "Parliament Hill",
+      "Pierre Poilievre",
+      "Mark Carney",
+      "Justin Trudeau",
+      "Liberal Party of Canada",
+      "Conservative Party of Canada",
+      "NDP",
+      "Question Period",
+      "Bloc Quebecois",
+      "Alberta separatism",
+      "Doug Ford",
+      "Canadian federal election"
+    ],
+    "examples": [
+      "Poilievre grills the PM in fiery Question Period",
+      "Carney responds to new US tariff threats",
+      "Is Alberta really going to hold a referendum?",
+      "Why Ottawa scrapped the consumer carbon tax",
+      "NDP collapses in new federal poll",
+      "What Ottawa's new housing plan actually does",
+      "Premiers meet as trade war with the US heats up"
+    ]
+  },
+  {
+    "name": "Australian politics",
+    "aliases": [
+      "auspol",
+      "Australia politics",
+      "politics of Australia",
+      "Aussie politics"
+    ],
+    "terms": [
+      "Anthony Albanese",
+      "Australian Labor Party",
+      "Liberal National Coalition",
+      "Question Time Canberra",
+      "Parliament House Canberra",
+      "Sussan Ley",
+      "Peter Dutton",
+      "Australian Greens",
+      "Senate estimates",
+      "Pauline Hanson",
+      "negative gearing",
+      "teal independents"
+    ],
+    "examples": [
+      "Albanese and opposition leader trade blows in Question Time",
+      "Senate estimates gets heated over submarine deal",
+      "Why teal independents keep winning Liberal seats",
+      "Negative gearing: the policy nobody dares to touch",
+      "Chalmers hands down the budget: winners and losers",
+      "Coalition splits over net zero",
+      "Pauline Hanson's stunt sparks walkout in the Senate"
+    ]
+  },
+  {
+    "name": "European politics",
+    "aliases": [
+      "EU politics",
+      "politics of Europe",
+      "European Union news",
+      "Europe politics"
+    ],
+    "terms": [
+      "European Commission",
+      "Ursula von der Leyen",
+      "European Parliament",
+      "Emmanuel Macron",
+      "Bundestag",
+      "AfD",
+      "Marine Le Pen",
+      "Viktor Orban",
+      "Giorgia Meloni",
+      "Brussels summit",
+      "Friedrich Merz",
+      "eurozone"
+    ],
+    "examples": [
+      "Why the far right is rising across Europe",
+      "Macron's government collapses again",
+      "Germany's coalition talks explained",
+      "Orban vs Brussels: the standoff over frozen funds",
+      "Von der Leyen survives no-confidence vote",
+      "Meloni's Italy four years in: what changed?",
+      "Can the EU actually defend itself without America?"
+    ]
+  },
+  {
+    "name": "geopolitics",
+    "aliases": [
+      "international relations",
+      "world affairs",
+      "global politics",
+      "foreign affairs",
+      "international affairs"
+    ],
+    "terms": [
+      "great power competition",
+      "NATO",
+      "sanctions regime",
+      "BRICS",
+      "United Nations Security Council",
+      "strategic chokepoints",
+      "proxy war",
+      "balance of power",
+      "John Mearsheimer",
+      "spheres of influence",
+      "multipolar world",
+      "Peter Zeihan"
+    ],
+    "examples": [
+      "Why this tiny strait controls 20% of the world's oil",
+      "The new Cold War is not what you think",
+      "Mearsheimer: the West is making a catastrophic mistake",
+      "BRICS is expanding. Should the dollar be worried?",
+      "How sanctions actually work (and why they often fail)",
+      "The most dangerous border on Earth",
+      "Why Turkey plays both sides",
+      "NATO's eastern flank problem"
+    ]
+  },
+  {
+    "name": "Ukraine war",
+    "aliases": [
+      "Russia Ukraine war",
+      "war in Ukraine",
+      "Ukraine Russia conflict",
+      "Russian invasion of Ukraine",
+      "Ukraine news"
+    ],
+    "terms": [
+      "Zelensky",
+      "Putin",
+      "Donbas frontline",
+      "Kremlin",
+      "Kyiv",
+      "Shahed drone strikes",
+      "HIMARS",
+      "Kursk incursion",
+      "Crimea bridge",
+      "frontline map update",
+      "Ukraine peace plan",
+      "Russian offensive"
+    ],
+    "examples": [
+      "Frontline update: Russian forces push toward Pokrovsk",
+      "Zelensky's urgent message to Western allies",
+      "Massive drone strike hits oil refinery deep inside Russia",
+      "Map analysis: what changed on the Donbas front this week",
+      "Putin sets conditions for peace talks",
+      "Why Crimea is the key to everything",
+      "Kyiv under the heaviest missile attack of the year"
+    ]
+  },
+  {
+    "name": "Israel Palestine conflict",
+    "aliases": [
+      "Israel Gaza war",
+      "Gaza war",
+      "Israel Hamas war",
+      "Israeli Palestinian conflict",
+      "Israel Palestine",
+      "Gaza"
+    ],
+    "terms": [
+      "Gaza Strip",
+      "Hamas",
+      "IDF",
+      "Netanyahu",
+      "West Bank settlements",
+      "Gaza ceasefire deal",
+      "hostage release",
+      "Rafah crossing",
+      "two-state solution",
+      "UNRWA",
+      "Gaza aid trucks",
+      "Knesset"
+    ],
+    "examples": [
+      "Ceasefire deal announced: what's in it and will it hold?",
+      "Netanyahu addresses the Knesset amid mass protests",
+      "Aid trucks finally enter through Rafah",
+      "The history behind the conflict in 15 minutes",
+      "Hostage families react to the release announcement",
+      "West Bank settlers and the villages next door",
+      "Is the two-state solution dead?",
+      "Inside a Gaza field hospital running out of supplies"
+    ]
+  },
+  {
+    "name": "Middle East",
+    "aliases": [
+      "Middle East news",
+      "Middle East politics",
+      "Middle Eastern affairs",
+      "Mideast"
+    ],
+    "terms": [
+      "Iran nuclear program",
+      "Saudi Arabia",
+      "Mohammed bin Salman",
+      "Syria after Assad",
+      "Houthis",
+      "Strait of Hormuz",
+      "Gulf states",
+      "Erdogan",
+      "Ayatollah Khamenei",
+      "Abraham Accords",
+      "Hezbollah",
+      "Red Sea shipping attacks"
+    ],
+    "examples": [
+      "Iran's nuclear program: how close are they really?",
+      "MBS and the trillion-dollar gamble to remake Saudi Arabia",
+      "Syria after Assad: who is actually in charge?",
+      "Houthi attacks force ships around Africa again",
+      "Why the Gulf states are quietly switching sides",
+      "What happens if the Strait of Hormuz closes?",
+      "Erdogan's balancing act between East and West",
+      "Hezbollah after the war: weakened, not gone"
+    ]
+  },
+  {
+    "name": "China",
+    "aliases": [
+      "China news",
+      "Chinese politics",
+      "China current affairs",
+      "CCP",
+      "PRC"
+    ],
+    "terms": [
+      "Xi Jinping",
+      "Chinese Communist Party",
+      "Taiwan Strait",
+      "South China Sea",
+      "Belt and Road",
+      "Evergrande collapse",
+      "Hong Kong crackdown",
+      "PLA Navy",
+      "chip export controls",
+      "Beijing",
+      "China youth unemployment",
+      "US-China decoupling"
+    ],
+    "examples": [
+      "Xi Jinping's purge of top generals explained",
+      "Would Beijing really invade Taiwan?",
+      "Ghost cities and the property bubble that won't stop bursting",
+      "Inside the South China Sea standoff with the Philippines",
+      "Why young Chinese are 'lying flat'",
+      "The chip war: how export controls are reshaping tech",
+      "Is the Chinese economy actually in trouble?",
+      "Belt and Road ten years on: debt trap or success?"
+    ]
+  },
+  {
+    "name": "protests",
+    "aliases": [
+      "protests and riots",
+      "demonstrations",
+      "protest footage",
+      "riots",
+      "civil unrest"
+    ],
+    "terms": [
+      "riot police",
+      "tear gas",
+      "mass demonstration",
+      "protesters clash with police",
+      "No Kings rally",
+      "curfew declared",
+      "National Guard deployed",
+      "campus encampment",
+      "looting",
+      "water cannon",
+      "protest livestream",
+      "unlawful assembly"
+    ],
+    "examples": [
+      "Thousands flood the streets as riot police move in",
+      "LIVE: demonstrators surround parliament for a third night",
+      "Tear gas fired as march reaches the barricades",
+      "What the crowd outside city hall actually wants",
+      "National Guard deployed after second night of unrest",
+      "Drone footage shows the scale of Saturday's march",
+      "Students refuse to leave encampment as deadline passes",
+      "Gen Z uprising topples another government: how it happened"
+    ]
+  },
+  {
+    "name": "immigration",
+    "aliases": [
+      "immigration policy",
+      "immigration debate",
+      "immigration news",
+      "border and immigration",
+      "migration"
+    ],
+    "terms": [
+      "southern border",
+      "ICE raids",
+      "asylum seekers",
+      "mass deportation",
+      "border wall",
+      "sanctuary cities",
+      "migrant crisis",
+      "H-1B visa",
+      "DACA",
+      "Border Patrol",
+      "small boats crossing",
+      "birthright citizenship"
+    ],
+    "examples": [
+      "ICE raids sweep through Chicago neighborhoods",
+      "What is actually happening at the southern border?",
+      "Sanctuary city mayors testify before Congress",
+      "The H-1B fight splitting the right",
+      "Small boats: why Channel crossings keep rising",
+      "Birthright citizenship heads to the Supreme Court",
+      "A day with Border Patrol in the Rio Grande Valley",
+      "Dreamers face new uncertainty as DACA ruling looms"
+    ]
+  },
+  {
+    "name": "law",
+    "aliases": [
+      "legal analysis",
+      "legal commentary",
+      "legal news",
+      "law explained",
+      "legal education",
+      "law videos"
+    ],
+    "terms": [
+      "LegalEagle",
+      "lawyer reacts",
+      "attorney explains",
+      "constitutional law",
+      "defamation suit",
+      "class action lawsuit",
+      "legal precedent",
+      "motion to dismiss",
+      "statute of limitations",
+      "due process",
+      "civil litigation",
+      "appeals court ruling"
+    ],
+    "examples": [
+      "Real lawyer reacts to the worst courtroom scene ever filmed",
+      "Can they actually sue for that?",
+      "The defamation case everyone is getting wrong",
+      "Why this class action could cost Big Tech billions",
+      "Is that even legal? Breaking down the new executive order",
+      "Appeals court tosses verdict: what happens next",
+      "5 legal myths that could land you in jail",
+      "Attorney breaks down the indictment line by line"
+    ]
+  },
+  {
+    "name": "Supreme Court",
+    "aliases": [
+      "SCOTUS",
+      "US Supreme Court",
+      "Supreme Court cases",
+      "Supreme Court rulings"
+    ],
+    "terms": [
+      "oral arguments",
+      "Chief Justice Roberts",
+      "Clarence Thomas",
+      "Sonia Sotomayor",
+      "majority opinion",
+      "dissenting opinion",
+      "landmark ruling",
+      "shadow docket",
+      "Amy Coney Barrett",
+      "certiorari",
+      "judicial review",
+      "Ketanji Brown Jackson"
+    ],
+    "examples": [
+      "Justices sound skeptical in oral arguments over tariffs",
+      "Sotomayor's blistering dissent, annotated",
+      "The shadow docket: how the Court rules without explaining",
+      "6-3 ruling overturns decades of precedent",
+      "Barrett breaks with conservatives in surprise opinion",
+      "The 5 biggest cases on the docket this term",
+      "Marbury v. Madison in 6 minutes",
+      "Should there be term limits for the justices?"
+    ]
+  },
+  {
+    "name": "court trials",
+    "aliases": [
+      "trial coverage",
+      "live trials",
+      "court cases",
+      "trial livestreams",
+      "courtroom trials",
+      "Court TV"
+    ],
+    "terms": [
+      "Law&Crime Network",
+      "Court TV",
+      "verdict reading",
+      "cross-examination",
+      "jury selection",
+      "jury deliberations",
+      "sentencing hearing",
+      "defendant takes stand",
+      "closing arguments",
+      "witness testimony",
+      "murder trial",
+      "victim impact statement"
+    ],
+    "examples": [
+      "Defendant takes the stand in his own defense - Day 9",
+      "WATCH: jury reads verdict in high-profile murder case",
+      "Medical examiner testifies about the timeline - Day 4",
+      "Prosecutor's devastating cross-examination of the key witness",
+      "Sentencing: family delivers emotional impact statements",
+      "Closing arguments in full",
+      "Why the defense rested without calling a single witness",
+      "Top 10 moments from the trial that gripped the nation"
+    ]
+  },
+  {
+    "name": "courtroom clips",
+    "aliases": [
+      "judge videos",
+      "court cam",
+      "zoom court",
+      "viral courtroom moments",
+      "traffic court videos"
+    ],
+    "terms": [
+      "Judge Fleischer",
+      "Judge Simpson",
+      "Caught in Providence",
+      "Judge Frank Caprio",
+      "Judge Judy",
+      "Zoom court hearing",
+      "bond hearing",
+      "contempt of court",
+      "probation violation hearing",
+      "defendant outburst",
+      "judge loses patience",
+      "suspended license hearing"
+    ],
+    "examples": [
+      "Man with suspended license joins Zoom hearing while driving",
+      "Judge has had ENOUGH of defendant's attitude",
+      "Defendant laughs at the judge, instantly regrets it",
+      "Kind judge dismisses ticket for 96-year-old dad",
+      "She showed up to her bond hearing from a hospital bed",
+      "Top 15 outbursts caught on the court camera",
+      "Lawyer keeps interrupting, gets held in contempt",
+      "Probation violation number four: the judge is done playing"
+    ]
+  },
+  {
+    "name": "crime news",
+    "aliases": [
+      "crime reports",
+      "local crime news",
+      "crime stories",
+      "crime coverage",
+      "crime updates"
+    ],
+    "terms": [
+      "suspect in custody",
+      "homicide investigation",
+      "police seek suspect",
+      "armed robbery",
+      "surveillance video released",
+      "carjacking",
+      "manhunt underway",
+      "arrest made",
+      "missing person case",
+      "fatal shooting",
+      "smash-and-grab",
+      "sheriff's press conference"
+    ],
+    "examples": [
+      "Suspect in custody after overnight shooting on the east side",
+      "Surveillance video shows smash-and-grab at jewelry store",
+      "Manhunt enters third day for escaped inmate",
+      "Police release new details in missing teen case",
+      "Carjackings are up 40%. One neighborhood is fighting back",
+      "Sheriff announces arrests in cold case from 1998",
+      "Is violent crime actually rising? What the numbers say",
+      "Porch pirate ring busted after doorbell camera tip"
+    ]
+  },
+  {
+    "name": "police bodycam",
+    "aliases": [
+      "bodycam footage",
+      "body cam videos",
+      "police body camera",
+      "bodycam",
+      "police bodycam footage"
+    ],
+    "terms": [
+      "bodycam footage released",
+      "DUI arrest",
+      "traffic stop gone wrong",
+      "field sobriety test",
+      "Karen arrested",
+      "resisting arrest",
+      "Code Blue Cam",
+      "Police Activity",
+      "Midwest Safety",
+      "entitled driver",
+      "officer-involved shooting",
+      "taser deployed"
+    ],
+    "examples": [
+      "Entitled teen thinks she's above the law, ends up in cuffs",
+      "Drunk city councilman tries to pull rank during DUI stop",
+      "When a routine traffic stop turns into a nightmare",
+      "Officer stays calm as suspect reaches for waistband",
+      "She refused to sign the ticket. Big mistake.",
+      "Bodycam: woman fails sobriety test spectacularly",
+      "Shoplifter can't believe she's actually being arrested",
+      "Rookie cop's first night shift goes sideways"
+    ]
+  },
+  {
+    "name": "police chases",
+    "aliases": [
+      "police pursuits",
+      "car chases",
+      "high speed chases",
+      "police chase videos",
+      "pursuit footage"
+    ],
+    "terms": [
+      "PIT maneuver",
+      "high-speed pursuit",
+      "Arkansas State Police",
+      "Georgia State Patrol",
+      "spike strips",
+      "dashcam pursuit",
+      "news helicopter chase",
+      "stolen vehicle pursuit",
+      "suspect bails on foot",
+      "grappler bumper",
+      "LA freeway chase",
+      "trooper ends chase"
+    ],
+    "examples": [
+      "Trooper ends 140 mph pursuit with perfect PIT maneuver",
+      "LIVE: stolen truck leads officers across three freeways",
+      "Motorcycle rider thinks he can outrun the helicopter",
+      "Suspect bails out and runs straight into a K9",
+      "Spike strips, wrong-way driving and a rollover finish",
+      "Arkansas trooper has zero patience for runners",
+      "10 wildest pursuits of the year caught on dashcam",
+      "Getaway driver livestreams his own chase"
+    ]
+  },
+  {
+    "name": "police brutality",
+    "aliases": [
+      "police misconduct",
+      "police violence",
+      "excessive force",
+      "police accountability",
+      "bad cops"
+    ],
+    "terms": [
+      "excessive force lawsuit",
+      "wrongful arrest",
+      "qualified immunity",
+      "George Floyd",
+      "Tyre Nichols",
+      "civil rights lawsuit",
+      "officer fired and charged",
+      "police settlement payout",
+      "internal affairs investigation",
+      "consent decree",
+      "use of force review",
+      "The Civil Rights Lawyer"
+    ],
+    "examples": [
+      "Officer fired after video shows him punching handcuffed man",
+      "City pays $4.2 million over wrongful arrest of nurse",
+      "Deputies raided the wrong house. Now they're being sued",
+      "Why qualified immunity keeps getting cops off the hook",
+      "Former chief breaks down everything that went wrong in this stop",
+      "Innocent man tased in his own driveway",
+      "Jury convicts ex-officer in fatal shooting",
+      "Cops caught lying on the report after footage contradicts them"
+    ]
+  },
+  {
+    "name": "First Amendment audits",
+    "aliases": [
+      "1st amendment audits",
+      "1A audits",
+      "auditor videos",
+      "cop watch",
+      "First Amendment auditors"
+    ],
+    "terms": [
+      "filming in public",
+      "ID refusal",
+      "tyrant cop",
+      "am I being detained",
+      "know your rights",
+      "unlawful detainment",
+      "public records request",
+      "trespass warning",
+      "Audit the Audit",
+      "Long Island Audit",
+      "walk of shame",
+      "stop and identify"
+    ],
+    "examples": [
+      "Cop demands ID, gets a lesson in the Constitution instead",
+      "Post office employees lose it over a camera",
+      "Sergeant shuts down rookie's unlawful detainment",
+      "City hall calls police on man for filming in the lobby",
+      "Tyrant deputy owned and dismissed",
+      "Am I being detained? Officer can't answer",
+      "Lawsuit incoming after illegal arrest of cameraman"
+    ]
+  },
+  {
+    "name": "sovereign citizens",
+    "aliases": [
+      "sovereign citizen",
+      "sovereign citizen videos",
+      "sovcit",
+      "sov cits",
+      "sovereign citizen fails"
+    ],
+    "terms": [
+      "traveling not driving",
+      "I do not consent",
+      "strawman theory",
+      "admiralty law",
+      "joinder",
+      "private traveler plate",
+      "Moorish national",
+      "right to travel",
+      "pseudolaw",
+      "UCC filing",
+      "common law jurisdiction",
+      "sovcit traffic stop"
+    ],
+    "examples": [
+      "I'm traveling, not driving: officer breaks the window anyway",
+      "Judge has zero patience for self-proclaimed free man",
+      "Moorish national claims court has no jurisdiction, gets jailed",
+      "He said 'I do not consent' 47 times. It did not work.",
+      "Why pseudolaw arguments always fail, explained by an attorney",
+      "Homemade license plate leads to felony arrest",
+      "Woman tells cop the Constitution doesn't apply to her car"
+    ]
+  },
+  {
+    "name": "economics",
+    "aliases": [
+      "economy",
+      "macroeconomics",
+      "economics explained",
+      "the economy",
+      "econ"
+    ],
+    "terms": [
+      "GDP growth",
+      "GDP per capita",
+      "supply and demand",
+      "fiscal policy",
+      "Economics Explained",
+      "productivity growth",
+      "Keynesian economics",
+      "Milton Friedman",
+      "comparative advantage",
+      "development economics",
+      "middle income trap",
+      "purchasing power parity"
+    ],
+    "examples": [
+      "Why Japan's economy stopped growing for 30 years",
+      "How does a country actually get rich?",
+      "Why some countries stay poor: the middle income trap",
+      "Argentina's shock therapy: is it working?",
+      "GDP is a terrible measure. Here's what economists use instead",
+      "Why Germany is the sick man of Europe again",
+      "Keynes vs Hayek in 12 minutes",
+      "The economy of Norway: too much money?"
+    ]
+  },
+  {
+    "name": "inflation",
+    "aliases": [
+      "rising prices",
+      "cost of living",
+      "price increases",
+      "inflation rate",
+      "cost of living crisis"
+    ],
+    "terms": [
+      "CPI report",
+      "core inflation",
+      "grocery prices",
+      "shrinkflation",
+      "stagflation",
+      "greedflation",
+      "PCE index",
+      "wage-price spiral",
+      "purchasing power",
+      "egg prices",
+      "price gouging",
+      "sticky inflation"
+    ],
+    "examples": [
+      "CPI comes in hot. Now what?",
+      "Why your groceries still cost 30% more",
+      "Shrinkflation: 12 products that quietly got smaller",
+      "The 1970s stagflation playbook is back",
+      "Are corporations to blame for rising prices?",
+      "What $100 bought in 2019 vs today",
+      "Why prices never go back down",
+      "Core PCE surprise: economists react"
+    ]
+  },
+  {
+    "name": "interest rates",
+    "aliases": [
+      "the Fed",
+      "Federal Reserve",
+      "Fed rate decision",
+      "rate cuts",
+      "central bank rates"
+    ],
+    "terms": [
+      "Jerome Powell",
+      "Fed chair",
+      "FOMC meeting",
+      "rate cut",
+      "basis points",
+      "federal funds rate",
+      "quantitative tightening",
+      "Treasury yields",
+      "dot plot",
+      "soft landing",
+      "Jackson Hole speech",
+      "ECB rate decision"
+    ],
+    "examples": [
+      "Powell speaks: Fed holds steady and markets panic",
+      "Rate cuts are coming. Here's who wins and loses",
+      "FOMC decision LIVE with reaction",
+      "How central banks create money out of nothing",
+      "Did the Fed pull off the soft landing?",
+      "What a 50 basis point cut means for your mortgage",
+      "The dot plot, decoded",
+      "Why the 10-year yield is rising even as the Fed cuts"
+    ]
+  },
+  {
+    "name": "economic collapse",
+    "aliases": [
+      "economic crash",
+      "financial collapse",
+      "economic crisis",
+      "recession",
+      "recession warnings",
+      "market crash predictions"
+    ],
+    "terms": [
+      "recession warning",
+      "dollar collapse",
+      "bank failures",
+      "bank run",
+      "debt bubble",
+      "2008 financial crisis",
+      "yield curve inversion",
+      "Peter Schiff",
+      "Robert Kiyosaki",
+      "commercial real estate crash",
+      "hyperinflation",
+      "everything bubble"
+    ],
+    "examples": [
+      "The crash of 2027 has already begun",
+      "This chart predicted every recession. It just flashed red",
+      "Banks are quietly failing again and nobody's talking about it",
+      "Peter Schiff: the dollar's days are numbered",
+      "How 2008 actually happened",
+      "Get your money out before THIS happens",
+      "Is a depression worse than 1929 coming?",
+      "The everything bubble is finally popping"
+    ]
+  },
+  {
+    "name": "tariffs",
+    "aliases": [
+      "trade war",
+      "trade tariffs",
+      "import tariffs",
+      "tariff news",
+      "Trump tariffs"
+    ],
+    "terms": [
+      "reciprocal tariffs",
+      "retaliatory tariffs",
+      "import duties",
+      "Liberation Day tariffs",
+      "steel and aluminum tariffs",
+      "trade deficit",
+      "WTO",
+      "USMCA",
+      "protectionism",
+      "reshoring manufacturing",
+      "trade deal",
+      "rare earth export controls"
+    ],
+    "examples": [
+      "Who actually pays when import duties go up?",
+      "Beijing retaliates with 84% levies on US goods",
+      "Small business owner explains what the new duties did to her shop",
+      "Why free trade lost its political support",
+      "The trade deal with Japan: what's in it",
+      "Reshoring: are factories really coming back?",
+      "Smoot-Hawley and the lesson everyone forgot",
+      "Canada pulls American liquor from shelves in retaliation"
+    ]
+  },
+  {
+    "name": "national debt",
+    "aliases": [
+      "US national debt",
+      "government debt",
+      "federal debt",
+      "US debt",
+      "budget deficit"
+    ],
+    "terms": [
+      "debt ceiling",
+      "deficit spending",
+      "debt-to-GDP ratio",
+      "Treasury auction",
+      "interest on the debt",
+      "Congressional Budget Office",
+      "entitlement spending",
+      "Social Security insolvency",
+      "DOGE cuts",
+      "austerity",
+      "sovereign debt crisis",
+      "balanced budget amendment"
+    ],
+    "examples": [
+      "The US now spends more on interest than on defense",
+      "What happens if America can't pay its bills?",
+      "Debt ceiling standoff explained in 7 minutes",
+      "CBO's new projections are terrifying",
+      "Will Social Security run out by 2033?",
+      "Where your tax dollars actually go",
+      "Did the DOGE cuts save anything?",
+      "Does government borrowing even matter? Two economists disagree"
+    ]
+  },
+  {
+    "name": "wealth inequality",
+    "aliases": [
+      "income inequality",
+      "economic inequality",
+      "wealth gap",
+      "inequality",
+      "rich vs poor"
+    ],
+    "terms": [
+      "wealth tax",
+      "tax the rich",
+      "top 1 percent",
+      "billionaire wealth",
+      "Gary's Economics",
+      "Thomas Piketty",
+      "Robert Reich",
+      "CEO pay ratio",
+      "shrinking middle class",
+      "Gini coefficient",
+      "generational wealth gap",
+      "trickle-down economics"
+    ],
+    "examples": [
+      "How billionaires pay less tax than their secretaries",
+      "Gary Stevenson: why the middle class is disappearing",
+      "The top 1% now own more than the bottom 90%",
+      "Would a wealth tax actually work? Lessons from Europe",
+      "CEO pay vs worker pay since 1978 in one chart",
+      "Why your parents could afford a house on one salary",
+      "Trickle-down: 50 years of evidence",
+      "Buy, borrow, die: the loophole explained"
+    ]
+  },
+  {
+    "name": "housing crisis",
+    "aliases": [
+      "housing affordability",
+      "housing shortage",
+      "rent crisis",
+      "housing affordability crisis",
+      "unaffordable housing"
+    ],
+    "terms": [
+      "zoning reform",
+      "YIMBY",
+      "NIMBY",
+      "rent control",
+      "institutional landlords",
+      "housing supply shortage",
+      "eviction filings",
+      "median home price",
+      "homeless encampments",
+      "single-family zoning",
+      "priced out of homeownership",
+      "social housing"
+    ],
+    "examples": [
+      "Why nobody under 35 can afford a home anymore",
+      "The zoning rule that broke American cities",
+      "Is Wall Street really buying up all the houses?",
+      "Rent control: does it actually work?",
+      "How Vienna solved what every other city can't",
+      "NIMBYs vs YIMBYs: the fight for your neighborhood",
+      "Evicted: a month inside the rent courts",
+      "Austin built its way out. Here's the data"
+    ]
+  },
+  {
+    "name": "labor unions",
+    "aliases": [
+      "unions",
+      "trade unions",
+      "labor movement",
+      "organized labor",
+      "union strikes",
+      "unionization"
+    ],
+    "terms": [
+      "UAW strike",
+      "picket line",
+      "collective bargaining",
+      "Teamsters",
+      "union busting",
+      "NLRB",
+      "Amazon warehouse union",
+      "Starbucks Workers United",
+      "right-to-work laws",
+      "strike vote",
+      "walkout",
+      "contract ratification"
+    ],
+    "examples": [
+      "UAW walks out at all three automakers",
+      "Inside Amazon's playbook for stopping organizers",
+      "Why Starbucks baristas keep striking",
+      "On the picket line with striking dockworkers",
+      "Leaked audio from a mandatory anti-union meeting",
+      "Teamsters boss confronts senator in fiery hearing",
+      "The rise and fall of American organized labor",
+      "Nurses vote to authorize strike over staffing ratios"
+    ]
+  },
+  {
+    "name": "job market",
+    "aliases": [
+      "jobs market",
+      "labor market",
+      "employment market",
+      "hiring market",
+      "job market news"
+    ],
+    "terms": [
+      "mass layoffs",
+      "tech layoffs",
+      "jobs report",
+      "unemployment rate",
+      "nonfarm payrolls",
+      "jobless claims",
+      "white-collar recession",
+      "ghost jobs",
+      "hiring freeze",
+      "entry-level hiring",
+      "AI replacing jobs",
+      "return-to-office mandate"
+    ],
+    "examples": [
+      "Why nobody is hiring right now",
+      "I applied to 1,000 jobs. Here's what happened",
+      "Jobs report shocker: payrolls revised down again",
+      "The white-collar recession is here",
+      "Ghost jobs: why that listing was never real",
+      "Class of 2026 faces the worst entry-level hiring in a decade",
+      "Another 12,000 laid off as AI reshapes the office",
+      "Is the unemployment rate lying to us?"
+    ]
+  },
+  {
+    "name": "media criticism",
+    "aliases": [
+      "media bias",
+      "media analysis",
+      "press criticism",
+      "mainstream media criticism",
+      "news media critique"
+    ],
+    "terms": [
+      "legacy media",
+      "corporate media",
+      "manufactured consent",
+      "media bias chart",
+      "misleading headline",
+      "stealth edit",
+      "cable news ratings",
+      "journalistic ethics",
+      "access journalism",
+      "newsroom layoffs",
+      "Breaking Points",
+      "Sinclair script"
+    ],
+    "examples": [
+      "How the same script aired on 200 local stations",
+      "Why nobody trusts the press anymore",
+      "This headline is technically true and completely misleading",
+      "Cable ratings are in freefall",
+      "Breaking Points: networks caught burying the story",
+      "Manufacturing Consent, 35 years later",
+      "The newspaper quietly edited its article and hoped you wouldn't notice",
+      "Journalists vs independent creators: who do you believe?"
+    ]
+  },
+  {
+    "name": "political satire",
+    "aliases": [
+      "late night political comedy",
+      "political comedy",
+      "satirical news",
+      "late night monologues"
+    ],
+    "terms": [
+      "The Daily Show",
+      "Last Week Tonight",
+      "John Oliver",
+      "Stephen Colbert monologue",
+      "Jon Stewart",
+      "SNL cold open",
+      "A Closer Look",
+      "Seth Meyers",
+      "Jimmy Kimmel monologue",
+      "The Onion",
+      "Babylon Bee",
+      "Jordan Klepper"
+    ],
+    "examples": [
+      "Jon Stewart on the week Washington lost its mind",
+      "A Closer Look: the shutdown nobody wanted",
+      "Cold open: the cabinet meeting",
+      "Jordan Klepper asks rally-goers to explain the bill",
+      "John Oliver's deep dive into municipal fines",
+      "Colbert can't get through the monologue without laughing",
+      "Kimmel reads the president's posts in a dramatic voice",
+      "Area senator bravely takes both sides of every issue"
+    ]
+  },
+  {
+    "name": "gun control",
+    "aliases": [
+      "gun laws",
+      "gun debate",
+      "gun rights",
+      "gun policy",
+      "second amendment",
+      "2A"
+    ],
+    "terms": [
+      "Second Amendment",
+      "assault weapons ban",
+      "NRA",
+      "red flag laws",
+      "universal background checks",
+      "concealed carry",
+      "ATF rule",
+      "mass shooting response",
+      "constitutional carry",
+      "pistol brace ban",
+      "Bruen decision",
+      "magazine capacity limit"
+    ],
+    "examples": [
+      "Senate hearing erupts over assault weapons ban",
+      "ATF's new rule just made millions of owners felons",
+      "Do red flag laws actually prevent shootings?",
+      "What the Bruen decision changed for concealed carry",
+      "Parent's testimony silences the entire chamber",
+      "Australia's 1996 buyback: what really happened",
+      "Constitutional carry is now law in 29 states",
+      "Universal background checks: the arguments on both sides"
+    ]
+  },
+  {
+    "name": "abortion",
+    "aliases": [
+      "abortion debate",
+      "abortion rights",
+      "abortion laws",
+      "pro-life vs pro-choice",
+      "reproductive rights"
+    ],
+    "terms": [
+      "Roe v. Wade",
+      "Dobbs decision",
+      "pro-life",
+      "pro-choice",
+      "Planned Parenthood",
+      "six-week ban",
+      "mifepristone",
+      "heartbeat bill",
+      "March for Life",
+      "bodily autonomy",
+      "abortion ballot measure",
+      "fetal viability"
+    ],
+    "examples": [
+      "Life after Dobbs: a state-by-state breakdown",
+      "Doctor testifies about the six-week ban's consequences",
+      "Pro-life activist vs pro-choice student at open mic",
+      "The mifepristone case heads back to court",
+      "Ohio voters decide: ballot measure results",
+      "Bodily autonomy vs personhood: the philosophical argument",
+      "Thousands gather for the March for Life",
+      "Senator's viral exchange with Planned Parenthood witness"
+    ]
+  },
+  {
+    "name": "climate policy",
+    "aliases": [
+      "climate politics",
+      "climate change policy",
+      "climate change politics",
+      "climate legislation",
+      "climate action debate"
+    ],
+    "terms": [
+      "net zero targets",
+      "COP summit",
+      "Paris Agreement",
+      "carbon tax",
+      "Green New Deal",
+      "fossil fuel subsidies",
+      "Just Stop Oil",
+      "nuclear energy debate",
+      "EV mandate",
+      "renewable energy transition",
+      "carbon credits",
+      "climate protest"
+    ],
+    "examples": [
+      "COP31 ends in bitter disagreement over finance",
+      "Are carbon credits a scam?",
+      "Activists block motorway and drivers lose it",
+      "Why Germany shut down its reactors and regrets it",
+      "The EV mandate fight in Congress",
+      "Can any country actually hit net zero by 2050?",
+      "Fossil fuel subsidies: $7 trillion nobody talks about",
+      "US withdraws from Paris again: what it means"
+    ]
+  },
+  {
+    "name": "investigative journalism",
+    "aliases": [
+      "investigative reporting",
+      "investigative documentaries",
+      "investigative news",
+      "news investigations"
+    ],
+    "terms": [
+      "Frontline PBS",
+      "60 Minutes",
+      "undercover investigation",
+      "whistleblower interview",
+      "leaked documents",
+      "BBC Panorama",
+      "VICE News",
+      "Channel 4 Dispatches",
+      "corruption expose",
+      "hidden camera investigation",
+      "Four Corners",
+      "Bellingcat"
+    ],
+    "examples": [
+      "Undercover inside a scam call center",
+      "The whistleblower who brought down a bank",
+      "Leaked files reveal how oligarchs move their money",
+      "We tracked the trucks. Here's where the waste really goes",
+      "A year inside America's most dangerous prison",
+      "Hidden camera exposes care home abuse",
+      "How open-source sleuths identified the shooter",
+      "The lobbyists writing your laws"
+    ]
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "name": "beauty",
+    "aliases": ["beauty videos", "beauty content", "beauty tips", "beauty products", "beauty gurus"],
+    "terms": ["Sephora haul", "Ulta haul", "monthly favorites", "beauty empties", "holy grail products", "drugstore vs high end", "viral beauty products", "beauty hacks", "new beauty launches", "makeup and skincare", "beauty favorites", "vanity tour"],
+    "examples": ["Everything I bought at the Sephora sale", "Products I used up this month: would I repurchase?", "Testing viral TikTok serums, blushes and hair tools", "My holy grails for hair, skin and makeup", "Drugstore vs high end: is the $60 version better?", "Beauty hacks that actually work (and 3 that do not)", "New launches at Ulta worth your money", "Organizing my vanity and makeup collection"]
+  },
+  {
+    "name": "makeup",
+    "aliases": ["makeup tutorials", "make up", "makeup looks", "makeup videos", "MUA"],
+    "terms": ["winged eyeliner", "cut crease", "foundation routine", "contour and highlight", "eyeshadow palette", "soft glam", "concealer placement", "setting powder", "beauty blender", "lip liner combo", "blush placement", "full face makeup"],
+    "examples": ["Soft glam for hooded eyes, step by step", "I tried the viral underpainting technique", "Why does my foundation always look cakey?", "Full face using only drugstore products", "5 eyeliner mistakes that make your eyes look smaller", "Everyday no-makeup makeup in 10 minutes", "Smokey eye for beginners with one palette", "Testing the new Rare Beauty blush: worth the hype?"]
+  },
+  {
+    "name": "skincare",
+    "aliases": ["skin care", "skincare routine", "skin care routine", "skincare tips"],
+    "terms": ["retinol", "niacinamide serum", "hyaluronic acid", "skin barrier repair", "double cleansing", "sunscreen SPF 50", "chemical exfoliant", "dermatologist reacts", "acne treatment", "tretinoin", "CeraVe", "The Ordinary"],
+    "examples": ["Dermatologist explains how to layer your serums", "I used tretinoin for a year: before and after", "The only 3 products your face actually needs", "How I finally cleared my hormonal acne", "Stop making these sunscreen mistakes", "My night routine for dry, sensitive skin", "Is your moisturizer wrecking your skin barrier?", "Ranking every CeraVe cleanser from worst to best"]
+  },
+  {
+    "name": "Korean skincare",
+    "aliases": ["K-beauty", "kbeauty", "Korean beauty", "K beauty", "Korean skin care"],
+    "terms": ["glass skin", "snail mucin", "COSRX", "Beauty of Joseon", "Olive Young haul", "essence toner", "sheet mask", "10-step routine", "centella asiatica", "Anua", "cushion foundation", "rice toner"],
+    "examples": ["Everything I bought at Olive Young in Seoul", "How to get glass skin on a budget", "Is snail mucin actually doing anything?", "Korean sunscreens that leave zero white cast", "I followed a 10-step routine for 30 days", "Best K-beauty toners for oily skin", "What Seoul dermatologists do differently"]
+  },
+  {
+    "name": "pimple popping",
+    "aliases": ["pimple popping videos", "pimple pops", "zit popping", "blackhead removal", "blackhead extractions"],
+    "terms": ["Dr. Pimple Popper", "blackhead extraction", "cyst removal", "comedone extractor", "dilated pore of Winer", "lipoma removal", "pore strip", "milia removal", "ingrown hair removal", "acne extractions", "satisfying extractions", "whitehead squeeze"],
+    "examples": ["Giant blackheads removed from an 80 year old's nose", "Dermatologist drains a 10 year old cyst", "Most satisfying extractions of the month", "Pore strip close-up: what came out?", "Esthetician deep cleans severely congested skin", "Removing a lipoma the size of a golf ball", "Ingrown hair hiding for years finally comes out", "Milia removal around the eyes: full session"]
+  },
+  {
+    "name": "hair care",
+    "aliases": ["haircare", "hair care routine", "healthy hair", "hair health"],
+    "terms": ["hair oiling", "rosemary oil", "scalp scrub", "bond repair", "Olaplex", "deep conditioner", "hair porosity", "split ends", "heat protectant", "hair mask", "hair growth journey", "scalp care"],
+    "examples": ["How I grew my hair to waist length in 2 years", "Rosemary oil for 6 months: honest results", "You are washing your hair wrong", "My weekly hair mask and oiling routine", "Trichologist explains how often you should shampoo", "Repairing bleach damaged hair without cutting it", "Low porosity vs high porosity: what to buy", "The scalp routine that fixed my greasy roots"]
+  },
+  {
+    "name": "hairstyles",
+    "aliases": ["hair styling", "hair tutorials", "hairstyle tutorials", "hairdos"],
+    "terms": ["heatless curls", "claw clip", "slick back bun", "Dutch braids", "blowout", "curling wand", "Dyson Airwrap", "curtain bangs", "half up half down", "messy bun", "braided ponytail", "flat iron waves"],
+    "examples": ["5 easy claw clip looks for long hair", "Heatless curls overnight with a robe tie", "How to do a salon blowout at home", "I tested the Airwrap on thick hair", "Quick braids for school in under 5 minutes", "The slick back bun that never falls out", "Styling curtain bangs when you are a beginner", "Elegant updo for wedding guests"]
+  },
+  {
+    "name": "hair color",
+    "aliases": ["hair dye", "hair coloring", "dyeing hair", "hair colour"],
+    "terms": ["balayage", "bleach and tone", "box dye", "root touch up", "purple shampoo", "color correction", "brassy hair", "highlights and lowlights", "money piece", "hair toner", "developer volume", "going platinum"],
+    "examples": ["Going from black to platinum blonde at home", "Hairdresser reacts to box dye disasters", "8 hour color correction transformation", "How to tone brassy hair without a salon", "I dyed my hair copper and regret nothing", "Balayage vs highlights: what should you ask for?", "Bleaching my roots by myself for the first time"]
+  },
+  {
+    "name": "curly hair",
+    "aliases": ["curly hair routine", "curly girl method", "curls", "curly hair care", "naturally curly hair"],
+    "terms": ["curl cream", "diffuser", "3b curls", "2c waves", "wash and go", "curl definition", "plopping", "finger coils", "gel cast", "Denman brush", "scrunch out the crunch", "frizz control"],
+    "examples": ["My wash and go for defined 3b curls", "You might have wavy hair and not know it", "How to diffuse without creating frizz", "The Denman brush method for defined ringlets", "Curl creams ranked: drugstore vs high end", "Why your curls fall flat by day two", "Curly cut vs regular haircut: what is the difference?", "Refreshing second day curls in 5 minutes"]
+  },
+  {
+    "name": "natural hair",
+    "aliases": ["natural hair care", "natural hair journey", "afro hair", "Black hair care", "type 4 hair"],
+    "terms": ["4c hair", "protective styles", "box braids", "knotless braids", "silk press", "twist out", "big chop", "lace front wig", "starter locs", "edge control", "length retention", "relaxer to natural"],
+    "examples": ["Twist out on 4c hair that lasts all week", "Knotless braids on myself: full install", "Silk press at home without heat damage", "My big chop: starting over after relaxers", "Wash day for low porosity type 4 coils", "Starter locs to one year: my journey", "Lace front wig install for beginners", "Protective styles for length retention this winter"]
+  },
+  {
+    "name": "hair loss",
+    "aliases": ["hair thinning", "balding", "going bald", "male pattern baldness", "hair loss treatment"],
+    "terms": ["finasteride", "minoxidil", "hair transplant", "receding hairline", "DHT blocker", "FUE procedure", "Norwood scale", "thinning crown", "hair system", "scalp microneedling", "PRP treatment", "alopecia"],
+    "examples": ["Finasteride and minoxidil: 12 month results", "I flew to Turkey for a hair transplant", "Is your hairline receding or just maturing?", "Doctor explains what actually regrows hair", "Shaving my head after years of thinning", "Hair system install: nobody can tell it is fake", "Women's hair loss: what my dermatologist found", "Norwood 3 to a full hairline: transplant timeline"]
+  },
+  {
+    "name": "men's haircuts",
+    "aliases": ["mens haircuts", "men's hairstyles", "haircuts for men", "barber videos", "barbering"],
+    "terms": ["skin fade", "taper fade", "barbershop", "clipper guards", "textured crop", "buzz cut", "mullet", "line up", "scissor over comb", "pompadour", "sea salt spray", "burst fade"],
+    "examples": ["Mid skin fade step by step for new barbers", "He had not cut his hair in 3 years", "What to tell your barber to get a textured crop", "Buzz cut at home: how to not mess it up", "Best cuts for a receding hairline", "Low taper with a fluffy fringe", "Barber fixes a terrible home haircut", "Styling a middle part with sea salt spray"]
+  },
+  {
+    "name": "nails",
+    "aliases": ["nail art", "manicure", "nail designs", "nail tutorials", "nail tech"],
+    "terms": ["gel polish", "acrylic nails", "builder gel", "press-on nails", "French tips", "chrome powder", "cuticle prep", "Russian manicure", "dip powder", "almond nails", "BIAB", "e-file"],
+    "examples": ["Doing my own gel manicure at home for the first time", "Glazed donut chrome tutorial", "How to make press-ons last 3 weeks", "Acrylic full set start to finish", "20 fall designs for short almond shapes", "Russian manicure: watch me work", "Why your gel polish keeps lifting", "Nail tech fixes a salon botch job"]
+  },
+  {
+    "name": "fragrance",
+    "aliases": ["perfume", "cologne", "fragrance reviews", "perfume reviews", "fragrances"],
+    "terms": ["eau de parfum", "sillage and projection", "niche fragrance", "Dior Sauvage", "Baccarat Rouge 540", "Creed Aventus", "designer fragrances", "compliment getter", "blind buy", "top and base notes", "decants", "Tom Ford Tobacco Vanille"],
+    "examples": ["10 colognes that get the most compliments", "Is Baccarat Rouge 540 still worth it?", "My entire perfume collection, ranked", "Best vanilla scents for winter", "Women rate popular men's designer scents", "Cheap dupes that smell like niche houses", "Blind buying 5 hyped bottles: hits and misses", "Why your scent disappears after an hour"]
+  },
+  {
+    "name": "fashion",
+    "aliases": ["fashion videos", "fashion content", "style", "clothes", "fashion and style"],
+    "terms": ["fashion trends", "trend forecast", "closet tour", "wardrobe essentials", "fashion inspo", "style mistakes", "fashion history", "designer collections", "seasonal trends", "fashion haul", "look expensive", "Vogue"],
+    "examples": ["Fashion trends that will be everywhere next spring", "Closet tour: how I organize 10 years of clothes", "Why everyone dresses the same now", "What people are wearing in Copenhagen right now", "10 style mistakes that make you look older", "The history of the little black dress", "Zara vs designer: can you tell the difference?", "How to look expensive on a budget"]
+  },
+  {
+    "name": "fashion hauls",
+    "aliases": ["try-on hauls", "clothing hauls", "try on haul", "clothes haul"],
+    "terms": ["Shein haul", "Zara haul", "try-on haul", "H&M new in", "Princess Polly", "Aritzia", "Fashion Nova", "sizing review", "Abercrombie try-on", "midsize try-on", "plus size try-on", "PR clothing haul"],
+    "examples": ["Huge Zara try-on: new in for autumn", "I spent $500 on Shein so you do not have to", "Everything I bought for my summer wardrobe", "Aritzia try-on with honest sizing notes", "Midsize try-on: jeans that actually fit", "Testing viral TikTok clothing brands", "H&M winter coats: keep or return?", "Massive spring clothing unboxing and try-on"]
+  },
+  {
+    "name": "outfit ideas",
+    "aliases": ["outfit inspiration", "outfit inspo", "outfits", "how to style", "styling tips"],
+    "terms": ["lookbook", "outfit of the day", "OOTD", "color analysis", "body type dressing", "layering outfits", "wide leg trousers", "old money aesthetic", "how to accessorize", "outfit formulas", "personal style", "what to wear"],
+    "examples": ["A week of outfits for the office", "How to style wide leg trousers 7 ways", "Why your outfits look boring and how to fix it", "Fall lookbook: 12 easy looks", "Casual looks for when you have nothing to wear", "Finding your personal style: the 3 word method", "What to wear on a first date", "Dressing for your body type without the rules"]
+  },
+  {
+    "name": "thrifting",
+    "aliases": ["thrift shopping", "thrift with me", "thrift hauls", "thrift stores", "secondhand shopping"],
+    "terms": ["Goodwill bins", "thrift haul", "vintage finds", "thrift flip", "Depop reselling", "charity shop", "Salvation Army", "vintage Levi's", "estate sale", "secondhand designer", "Poshmark", "flea market"],
+    "examples": ["Come to the Goodwill bins with me", "I found vintage Levi's for $4", "Thrift flip: turning ugly dresses into cute sets", "Everything I scored at an estate sale", "How to spot real vintage on the rack", "Charity shop try-on in London", "Reselling on Depop: what sold this month", "Secondhand designer finds you will not believe"]
+  },
+  {
+    "name": "sneakers",
+    "aliases": ["sneakerheads", "sneaker reviews", "sneaker collecting", "kicks", "trainers"],
+    "terms": ["Air Jordan 1", "Nike Dunk", "Yeezy", "New Balance 550", "StockX", "sneaker collection", "on-foot review", "SNKRS drop", "resell value", "retro release", "legit check", "Adidas Samba"],
+    "examples": ["Jordan 4 unboxing and on-foot look", "My entire sneaker collection: 200 pairs", "Are Sambas already dead?", "How to legit check Dunks in 2 minutes", "Top 10 Jordan and Nike releases dropping this month", "I lost every SNKRS draw this year", "Best everyday shoes under $120", "Why the Yeezy resell market is collapsing"]
+  },
+  {
+    "name": "streetwear",
+    "aliases": ["street wear", "streetwear fashion", "street style", "hypebeast fashion"],
+    "terms": ["Supreme drop", "Stussy", "baggy jeans", "Carhartt WIP", "BAPE", "hypebeast", "archive fashion", "Rick Owens", "Fear of God Essentials", "Corteiz", "techwear", "gorpcore"],
+    "examples": ["How to build baggy fits without looking sloppy", "Supreme week 1 pickups", "Underground streetwear brands before they blow up", "Asking strangers in Tokyo what they are wearing", "Rick Owens for beginners: where to start", "Fit check: 5 looks with cargo pants", "Is hype culture finally over?", "Techwear essentials on a budget"]
+  },
+  {
+    "name": "watches",
+    "aliases": ["wristwatches", "watch collecting", "watch reviews", "horology", "timepieces"],
+    "terms": ["Rolex Submariner", "Omega Speedmaster", "Seiko", "automatic movement", "dive watch", "chronograph", "Patek Philippe", "watch collection", "Grand Seiko", "Casio G-Shock", "grey market dealers", "wrist check"],
+    "examples": ["Best automatic divers under $500", "Why I sold my Submariner", "State of the watch collection: 12 pieces", "Watchmaker tears down a fake Rolex", "Speedmaster vs Daytona: which chronograph wins?", "Seiko mods that look like $10k pieces", "How to buy your first serious timepiece", "Reacting to celebrity wrist checks"]
+  },
+  {
+    "name": "jewelry",
+    "aliases": ["jewellery", "jewelry collection", "jewelry videos"],
+    "terms": ["engagement ring", "lab grown diamond", "gold chain", "Cartier Love bracelet", "Tiffany & Co", "Van Cleef Alhambra", "moissanite", "ear stack", "14k gold", "tennis bracelet", "pearl necklace", "carat size"],
+    "examples": ["Lab grown vs natural diamond: can a jeweler tell?", "My everyday gold stack: rings, hoops and chains", "Is the Cartier Love bracelet worth it after 5 years?", "How to spot fake gold in 30 seconds", "1 carat vs 2 carat on the hand: size comparison", "Jewelry collection tour: pieces I wear daily", "Gold plated vs vermeil vs solid: what tarnishes?", "Curating an ear stack with my piercer"]
+  },
+  {
+    "name": "luxury fashion",
+    "aliases": ["designer fashion", "designer brands", "luxury brands", "luxury goods", "high-end fashion"],
+    "terms": ["Hermes Birkin", "Chanel classic flap", "Louis Vuitton", "luxury unboxing", "designer handbag", "Gucci", "Chanel price increase", "quiet luxury", "Bottega Veneta", "real vs fake bag", "The RealReal", "handbag collection"],
+    "examples": ["Unboxing my first Chanel classic flap", "How I finally got offered a Birkin", "Designer purchases I completely regret", "Is Louis Vuitton quality getting worse?", "Handbag collection tour: what I would buy again", "Real vs fake: can an expert tell?", "Quiet luxury brands worth the money", "Prices went up again: what to buy before 2027"]
+  },
+  {
+    "name": "luxury lifestyle",
+    "aliases": ["rich lifestyle", "billionaire lifestyle", "millionaire lifestyle", "luxury living", "lifestyles of the rich"],
+    "terms": ["private jet", "superyacht", "billionaire lifestyle", "Dubai luxury", "rich kids", "most expensive things", "luxury shopping spree", "day as a millionaire", "black card", "five star suite", "old money families", "ultra rich"],
+    "examples": ["A day in the life of a Dubai billionaire", "Inside a $70 million private jet", "How the ultra rich spend a summer in Monaco", "I lived like a millionaire for 24 hours", "The most expensive things teenagers own", "Rich kids of London show off their closets", "Spending $100,000 in one hour on Rodeo Drive", "What a week on a superyacht actually costs"]
+  },
+  {
+    "name": "men's style",
+    "aliases": ["menswear", "men's fashion", "mens fashion", "mens style", "men's clothing"],
+    "terms": ["suit tailoring", "smart casual", "selvedge denim", "Oxford shirt", "chinos", "Chelsea boots", "men's wardrobe essentials", "Goodyear welt", "tie knots", "overcoat", "dress shoes", "made to measure"],
+    "examples": ["10 wardrobe essentials every guy needs", "How a suit should actually fit", "Stop wearing these 7 things after 30", "Smart casual explained for the office", "Best boots for men under $200", "How to dress well when you are short", "Raw denim after one year of wear", "Building a fall wardrobe from scratch for guys"]
+  },
+  {
+    "name": "men's grooming",
+    "aliases": ["mens grooming", "male grooming", "grooming for men", "men's grooming tips"],
+    "terms": ["beard trim", "safety razor", "wet shaving", "beard oil", "straight razor", "stubble", "aftershave", "body hair trimming", "shaving cream lather", "minoxidil beard", "hair clay", "neckline trim"],
+    "examples": ["How to trim your beard neckline correctly", "Switching to a safety razor: first shave", "Minoxidil beard journey: 6 month update", "Patchy beard? Do this instead of shaving it off", "The complete hygiene routine for guys", "Barber shows how to shape a short beard", "Clay vs pomade vs paste: which one for you?", "Straight razor shave at a Turkish barbershop"]
+  },
+  {
+    "name": "capsule wardrobe",
+    "aliases": ["minimalist wardrobe", "capsule closet", "capsule wardrobes", "minimal wardrobe"],
+    "terms": ["33 item wardrobe", "neutral basics", "mix and match outfits", "closet essentials", "seasonal capsule", "cost per wear", "wardrobe planning", "timeless pieces", "10x10 challenge", "investment pieces", "Project 333", "French capsule"],
+    "examples": ["My 30 piece closet for the whole year", "15 timeless basics worth investing in", "One suitcase, 20 outfits: packing for 2 weeks", "How I stopped buying clothes I never wear", "Building a fall closet with only neutral pieces", "Project 333 after five years: what I learned", "The basics every closet is missing", "Fewer clothes, better outfits: my system"]
+  },
+  {
+    "name": "minimalism",
+    "aliases": ["minimalist lifestyle", "minimalist living", "simple living", "living with less"],
+    "terms": ["intentional living", "owning less", "no-buy year", "minimalist home", "anti-consumerism", "digital minimalism", "extreme minimalist", "The Minimalists", "underconsumption", "essentialism", "low-buy", "everything I own"],
+    "examples": ["Everything I own fits in one backpack", "Why I quit buying things for a year", "10 things I no longer buy", "A tour of my empty Japanese apartment", "Owning less did not make me happy, here is why", "How consumerism tricks you into wanting more", "The quiet benefits of living with less", "Underconsumption core: what normal homes look like"]
+  },
+  {
+    "name": "decluttering",
+    "aliases": ["declutter", "declutter with me", "decluttering tips", "clearing clutter"],
+    "terms": ["KonMari method", "Marie Kondo", "closet cleanout", "donate pile", "hoarder cleanup", "30 day declutter", "sentimental items", "junk drawer", "clutter free home", "Swedish death cleaning", "garage cleanout", "whole house purge"],
+    "examples": ["Getting rid of 500 things in one weekend", "Closet cleanout: I donated half my clothes", "Swedish death cleaning my parents' attic", "How to let go of sentimental stuff", "Extreme hoarder room transformation", "Purging the kids' toys before the holidays", "Tackling the garage we ignored for 10 years", "30 things to throw away today"]
+  },
+  {
+    "name": "morning routines",
+    "aliases": ["morning routine", "my morning routine", "AM routine", "wake up routine"],
+    "terms": ["5am wake up", "that girl routine", "productive morning", "wake up early", "5am club", "morning skincare and coffee", "gym before work", "school morning routine", "morning habits", "6am routine", "slow morning", "miracle morning"],
+    "examples": ["My 5am start before a 9 to 5", "I woke up at 4:30 for 30 days", "A realistic start to the day as a mom of three", "Slow Sunday morning: coffee, pilates, journaling", "How I became someone who wakes up early", "Before-school routine: 6am edition", "The first hour of my day, minute by minute", "That girl habits that actually stuck"]
+  },
+  {
+    "name": "night routines",
+    "aliases": ["night routine", "evening routine", "bedtime routine", "nighttime routine", "PM routine"],
+    "terms": ["wind down routine", "after work routine", "night skincare", "sleep hygiene", "cozy night routine", "school night routine", "9pm bedtime", "evening reset", "journaling before bed", "no phone before bed", "bedtime tea", "5 to 9"],
+    "examples": ["My 9pm wind down after a long work day", "School night: homework, shower, bed by 10", "The evening habits that fixed my sleep", "Cozy winter evening: skincare, tea and a book", "5 to 9 after my 9 to 5", "What I do in the last hour before bed", "Realistic night routine as a mom of two", "I stopped using my phone after 8pm for a month"]
+  },
+  {
+    "name": "self care",
+    "aliases": ["self-care", "selfcare", "self care routine", "self care day", "pamper routine"],
+    "terms": ["everything shower", "pamper day", "spa day at home", "body care routine", "self care Sunday", "bath routine", "face mask night", "shower routine", "body scrub", "hygiene routine", "at-home facial", "gua sha"],
+    "examples": ["My everything shower, start to finish", "Sunday pamper routine: hair mask, body scrub, nails", "Spa day at home on a budget", "How to smell good all day: body care layering", "Resetting after a rough week: bath, face mask, journal", "My full hygiene routine and favorite body products", "At-home facial with gua sha, step by step", "Self care night in after burnout"]
+  },
+  {
+    "name": "vlogs",
+    "aliases": ["vlog", "vlogging", "vloggers", "daily vlogs", "lifestyle vlogs", "vlog channels"],
+    "terms": ["vlogmas", "weekly vlog", "come with me", "spend the day", "week in my life", "life update", "weekend vlog", "birthday vlog", "daily vlogging", "chatty vlog", "days in my life", "catch up with me"],
+    "examples": ["Vlogmas day 1: decorating the tree and gift shopping", "A chaotic few days in my life", "Life update: new job, new city, new haircut", "Weekend diaries: brunch, errands and a movie night", "Come with me to run errands and get coffee", "Birthday week! Dinner, gifts and a surprise trip", "We need to talk... a chatty catch up", "Weekly vlog: packing, moving and unpacking"]
+  },
+  {
+    "name": "day in the life",
+    "aliases": ["day in my life", "a day in the life", "day in the life vlogs", "DITL", "DIML"],
+    "terms": ["day in my life", "work from home day", "9 to 5 routine", "realistic day", "office vlog", "nurse shift", "software engineer day", "come to work", "med student day", "work week vlog", "stay-at-home mom day", "12 hour shift"],
+    "examples": ["A realistic Tuesday as a software engineer in NYC", "Spend the day with me: errands, gym, cooking", "Week in my life working a 9 to 5", "12 hour shift as an ICU nurse", "What I actually do all day as a stay-at-home mom", "Working from home in Lisbon: a normal Monday", "Classes, rounds and studying: a med student's Thursday", "Come to work with me at a law firm"]
+  },
+  {
+    "name": "get ready with me",
+    "aliases": ["GRWM", "GRWMs", "getting ready with me", "get ready with me videos"],
+    "terms": ["chit chat GRWM", "GRWM storytime", "getting ready", "get unready with me", "date night look", "first day of school", "prom prep", "night out glam", "hair makeup and outfit", "Q&A while getting ready", "birthday GRWM", "life update chat"],
+    "examples": ["GRWM for a first date + life update", "Chit chat while I do my everyday face", "Getting ready for prom: hair, makeup, dress", "Storytime: the worst date ever while I do my makeup", "Night out prep with my roommates", "First day of senior year: come get ready", "Answering your questions while I do my hair", "Wedding guest prep in a hotel room"]
+  },
+  {
+    "name": "apartment tours",
+    "aliases": ["apartment tour", "home tours", "house tours", "room tours"],
+    "terms": ["studio apartment", "empty apartment tour", "furnished apartment tour", "small space living", "rent price", "NYC apartment", "renter friendly", "moving day", "apartment hunting", "first apartment", "square feet", "loft tour"],
+    "examples": ["What $2,400 gets you in Brooklyn", "My 350 sq ft studio, fully furnished", "Moving into my first place: empty walkthrough", "Tiny Tokyo flat for $600 a month", "One year later: updated home walkthrough", "Renter friendly upgrades that changed my space", "Hunting for a place in London: 8 viewings", "Loft walkthrough: 900 sq ft for two people"]
+  },
+  {
+    "name": "luxury home tours",
+    "aliases": ["mansion tours", "luxury house tours", "celebrity house tours", "luxury real estate tours"],
+    "terms": ["mega mansion", "Architectural Digest", "Open Door", "Beverly Hills estate", "penthouse", "infinity pool", "listing price", "celebrity home", "Bel Air", "wine cellar", "Enes Yilmazer", "luxury listing"],
+    "examples": ["Inside a $45 million Bel Air mega mansion", "Touring a Manhattan penthouse with a private pool", "What $10 million buys you in Dubai", "A famous actor opens the doors to their LA home", "The most expensive house in Texas", "Inside a billionaire's Malibu beach estate", "This modern villa has a 20 car garage", "Touring a castle for sale in France"]
+  },
+  {
+    "name": "weddings",
+    "aliases": ["wedding", "wedding videos", "wedding vlogs", "wedding planning", "bridal"],
+    "terms": ["wedding dress shopping", "bridesmaids", "wedding day", "bridal shower", "wedding budget", "first look", "reception decor", "bridal party", "wedding vows", "wedding planner", "bachelorette party", "wedding film"],
+    "examples": ["Our ceremony film: Lake Como", "Trying on dresses at 5 bridal boutiques", "How we planned everything for under $10k", "Things I regret about my big day", "Bridal makeup trial: three artists compared", "Reading our vows for the first time", "Planner reveals the biggest mistakes couples make", "Bachelorette weekend in Nashville"]
+  },
+  {
+    "name": "shopping hauls",
+    "aliases": ["hauls", "haul videos", "shopping haul", "shop with me", "shopping vlogs"],
+    "terms": ["Amazon finds", "Target haul", "Costco haul", "viral TikTok products", "Dollar Tree haul", "home decor haul", "Five Below haul", "Black Friday haul", "Temu haul", "Amazon must haves", "new at HomeGoods", "Walmart finds"],
+    "examples": ["Amazon finds I use every single day", "Come shop with me at Target: new arrivals", "Huge Black Friday unboxing", "I bought 30 things from Temu: junk or genius?", "Dollar Tree run: what is new this week", "Everything I grabbed at Five Below for under $50", "HomeGoods walkthrough for fall decor", "TikTok made me buy it: testing viral gadgets"]
+  },
+  {
+    "name": "cleaning motivation",
+    "aliases": ["clean with me", "cleaning", "cleaning videos", "speed cleaning", "house cleaning"],
+    "terms": ["clean with me", "deep clean", "messy house", "speed clean", "Sunday reset", "laundry motivation", "extreme cleaning", "power hour cleaning", "whole house reset", "satisfying cleaning", "after dark clean", "cleaning marathon"],
+    "examples": ["Extreme whole house reset: 3 days of mess", "Speed tidy with me after the kids go to bed", "Deep scrubbing the filthiest bathroom ever", "Sunday reset: laundry, fridge, floors", "I cleaned a stranger's house for free", "Messy to spotless: kitchen power hour", "Depression room cleanup: getting my life together", "Spring deep scrub, room by room"]
+  },
+  {
+    "name": "cozy vlogs",
+    "aliases": ["cosy vlogs", "aesthetic vlogs", "slow living vlogs", "silent vlogs"],
+    "terms": ["slow living", "silent vlog", "cozy autumn days", "homebody", "hygge", "rainy day at home", "cottagecore", "baking and reading", "cozy night in", "countryside life", "no talking", "seasonal diary"],
+    "examples": ["A slow rainy weekend at home", "Autumn diaries: baking, candles and a new book", "Silent vlog: winter days in a small cabin", "Homebody diaries: a quiet week alone", "Countryside life in Sweden as the snow arrives", "Making soup and rearranging my reading nook", "Calm Sunday with no talking", "Cottagecore days: picking apples and baking pie"]
+  },
+  {
+    "name": "college vlogs",
+    "aliases": ["college life", "university vlogs", "uni vlogs", "student vlogs", "college day in the life"],
+    "terms": ["dorm tour", "move-in day", "sorority rush", "finals week", "freshman year", "campus life", "college week vlog", "dorm room", "college day vlog", "college roommates", "Bama Rush", "first week of classes"],
+    "examples": ["Move-in day at UCLA: freshman year begins", "My dorm room walkthrough at NYU", "Finals week: 3 exams in 4 days", "Sorority rush week, round by round", "First week of classes as a pre-med", "A normal Wednesday at Oxford", "Things nobody tells you about freshman year", "Pulling an all-nighter in the library with my roommates"]
+  },
+  {
+    "name": "living alone",
+    "aliases": ["living alone vlogs", "living alone diaries", "solo living", "living by myself"],
+    "terms": ["living alone diaries", "moving out alone", "moving to NYC", "solo dinner", "grocery restock", "life in my 20s", "big city life", "cooking for one", "living alone at 22", "solo evenings", "small apartment life", "homebody alone"],
+    "examples": ["Solo diaries: my first month in New York", "What I do after work in my tiny Seoul flat", "I moved to London knowing nobody", "Cooking for one and a quiet Friday night in", "Life in my 20s in Chicago: an honest week", "First grocery restock in my own place", "Is being on your own in a big city lonely?", "A week of evenings in my Paris studio"]
+  },
+  {
+    "name": "couple vlogs",
+    "aliases": ["couples vlogs", "couple videos", "couple channels", "relationship vlogs"],
+    "terms": ["boyfriend does my makeup", "couple Q&A", "date night", "how we met", "long distance", "proposal video", "moving in together", "anniversary surprise", "couple challenge", "boyfriend rates outfits", "couple pranks", "newlywed life"],
+    "examples": ["My boyfriend does my makeup (disaster)", "How we met: our story", "Surprising my girlfriend for our anniversary", "We moved in together: first week", "Answering your questions about our relationship", "Reuniting after 6 months of long distance", "He proposed in Santorini and I had no idea", "Boyfriend rates my date night outfits"]
+  },
+  {
+    "name": "glow up",
+    "aliases": ["glow-up", "glowup", "glow up tips", "glow up transformation"],
+    "terms": ["glow up challenge", "glow up checklist", "extreme makeover", "summer glow up", "school glow up", "30 day transformation", "beauty maintenance", "reinvent yourself", "become unrecognizable", "how to look prettier", "winter arc", "feminine energy"],
+    "examples": ["How to become unrecognizable by summer", "My 30 day transformation: before and after", "Full beauty maintenance day: hair, nails, lashes", "Reinventing myself before school starts", "Small habits that make you instantly prettier", "I gave my best friend a total makeover", "Winter arc: becoming my best self by January", "Ugly duckling to confident: my honest story"]
+  },
+  {
+    "name": "looksmaxxing",
+    "aliases": ["looksmaxing", "looksmax", "looksmaxx", "looks maxxing"],
+    "terms": ["mewing", "jawline exercises", "hunter eyes", "canthal tilt", "mogging", "softmaxxing", "facial symmetry", "mastic gum", "PSL rating", "bonesmashing", "face ratings", "blackpill"],
+    "examples": ["Mewing for one year: did my jaw change?", "Rating subscribers' faces out of 10", "How to get hunter eyes naturally", "The canthal tilt myth, debunked", "Softmaxxing routine for teenage guys", "Why he mogs everyone in the room", "Does chewing hard gum build a jawline?", "Surgeon reacts to dangerous face trends"]
+  },
+  {
+    "name": "plastic surgery",
+    "aliases": ["cosmetic surgery", "cosmetic procedures", "cosmetic treatments", "aesthetic procedures"],
+    "terms": ["rhinoplasty", "lip filler", "Botox", "BBL", "facelift", "buccal fat removal", "breast augmentation", "plastic surgeon reacts", "surgery recovery diary", "filler migration", "blepharoplasty", "tummy tuck"],
+    "examples": ["My nose job recovery, day by day", "Surgeon reacts to celebrity before and afters", "Dissolving my lip filler after 5 years", "I flew to Korea for double eyelid surgery", "Things I wish I knew before my facelift", "Is preventative Botox in your 20s a scam?", "Filler migration: what injectors do not tell you", "Rhinoplasty one year later: do I regret it?"]
+  },
+  {
+    "name": "beauty drama",
+    "aliases": ["beauty guru drama", "beauty community drama", "makeup drama", "beauty YouTuber drama"],
+    "terms": ["beauty guru apology", "James Charles", "Jeffree Star", "Tati Westbrook", "Dramageddon", "Jaclyn Hill lipsticks", "mascara-gate", "makeup brand controversy", "failed makeup launch", "influencer brand trip", "shade range backlash", "beauty guru exposed"],
+    "examples": ["The rise and fall of a makeup empire", "The beauty guru apology that made everything worse", "This foundation launch was a complete disaster", "Why everyone is unsubscribing from this makeup guru", "Ranking the worst beauty influencer apologies", "The brand trip that got everyone cancelled", "Exposed: the lies behind this skincare line", "Mascara-gate: were those false lashes in the ad?"]
+  },
+  {
+    "name": "tattoos",
+    "aliases": ["tattoo", "tattoo videos", "tattoo art", "tattooing", "tattoo artists"],
+    "terms": ["tattoo artist", "fine line tattoo", "cover-up tattoo", "full sleeve", "tattoo aftercare", "flash sheet", "Ink Master", "tattoo regret", "laser tattoo removal", "American traditional", "blackwork", "tattoo machine"],
+    "examples": ["Artist reacts to the worst ink on the internet", "Getting my full sleeve finished: 8 hour session", "How bad does a rib piece actually hurt?", "Covering up my ex's name with a blackwork rose", "Fine line work, 3 years healed", "Laser removal session 6: progress so far", "Everything to know before your first tattoo", "Ranking every body placement by pain level"]
+  },
+  {
+    "name": "fashion week",
+    "aliases": ["runway shows", "fashion shows", "runway fashion", "fashion month"],
+    "terms": ["Paris Fashion Week", "Milan Fashion Week", "Met Gala", "haute couture", "runway review", "creative director debut", "spring summer collection", "Vogue Runway", "Maison Margiela", "front row", "ready-to-wear", "fashion week street style"],
+    "examples": ["Reviewing every Paris show this season", "Met Gala red carpet: best and worst dressed", "Why this couture collection broke the internet", "The new creative director's debut, explained", "Full spring summer runway show in 4K", "Milan diaries: backstage and front row", "How a runway collection gets made", "New York shows in 3 days: 9 runways, zero sleep"]
+  }
+]

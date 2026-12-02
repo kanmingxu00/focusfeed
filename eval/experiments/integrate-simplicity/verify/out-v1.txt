@@ -1,0 +1,73 @@
+videos 215, phrases 36, pairs per tier 7740
+card              pairs 7740  max |final − spec| 8.84e-8  (base 8.84e-8)  threshold disagreements 0  in band 0  score changed by close call 0
+card+snippet      pairs 7740  max |final − spec| 8.84e-8  (base 8.84e-8)  threshold disagreements 0  in band 0  score changed by close call 0
+card+channel      pairs 7740  max |final − spec| 8.84e-8  (base 8.84e-8)  threshold disagreements 0  in band 739  score changed by close call 462
+watch             pairs 7740  max |final − spec| 9.15e-8  (base 9.15e-8)  threshold disagreements 0  in band 0  score changed by close call 0
+watch+comments    pairs 7740  max |final − spec| 9.15e-8  (base 9.15e-8)  threshold disagreements 0  in band 0  score changed by close call 0
+watch+channel     pairs 7740  max |final − spec| 9.15e-8  (base 9.15e-8)  threshold disagreements 0  in band 0  score changed by close call 0
+watch+transcript  pairs 7740  max |final − spec| 9.15e-8  (base 9.15e-8)  threshold disagreements 0  in band 459  score changed by close call 433
+watch+all         pairs 7740  max |final − spec| 9.15e-8  (base 9.15e-8)  threshold disagreements 0  in band 459  score changed by close call 433
+resolution rule: 0 disagreements in 512 cases
+topic sources over 36 phrasings: lexicon 15, kb 11, none 10; mean anchors 5.06, max 7
+  system design                lexicon                      6 terms
+  software architecture        lexicon                      6 terms
+  scalable backend systems     none                         0 terms
+  programming tutorials        none                         0 terms
+  coding                       lexicon                      6 terms
+  software development         kb:programming               6 terms
+  tech news                    kb:tech news                 6 terms
+  tech industry drama          none                         0 terms
+  tech commentary              none                         0 terms
+  piano performances           lexicon                      5 terms
+  classical piano              lexicon                      5 terms
+  piano recitals               none                         0 terms
+  guitar                       lexicon                      5 terms
+  guitar lessons               lexicon                      5 terms
+  guitar playing               lexicon                      5 terms
+  Chinese language learning    none                         0 terms
+  learn Mandarin               kb:learn Chinese             6 terms
+  mandarin chinese lessons     none                         0 terms
+  Spanish language learning    none                         0 terms
+  learn Spanish                kb:learn Spanish             6 terms
+  spanish lessons              kb:learn Spanish             6 terms
+  personal finance             lexicon                      6 terms
+  investing                    lexicon                      6 terms
+  index fund investing         none                         0 terms
+  cryptocurrency               kb:cryptocurrency            6 terms
+  crypto trading               none                         0 terms
+  bitcoin                      kb:Bitcoin                   6 terms
+  cooking                      lexicon                      5 terms
+  home cooking recipes         lexicon                      5 terms
+  recipes                      lexicon                      5 terms
+  mukbang                      kb:mukbang                   6 terms
+  eating shows                 kb:mukbang                   6 terms
+  food challenges              kb:eating challenges         6 terms
+  basketball                   lexicon                      5 terms
+  NBA                          kb:NBA                       6 terms
+  NBA basketball               lexicon                      5 terms
+  nearest lexicon name for "scalable backend systems": "distributed systems" at 0.550
+  nearest lexicon name for "programming tutorials": "programming" at 0.688
+  nearest lexicon name for "software development": "software engineering" at 0.824
+  nearest lexicon name for "tech news": "electronics" at 0.462
+  nearest lexicon name for "tech industry drama": "filmmaking" at 0.452
+  nearest lexicon name for "tech commentary": "electronics" at 0.348
+  nearest lexicon name for "piano recitals": "piano performances" at 0.795
+  nearest lexicon name for "guitar playing": "guitar" at 0.866  (accepted)
+  nearest lexicon name for "Chinese language learning": "language learning" at 0.720
+  nearest lexicon name for "learn Mandarin": "learning languages" at 0.560
+  nearest lexicon name for "mandarin chinese lessons": "learning languages" at 0.537
+  nearest lexicon name for "Spanish language learning": "language learning" at 0.762
+  nearest lexicon name for "learn Spanish": "learning languages" at 0.559
+  nearest lexicon name for "spanish lessons": "learning languages" at 0.587
+  nearest lexicon name for "index fund investing": "investing" at 0.581
+  nearest lexicon name for "cryptocurrency": "investing" at 0.450
+  nearest lexicon name for "crypto trading": "investing" at 0.573
+  nearest lexicon name for "bitcoin": "business" at 0.480
+  nearest lexicon name for "home cooking recipes": "home cooking and recipes" at 0.968  (accepted)
+  nearest lexicon name for "mukbang": "DIY" at 0.332
+  nearest lexicon name for "eating shows": "recipes" at 0.407
+  nearest lexicon name for "food challenges": "recipes" at 0.518
+  nearest lexicon name for "NBA": "basketball" at 0.846
+  nearest lexicon name for "NBA basketball": "basketball" at 0.894  (accepted)
+detail form: tags 175, description 39, neither 1; longest tags-form detail 101 words; no transcript 25; no other uploads 1; videos whose channel feed repeats a title 19
+knowledge base: 1530 entries, 8549 labels, topic table (name, aliases, 6 terms) 339 KB

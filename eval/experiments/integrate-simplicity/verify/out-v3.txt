@@ -1,0 +1,78 @@
+=== A. each constant perturbed (final.mjs; F1 at the FIXED tau 3.5 per tier, then the mean of four tiers) ===
+                                         card            card+channel    watch           watch+transcript
+FINAL                                     79.9 ( +0.0)   84.0 ( +0.0)   86.0 ( +0.0)   88.7 ( +0.0) | F1  84.6 ( +0.0)  cv  83.7 ( +0.0)  acc  97.4 ( +0.0)  shown   4.0  hidden  11.7
+ceilingK 2                                79.3 ( -0.5)   84.7 ( +0.7)   86.4 ( +0.4)   86.4 ( -2.2) | F1  84.2 ( -0.4)  cv  84.0 ( +0.3)  acc  97.6 ( +0.1)  shown   4.0  hidden  13.9
+ceilingK 4                                80.4 ( +0.5)   83.7 ( -0.3)   85.2 ( -0.8)   88.9 ( +0.2) | F1  84.5 ( -0.1)  cv  83.9 ( +0.3)  acc  97.3 ( -0.1)  shown   3.9  hidden   9.8
+crowdK 7                                  79.3 ( -0.6)   84.2 ( +0.2)   85.6 ( -0.4)   87.6 ( -1.1) | F1  84.2 ( -0.5)  cv  83.6 ( -0.1)  acc  97.6 ( +0.1)  shown   4.1  hidden  13.0
+crowdK 13                                 80.1 ( +0.2)   84.1 ( +0.1)   85.1 ( -0.9)   88.8 ( +0.1) | F1  84.5 ( -0.1)  cv  84.3 ( +0.7)  acc  97.3 ( -0.1)  shown   3.9  hidden  10.2
+termWeight 0.42                           79.3 ( -0.6)   84.5 ( +0.6)   85.9 ( -0.1)   87.9 ( -0.8) | F1  84.4 ( -0.2)  cv  83.4 ( -0.3)  acc  97.5 ( +0.1)  shown   4.0  hidden  13.1
+termWeight 0.78                           79.1 ( -0.7)   82.1 ( -1.9)   83.9 ( -2.1)   88.5 ( -0.2) | F1  83.4 ( -1.2)  cv  83.6 ( -0.1)  acc  97.1 ( -0.4)  shown   4.2  hidden  10.4
+maxTerms 4                                79.2 ( -0.7)   84.0 ( +0.0)   86.1 ( +0.1)   88.6 ( -0.1) | F1  84.5 ( -0.2)  cv  83.2 ( -0.4)  acc  97.4 ( -0.0)  shown   4.0  hidden  12.3
+maxTerms 8                                79.9 ( +0.1)   83.9 ( -0.1)   85.8 ( -0.2)   88.4 ( -0.3) | F1  84.5 ( -0.2)  cv  83.5 ( -0.2)  acc  97.4 ( -0.0)  shown   3.8  hidden  11.5
+lexiconMinSim 0.60                        79.6 ( -0.3)   83.2 ( -0.8)   85.3 ( -0.7)   88.3 ( -0.4) | F1  84.1 ( -0.5)  cv  83.1 ( -0.6)  acc  97.3 ( -0.1)  shown   4.1  hidden  11.5
+lexiconMinSim 0.80                        80.5 ( +0.6)   84.3 ( +0.3)   86.4 ( +0.4)   88.9 ( +0.2) | F1  85.0 ( +0.4)  cv  84.1 ( +0.4)  acc  97.5 ( +0.1)  shown   3.9  hidden  11.6
+lexiconMinSim 0.90                        79.7 ( -0.1)   83.8 ( -0.2)   85.8 ( -0.3)   88.5 ( -0.2) | F1  84.4 ( -0.2)  cv  83.5 ( -0.1)  acc  97.4 ( -0.1)  shown   4.1  hidden  11.6
+lexicon exact only (1.01)                 78.9 ( -1.0)   83.1 ( -0.9)   85.1 ( -0.9)   87.5 ( -1.2) | F1  83.6 ( -1.0)  cv  82.6 ( -1.1)  acc  97.3 ( -0.1)  shown   4.1  hidden  12.4
+descriptionChars 420                      79.9 ( +0.0)   84.0 ( +0.0)   85.8 ( -0.2)   88.3 ( -0.4) | F1  84.5 ( -0.1)  cv  83.4 ( -0.2)  acc  97.4 ( -0.0)  shown   4.0  hidden  11.8
+descriptionChars 780                      79.9 ( +0.0)   84.0 ( +0.0)   86.3 ( +0.3)   88.7 ( +0.0) | F1  84.7 ( +0.1)  cv  83.8 ( +0.2)  acc  97.5 ( +0.0)  shown   4.0  hidden  11.5
+channelBand 0.7                           79.9 ( +0.0)   83.4 ( -0.6)   86.0 ( +0.0)   88.7 ( +0.0) | F1  84.5 ( -0.1)  cv  83.6 ( -0.1)  acc  97.4 ( -0.0)  shown   4.0  hidden  11.9
+channelBand 1.3                           79.9 ( +0.0)   84.6 ( +0.6)   86.0 ( +0.0)   88.7 ( +0.0) | F1  84.8 ( +0.2)  cv  83.8 ( +0.1)  acc  97.5 ( +0.0)  shown   4.0  hidden  11.4
+channelTopK 2                             79.9 ( +0.0)   83.8 ( -0.2)   86.0 ( +0.0)   88.7 ( +0.0) | F1  84.6 ( -0.0)  cv  83.7 ( +0.0)  acc  97.4 ( -0.0)  shown   4.0  hidden  11.4
+channelTopK 4                             79.9 ( +0.0)   84.1 ( +0.1)   86.0 ( +0.0)   88.7 ( +0.0) | F1  84.7 ( +0.0)  cv  83.6 ( -0.0)  acc  97.5 ( +0.0)  shown   4.0  hidden  11.7
+channelUploads 10                         79.9 ( +0.0)   83.5 ( -0.5)   86.0 ( +0.0)   88.7 ( +0.0) | F1  84.5 ( -0.1)  cv  83.6 ( -0.1)  acc  97.4 ( +0.0)  shown   4.0  hidden  11.9
+channelUploads 5                          79.9 ( +0.0)   83.1 ( -0.9)   86.0 ( +0.0)   88.7 ( +0.0) | F1  84.4 ( -0.2)  cv  83.4 ( -0.3)  acc  97.5 ( +0.0)  shown   4.0  hidden  12.5
+channelWeight 0.35                        79.9 ( +0.0)   83.6 ( -0.4)   86.0 ( +0.0)   88.7 ( +0.0) | F1  84.5 ( -0.1)  cv  83.5 ( -0.2)  acc  97.5 ( +0.0)  shown   4.0  hidden  12.0
+channelWeight 0.65                        79.9 ( +0.0)   83.5 ( -0.5)   86.0 ( +0.0)   88.7 ( +0.0) | F1  84.5 ( -0.1)  cv  84.0 ( +0.3)  acc  97.4 ( -0.0)  shown   4.0  hidden  11.4
+transcriptBand 0.35                       79.9 ( +0.0)   84.0 ( +0.0)   86.0 ( +0.0)   88.6 ( -0.1) | F1  84.6 ( -0.0)  cv  83.7 ( +0.0)  acc  97.4 ( -0.0)  shown   4.0  hidden  11.6
+transcriptBand 0.65                       79.9 ( +0.0)   84.0 ( +0.0)   86.0 ( +0.0)   88.8 ( +0.1) | F1  84.7 ( +0.0)  cv  83.7 ( -0.0)  acc  97.5 ( +0.0)  shown   4.0  hidden  11.7
+transcriptWeight 0.233                    79.9 ( +0.0)   84.0 ( +0.0)   86.0 ( +0.0)   88.8 ( +0.1) | F1  84.7 ( +0.0)  cv  83.6 ( -0.1)  acc  97.4 ( +0.0)  shown   4.0  hidden  11.4
+transcriptWeight 0.433                    79.9 ( +0.0)   84.0 ( +0.0)   86.0 ( +0.0)   87.8 ( -0.9) | F1  84.4 ( -0.2)  cv  83.6 ( -0.0)  acc  97.4 ( -0.0)  shown   4.0  hidden  11.9
+transcriptChars 300                       79.9 ( +0.0)   84.0 ( +0.0)   86.0 ( +0.0)   87.5 ( -1.2) | F1  84.3 ( -0.3)  cv  83.3 ( -0.3)  acc  97.4 ( -0.0)  shown   4.0  hidden  11.9
+transcriptChars 900                       79.9 ( +0.0)   84.0 ( +0.0)   86.0 ( +0.0)   88.4 ( -0.3) | F1  84.6 ( -0.1)  cv  83.7 ( +0.0)  acc  97.4 ( +0.0)  shown   4.0  hidden  11.6
+
+--- constants that move the score scale: at the fixed tau 3.5, and re-centred at their own best tau (bands follow) ---
+localWeight 0.35 @3.5                     58.7 (-21.2)   49.7 (-34.3)   52.9 (-33.1)   59.2 (-29.5) | F1  55.1 (-29.5)  cv   n/a (  n/a)  acc  86.6 (-10.8)  shown  11.3  hidden   8.1
+localWeight 0.35 @own tau 4.7             80.8 ( +0.9)   84.8 ( +0.8)   87.0 ( +1.0)   87.6 ( -1.1) | F1  85.0 ( +0.4)  cv  84.6 ( +0.9)  acc  97.6 ( +0.2)  shown   3.9  hidden  13.2
+localWeight 0.65 @3.5                     58.6 (-21.3)   67.5 (-16.5)   67.9 (-18.1)   64.7 (-24.0) | F1  64.6 (-20.0)  cv   n/a (  n/a)  acc  95.9 ( -1.5)  shown   7.0  hidden  35.3
+localWeight 0.65 @own tau 2.5             79.7 ( -0.2)   83.2 ( -0.8)   85.6 ( -0.4)   86.5 ( -2.2) | F1  83.7 ( -0.9)  cv  82.1 ( -1.6)  acc  97.5 ( +0.1)  shown   4.2  hidden  12.5
+termWeight 0.42 @3.5                      79.3 ( -0.6)   84.5 ( +0.6)   85.9 ( -0.1)   87.9 ( -0.8) | F1  84.4 ( -0.2)  cv   n/a (  n/a)  acc  97.5 ( +0.1)  shown   4.0  hidden  13.1
+termWeight 0.42 @own tau 3.5              79.3 ( -0.6)   84.5 ( +0.6)   85.9 ( -0.1)   87.9 ( -0.8) | F1  84.4 ( -0.2)  cv  83.4 ( -0.3)  acc  97.5 ( +0.1)  shown   4.0  hidden  13.1
+termWeight 0.78 @3.5                      79.1 ( -0.7)   82.1 ( -1.9)   83.9 ( -2.1)   88.5 ( -0.2) | F1  83.4 ( -1.2)  cv   n/a (  n/a)  acc  97.1 ( -0.4)  shown   4.2  hidden  10.4
+termWeight 0.78 @own tau 3.75             80.0 ( +0.1)   84.1 ( +0.1)   86.3 ( +0.3)   85.8 ( -2.8) | F1  84.1 ( -0.6)  cv  83.7 ( +0.0)  acc  97.6 ( +0.2)  shown   4.2  hidden  13.6
+
+=== B. the threshold slider: bands centred on the threshold in force (as PIPELINE.md specifies for the product) ===
+tau    | F1 at tau: card, card+channel (gain), watch, watch+transcript (gain) | persona accuracy per tier | wrongly hidden per tier
+--- known topics ---
+3.0    |  76.0   71.9 ( -4.1)   73.9   80.1 ( +6.1) |  95.3  93.7  94.2  96.1 |  11.0   7.0   5.1   4.2
+3.2    |  77.7   77.8 ( +0.1)   79.9   84.4 ( +4.5) |  96.0  95.5  96.0  97.1 |  15.0   6.7   5.5   5.0
+3.3    |  79.1   80.3 ( +1.2)   82.2   86.8 ( +4.6) |  96.3  96.2  96.5  97.8 |  15.8   7.8   5.7   6.1
+3.4    |  80.0   83.9 ( +3.8)   84.7   88.8 ( +4.1) |  96.7  97.0  97.2  98.2 |  18.0   8.2   6.9   6.0
+3.5    |  79.9   84.0 ( +4.1)   86.0   88.7 ( +2.7) |  96.8  97.1  97.6  98.2 |  19.5  10.7   8.0   8.4
+3.6    |  79.5   84.4 ( +4.9)   86.0   87.9 ( +1.9) |  97.0  97.3  97.8  98.3 |  20.4  11.1   8.9  10.3
+3.7    |  79.8   84.9 ( +5.1)   86.2   85.9 ( -0.3) |  97.2  97.6  98.0  98.1 |  21.1  12.4  11.5  12.9
+3.8    |  78.2   83.4 ( +5.2)   85.6   83.8 ( -1.8) |  97.0  97.5  98.0  97.9 |  22.7  14.9  12.9  15.4
+4.0    |  75.1   81.5 ( +6.4)   83.1   80.1 ( -2.9) |  96.7  97.4  97.8  97.5 |  27.4  19.0  16.6  19.7
+--- unknown topics (final.mjs switch) ---
+3.0    |  75.2   74.6 ( -0.6)   76.1   79.8 ( +3.7) |  95.4  94.8  95.0  96.2 |  17.9  10.4   8.9   9.9
+3.2    |  74.7   78.9 ( +4.1)   78.2   83.6 ( +5.4) |  95.8  96.0  95.9  97.2 |  21.6  11.7  10.9  10.9
+3.3    |  75.7   80.1 ( +4.4)   80.6   82.4 ( +1.7) |  96.0  96.4  96.5  97.2 |  22.8  13.3  11.3  13.7
+3.4    |  75.3   80.6 ( +5.3)   82.0   83.2 ( +1.2) |  96.1  96.7  96.9  97.5 |  24.7  15.2  12.4  14.6
+3.5    |  74.6   81.0 ( +6.5)   82.1   82.4 ( +0.3) |  96.2  96.9  97.1  97.5 |  26.6  17.2  14.2  17.0
+3.6    |  73.9   80.9 ( +7.0)   82.1   80.2 ( -1.9) |  96.3  97.0  97.3  97.4 |  28.1  18.7  16.1  19.6
+3.7    |  72.8   79.2 ( +6.3)   81.4   77.7 ( -3.7) |  96.3  96.9  97.3  97.3 |  29.6  21.2  18.6  22.0
+3.8    |  70.6   77.0 ( +6.4)   79.6   76.6 ( -3.0) |  96.2  96.9  97.2  97.1 |  31.4  23.4  20.9  23.5
+4.0    |  67.4   72.5 ( +5.1)   76.0   70.5 ( -5.6) |  95.9  96.6  96.9  96.6 |  34.7  28.8  24.8  28.7
+
+=== C. close-call gains by phrasing index and by persona half (F1 at tau 3.5; persona accuracy) ===
+card → card+channel
+  F1 by phrasing index:  +3.1  +4.1  +5.2   by half A/B:  +5.6  +2.7
+  persona accuracy by phrasing index:  +0.4  +0.0  +0.2   by half A/B:  +0.6  -0.1
+  per persona (mean of 3 phrasings): backend engineer +2.0; system design only +1.6; pianist -0.3; musician +0.5; Chinese learner -0.9; coder, no drama +0.7; blocklist only A -0.2; mixed A +1.1; investor, no crypto -0.2; home cook, no mukbang +0.5; Spanish learner +0.0; basketball +0.8; mixed B +1.1; crypto fan -0.6; blocklist only B -1.6; mukbang fan -0.9
+watch → watch+transcript
+  F1 by phrasing index:  +3.3  +3.1  +1.7   by half A/B:  +3.5  +1.8
+  persona accuracy by phrasing index:  +0.5  +1.0  +0.5   by half A/B:  +0.9  +0.3
+  per persona (mean of 3 phrasings): backend engineer +0.5; system design only +0.3; pianist +0.8; musician +0.9; Chinese learner +1.4; coder, no drama +0.8; blocklist only A +0.6; mixed A +2.0; investor, no crypto +0.0; home cook, no mukbang -0.3; Spanish learner +0.0; basketball +0.3; mixed B +0.0; crypto fan +0.9; blocklist only B +1.4; mukbang fan +0.5
+card → watch
+  F1 by phrasing index:  +4.3  +6.4  +7.8   by half A/B:  +6.6  +5.7
+  persona accuracy by phrasing index:  +0.8  +0.7  +0.8   by half A/B:  +0.6  +0.9
+  per persona (mean of 3 phrasings): backend engineer +2.2; system design only +0.8; pianist +0.0; musician +1.1; Chinese learner -0.6; coder, no drama +0.3; blocklist only A +0.2; mixed A +1.3; investor, no crypto +0.2; home cook, no mukbang +0.6; Spanish learner +0.0; basketball +1.2; mixed B +2.1; crypto fan -0.0; blocklist only B +1.6; mukbang fan +1.6

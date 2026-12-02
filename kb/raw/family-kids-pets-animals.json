@@ -1,0 +1,302 @@
+[
+  {
+    "name": "parenting advice",
+    "aliases": ["parenting", "parenting tips", "raising kids", "parenting help", "child rearing"],
+    "terms": ["gentle parenting", "positive discipline", "screen time limits", "sibling rivalry", "authoritative parenting", "raising teenagers", "attachment parenting", "co-parenting", "child discipline", "helicopter parenting", "kids chores and allowance", "strong-willed child"],
+    "examples": ["What to say instead of \"stop crying\"", "5 phrases that end power struggles with your child", "Why your kid only melts down for you", "A child psychologist on screen time: what the research says", "How I got my kids to listen without yelling", "Gentle parenting is not permissive parenting", "The mistake most parents make with sibling fights", "Raising resilient teens in the smartphone era"]
+  },
+  {
+    "name": "pregnancy",
+    "aliases": ["pregnant", "pregnancy journey", "expecting a baby", "prenatal", "pregnancy vlogs"],
+    "terms": ["first trimester", "third trimester", "morning sickness", "hospital bag", "birth plan", "labor and delivery", "birth vlog", "epidural", "20 week ultrasound", "pregnancy announcement", "baby bump", "c-section recovery"],
+    "examples": ["What's in my hospital bag: what I actually used", "First trimester symptoms nobody warned me about", "Our positive birth story: 14 hours of labor", "Week by week bump update: 28 weeks", "An OB-GYN answers your third trimester questions", "Epidural or unmedicated? What I chose and why", "Finding out I'm expecting and surprising my husband", "C-section recovery, day by day"]
+  },
+  {
+    "name": "newborn care",
+    "aliases": ["baby care", "newborn tips", "caring for a newborn", "infant care", "newborn baby"],
+    "terms": ["breastfeeding latch", "swaddling", "tummy time", "diaper changing", "burping a baby", "postpartum recovery", "bottle feeding", "colic", "cluster feeding", "umbilical cord care", "baby registry", "newborn first bath"],
+    "examples": ["How to swaddle a baby step by step", "Getting a deep latch: lactation consultant demo", "Everything we regret buying for our baby registry", "First week home with a newborn: day in the life", "Colic or just gas? How to soothe a crying baby", "Tummy time for a 2 week old", "Pediatric nurse shows how to bathe a 5 day old", "New dad survival guide: the first 30 days"]
+  },
+  {
+    "name": "baby sleep training",
+    "aliases": ["sleep training", "baby sleep", "infant sleep schedule", "getting baby to sleep"],
+    "terms": ["Ferber method", "cry it out", "wake windows", "4 month sleep regression", "nap transitions", "drowsy but awake", "dream feed", "baby bedtime routine", "night weaning", "crib transition", "sleep sack", "self soothing"],
+    "examples": ["We tried the Ferber method for 7 nights: honest results", "Wake windows by age: the full chart", "Surviving the 4 month sleep regression", "Why your baby wakes up at 5am and how to fix it", "Dropping from 3 naps to 2 without the meltdowns", "Is cry it out harmful? A pediatrician weighs in", "Our exact bedtime routine for a 6 month old", "How to stop feeding to sleep"]
+  },
+  {
+    "name": "toddlers",
+    "aliases": ["toddler", "toddler parenting", "toddler life", "toddler tips", "toddler mom"],
+    "terms": ["potty training", "toddler tantrums", "terrible twos", "toddler meals", "speech delay", "sensory bins", "toddler activities", "daycare drop-off", "big kid bed", "weaning off pacifier", "threenager", "busy board"],
+    "examples": ["Potty training in 3 days: what worked for us", "What my 2 year old eats in a day", "15 indoor activities to keep a 2 year old busy", "When should you worry about a late talker?", "How to handle hitting and biting at age two", "Ditching the pacifier cold turkey", "Daycare drop-off tears: what teachers want you to know", "Easy sensory bins you can make in 5 minutes"]
+  },
+  {
+    "name": "family vlogs",
+    "aliases": ["family vlog", "family vloggers", "family channels", "family vlogging", "mom vlogs"],
+    "terms": ["morning routine with kids", "big family vlog", "mom of 5", "back to school shopping", "family road trip", "Christmas morning haul", "family challenge", "stay at home mom", "large family grocery haul", "Not Enough Nelsons", "The LaBrant Fam", "mom life vlog"],
+    "examples": ["Our chaotic morning routine with 6 kids", "Surprising the kids with a trip to Disney", "Christmas morning opening presents 2026", "Day in the life of a stay at home mom of 4", "We bought our dream house! Moving day with 5 kids", "Back to school shopping for 5 kids on a budget", "Telling our kids we're having another baby", "Kids vs parents: who knows each other better?"]
+  },
+  {
+    "name": "gender reveals",
+    "aliases": ["gender reveal", "gender reveal party", "boy or girl reveal", "baby gender reveal"],
+    "terms": ["boy or girl", "confetti cannon reveal", "smoke bomb reveal", "reveal cake", "team pink team blue", "balloon pop reveal", "gender prediction tests", "reveal fail", "pink or blue", "gender reveal ideas", "sibling reaction reveal", "old wives tales gender"],
+    "examples": ["Boy or girl? Our emotional reveal after 5 boys", "Gender reveal fails that went horribly wrong", "Popping the giant balloon: pink or blue?", "We let our toddler cut the cake to find out", "Testing old wives tales before the big reveal", "The most over the top baby reveal party ever", "Big sister finds out she's getting a little brother", "Pink or blue smoke? Our burnout reveal went sideways"]
+  },
+  {
+    "name": "kids cartoons",
+    "aliases": ["cartoons for kids", "children's cartoons", "kids shows", "preschool cartoons", "kids animation"],
+    "terms": ["Peppa Pig", "Paw Patrol", "Masha and the Bear", "Pocoyo", "Thomas and Friends", "Ben and Holly", "PJ Masks", "Oddbods", "Disney Junior", "Nick Jr", "Gabby's Dollhouse", "SpongeBob SquarePants"],
+    "examples": ["Peppa Pig full episodes: 2 hour compilation", "Paw Patrol pups save the day | cartoons for children", "Masha and the Bear: best episodes collection", "Pocoyo season 4 full episodes non-stop", "Thomas and Friends: the great railway race", "Funny cartoon for toddlers: the lost teddy bear", "Calm, slow-paced shows your preschooler will love", "1 hour of Oddbods for kids"]
+  },
+  {
+    "name": "nursery rhymes",
+    "aliases": ["kids songs", "children's songs", "baby songs", "nursery rhymes and kids songs", "toddler songs"],
+    "terms": ["Wheels on the Bus", "Baby Shark", "Johny Johny Yes Papa", "Twinkle Twinkle Little Star", "Old MacDonald", "ABC song", "Super Simple Songs", "Pinkfong", "Little Baby Bum", "finger family", "Five Little Monkeys", "Itsy Bitsy Spider"],
+    "examples": ["Wheels on the Bus + more sing along songs for babies", "Baby Shark dance | animal songs for children", "Five Little Monkeys Jumping on the Bed", "Old MacDonald Had a Farm with animal sounds", "ABC phonics song for toddlers", "Finger family collection: 60 minutes", "Twinkle Twinkle Little Star lullaby version", "Itsy Bitsy Spider and more rhymes for kids"]
+  },
+  {
+    "name": "Cocomelon",
+    "aliases": ["Coco Melon", "Cocomelon songs", "Cocomelon nursery rhymes", "Cocomelon cartoon"],
+    "terms": ["baby JJ", "TomTom and YoYo", "Cody Time", "Cocomelon Lane", "Yes Yes Vegetables", "JJ Bath Song", "Moonbug Kids", "Nina's Familia", "JJ's Animal Time", "Yes Yes Bedtime Song", "Treasure Studio"],
+    "examples": ["Yes Yes Vegetables Song + more CoComelon nursery rhymes", "JJ's first day of school | Moonbug Kids", "Bath Song with JJ and TomTom", "Cody Time: the construction vehicle song", "3 hours of JJ's favorite bedtime lullabies", "Is CoComelon overstimulating your toddler?", "JJ's Animal Time: farm animals dance party", "Nina's Familia: the tortilla song"]
+  },
+  {
+    "name": "Bluey",
+    "aliases": ["Bluey episodes", "Bluey cartoon", "Bluey Heeler", "Bluey show"],
+    "terms": ["Bluey and Bingo", "Bandit and Chilli", "Heeler family", "Ludo Studio", "Keepy Uppy", "The Sign episode", "Sleepytime episode", "Muffin Heeler", "Bluey minisodes", "Magic Xylophone", "Bluey theory", "Bluey's Big Play"],
+    "examples": ["Why Sleepytime makes every parent cry", "Bandit Heeler is the dad we all want to be", "Muffin's funniest moments compilation", "The Sign: every hidden detail you missed", "Keepy Uppy full episode | Disney Junior", "Ranking every Heeler family game", "What Chilli teaches us about parenting", "Bluey's cricket episode is seven perfect minutes of TV"]
+  },
+  {
+    "name": "bedtime stories",
+    "aliases": ["bedtime stories for kids", "kids read aloud", "story time for kids", "children's stories", "read aloud books"],
+    "terms": ["fairy tales", "read aloud picture books", "The Gruffalo", "Goodnight Moon", "moral stories for kids", "Three Little Pigs", "sleep story for kids", "Aesop's fables", "Dr. Seuss", "Eric Carle", "Little Red Riding Hood", "Julia Donaldson"],
+    "examples": ["The Very Hungry Caterpillar | read aloud with pictures", "Goodnight Moon: calming storytime for little ones", "The Three Little Pigs fairy tale", "A sleepy story about a bear who couldn't hibernate", "Aesop's fables: the tortoise and the hare", "10 classic fairy tales in one hour", "Kids book read aloud: the day the crayons quit", "The Gruffalo read by a British grandpa"]
+  },
+  {
+    "name": "toy unboxing",
+    "aliases": ["toy reviews", "toy unboxing videos", "kids toy videos", "toy opening", "unboxing toys"],
+    "terms": ["surprise eggs", "L.O.L. Surprise", "blind bags", "Hot Wheels", "Barbie Dreamhouse", "Play-Doh", "Kinder Surprise", "Squishmallows", "Paw Patrol toys", "Nerf blasters", "Mini Brands", "toy haul"],
+    "examples": ["Opening 100 surprise eggs with hidden toys", "Giant mystery box of blind bags!", "Barbie Dreamhouse 2026 setup and play", "Hot Wheels ultimate garage: is it worth it?", "Mini Brands series 6: hunting for the gold rare", "Play-Doh ice cream truck playset", "Huge Squishmallows haul from Target", "Every Nerf blaster of the year, tested"]
+  },
+  {
+    "name": "kid YouTubers",
+    "aliases": ["kids YouTubers", "kid influencers", "child YouTubers", "kidfluencers", "child influencers"],
+    "terms": ["Ryan's World", "Like Nastya", "Kids Diana Show", "Vlad and Niki", "kids pretend play", "Kids Roma Show", "A for Adley", "Ninja Kidz TV", "Toys and Colors", "FGTeeV", "sneaking candy skit", "giant box fort"],
+    "examples": ["Nastya and dad play with a magic playhouse", "Ryan pretend play with giant toy cars", "Vlad and Niki sneak candy from mom", "Diana opens her own beauty salon", "Kids hide and seek in a giant box fort", "24 hours in a bouncy house challenge", "Roma turns into a superhero and saves the toys", "How much money does an 8 year old YouTuber make?"]
+  },
+  {
+    "name": "kids learning videos",
+    "aliases": ["educational videos for kids", "learning videos for toddlers", "preschool learning", "kids education", "educational kids content"],
+    "terms": ["phonics", "learn colors", "counting to 10", "learn shapes", "Ms Rachel", "sight words", "Numberblocks", "Alphablocks", "first words", "Sesame Street", "letter sounds", "Blippi"],
+    "examples": ["Learn colors and shapes with a toy train", "First words with Ms Rachel: baby talking time", "Blippi visits a fire station to learn about fire trucks", "Letter sounds A to Z: phonics for kindergarten", "Numberblocks: meet the numbers 1 to 10", "Why is the sky blue? Science for little kids", "Sight words level 1: read along", "Learn the days of the week with Elmo"]
+  },
+  {
+    "name": "homeschooling",
+    "aliases": ["homeschool", "home education", "home schooling", "homeschoolers"],
+    "terms": ["homeschool curriculum", "Charlotte Mason", "unschooling", "morning basket", "Good and Beautiful curriculum", "homeschool room tour", "unit studies", "homeschool co-op", "curriculum haul", "classical education", "Math-U-See", "deschooling"],
+    "examples": ["Our 3rd grade curriculum picks for next year", "A realistic day teaching 4 kids at home", "Unschooling: what it really looks like", "Why we pulled our kids out of public school", "Morning basket ideas for multiple ages", "Charlotte Mason vs classical: which fits your family?", "Curriculum haul: what we're keeping and ditching", "How do home educated kids get into college?"]
+  },
+  {
+    "name": "Montessori",
+    "aliases": ["Montessori at home", "Montessori method", "Montessori parenting", "Montessori education"],
+    "terms": ["practical life activities", "prepared environment", "floor bed", "toy rotation", "Maria Montessori", "shelf work", "pink tower", "sensitive periods", "learning tower", "object permanence box", "open-ended toys", "follow the child"],
+    "examples": ["Setting up a prepared environment in a small apartment", "Toy rotation: how many toys does a 1 year old need?", "Practical life activities for 18 months", "Why we chose a floor bed instead of a crib", "Shelf work ideas for 2 to 3 year olds", "The Montessori method explained in 8 minutes", "What a guide wishes parents knew about sensitive periods", "Open-ended toys worth the money (and 5 that aren't)"]
+  },
+  {
+    "name": "dogs",
+    "aliases": ["dog videos", "doggos", "pet dogs", "puppies", "dog content"],
+    "terms": ["golden retriever", "German shepherd", "husky", "corgi", "dog breeds", "puppy pickup day", "French bulldog", "labrador", "dachshund", "dog park", "zoomies", "border collie"],
+    "examples": ["Bringing home our 8 week old golden retriever", "Husky argues with owner about bath time", "10 breeds that are great for first time owners", "My corgi's reaction to snow for the first time", "Day in the life of a German shepherd", "Why dachshunds are the most stubborn breed", "Puppy meets big brother labrador", "What nobody tells you about owning a French bulldog"]
+  },
+  {
+    "name": "dog training",
+    "aliases": ["puppy training", "dog obedience training", "train your dog", "dog behavior training"],
+    "terms": ["crate training", "loose leash walking", "recall training", "leash reactivity", "clicker training", "puppy house training", "dog separation anxiety", "puppy biting", "place command", "e-collar", "resource guarding", "heel command"],
+    "examples": ["Stop leash pulling in 5 minutes", "Crate training your new pup: first night", "How to fix reactivity toward other dogs", "Teach a rock solid recall off leash", "Puppy biting: what to do when nothing works", "Balanced vs force free: trainers debate", "The place command changed everything in our house", "Curing separation anxiety in a rescue pup, step by step"]
+  },
+  {
+    "name": "dog grooming",
+    "aliases": ["pet grooming", "dog groomer", "dog haircut", "puppy grooming"],
+    "terms": ["matted coat", "deshedding", "poodle cut", "teddy bear trim", "dog nail trimming", "high velocity dryer", "doodle grooming", "shave down", "hand stripping", "dog clippers", "puppy's first groom", "grooming salon"],
+    "examples": ["Shaving a severely matted doodle: full transformation", "Husky blows its entire coat in my salon", "Dramatic samoyed hates the dryer", "How to trim black nails without hitting the quick", "Teddy bear trim on a maltipoo, start to finish", "Groomer reacts to the worst home haircuts", "Great Pyrenees deshedding: so much fluff", "The clipper blades I use for every coat type"]
+  },
+  {
+    "name": "cats",
+    "aliases": ["cat videos", "kittens", "kitties", "pet cats", "cat content"],
+    "terms": ["Maine Coon", "tabby cat", "litter box", "cat tree", "catnip", "Jackson Galaxy", "Ragdoll", "cat body language", "sphynx", "orange cat", "scratching post", "foster kittens"],
+    "examples": ["Introducing a new kitten to our resident Maine Coon", "Why does your cat knock things off tables?", "Litter box mistakes almost every owner makes", "Orange tabby has exactly one brain cell", "What slow blinking and tail flicks really mean", "Fostering 5 bottle baby kittens", "Sphynx gets a bath and has opinions", "Building a floor to ceiling catio for under $200"]
+  },
+  {
+    "name": "funny animal videos",
+    "aliases": ["funny animals", "funny pet videos", "funny cats and dogs", "animal fails", "cute animal compilations"],
+    "terms": ["funny animal compilation", "funny cats", "pet fails", "funny dogs", "talking dog buttons", "cats being weird", "guilty dog", "animal bloopers", "screaming goats", "pets of TikTok", "cat vs cucumber", "funny parrots"],
+    "examples": ["Try not to laugh: pets edition 2026", "Guilty dogs caught in the act compilation", "Cats being absolute weirdos for 10 minutes", "Screaming goats that sound like humans", "Best pet fails of the month", "Parrot roasts owner in perfect English", "Dogs who forgot how to dog", "Funniest TikTok pets that broke the internet"]
+  },
+  {
+    "name": "wildlife documentaries",
+    "aliases": ["nature documentaries", "wildlife", "animal documentaries", "nature documentary", "wildlife films"],
+    "terms": ["David Attenborough", "Planet Earth", "Serengeti", "apex predators", "National Geographic", "great migration", "snow leopard", "BBC Earth", "camera trap", "African savanna", "rainforest canopy", "wolf pack"],
+    "examples": ["A snow leopard hunts on a sheer cliff face", "The great wildebeest migration | full 4K film", "How a wolf pack changed Yellowstone's rivers", "Life in the Amazon canopy: narrated in 4K", "Lion pride takes over new territory", "The secret life of pangolins", "Camera trap captures rare jaguar family", "Attenborough's most breathtaking moments"]
+  },
+  {
+    "name": "animal fights",
+    "aliases": ["animal attacks", "predator vs prey", "wild animal fights", "animal battles"],
+    "terms": ["lion vs hyena", "crocodile attack", "honey badger fight", "lion vs crocodile", "brutal hunt", "python vs alligator", "komodo dragon attack", "animal face-off", "wild dogs hunting", "buffalo vs lions", "eagle attack", "prey fights back"],
+    "examples": ["Lion vs hyena clan: the brutal showdown", "Crocodile ambushes zebra at the river crossing", "30 moments prey fought back and won", "Honey badger takes on three leopards", "Eagle snatches mountain goat off a cliff", "Buffalo herd rescues calf from lion pride", "Grizzly vs tiger: who would win?", "Most savage hunts ever caught on camera"]
+  },
+  {
+    "name": "fishkeeping",
+    "aliases": ["aquariums", "fish tanks", "aquarium hobby", "fish keeping", "pet fish"],
+    "terms": ["planted tank", "nitrogen cycle", "betta fish", "aquascape", "reef tank", "cichlids", "nano tank", "cherry shrimp", "canister filter", "saltwater aquarium", "guppies", "tank cycling"],
+    "examples": ["Setting up a 20 gallon planted tank from scratch", "The nitrogen cycle made simple", "Why your betta deserves more than a bowl", "Iwagumi aquascape step by step", "My first reef tank: 6 month update", "10 hardy community fish for small tanks", "Cherry shrimp colony exploded: here's what I did", "Fish room tour: 2,000 gallons in a garage"]
+  },
+  {
+    "name": "reptiles",
+    "aliases": ["pet reptiles", "reptile keeping", "herps", "reptile videos"],
+    "terms": ["bearded dragon", "leopard gecko", "crested gecko", "bioactive enclosure", "UVB lighting", "tortoise", "chameleon", "monitor lizard", "blue tongue skink", "herpetology", "tegu", "reptile expo"],
+    "examples": ["Bearded dragon care: the complete setup", "Building a bioactive enclosure for a crested gecko", "What I bought at the biggest expo in the country", "Leopard gecko morphs ranked by price", "Is a chameleon right for you? Probably not", "My tegu acts like a dog", "UVB lighting mistakes that cause metabolic bone disease", "Giant tortoise eats a watermelon"]
+  },
+  {
+    "name": "snakes",
+    "aliases": ["pet snakes", "snake videos", "snake keeping", "serpents"],
+    "terms": ["ball python", "king cobra", "corn snake", "venomous snakes", "reticulated python", "snake bite", "boa constrictor", "rattlesnake", "python morphs", "antivenom", "feeding frozen thawed", "black mamba"],
+    "examples": ["Ball python morphs: clutch reveal day", "Catching a king cobra in a village house", "Corn or king: which is the better first pet?", "I got bitten by a reticulated python", "The 10 most venomous species on Earth", "Rattlesnake relocation from a backyard", "Switching a picky eater to frozen thawed", "How antivenom is made from horse blood"]
+  },
+  {
+    "name": "parrots",
+    "aliases": ["pet parrots", "talking parrots", "pet birds", "parrot videos"],
+    "terms": ["African grey", "cockatiel", "budgie", "macaw", "cockatoo", "conure", "talking bird", "wing clipping", "step up training", "bird cage setup", "feather plucking", "Quaker parrot"],
+    "examples": ["African grey answers the phone like its owner", "Budgie care: everything a new owner needs", "Cockatoo throws a tantrum about bedtime", "Teaching a conure to step up in one session", "Why I don't recommend a macaw for most people", "Cockatiel sings the whole theme song", "Feather plucking: causes and what helped mine", "Free flying my birds outdoors for the first time"]
+  },
+  {
+    "name": "bird watching",
+    "aliases": ["birding", "birdwatching", "wild birds", "bird identification"],
+    "terms": ["backyard bird feeder", "lifer bird", "warblers", "bird calls", "Merlin Bird ID", "eBird", "spring migration", "birding binoculars", "hummingbirds", "snowy owl", "birds of prey", "feeder cam"],
+    "examples": ["Spring migration at Magee Marsh: 28 warblers in a day", "Identify 20 common backyard species by song", "I finally found a snowy owl", "Best binoculars under $300 for the field", "Live feeder cam: cardinals, chickadees and woodpeckers", "My big year: chasing 500 species", "How to attract hummingbirds to your yard", "Hawk or falcon? Raptor ID made easy"]
+  },
+  {
+    "name": "horses",
+    "aliases": ["horse riding", "equestrian", "horseback riding", "ponies", "horse videos"],
+    "terms": ["dressage", "show jumping", "barrel racing", "tacking up", "horse groundwork", "lunging a horse", "farrier", "barn vlog", "eventing", "wild mustang", "thoroughbred", "western pleasure"],
+    "examples": ["Barn vlog: morning chores with 12 stalls", "My OTTB's first show jumping round", "Farrier fixes a severely overgrown hoof", "Groundwork exercises for a spooky gelding", "Taming a wild mustang in 100 days", "Dressage test breakdown: what the judges want", "Barrel racing run that broke the arena record", "Tack haul and try-on with my mare"]
+  },
+  {
+    "name": "farm animals",
+    "aliases": ["livestock", "farm animal videos", "barnyard animals", "livestock farming"],
+    "terms": ["dairy cows", "goat kidding", "lambing season", "pig farrowing", "Highland cattle", "cow hoof trimming", "sheep shearing", "calving", "livestock guardian dog", "alpacas", "milking parlor", "mini donkeys"],
+    "examples": ["Lambing season: triplets born at 3am", "Hoof trimming a cow with a massive abscess", "Our goat had quadruplets!", "Shearing 300 sheep in a single day", "Highland calves see snow for the first time", "A day on a 400 head dairy", "Sow farrows 14 piglets", "How our guardian dog keeps coyotes away"]
+  },
+  {
+    "name": "backyard chickens",
+    "aliases": ["raising chickens", "chicken keeping", "backyard hens", "keeping chickens", "pet chickens"],
+    "terms": ["chicken coop", "laying hens", "brooder", "hatching eggs", "egg incubator", "chicken run", "Rhode Island Red", "molting", "broody hen", "egg colors", "predator proofing", "Silkies"],
+    "examples": ["Building a predator proof coop for 12 hens", "Hatching eggs in an incubator: day 1 to 21", "Why your hens stopped laying", "Chicks arrive in the mail! Brooder setup", "Best breeds for a rainbow egg basket", "Dealing with a broody Silkie", "What it really costs to keep a small flock", "Rooster or hen? How to tell at 6 weeks"]
+  },
+  {
+    "name": "zoos",
+    "aliases": ["zoo", "zoo animals", "zoo videos", "zoo vlogs"],
+    "terms": ["zookeeper", "giant panda", "San Diego Zoo", "animal enrichment", "baby hippo", "red panda", "zoo tour", "keeper talk", "elephant enclosure", "zoo feeding time", "safari park", "Moo Deng"],
+    "examples": ["A day in the life of a big cat keeper", "Baby pygmy hippo makes her public debut", "Giant panda twins turn one", "Behind the scenes: feeding time for the giraffes", "Red panda gets a pumpkin for enrichment", "Full walking tour of a world famous safari park", "Are modern enclosures ethical? A keeper responds", "Gorilla troop welcomes a newborn"]
+  },
+  {
+    "name": "veterinarian",
+    "aliases": ["vet videos", "vet", "veterinary medicine", "vet life", "animal doctor"],
+    "terms": ["vet clinic", "spay and neuter", "vet school", "emergency vet", "dog dental cleaning", "pet insurance", "parvo", "puppy vaccinations", "vet tech", "cat abscess", "pet X-ray", "exotic vet"],
+    "examples": ["Dog swallowed a sock: emergency surgery", "Vet reacts to viral pet care hacks", "A week in my life in vet school", "Is pet insurance worth it? A DVM's honest take", "Draining a huge abscess on a barn cat", "Parvo symptoms every puppy owner must know", "What happens during a spay, explained", "Exotic clinic day: a hedgehog, an iguana and an owl"]
+  },
+  {
+    "name": "animal rescue",
+    "aliases": ["rescue animals", "animal rescues", "pet rescue", "dog rescue", "rescued animals"],
+    "terms": ["stray dog", "animal shelter", "foster fail", "adoption day", "abandoned puppy", "Hope For Paws", "The Dodo", "rescue transformation", "forever home", "wildlife rehab", "street cat", "animal sanctuary"],
+    "examples": ["Stray dog living in a drain pipe finally trusts us", "Abandoned puppy's incredible 30 day transformation", "Shelter dog waited 500 days for a forever home", "Freeing a deer tangled in a fence", "We meant to foster him. That didn't last", "Kitten found in a car engine gets a second chance", "Releasing a rehabbed owl back into the wild", "Chained for 6 years: watch him run for the first time"]
+  },
+  {
+    "name": "insects and spiders",
+    "aliases": ["bugs", "insects", "spiders", "creepy crawlies", "entomology", "arachnids"],
+    "terms": ["tarantula", "praying mantis", "ant colony", "jumping spider", "isopods", "formicarium", "rhinoceros beetle", "tarantula rehousing", "giant centipede", "butterfly metamorphosis", "wasp nest", "AntsCanada"],
+    "examples": ["My ant colony just hit 10,000 workers", "Rehousing a very angry tarantula", "Jumping spider care: the cutest arachnid", "Praying mantis vs hornet", "Monarch caterpillar to butterfly time-lapse", "Removing a giant wasp nest from an attic", "The most painful stings, ranked", "Giant centipede feeding in 4K macro"]
+  },
+  {
+    "name": "marine life",
+    "aliases": ["ocean animals", "sea creatures", "sea life", "underwater animals", "ocean life"],
+    "terms": ["octopus", "coral reef", "humpback whale", "orcas", "deep sea creatures", "dolphins", "sea turtles", "manta ray", "anglerfish", "kelp forest", "jellyfish", "ROV dive"],
+    "examples": ["An octopus solves a puzzle to escape its tank", "What lives at the bottom of the Mariana Trench?", "Orcas teach their calves to hunt", "Night dive with manta rays in Hawaii", "Why coral reefs are bleaching", "Humpback whale breaches right next to the boat", "ROV dive finds a creature never seen before", "Sea turtle hatchlings race to the waves"]
+  },
+  {
+    "name": "sharks",
+    "aliases": ["shark", "shark videos", "shark documentaries", "shark content"],
+    "terms": ["great white", "shark cage diving", "hammerhead", "tiger shark", "bull shark", "megalodon", "Shark Week", "whale shark", "shark tagging", "Guadalupe Island", "mako shark", "shark attack"],
+    "examples": ["Great white breaches beside a cage diver", "Swimming with tiger sharks without a cage", "Could megalodon still be alive?", "Tagging a 16 foot female off Cape Cod", "Bull sharks found 100 miles up a river", "Hammerhead school filmed from a drone", "What to do if one circles you in open water", "Whale shark feeding frenzy in the Maldives"]
+  },
+  {
+    "name": "hamsters",
+    "aliases": ["hamster videos", "pet hamsters", "hamster care", "hammies"],
+    "terms": ["Syrian hamster", "hamster maze", "hamster cage setup", "dwarf hamster", "bedding depth", "hamster wheel", "burrowing", "Roborovski", "hamster obstacle course", "sand bath", "bin cage", "cheek pouches"],
+    "examples": ["Building a 5 level cardboard maze for my Syrian", "Why pet store cages are far too small", "Deep bedding cage tour: 1,000 square inches", "Dwarf vs Syrian: which should you get?", "Hamster escapes the world's hardest obstacle course", "Taming a skittish robo in two weeks", "DIY bin cage for under $40", "My hammy stuffs 30 seeds into her cheek pouches"]
+  },
+  {
+    "name": "small pets",
+    "aliases": ["pocket pets", "small animals", "small pet care", "rodent pets"],
+    "terms": ["guinea pigs", "pet rats", "gerbils", "chinchilla", "ferrets", "pet hedgehog", "sugar glider", "degus", "C&C cage", "guinea pig popcorning", "fancy mice", "chinchilla dust bath"],
+    "examples": ["Guinea pig herd reacts to fresh veggies", "What my pet rats eat in a day", "Chinchilla dust bath in slow motion", "Ferret war dance compilation: pure chaos", "Building a C&C cage for four guinea pigs", "Are sugar gliders good pets? The honest truth", "Gerbil tank setup with 10 inches of bedding", "Best small pets for kids, ranked by a rescue owner"]
+  },
+  {
+    "name": "rabbits",
+    "aliases": ["bunnies", "pet rabbits", "bunny videos", "house rabbits", "rabbit care"],
+    "terms": ["Holland Lop", "Flemish Giant", "free roam bunny", "binkies", "litter training a rabbit", "timothy hay", "rabbit hutch", "bunny proofing", "Netherland Dwarf", "bonding rabbits", "lionhead rabbit", "bunny flop"],
+    "examples": ["Free roam bunny setup in a one bedroom apartment", "Why your bunny thumps at 3am", "Flemish Giant meets the family dog", "Litter training my Holland Lop in one week", "12 things I wish I knew before getting a bunny", "Bonding two rabbits: the full 30 day process", "Binkies and zoomies compilation", "What my lionhead eats in a day: hay, greens and pellets"]
+  },
+  {
+    "name": "monkeys",
+    "aliases": ["monkey videos", "pet monkeys", "baby monkey videos", "monkey clips"],
+    "terms": ["baby monkey", "macaque", "capuchin", "chimpanzee", "monkey in diaper", "orangutan", "monkey bath", "monkey eating", "primate sanctuary", "monkey steals", "gibbon", "spider monkey"],
+    "examples": ["Baby macaque refuses to take a bath", "Capuchin goes grocery shopping with dad", "Chimp sees his caretaker after 5 years apart", "Tiny primate in a diaper eats a banana", "Temple macaques steal tourists' phones", "Orangutan washes its hands with soap", "Why keeping a primate as a pet is a terrible idea", "Gibbon teases tiger cubs and gets away with it"]
+  },
+  {
+    "name": "animals",
+    "aliases": ["animal videos", "animal content", "animal kingdom", "creatures"],
+    "terms": ["animal facts", "zoology", "weirdest animals", "animal intelligence", "endangered species", "animal behavior", "deadliest animals", "rare species", "mammals", "animal evolution", "capybara", "animal tier list"],
+    "examples": ["15 creatures you won't believe actually exist", "Why capybaras get along with literally everyone", "The smartest species on Earth, ranked", "How elephants mourn their dead", "Every bear species compared by size", "Are hippos really the deadliest mammal in Africa?", "Why did the platypus evolve to be so weird?", "The apex predator tier list"]
+  },
+  {
+    "name": "pets",
+    "aliases": ["pet videos", "pet care", "pet owners", "pet content"],
+    "terms": ["meet my pets", "pet room tour", "exotic pets", "pet store haul", "pet care routine", "PetSmart", "Petco", "feeding all my pets", "new pet day", "pet supplies", "pet products tested", "beginner pets"],
+    "examples": ["Meet all 23 of my pets", "Feeding every animal in my house: morning routine", "Animal room tour: 14 enclosures in one bedroom", "Pet store employee reveals what you should never buy", "Worst beginner animals to own (and what to get instead)", "I tested viral pet products so you don't have to", "Huge PetSmart and Petco haul for the whole zoo", "How much I spend on my animals every month"]
+  },
+  {
+    "name": "cat TV",
+    "aliases": ["videos for cats", "TV for cats", "cat entertainment videos", "videos for cats to watch"],
+    "terms": ["birds and squirrels", "bird videos for cats", "mice on screen", "fish game for cats", "string game for cats", "cat games", "squirrel feeder cam", "dog TV", "Paul Dinning", "entertain your cat", "chipmunks and birds"],
+    "examples": ["Videos for cats to watch: 8 hours of birds and squirrels", "Cat games: catch the mouse on screen", "Uninterrupted garden birds for indoor pets, 10 hours", "Fish swimming on screen for your kitty to chase", "Chipmunks at the forest feeder: 4K with nature sounds", "String and laser game for bored kittens", "TV for dogs: squirrels and ducks by the lake", "Mice in the jerry hole: 3 hours of hide and seek"]
+  },
+  {
+    "name": "kids videos",
+    "aliases": ["kids content", "children's videos", "videos for kids", "kids YouTube", "content for kids", "videos for toddlers"],
+    "terms": ["for kids", "for toddlers", "YouTube Kids", "kids songs", "pretend play", "preschool", "kids cartoon", "surprise eggs", "learn colors", "kids playtime", "made for kids", "children's channel"],
+    "examples": ["Wheels on the Bus and more songs for toddlers", "Learn colors with a toy dump truck", "Peppa Pig full episodes: 1 hour compilation", "Sisters pretend play with a giant ice cream cart", "Opening 50 surprise eggs with hidden toys", "Dinosaur dance party for preschoolers", "Blippi explores an indoor playground", "Freeze dance brain break for the classroom"]
+  },
+  {
+    "name": "Ms Rachel",
+    "aliases": ["Miss Rachel", "Ms. Rachel", "Songs for Littles", "Ms Rachel videos"],
+    "terms": ["Rachel Accurso", "baby learning videos", "toddler learning videos", "Herbie puppet", "Bean puppet", "first words and signs", "toddler speech practice", "Mr. Aron", "Jules Hoffman", "baby sign language", "Icky Sticky Bubble Gum", "Hop Little Bunnies"],
+    "examples": ["Baby learning with Ms Rachel: first words, songs and signs", "Learn to talk: toddler speech practice with Herbie", "Icky Sticky Bubble Gum and more songs for littles", "Potty training with Rachel and Bean", "Why speech therapists love this toddler show", "Hop Little Bunnies: wiggle and learn", "Mr. Aron and Jules sing the colors song", "Learn animals, colors and numbers with Rachel"]
+  },
+  {
+    "name": "funny baby videos",
+    "aliases": ["funny babies", "cute baby videos", "baby videos", "babies laughing", "cute babies"],
+    "terms": ["baby laughing hysterically", "babies tasting lemons", "twin babies talking", "baby giggles", "funny baby fails", "baby and dog", "baby first time reactions", "cute baby moments", "baby arguing with dad", "laughing baby compilation"],
+    "examples": ["Baby can't stop laughing at dad ripping paper", "Babies try lemons for the first time compilation", "Twin toddlers have a full conversation in gibberish", "Try not to smile: cutest giggles of the year", "Baby meets the family dog and loses it", "Funniest baby fails that will make your day", "8 month old argues with mom about nap time", "Little ones seeing clearly for the first time with glasses"]
+  },
+  {
+    "name": "baby led weaning",
+    "aliases": ["BLW", "starting solids", "baby food", "first foods for baby", "weaning baby"],
+    "terms": ["first foods", "gagging vs choking", "purees", "finger foods for baby", "6 month old meals", "allergen introduction", "Solid Starts", "homemade baby food", "baby spoon feeding", "pincer grasp", "iron rich foods", "baby meal prep"],
+    "examples": ["Starting solids at 6 months: our first week", "Gagging vs choking: what every parent must know", "What my 9 month old eats in a day", "How to serve eggs, avocado and steak to a 6 month old", "Purees or baby led weaning? A dietitian explains", "Introducing peanut and other allergens safely", "Freezer meal prep for a 7 month old", "100 foods before one: is it realistic?"]
+  },
+  {
+    "name": "trying to conceive",
+    "aliases": ["TTC", "TTC journey", "fertility journey", "getting pregnant", "infertility", "IVF journey"],
+    "terms": ["IVF", "ovulation tracking", "egg retrieval", "embryo transfer", "two week wait", "IUI", "PCOS fertility", "egg freezing", "fertility clinic", "basal body temperature", "line progression", "BFP"],
+    "examples": ["Our IVF journey: egg retrieval day", "Two week wait symptoms that turned out to be a BFP", "How I track ovulation with strips and temping", "Embryo transfer day vlog: come with us", "3 years of unexplained infertility: our story", "A fertility doctor on what really improves egg quality", "IUI vs IVF: cost, success rates and what to expect", "Freezing my eggs at 32: the whole process and the bill"]
+  }
+]

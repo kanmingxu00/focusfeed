@@ -1,0 +1,302 @@
+[
+  {
+    "name": "math",
+    "aliases": ["mathematics", "maths", "math videos", "math explained"],
+    "terms": ["mathematical proof", "3Blue1Brown", "Numberphile", "Euler's identity", "Fields Medal", "unsolved math problems", "Millennium Prize Problems", "Stand-up Maths", "golden ratio", "imaginary numbers", "math visualization", "Terence Tao"],
+    "examples": ["The most beautiful equation ever written", "Why is 0.999... equal to 1?", "Why pi shows up where there are no circles", "The unsolved problem that fits on a napkin", "How Euler found the sum of all inverse squares", "5 theorems that changed the world", "Mathematicians just proved a 100 year old conjecture", "What does a mathematician actually do all day?"]
+  },
+  {
+    "name": "arithmetic",
+    "aliases": ["basic math", "elementary math", "grade school math", "basic arithmetic", "math for kids"],
+    "terms": ["long division", "adding fractions", "multiplying decimals", "place value", "multiplication tables", "order of operations", "common denominators", "percent of a number", "rounding numbers", "negative numbers", "carrying and borrowing", "simplifying fractions"],
+    "examples": ["Long division, one step at a time", "Adding fractions with unlike denominators", "Why do we flip and multiply?", "Decimals to percents in under 5 minutes", "3rd grade multiplication facts practice", "Borrowing in subtraction finally explained", "Place value song for kids", "Order of operations: the rule most adults forget"]
+  },
+  {
+    "name": "algebra",
+    "aliases": ["algebra 1", "algebra 2", "high school algebra", "pre-algebra", "college algebra"],
+    "terms": ["quadratic formula", "factoring polynomials", "solving for x", "linear equations", "systems of equations", "completing the square", "exponent rules", "solving inequalities", "slope intercept form", "rational expressions", "logarithm rules"],
+    "examples": ["Solving quadratic equations by factoring", "How to solve for x: two-step equations", "Completing the square, step by step", "Slope-intercept form made easy", "Systems of equations: substitution vs elimination", "Word problems: turning sentences into equations", "Exponent rules you must know before the test", "Factoring trinomials the fast way"]
+  },
+  {
+    "name": "geometry",
+    "aliases": ["euclidean geometry", "high school geometry", "plane geometry", "geometry class"],
+    "terms": ["Pythagorean theorem", "triangle congruence", "circle theorems", "inscribed angles", "area and perimeter", "similar triangles", "compass and straightedge", "volume of solids", "parallel lines transversal", "geometric proofs", "interior angles of polygons"],
+    "examples": ["Find the shaded area: can you solve it?", "Circle theorems you need for the exam", "Proving triangles congruent: SSS, SAS, ASA", "Why the angles of a triangle add up to 180", "Constructing a regular pentagon with only a compass", "Volume of a cone, cylinder and sphere", "This simple-looking triangle problem stumps everyone", "Two-column proofs for beginners"]
+  },
+  {
+    "name": "trigonometry",
+    "aliases": ["trig", "trigonometry class", "trig lessons", "precalculus trig"],
+    "terms": ["sine cosine tangent", "unit circle", "SOHCAHTOA", "trig identities", "radians and degrees", "law of sines", "law of cosines", "inverse trig functions", "double angle formulas", "graphing sine waves"],
+    "examples": ["Memorize the unit circle in 5 minutes", "SOHCAHTOA: finding missing sides", "Where do sine and cosine actually come from?", "Proving trig identities without panic", "Law of sines vs law of cosines: when to use each", "Radians finally make sense", "Graphing sin and cos: amplitude, period, phase shift", "Double angle formulas with worked examples"]
+  },
+  {
+    "name": "calculus",
+    "aliases": ["calc", "calculus 1", "calculus 2", "AP Calculus", "differential and integral calculus"],
+    "terms": ["derivatives", "integrals", "limits and continuity", "chain rule", "integration by parts", "u-substitution", "Taylor series", "fundamental theorem of calculus", "related rates", "L'Hopital's rule", "Riemann sums", "implicit differentiation"],
+    "examples": ["The essence of derivatives, visually", "Integration by parts: every trick you need", "What is a limit, really?", "Chain rule explained with 10 examples", "Related rates: the ladder problem", "This integral looks impossible (it isn't)", "Double integrals in polar coordinates", "AP Calc BC full review in 90 minutes"]
+  },
+  {
+    "name": "linear algebra",
+    "aliases": ["matrix algebra", "lin alg", "linear algebra course", "matrices and vectors"],
+    "terms": ["eigenvalues and eigenvectors", "matrix multiplication", "determinant", "vector spaces", "linear transformations", "Gaussian elimination", "singular value decomposition", "basis and span", "row echelon form", "null space", "Gilbert Strang", "orthogonal matrices"],
+    "examples": ["Eigenvectors and eigenvalues, visualized", "What a determinant actually measures", "Row reduction to echelon form: worked example", "Why matrix multiplication is defined that way", "Span, basis and dimension in 12 minutes", "The SVD is the most useful decomposition", "Change of basis: an intuitive picture", "Null space and column space of a matrix"]
+  },
+  {
+    "name": "differential equations",
+    "aliases": ["diff eq", "diffeq", "differential equations course", "ODEs and PDEs"],
+    "terms": ["separable equations", "Laplace transform", "integrating factor", "second order linear ODE", "heat equation", "wave equation", "Fourier series", "phase portrait", "initial value problem", "Euler's method", "ordinary differential equations", "partial differential equations"],
+    "examples": ["Solving separable equations step by step", "Laplace transforms: the complete introduction", "The heat equation, intuitively", "Integrating factor method in 8 minutes", "Phase portraits and stability of systems", "Fourier series: building a square wave from sine waves", "Second order ODEs with constant coefficients", "How to model a pendulum without small angles"]
+  },
+  {
+    "name": "probability",
+    "aliases": ["probability theory", "probability math", "probability problems", "probabilities"],
+    "terms": ["Bayes' theorem", "conditional probability", "expected value", "Monty Hall problem", "birthday paradox", "law of large numbers", "random variables", "permutations and combinations", "binomial distribution", "gambler's fallacy", "Markov chains", "coin flip odds"],
+    "examples": ["The Monty Hall problem: why switching wins", "Bayes' theorem with a medical test example", "Why 23 people is enough for a shared birthday", "Expected value and why casinos always win", "Why the gambler's fallacy feels so right", "Permutations vs combinations: which one do I use?", "The paradox that breaks your intuition about dice", "Binomial distribution worked problems"]
+  },
+  {
+    "name": "number theory",
+    "aliases": ["theory of numbers", "number theory math", "number theory course"],
+    "terms": ["prime numbers", "Riemann hypothesis", "twin primes", "modular arithmetic", "Fermat's Last Theorem", "Goldbach conjecture", "Collatz conjecture", "Diophantine equations", "perfect numbers", "Euler's totient", "quadratic reciprocity", "Mersenne primes"],
+    "examples": ["The Riemann hypothesis in plain English", "Why the Collatz conjecture is so dangerous", "How Andrew Wiles cracked a 350 year old problem", "The largest known prime has 41 million digits", "Modular arithmetic: clock math for beginners", "Are there infinitely many twin primes?", "Fermat's little theorem and a neat proof", "The pattern in primes nobody can explain"]
+  },
+  {
+    "name": "abstract algebra",
+    "aliases": ["modern algebra", "algebraic structures", "abstract algebra course", "groups rings and fields"],
+    "terms": ["group theory", "ring theory", "Galois theory", "symmetry groups", "homomorphism", "normal subgroup", "quotient group", "Lagrange's theorem", "cyclic groups", "permutation groups", "the Monster group", "isomorphism theorems"],
+    "examples": ["What is a group? Symmetry as mathematics", "Why there is no quintic formula", "Cosets and Lagrange's theorem explained", "The Monster: a symmetry with 8 x 10^53 elements", "Normal subgroups and quotient groups, visually", "Rings, fields and why you care", "The first isomorphism theorem made intuitive", "The group theory hiding inside a Rubik's cube"]
+  },
+  {
+    "name": "topology",
+    "aliases": ["mathematical topology", "topology math", "topological spaces"],
+    "terms": ["Mobius strip", "Klein bottle", "homeomorphism", "knot theory", "Euler characteristic", "Poincare conjecture", "homotopy", "fundamental group", "hairy ball theorem", "algebraic topology", "sphere eversion", "smooth manifolds"],
+    "examples": ["Why a coffee mug is a donut", "How to turn a sphere inside out without a crease", "The Klein bottle has no inside", "How Perelman solved the Poincare conjecture", "Can you untie this knot? Invariants say no", "Cutting a Mobius strip in thirds", "You can't comb a hairy ball flat", "Manifolds: an intuitive introduction"]
+  },
+  {
+    "name": "mathematical logic",
+    "aliases": ["math logic", "logic and set theory", "foundations of mathematics", "formal logic"],
+    "terms": ["Godel's incompleteness theorems", "set theory", "axiom of choice", "Cantor's diagonal argument", "continuum hypothesis", "Russell's paradox", "ZFC axioms", "Banach-Tarski paradox", "countable infinity", "Hilbert's hotel", "truth tables", "predicate logic"],
+    "examples": ["Some infinities are bigger than others", "The statement that can never be proved", "Hilbert's hotel always has room for one more", "How one paradox broke the foundations of math", "Cutting one ball into two identical balls", "Is math discovered, or built on axioms we chose?", "Truth tables and logical equivalence", "The question math cannot answer: how many reals?"]
+  },
+  {
+    "name": "math puzzles",
+    "aliases": ["math riddles", "math brain teasers", "recreational math", "viral math problems", "math puzzle videos"],
+    "terms": ["viral math problem", "can you solve", "order of operations debate", "PEMDAS", "MindYourDecisions", "prisoner hat riddle", "Martin Gardner", "river crossing puzzle", "matchstick puzzle", "missing number puzzle", "TED-Ed riddle", "99% get it wrong"],
+    "examples": ["Only 1% of people get this right: 6 / 2(1+2)", "The 100 prisoners riddle and its shocking answer", "Can you solve the three gods riddle?", "A matchstick equation that fools everyone", "What is the missing number in the sequence?", "The hardest logic puzzle ever written", "Two trains and a fly: the trick solution", "This interview question from Google stumps engineers"]
+  },
+  {
+    "name": "math olympiad",
+    "aliases": ["IMO", "competition math", "math competitions", "olympiad math", "math contests"],
+    "terms": ["International Mathematical Olympiad", "Putnam exam", "AMC 10", "USAMO", "olympiad inequality", "functional equation", "pigeonhole principle", "olympiad geometry", "MATHCOUNTS", "IMO problem 6", "AM-GM inequality"],
+    "examples": ["The legendary Problem 6 from 1988", "Solving a nice functional equation from the IMO", "How I trained for a gold medal", "A Putnam problem with a one-line solution", "AMC 10 last five problems walkthrough", "This inequality looks brutal until you see AM-GM", "Pigeonhole principle: 5 contest problems", "Hardest geometry problem from the team selection test"]
+  },
+  {
+    "name": "mental math",
+    "aliases": ["mental arithmetic", "speed math", "math tricks", "fast calculation", "mental calculation"],
+    "terms": ["multiplication tricks", "Vedic math", "abacus training", "squaring two-digit numbers", "times tables trick", "divisibility rules", "percentage shortcuts", "human calculator", "Trachtenberg system", "soroban"],
+    "examples": ["Multiply any two-digit numbers in your head", "Square numbers ending in 5 instantly", "The human calculator beats a phone", "Times tables trick your teacher never showed you", "Calculate percentages in 3 seconds", "Divisibility rules for 2 through 12", "Kids doing abacus sums at insane speed", "Fast cube roots: the party trick"]
+  },
+  {
+    "name": "fractals",
+    "aliases": ["fractal geometry", "fractal zoom", "fractal art", "fractal animations"],
+    "terms": ["Mandelbrot set", "Mandelbrot zoom", "Julia set", "Sierpinski triangle", "Koch snowflake", "fractal dimension", "self-similarity", "Mandelbulb", "Menger sponge", "Benoit Mandelbrot", "Barnsley fern", "Newton fractal"],
+    "examples": ["Deepest Mandelbrot zoom ever rendered (4K)", "How long is the coast of Britain?", "Julia sets and where they come from", "A shape with 1.585 dimensions", "Infinite perimeter, finite area: the Koch snowflake", "Flying through a 3D Mandelbulb", "Why ferns, lightning and lungs look alike", "Newton's method draws a picture nobody expected"]
+  },
+  {
+    "name": "chaos theory",
+    "aliases": ["chaos math", "chaotic systems", "nonlinear dynamics", "mathematical chaos"],
+    "terms": ["Lorenz attractor", "strange attractor", "butterfly effect", "double pendulum", "logistic map", "Feigenbaum constant", "bifurcation diagram", "three-body problem", "sensitive dependence", "period doubling", "Lyapunov exponent", "deterministic chaos"],
+    "examples": ["The simple population equation that goes wild", "The double pendulum never repeats", "Why weather is impossible to predict past 2 weeks", "The Lorenz attractor drawn in real time", "One number hides in every dripping faucet", "Why three bodies in orbit have no formula", "A butterfly, a rounding error and the birth of a field", "Order inside randomness: the bifurcation diagram"]
+  },
+  {
+    "name": "physics",
+    "aliases": ["physics videos", "physics explained", "physics class", "physics lessons"],
+    "terms": ["Feynman lectures", "Richard Feynman", "MinutePhysics", "Nobel Prize in Physics", "speed of light", "fundamental forces", "theoretical physicist", "PBS Space Time", "Sabine Hossenfelder", "laws of physics", "physics paradox", "Brian Cox"],
+    "examples": ["Why does light slow down in glass?", "The four fundamental forces in 10 minutes", "Feynman on why magnets repel", "What is energy, actually?", "The experiment that won this year's Nobel", "Why nothing can go faster than light", "5 thought experiments that changed science", "A physicist reacts to bad movie science"]
+  },
+  {
+    "name": "classical mechanics",
+    "aliases": ["Newtonian mechanics", "mechanics physics", "physics 1 mechanics", "AP Physics 1"],
+    "terms": ["projectile motion", "free body diagram", "Newton's second law", "conservation of momentum", "torque and equilibrium", "moment of inertia", "Lagrangian mechanics", "kinematics equations", "inclined plane", "simple harmonic motion", "angular momentum", "work-energy theorem"],
+    "examples": ["Projectile motion problems, fully worked", "How to draw a free body diagram every time", "Block on an inclined plane with friction", "Why a spinning wheel refuses to fall", "Lagrangian vs Newtonian: same answer, less pain", "Elastic and inelastic collisions compared", "Torque and rotational equilibrium in 15 minutes", "Atwood machine: tension and acceleration"]
+  },
+  {
+    "name": "electromagnetism",
+    "aliases": ["electricity and magnetism", "E&M", "electromagnetics", "electrodynamics"],
+    "terms": ["Maxwell's equations", "electric field", "magnetic flux", "Faraday's law", "Coulomb's law", "Gauss's law", "electromagnetic induction", "Lorentz force", "capacitance", "electromagnetic waves", "Ampere's law", "right-hand rule"],
+    "examples": ["Maxwell's equations, visualized", "How does a magnet actually make electricity?", "Gauss's law for a charged sphere", "The right-hand rule without the confusion", "Why moving charges create magnetic fields", "Faraday's law and Lenz's law demo", "Capacitors in series and parallel", "Light is a wave of what, exactly?"]
+  },
+  {
+    "name": "thermodynamics",
+    "aliases": ["thermo", "heat and thermodynamics", "thermal physics", "thermodynamics course"],
+    "terms": ["entropy", "second law of thermodynamics", "Carnot cycle", "heat engine", "ideal gas law", "enthalpy", "statistical mechanics", "heat transfer", "absolute zero", "Maxwell's demon", "adiabatic process", "specific heat capacity"],
+    "examples": ["What entropy really is (not disorder)", "The Carnot cycle on a PV diagram", "Why you can never reach absolute zero", "Maxwell's demon and the cost of information", "First law: heat, work and internal energy", "Ideal gas law practice problems", "Conduction, convection and radiation compared", "Why does time only run forward?"]
+  },
+  {
+    "name": "quantum mechanics",
+    "aliases": ["quantum physics", "quantum theory", "QM", "quantum"],
+    "terms": ["Schrodinger equation", "wave function collapse", "double slit experiment", "quantum entanglement", "Heisenberg uncertainty principle", "quantum superposition", "quantum tunneling", "many-worlds interpretation", "Bell's theorem", "wave-particle duality", "Copenhagen interpretation", "Schrodinger's cat"],
+    "examples": ["The double slit experiment still makes no sense", "Solving the particle in a box", "Entanglement is not faster than light", "Does the cat really live and die at once?", "Bell's theorem: the experiment that ended local realism", "What is spin? It is not rotation", "Many worlds vs Copenhagen: who is right?", "How tunneling lets the sun shine"]
+  },
+  {
+    "name": "relativity",
+    "aliases": ["theory of relativity", "Einstein's relativity", "Einstein's theory", "relativity physics"],
+    "terms": ["special relativity", "general relativity", "time dilation", "spacetime curvature", "Lorentz transformation", "twin paradox", "E=mc2", "length contraction", "Einstein field equations", "gravitational waves", "equivalence principle", "Minkowski diagram"],
+    "examples": ["Why moving clocks tick slower", "The twin paradox finally resolved", "Is gravity really a force? Einstein said no", "Spacetime diagrams made simple", "Where E=mc2 actually comes from", "How LIGO heard two black holes collide", "The equivalence principle in an elevator", "Einstein's field equations for the rest of us"]
+  },
+  {
+    "name": "particle physics",
+    "aliases": ["high energy physics", "subatomic physics", "elementary particles", "subatomic particles"],
+    "terms": ["Large Hadron Collider", "Higgs boson", "quarks and leptons", "CERN", "neutrinos", "antimatter", "Standard Model", "gluons", "muon g-2", "particle accelerator", "Feynman diagrams", "Fermilab"],
+    "examples": ["Every particle in the universe in 8 minutes", "What the Higgs boson actually does", "Inside the 27 km ring under Geneva", "Neutrinos: the ghost particles passing through you", "Where did all the antimatter go?", "How to read a Feynman diagram", "The muon result that might break the model", "Why protons are mostly empty energy"]
+  },
+  {
+    "name": "string theory",
+    "aliases": ["superstring theory", "string theory physics", "M-theory", "strings physics"],
+    "terms": ["extra dimensions", "supersymmetry", "Calabi-Yau manifold", "holographic principle", "AdS/CFT correspondence", "Edward Witten", "Brian Greene", "branes", "theory of everything", "quantum gravity", "loop quantum gravity", "string landscape"],
+    "examples": ["Is the theory of everything dead?", "Why physicists need 10 dimensions", "Loop quantum gravity vs strings: the rivalry", "The universe might be a hologram", "What happens at the Planck scale?", "Supersymmetry was supposed to show up by now", "Brian Greene on vibrating strings and reality", "Unifying gravity with the quantum: where we stand"]
+  },
+  {
+    "name": "nuclear fusion",
+    "aliases": ["fusion energy", "fusion power", "fusion reactors", "fusion research"],
+    "terms": ["tokamak", "ITER", "National Ignition Facility", "plasma confinement", "stellarator", "deuterium tritium fuel", "net energy gain", "inertial confinement", "Wendelstein 7-X", "Commonwealth Fusion Systems", "Helion", "Lawson criterion"],
+    "examples": ["Ignition achieved: what it really means", "Inside ITER, the biggest machine ever built", "Tokamak vs stellarator: which design wins?", "Why fusion is always 30 years away", "How a star in a bottle is held by magnets", "Why tritium might be the real bottleneck", "The private startups racing to net energy", "Holding plasma at 100 million degrees"]
+  },
+  {
+    "name": "nuclear physics",
+    "aliases": ["nuclear science", "atomic physics", "nuclear physics explained"],
+    "terms": ["radioactive decay", "half-life", "nuclear fission", "chain reaction", "critical mass", "isotopes", "alpha beta gamma radiation", "binding energy", "demon core", "Geiger counter", "uranium enrichment", "Cherenkov radiation"],
+    "examples": ["How a chain reaction actually starts", "Half-life explained with 1,000 dice", "The demon core: two accidents, one sphere", "Why uranium-235 splits and uranium-238 does not", "Alpha, beta, gamma: what each one does to you", "How does an atomic bomb work? The physics", "That blue glow in a reactor pool, explained", "Carbon dating: reading time from decaying atoms"]
+  },
+  {
+    "name": "fluid dynamics",
+    "aliases": ["fluid mechanics", "hydrodynamics", "fluid flow physics", "fluids"],
+    "terms": ["Navier-Stokes equations", "turbulent flow", "Bernoulli's principle", "Reynolds number", "laminar flow", "lift and drag", "vortex shedding", "boundary layer", "wind tunnel", "viscosity", "computational fluid dynamics", "shock waves"],
+    "examples": ["Why turbulence is the last unsolved problem", "How wings really generate lift", "Laminar flow looks like frozen glass", "Bernoulli's equation with worked examples", "The million dollar Navier-Stokes problem", "Reynolds number: when smooth turns chaotic", "Smoke in a wind tunnel over a golf ball", "Vortex rings are stranger than you think"]
+  },
+  {
+    "name": "astronomy",
+    "aliases": ["astrophysics", "space science", "astronomy videos", "outer space"],
+    "terms": ["stellar evolution", "supernova", "neutron star", "Milky Way", "magnetar", "Hubble Space Telescope", "nebula", "red giant", "Andromeda galaxy", "pulsar", "white dwarf", "galaxy cluster"],
+    "examples": ["The life and death of a star", "How big is the Milky Way, really?", "Betelgeuse is about to explode (sort of)", "What is inside a neutron star?", "Andromeda is coming for us", "Every type of star, ranked by size", "How we measure distances to galaxies", "The brightest explosion ever recorded"]
+  },
+  {
+    "name": "stargazing",
+    "aliases": ["amateur astronomy", "backyard astronomy", "night sky watching", "star gazing", "skywatching"],
+    "terms": ["Dobsonian telescope", "meteor shower", "deep sky objects", "Messier catalog", "Bortle scale", "equatorial mount", "lunar eclipse", "planetary imaging", "star tracker", "astrophotography", "telescope eyepieces", "constellations"],
+    "examples": ["What to see in the night sky this month", "Best first telescope under $300", "I photographed the Orion Nebula from my backyard", "Perseids peak tonight: how to watch", "Saturn through an 8 inch Dobsonian", "Polar alignment for total beginners", "Finding dark skies: Bortle 1 vs Bortle 8", "Learn the winter constellations in 10 minutes"]
+  },
+  {
+    "name": "cosmology",
+    "aliases": ["physical cosmology", "the universe", "universe explained", "science of the universe"],
+    "terms": ["Big Bang", "dark matter", "dark energy", "cosmic microwave background", "cosmic inflation", "Hubble tension", "expansion of the universe", "heat death", "observable universe", "cosmological redshift", "Lambda-CDM", "multiverse"],
+    "examples": ["What happened before the Big Bang?", "The crisis in measuring cosmic expansion", "We still have no idea what 95% of everything is", "How will the universe end?", "The oldest light we can ever see", "Is space infinite? What the data says", "Inflation: the first trillionth of a second", "What is the universe expanding into?"]
+  },
+  {
+    "name": "black holes",
+    "aliases": ["black hole", "blackholes", "black hole physics", "black hole science"],
+    "terms": ["event horizon", "gravitational singularity", "Hawking radiation", "Sagittarius A*", "accretion disk", "spaghettification", "Event Horizon Telescope", "Schwarzschild radius", "information paradox", "wormholes", "quasar", "TON 618"],
+    "examples": ["What would you see falling past the event horizon?", "The first real image of Sagittarius A*", "Hawking radiation without the hand-waving", "The largest known object could swallow our solar system", "Spaghettification in slow motion", "Where does the information go?", "Are wormholes actually possible?", "How to weigh a monster 4 million times the sun"]
+  },
+  {
+    "name": "solar system",
+    "aliases": ["planets", "our solar system", "the planets", "planetary science"],
+    "terms": ["Jupiter's moons", "Saturn's rings", "Europa Clipper", "Saturn's moon Titan", "Kuiper belt", "Pluto dwarf planet", "asteroid belt", "Oort cloud", "Venus atmosphere", "Enceladus", "gas giants", "Planet Nine"],
+    "examples": ["Every planet in order, with real scale", "Why Venus turned into hell", "The ocean hiding under Europa's ice", "Was Pluto robbed?", "Saturn's rings are disappearing", "What is beyond Neptune?", "A tour of the weirdest moons", "How the sun will swallow the inner planets"]
+  },
+  {
+    "name": "exoplanets",
+    "aliases": ["extrasolar planets", "alien planets", "alien worlds", "exoplanet discoveries", "planets around other stars"],
+    "terms": ["habitable zone", "TRAPPIST-1", "transit method", "Proxima b", "K2-18b", "super-Earth", "hot Jupiter", "Kepler mission", "TESS", "radial velocity method", "exoplanet atmosphere", "51 Pegasi b"],
+    "examples": ["The most Earth-like world found so far", "Did we just detect signs of life on K2-18b?", "Seven rocky worlds around one tiny star", "How to find a planet you cannot see", "Hot Jupiters should not exist", "A planet where it rains molten glass sideways", "TESS just found a super-Earth 40 light years away", "Reading an alien sky: what a transit spectrum tells us"]
+  },
+  {
+    "name": "alien life",
+    "aliases": ["extraterrestrial life", "aliens", "search for alien life", "astrobiology", "life in the universe"],
+    "terms": ["Fermi paradox", "Drake equation", "SETI", "technosignatures", "biosignatures", "Great Filter", "Dyson sphere", "Kardashev scale", "Wow! signal", "panspermia", "extremophiles", "dark forest hypothesis"],
+    "examples": ["Where is everybody? The great silence", "The Drake equation, number by number", "What aliens would see looking at Earth", "Is the Great Filter behind us or ahead?", "The 72-second radio signal nobody has explained", "Could anything survive under the ice of Enceladus?", "Type I, II, III: ranking civilizations by energy", "Why the dark forest idea is scarier than silence"]
+  },
+  {
+    "name": "UFOs",
+    "aliases": ["UFO sightings", "UAP", "UAPs", "unidentified flying objects", "alien sightings"],
+    "terms": ["UAP hearing", "Area 51", "Roswell crash", "tic tac video", "David Grusch", "Pentagon UFO footage", "alien abduction", "Bob Lazar", "non-human biologics", "AARO report", "crop circles", "Skinwalker Ranch"],
+    "examples": ["Navy pilot describes the tic tac encounter", "Congress hearing: whistleblower claims crash retrievals", "Strange lights over Phoenix caught on camera", "What is really inside Area 51?", "Bob Lazar's story, 35 years later", "Top 10 sightings that were never explained", "Leaked Pentagon footage shows object splitting in two", "Debunked: that viral orb video is a balloon"]
+  },
+  {
+    "name": "space exploration",
+    "aliases": ["spaceflight", "space travel", "space missions", "space program", "human spaceflight"],
+    "terms": ["NASA", "Apollo program", "International Space Station", "Artemis program", "Voyager probes", "astronauts", "space shuttle", "moon landing", "ESA", "space race", "Soyuz", "spacewalk"],
+    "examples": ["How Apollo 13 made it home", "A day in the life aboard the ISS", "Artemis II: the crewed return to lunar orbit", "The golden record: what we sent to the stars", "Why the shuttle was retired", "What happens to your body in microgravity", "The Soviet moon rocket that kept exploding", "Every crewed spacecraft compared"]
+  },
+  {
+    "name": "SpaceX",
+    "aliases": ["Space X", "Space-X", "SpaceX launches", "SpaceX news", "Elon Musk rockets"],
+    "terms": ["Starship", "Falcon 9", "Super Heavy booster", "Raptor engine", "Starbase", "booster catch", "Crew Dragon", "Starlink launch", "Boca Chica", "Falcon Heavy", "Mechazilla"],
+    "examples": ["Starship flight test: full recap and analysis", "The chopstick catch in slow motion", "Why the Raptor 3 has no heat shield", "Starbase weekly: new tower stacking", "Falcon 9 lands for the 30th time", "What went wrong on the last flight?", "Falcon Heavy side boosters land in sync", "How orbital refueling is supposed to work"]
+  },
+  {
+    "name": "rocket launches",
+    "aliases": ["rocket launch", "space launches", "launch livestream", "rocket launch live", "launch coverage"],
+    "terms": ["liftoff", "Space Launch System", "Blue Origin New Glenn", "Rocket Lab Electron", "Vulcan Centaur", "Ariane 6", "launch scrub", "T-minus countdown", "NASASpaceflight", "Cape Canaveral", "max Q", "Vandenberg launch"],
+    "examples": ["LIVE: New Glenn launch attempt from Cape Canaveral", "Scrubbed at T-minus 40 seconds", "Ariane 6 heads to orbit: watch from the pad", "Loudest liftoff ever recorded with binaural mics", "Electron lifts off from New Zealand at sunset", "Night launch from the Cape seen 200 miles away", "This week's launch schedule: 9 rockets, 4 countries", "SLS rolls out to the pad: full timelapse"]
+  },
+  {
+    "name": "rocket science",
+    "aliases": ["rocketry", "rocket engineering", "how rockets work", "rocket propulsion"],
+    "terms": ["delta-v", "rocket equation", "specific impulse", "staged combustion", "rocket engine cycles", "Hohmann transfer", "orbital mechanics", "gravity assist", "aerospike engine", "turbopump", "Everyday Astronaut", "thrust vector control"],
+    "examples": ["Why rockets tip over right after liftoff", "Every engine cycle compared", "How to get to orbit: it is about going sideways", "The tyranny of the rocket equation", "Why aerospikes never flew", "Gravity assists: stealing speed from a planet", "Methane vs kerosene vs hydrogen: picking a propellant", "How a turbopump empties a swimming pool in a minute"]
+  },
+  {
+    "name": "James Webb telescope",
+    "aliases": ["JWST", "James Webb Space Telescope", "Webb telescope", "James Webb"],
+    "terms": ["JWST images", "infrared astronomy", "deep field", "NIRCam", "early galaxies", "L2 orbit", "Pillars of Creation", "mirror segments", "Carina Nebula", "sunshield", "MIRI"],
+    "examples": ["Webb just found galaxies that should not exist", "The new deep field, explained by an astronomer", "Hubble vs Webb: same nebula, side by side", "How 18 gold mirrors unfolded a million miles away", "Every new image released this year", "What the Pillars of Creation look like in infrared", "Did the telescope break cosmology? No, but...", "Why it has to stay colder than -220 C"]
+  },
+  {
+    "name": "Mars exploration",
+    "aliases": ["Mars", "Mars missions", "Mars rovers", "mission to Mars", "the red planet"],
+    "terms": ["Perseverance rover", "Curiosity rover", "Ingenuity helicopter", "Jezero crater", "Mars sample return", "terraforming Mars", "Olympus Mons", "Mars colonization", "Valles Marineris", "seven minutes of terror", "Mars habitat"],
+    "examples": ["Perseverance found something strange in Jezero", "Could we actually terraform the red planet?", "The helicopter that flew 72 times on another world", "Seven minutes of terror: landing footage", "Why living there would be miserable", "Curiosity's 4K panorama from Mount Sharp", "How long does the trip take?", "Was there once an ocean in the northern lowlands?"]
+  },
+  {
+    "name": "space news",
+    "aliases": ["spaceflight news", "astronomy news", "space news updates", "this week in space", "space headlines"],
+    "terms": ["Scott Manley", "Anton Petrov", "Fraser Cain", "NASA press conference", "mission update", "weekly space roundup", "NASA budget cuts", "Artemis delay", "astronomers just discovered", "3I/ATLAS", "Voyager update", "solar storm warning"],
+    "examples": ["Weekly roundup: 3 launches, 1 delay, 1 surprise", "NASA just changed the Artemis plan again", "Astronomers just found something odd in the Kuiper belt", "Voyager 1 is sending data again: here is what changed", "Budget cuts could cancel these 19 missions", "Interstellar visitor 3I/ATLAS: latest observations", "Huge solar storm heading for Earth this weekend", "Everything that happened in spaceflight this month"]
+  },
+  {
+    "name": "science",
+    "aliases": ["popular science", "pop science", "science videos", "science explained", "science education"],
+    "terms": ["Kurzgesagt", "Veritasium", "Vsauce", "SciShow", "Smarter Every Day", "scientific method", "peer-reviewed study", "scientists discover", "Neil deGrasse Tyson", "Bill Nye", "science communication", "Nobel Prize"],
+    "examples": ["Why is the sky blue? The real answer", "10 myths you still believe from school", "How do we actually know the age of the Earth?", "The experiment that proved everyone wrong", "Scientists just solved a 50-year-old mystery", "Why does ice float? It almost never should", "How research actually works (and how it fails)", "The strangest things we learned this year"]
+  },
+  {
+    "name": "engineering",
+    "aliases": ["engineering explained", "engineering videos", "engineering breakdowns", "how it's engineered"],
+    "terms": ["Practical Engineering", "structural failure", "bridge design", "gear ratios", "stress and strain", "mechanical engineering", "civil engineering", "suspension bridge", "dam spillway", "heat exchanger", "finite element analysis", "megaprojects"],
+    "examples": ["Why this bridge collapsed in 4 seconds", "How a tunnel boring machine eats through rock", "The engineering behind the tallest building", "What really happens inside a dam spillway", "Why skyscrapers need giant pendulums", "How differential gears let you turn corners", "The hidden engineering of sewers", "Truss, arch or cable: every bridge type compared"]
+  },
+  {
+    "name": "science experiments",
+    "aliases": ["science demos", "science demonstrations", "cool experiments", "DIY science", "experiment videos"],
+    "terms": ["liquid nitrogen", "vacuum chamber", "The Slow Mo Guys", "Tesla coil", "ferrofluid", "dry ice", "Mark Rober", "Steve Mould", "non-Newtonian fluid", "superconductor levitation", "The Action Lab", "Van de Graaff generator"],
+    "examples": ["What happens to a marshmallow in a vacuum chamber?", "Can a Tesla coil light a tube from across the room?", "Dropping a magnet through a copper pipe", "Liquid nitrogen vs 10,000 ping pong balls", "Walking on oobleck in a swimming pool", "Levitating a superconductor on a track", "Filming a bullet at 200,000 fps", "7 easy experiments to try at home with kids"]
+  },
+  {
+    "name": "flat earth",
+    "aliases": ["flat earthers", "flat earth theory", "flat earth conspiracy", "flat earth debunked"],
+    "terms": ["globe debunk", "NASA lies", "firmament", "ice wall", "flat earth debate", "moon landing faked", "Antarctica 24 hour sun", "globe earth proof", "Van Allen belts claim", "curvature test", "Behind the Curve"],
+    "examples": ["Flat earther tries to prove it and fails", "They went to Antarctica and saw the 24 hour sun", "What NASA doesn't want you to know about the dome", "Debunking the ice wall in 10 minutes", "Physicist debates a globe denier live", "Was the moon landing filmed in a studio?", "200 proofs the horizon never curves?? (response)", "Why people still believe the world is a disc"]
+  },
+  {
+    "name": "free energy devices",
+    "aliases": ["free energy", "perpetual motion", "perpetual motion machines", "free energy generator", "overunity"],
+    "terms": ["overunity generator", "magnet motor", "self-running generator", "infinite energy", "suppressed Tesla invention", "zero point energy", "water-powered car", "perpetual motion wheel", "free electricity", "Bedini motor", "spark plug generator", "HHO generator"],
+    "examples": ["Free electricity forever with two magnets and a fan", "I built a self-running generator (100% working)", "The invention Tesla took to his grave", "Why perpetual motion machines never work", "Debunking the magnet motor that fooled 40 million", "How to make 220V generator from spark plug", "This wheel has been spinning for 12 years??", "Run your car on water: the kit they banned"]
+  },
+  {
+    "name": "what if scenarios",
+    "aliases": ["what if videos", "hypothetical science", "what would happen if", "science hypotheticals"],
+    "terms": ["What If channel", "xkcd What If", "hypothetical scenario", "if the sun disappeared", "Earth stopped spinning", "falling into Jupiter", "doomsday scenario", "if humans disappeared", "Ridddle", "universe size comparison", "asteroid impact simulation"],
+    "examples": ["What if the moon crashed into Earth?", "What would happen if you fell into Jupiter?", "If the sun vanished, you would not know for 8 minutes", "Earth stops spinning: the first 24 hours", "Asteroid size comparison: city killer to planet killer", "Could you survive a nuke in the Mariana Trench?", "What if everyone on Earth jumped at once?", "A rogue star enters our neighborhood. Now what?"]
+  }
+]

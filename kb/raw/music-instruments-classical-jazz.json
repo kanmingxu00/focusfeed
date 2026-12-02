@@ -1,0 +1,302 @@
+[
+  {
+    "name": "classical music",
+    "aliases": ["classical", "western classical music", "classical repertoire", "classical pieces"],
+    "terms": ["Beethoven symphony", "Mozart piano concerto", "Chopin nocturne", "Tchaikovsky", "Brahms", "Mahler", "sonata form", "Shostakovich", "Debussy", "Romantic era composers", "Schubert lieder", "Deutsche Grammophon"],
+    "examples": ["Why Beethoven's 9th still gives people chills", "Chopin - Nocturne in E-flat major, Op. 9 No. 2", "The 10 greatest symphonies ever written, ranked", "Mahler's 5th: a listening guide for newcomers", "What makes Mozart sound like Mozart?", "Debussy vs Ravel: who was the real impressionist?", "A beginner's roadmap from Bach to Shostakovich", "The symphony Schubert never heard performed"]
+  },
+  {
+    "name": "Baroque music",
+    "aliases": ["baroque", "baroque era music", "baroque period music", "baroque classical music"],
+    "terms": ["J.S. Bach", "Vivaldi Four Seasons", "Handel Messiah", "harpsichord", "basso continuo", "Bach fugue", "Brandenburg Concertos", "Well-Tempered Clavier", "period instruments", "figured bass", "viola da gamba", "Goldberg Variations"],
+    "examples": ["How a Bach fugue actually works", "Vivaldi - Winter, performed on period instruments", "Why the harpsichord sounds so different from a piano", "Goldberg Variations: Gould 1955 vs 1981", "Handel's Messiah, the story behind the Hallelujah chorus", "Figured bass realization for beginners", "The Brandenburg Concertos in 12 minutes", "Was Telemann better than Bach? An unpopular opinion"]
+  },
+  {
+    "name": "chamber music",
+    "aliases": ["classical chamber music", "chamber ensemble music", "chamber works", "small ensemble classical"],
+    "terms": ["string quartet", "piano trio", "Beethoven late quartets", "Death and the Maiden", "Danish String Quartet", "wind quintet", "Brahms piano quintet", "Shostakovich Quartet No. 8", "Wigmore Hall", "Mendelssohn Octet", "Trout Quintet", "Kronos Quartet"],
+    "examples": ["Beethoven's Op. 131: why the late quartets still baffle people", "Death and the Maiden - Danish String Quartet, live", "How four players breathe together without a conductor", "Shostakovich No. 8: a self-portrait in 20 minutes", "Piano trio rehearsal, unedited: fixing balance in the Archduke", "The Trout Quintet, with a scrolling score", "Second violin is the hardest seat. Here's why.", "Mendelssohn wrote this octet at 16"]
+  },
+  {
+    "name": "opera",
+    "aliases": ["opera music", "operas", "opera singing", "operatic music"],
+    "terms": ["opera aria", "coloratura soprano", "tenor high C", "Puccini", "Verdi", "Wagner Ring cycle", "libretto", "bel canto", "Metropolitan Opera", "La Scala", "Maria Callas", "Pavarotti"],
+    "examples": ["Nessun dorma: five tenors compared", "Why Wagner's Ring cycle takes 15 hours", "The Queen of the Night aria, note by note", "Maria Callas in Tosca: what made her different", "La Traviata plot summary in 6 minutes", "Your first night at the Met: what to expect", "Bel canto technique: the lost art of legato", "Countertenors explained: how do men sing that high?"]
+  },
+  {
+    "name": "orchestra",
+    "aliases": ["symphony orchestra", "orchestras", "philharmonic", "orchestral music"],
+    "terms": ["conductor", "concertmaster", "Berlin Philharmonic", "Vienna Philharmonic", "string section", "woodwinds and brass", "conducting technique", "orchestral audition", "Gustavo Dudamel", "orchestral excerpts", "timpani", "BBC Proms"],
+    "examples": ["What does a conductor actually do?", "Inside a Berlin Philharmonic rehearsal", "Every instrument of the orchestra in 15 minutes", "Why the concertmaster walks out last", "I auditioned for a professional symphony: here is what happened", "Dudamel conducts Mahler 2 - finale", "How 100 musicians stay together without a click", "Orchestra seating chart: who sits where and why"]
+  },
+  {
+    "name": "choir",
+    "aliases": ["choral music", "choir singing", "chorus", "choral singing", "vocal ensemble"],
+    "terms": ["SATB", "a cappella choir", "Eric Whitacre", "choral conductor", "cathedral choir", "King's College Cambridge", "Voces8", "choral arrangement", "choral warm-ups", "barbershop quartet", "choral blend", "motet"],
+    "examples": ["Whitacre - Lux Aurumque, virtual choir of 2,000 voices", "How to blend your voice in an SATB section", "Voces8 sing Allegri's Miserere", "10 warm-ups every chorus director should steal", "Why boy trebles sound so pure", "Mozart Requiem: Lacrimosa, full chorus and orchestra", "Barbershop tags that will melt your brain", "Rehearsal tricks for fixing flat altos"]
+  },
+  {
+    "name": "piano",
+    "aliases": ["piano playing", "pianist", "piano music", "piano performance"],
+    "terms": ["Steinway grand", "Liszt etude", "Rachmaninoff concerto", "Chopin Competition", "sustain pedal technique", "piano finger independence", "Hanon exercises", "Lang Lang", "Martha Argerich", "upright vs grand", "piano scales and arpeggios", "Yuja Wang"],
+    "examples": ["La Campanella after 1 year of practice", "Why Rachmaninoff 3 is the hardest concerto", "Steinway vs Bosendorfer: can you hear the difference?", "The pedaling mistake 90% of adult learners make", "Argerich plays Prokofiev Toccata, live 1966", "Chopin Competition winners, ranked by a concert pianist", "Hanon: useful or a waste of time?", "Upright or grand: the same Chopin etude on both"]
+  },
+  {
+    "name": "piano tutorials",
+    "aliases": ["piano lessons", "learn piano", "piano tutorial", "Synthesia tutorials", "how to play piano"],
+    "terms": ["Synthesia", "falling notes", "left hand accompaniment", "easy piano arrangement", "piano sheet music", "slow piano tutorial", "right hand melody", "Fur Elise tutorial", "River Flows in You", "piano chord inversions", "letter notes", "hands separately"],
+    "examples": ["River Flows in You - EASY slow version with letter notes", "Learn your first song in 10 minutes, zero experience", "Fur Elise, hands separately, 50% speed", "4 chords that unlock hundreds of pop songs on keys", "Interstellar main theme - Synthesia, beginner arrangement", "Day 1 adult learner lesson: finding middle C", "How to play Golden Hour (left hand broken chords)", "Stop looking at your hands: a 5-minute drill"]
+  },
+  {
+    "name": "piano covers",
+    "aliases": ["piano cover", "pop piano covers", "piano cover songs", "piano covers of songs"],
+    "terms": ["solo piano arrangement", "piano version", "anime piano medley", "Animenz", "Rousseau piano", "Kyle Landry", "Patrik Pietschmann", "The Piano Guys", "Peter Bence", "video game piano medley", "epic piano cover"],
+    "examples": ["Golden Hour - JVKE (Piano Cover) + sheets", "Every Studio Ghibli theme in one 20-minute medley", "The Last of Us - Main Theme, advanced solo arrangement", "Top 20 pop hits of the year on one keyboard", "Unravel (Tokyo Ghoul OP) - Animenz style transcription", "I arranged the entire Minecraft soundtrack for solo grand", "Die With A Smile but it's a ballad for 88 keys", "He's a Pirate - 4 hands, 1 instrument"]
+  },
+  {
+    "name": "jazz piano",
+    "aliases": ["jazz piano lessons", "jazz pianist", "jazz keyboard", "playing jazz piano"],
+    "terms": ["rootless voicings", "shell voicings", "left hand comping", "Bill Evans voicings", "Oscar Peterson", "stride piano", "reharmonization", "drop 2 voicings", "Herbie Hancock", "locked hands block chords", "lead sheet playing", "Barry Harris method"],
+    "examples": ["Rootless voicings: the left-hand sound you've been missing", "Turn any lead sheet into a full solo arrangement", "Oscar Peterson's fastest runs, slowed down and explained", "Shell voicings for Autumn Leaves, step by step", "Stride for beginners: the left hand that does everything", "Reharmonizing Happy Birthday five ways", "What Herbie plays on Cantaloupe Island (and why it works)", "Comping behind a soloist without getting in the way"]
+  },
+  {
+    "name": "digital pianos",
+    "aliases": ["digital piano reviews", "keyboard pianos", "electric pianos", "88-key digital pianos"],
+    "terms": ["weighted hammer action", "Yamaha P-225", "Roland FP-30X", "Kawai ES120", "Casio Privia", "88 weighted keys", "stage piano", "Yamaha Clavinova", "key action comparison", "Nord Stage 4", "piano sample engine"],
+    "examples": ["Roland FP-30X vs Yamaha P-225 vs Kawai ES120: which action wins?", "Best 88-key weighted keyboards under $700", "Don't buy a 61-key for your kid before watching this", "Clavinova vs a real upright: can a teacher tell?", "Casio Privia PX-S1100, two years later", "What graded hammer action actually means", "Stage piano or home console: which one fits your room?", "I tested the cheapest 88-key on Amazon so you don't have to"]
+  },
+  {
+    "name": "pipe organ",
+    "aliases": ["organ music", "church organ", "organ playing", "organist"],
+    "terms": ["Bach Toccata and Fugue", "organ stops", "organ pedal technique", "Anna Lapwood", "cathedral organ", "32-foot pipes", "Widor Toccata", "organ registration", "Cameron Carpenter", "Wanamaker Organ", "Hauptwerk", "organ console tour"],
+    "examples": ["Toccata and Fugue in D minor on a 300-year-old instrument", "What do all those stops actually do?", "Anna Lapwood plays Interstellar at the Royal Albert Hall", "The 32-foot pipe you feel more than hear", "Widor's Toccata - feet cam", "Inside the world's largest playable instrument (28,000 pipes)", "How organists play with both feet without looking", "Hauptwerk at home: a cathedral in my spare room"]
+  },
+  {
+    "name": "violin",
+    "aliases": ["violin playing", "violinist", "fiddle", "violin music"],
+    "terms": ["Stradivarius", "Paganini caprice", "violin bow hold", "violin vibrato", "Hilary Hahn", "Itzhak Perlman", "Suzuki method", "third position shifting", "TwoSet Violin", "Ray Chen", "Sibelius violin concerto", "spiccato"],
+    "examples": ["Paganini Caprice No. 24 - Hilary Hahn", "Can you hear a $10 million Strad vs a $500 student instrument?", "Fix your bow hold in 5 minutes", "Adult beginner progress: 2 years, hour by hour", "How to finally get a relaxed vibrato", "Sibelius concerto, first movement, with fingerings", "Suzuki Book 1 play-along, slow tempo", "Irish fiddle tunes for your first session"]
+  },
+  {
+    "name": "cello",
+    "aliases": ["cello playing", "cellist", "violoncello", "cello music"],
+    "terms": ["Bach cello suites", "Yo-Yo Ma", "thumb position", "Dvorak cello concerto", "endpin", "2Cellos", "Elgar cello concerto", "Jacqueline du Pre", "cello bow hold", "The Swan Saint-Saens", "tenor clef", "Rostropovich"],
+    "examples": ["Yo-Yo Ma - Prelude from Suite No. 1 in G major", "Thumb position without the pain", "Du Pre's Elgar: the performance that changed everything", "The Swan (Saint-Saens) play-along with piano", "Why adult learners pick this instrument over violin", "Dvorak concerto practice vlog: week 6", "2Cellos style rock cover - Thunderstruck", "Left hand tension: three fixes from a conservatory teacher"]
+  },
+  {
+    "name": "classical guitar",
+    "aliases": ["nylon string guitar", "Spanish guitar", "classical guitarist", "classical guitar music"],
+    "terms": ["Segovia", "Recuerdos de la Alhambra", "classical guitar tremolo", "rest stroke apoyando", "Asturias Leyenda", "Tarrega", "nylon strings", "guitar nail shaping", "Villa-Lobos etudes", "Ana Vidovic", "p-i-m-a fingering", "flamenco rasgueado"],
+    "examples": ["Asturias (Leyenda) - Ana Vidovic", "Recuerdos de la Alhambra tremolo, slow and clean", "How to shape your nails for a warm tone", "Rest stroke vs free stroke: when to use each", "Tarrega - Lagrima, full lesson with tab", "Villa-Lobos Etude No. 1 right hand pattern", "Nylon vs steel: which should a beginner buy?", "Rasgueado patterns every Spanish player should know"]
+  },
+  {
+    "name": "acoustic guitar",
+    "aliases": ["steel string guitar", "acoustic guitar playing", "acoustic guitarist", "steel-string acoustic"],
+    "terms": ["Martin D-28", "Taylor 814ce", "dreadnought", "acoustic strumming patterns", "capo", "Gibson J-45", "Travis picking", "DADGAD tuning", "solid spruce top", "campfire songs", "phosphor bronze strings", "flatpicking"],
+    "examples": ["Martin D-28 vs Taylor 814ce: blind tone test", "The one strumming pattern that fits every campfire song", "Travis picking in 10 minutes", "Best dreadnoughts under $500 this year", "DADGAD: the tuning that makes everything sound huge", "Wonderwall, the right way (capo 2)", "How often should you change phosphor bronze strings?", "Bluegrass flatpicking licks in G"]
+  },
+  {
+    "name": "fingerstyle guitar",
+    "aliases": ["fingerpicking guitar", "fingerstyle", "fingerpicking", "solo fingerstyle guitar", "percussive fingerstyle"],
+    "terms": ["Tommy Emmanuel", "Sungha Jung", "percussive guitar", "thumb independence", "Alip Ba Ta", "fingerstyle arrangement", "fingerstyle tabs", "harp harmonics", "Marcin Patrzalek", "Andy McKee", "Mike Dawes", "thumb pick"],
+    "examples": ["Bohemian Rhapsody on ONE guitar (free tab)", "Tommy Emmanuel teaches thumb independence", "Marcin - percussive Moonlight Sonata", "How to arrange any pop song for solo six-string", "Andy McKee - Drifting, 20 years later", "Slap harmonics tutorial for beginners", "Sungha Jung plays Canon in D", "5 easy fingerpicking patterns that sound advanced"]
+  },
+  {
+    "name": "electric guitar",
+    "aliases": ["electric guitar playing", "electric guitarist", "electric guitars", "lead guitar", "rock guitar"],
+    "terms": ["Fender Stratocaster", "Gibson Les Paul", "pentatonic licks", "string bending", "sweep picking", "humbucker vs single coil", "guitar solo", "Eddie Van Halen tapping", "alternate picking", "whammy bar", "Polyphia", "palm muting"],
+    "examples": ["Strat vs Les Paul: which one is right for you?", "Comfortably Numb solo, note for note", "Sweep picking for people who think they can't", "Why your bends sound out of tune", "Tim Henson's hybrid picking, broken down", "Eruption tapping lesson - slow to full speed", "10 pentatonic licks every rock player steals", "I played a $200 Squier at a gig and nobody noticed"]
+  },
+  {
+    "name": "guitar lessons",
+    "aliases": ["learn guitar", "guitar tutorial", "how to play guitar", "beginner guitar", "guitar course"],
+    "terms": ["first guitar chords", "barre chords", "CAGED system", "guitar tab", "smooth chord changes", "F chord", "fretboard memorization", "JustinGuitar", "Marty Music", "fingertip calluses", "guitar practice routine", "power chords"],
+    "examples": ["Your very first lesson: Em and A in 10 minutes", "Finally nail the F barre chord", "CAGED system explained without the confusion", "Memorize the fretboard in one week", "The 30-minute practice routine that actually works", "Why your chord changes are slow (and the 1-minute fix)", "Smoke on the Water - easy tab for day one", "7 mistakes self-taught players make in year one"]
+  },
+  {
+    "name": "guitar gear",
+    "aliases": ["guitar gear reviews", "guitar equipment", "guitar rig", "guitar pedals and amps", "guitar gear demos"],
+    "terms": ["Tube Screamer", "pedalboard build", "tube amp", "Neural DSP Quad Cortex", "Kemper profiler", "overdrive pedal", "Klon Centaur", "Boss Katana", "pedal signal chain", "amp modeler", "rig rundown", "Line 6 Helix"],
+    "examples": ["Rig rundown: John Mayer's touring pedalboard", "Klon Centaur vs $40 clone: blind shootout", "Quad Cortex vs Helix vs Kemper in a real mix", "Tube amps are dead. Change my mind.", "Signal chain order: where does the compressor go?", "Boss Katana Gen 3 - still the best practice amp?", "I built a complete board for under $300", "Every overdrive type explained with sound samples"]
+  },
+  {
+    "name": "guitar repair",
+    "aliases": ["guitar repairs", "luthier", "guitar tech", "guitar maintenance", "guitar restoration"],
+    "terms": ["fret leveling", "truss rod adjustment", "action and intonation", "nut filing", "refret", "neck reset", "twoodfrd", "StewMac", "guitar setup", "headstock break repair", "fret crowning", "Dan Erlewine"],
+    "examples": ["Fixing a snapped Gibson headstock so it never breaks again", "Complete setup: truss rod, action, intonation in 20 minutes", "This $50 pawn shop find had a secret problem", "Fret leveling and crowning with basic tools", "Neck reset on a 1960s Martin - full process", "Why your G string won't stay in tune (it's the nut)", "Restoring a flood-damaged Strat back to playable", "Luthier reacts to the worst DIY fixes on the internet"]
+  },
+  {
+    "name": "bass guitar",
+    "aliases": ["electric bass", "bass playing", "bassist", "bass player", "bass lessons"],
+    "terms": ["slap bass", "Fender Precision Bass", "Fender Jazz Bass", "walking bass line", "Davie504", "Jaco Pastorius", "bass tabs", "Scott's Bass Lessons", "five-string bass", "Victor Wooten", "bass groove", "flatwound strings"],
+    "examples": ["Slap technique for absolute beginners", "P Bass vs J Bass: the only comparison you need", "How to build a walking line over a 12-bar", "Jaco's Portrait of Tracy harmonics lesson", "Why the low end makes or breaks a band", "Flea's 5 most iconic lines, with tab", "Flatwounds vs roundwounds: hear the difference", "Lock in with your drummer: 3 pocket exercises"]
+  },
+  {
+    "name": "drums",
+    "aliases": ["drumming", "drum kit", "drummer", "drum lessons", "drum set"],
+    "terms": ["paradiddle", "double bass pedal", "drum fill", "snare rudiments", "Drumeo", "hi-hat technique", "ghost notes", "electronic drum kit", "Zildjian cymbals", "linear groove", "Moeller technique", "drum tuning"],
+    "examples": ["Moeller whip: effortless accents at any tempo", "The only 5 rudiments you need this year", "Ghost notes: the secret to a funky groove", "Roland vs Alesis: best e-kits for apartments", "Double kick speed: 200 BPM in 30 days?", "Tuning your snare so it finally cracks", "Linear fills that sound impossible but aren't", "Travis Barker's hardest beat, slowed down"]
+  },
+  {
+    "name": "drum covers",
+    "aliases": ["drum cover", "drum cover videos", "drumming covers", "drum playthroughs"],
+    "terms": ["drum playthrough", "drum cam", "El Estepario Siberiano", "Luke Holland", "Cobus Potgieter", "Nandi Bushell", "drumless track", "metal drum cover", "drummer first listen", "one take drums", "pop punk drum cover", "Sina Drums"],
+    "examples": ["Slipknot - Duality | drum cover, one take", "Drummer hears Toxicity for the first time, then plays it", "Playing Bleed at 100% speed (I regret everything)", "Chop Suey! but the fills get harder every bar", "10-year-old absolutely destroys Tom Sawyer", "Espresso if it had a metal drummer", "Through the Fire and Flames - full playthrough, kit cam", "Jazz drummer attempts blast beats on a pop hit"]
+  },
+  {
+    "name": "saxophone",
+    "aliases": ["sax", "saxophone playing", "saxophonist", "sax lessons", "saxophone music"],
+    "terms": ["saxophone embouchure", "sax reeds", "altissimo", "sax mouthpiece", "Charlie Parker", "Selmer Mark VI", "saxophone overtones", "Careless Whisper", "alto and tenor sax", "Better Sax", "subtone", "Michael Brecker"],
+    "examples": ["Why your low notes won't come out (embouchure fix)", "Altissimo G in three steps", "Selmer Mark VI vs modern Yamaha: worth $10,000?", "Careless Whisper riff, alto and tenor fingerings", "Reed strength guide: 2, 2.5 or 3?", "Long tones are boring. Do them anyway.", "Brecker's Giant Steps lines, transcribed", "First month on tenor: what I wish I'd known"]
+  },
+  {
+    "name": "clarinet",
+    "aliases": ["clarinet playing", "clarinetist", "clarinet lessons", "Bb clarinet"],
+    "terms": ["crossing the break", "clarinet embouchure", "Vandoren reeds", "Buffet R13", "clarinet altissimo", "bass clarinet", "Mozart Clarinet Concerto", "clarion register", "Rhapsody in Blue glissando", "clarinet squeaks", "Martin Frost", "Benny Goodman"],
+    "examples": ["Crossing the break without the squeak", "Rhapsody in Blue opening gliss: how it's actually done", "Vandoren V12 vs Rue Lepic: reed comparison", "Mozart Concerto in A, 2nd movement - with score", "Plastic vs wood: does a Buffet R13 justify the price?", "Bass clarinet low notes that shake the room", "Why you keep squeaking (5 causes, 5 fixes)", "Klezmer ornaments for band kids"]
+  },
+  {
+    "name": "flute",
+    "aliases": ["flute playing", "flutist", "flautist", "concert flute", "transverse flute"],
+    "terms": ["flute embouchure", "headjoint", "double tonguing", "James Galway", "piccolo", "open-hole flute", "third octave fingerings", "Emmanuel Pahud", "Moyse tone studies", "beatbox flute", "flute tone", "Syrinx Debussy"],
+    "examples": ["Can't get a sound? Start with just the headjoint", "Double tonguing drills for clean fast passages", "Debussy - Syrinx, with performance notes", "Third octave fingerings without cracking", "Open-hole vs closed-hole: does it matter?", "James Galway masterclass on tone color", "Beatboxing while playing: how it's done", "Moyse tone studies, explained for band students"]
+  },
+  {
+    "name": "trumpet",
+    "aliases": ["trumpet playing", "trumpeter", "trumpet player", "trumpet lessons"],
+    "terms": ["lip slurs", "trumpet high range", "Arban method", "valve oil", "Wynton Marsalis", "mouthpiece buzzing", "Bach Stradivarius trumpet", "harmon mute", "double high C", "Maynard Ferguson", "trumpet embouchure", "flugelhorn"],
+    "examples": ["Lip slurs that build range without wrecking your chops", "Arban's book: the 6 pages that matter most", "How Maynard hit a double high C", "Mouthpiece buzzing: helpful or harmful?", "Harmon mute tone like Miles, step by step", "Wynton Marsalis plays Carnival of Venice", "Sticky valves? Clean your horn the right way", "Comeback player diary: 20 years off, week one"]
+  },
+  {
+    "name": "ukulele",
+    "aliases": ["uke", "ukulele lessons", "ukulele playing", "ukelele"],
+    "terms": ["tenor ukulele", "island strum", "low G tuning", "Jake Shimabukuro", "ukulele chords", "Kala ukulele", "chuck strum", "Somewhere Over the Rainbow", "fingerstyle uke", "baritone ukulele", "Aquila strings", "ukulele play-along"],
+    "examples": ["Four chords, fifty songs: your first hour on a uke", "The island strum, slowed way down", "Soprano, concert or tenor: which size fits you?", "Somewhere Over the Rainbow - Iz version play-along", "Jake Shimabukuro shreds While My Guitar Gently Weeps", "Low G vs high G: what changes?", "Riptide in 5 minutes (easy strum)", "Best Kala models under $100"]
+  },
+  {
+    "name": "singing",
+    "aliases": ["vocal technique", "singing lessons", "voice lessons", "learn to sing", "vocal training"],
+    "terms": ["head voice", "chest voice", "mixed voice", "belting", "vocal warm-ups", "diaphragm breath support", "vocal range", "passaggio", "lip trills", "vocal fry", "falsetto", "singing on pitch"],
+    "examples": ["Find your mixed voice in 10 minutes", "Why you crack on high notes (and the fix)", "Daily 15-minute warm-up for any voice type", "Belting without strain: what teachers get wrong", "Am I a tenor or a baritone? Test your range", "Lip trills: the exercise every pro swears by", "Breath support is not what you think it is", "From tone deaf to in tune: my 6-month progress"]
+  },
+  {
+    "name": "vocal coach reactions",
+    "aliases": ["vocal coach reacts", "voice teacher reacts", "singing reactions", "vocal reactions", "vocal analysis reactions"],
+    "terms": ["opera singer reacts", "singer reacts", "vocal coach analysis", "isolated live vocals", "The Charismatic Voice", "Beth Roars", "Dimash reaction", "Floor Jansen reaction", "vocal breakdown", "pitch correction exposed", "first time hearing vocals"],
+    "examples": ["Opera singer hears Dimash for the FIRST time - speechless", "Voice teacher analyzes Floor Jansen's Ghost Love Score", "Is she really singing live? Isolated mic feed breakdown", "I was NOT ready for this note...", "Ranking Super Bowl halftime vocals, honest verdict", "Classically trained soprano reacts to Sleep Token", "This 13-year-old shocked the judges - coach breakdown", "Who has the better belt? Fans made me compare"]
+  },
+  {
+    "name": "music theory",
+    "aliases": ["theory of music", "music theory lessons", "learn music theory", "harmony and theory"],
+    "terms": ["circle of fifths", "chord progressions", "Dorian and Lydian modes", "Roman numeral analysis", "secondary dominants", "voice leading", "modal interchange", "musical intervals", "negative harmony", "tritone substitution", "Adam Neely", "counterpoint"],
+    "examples": ["The circle of fifths finally makes sense", "Why this one chord makes you cry", "Every mode in 12 minutes, with examples", "Secondary dominants: the trick behind Beatles harmony", "Borrowed chords and why film composers love them", "Is 7/8 really that hard? Odd meters demystified", "Analyzing the harmony of Giant Steps", "What key is Sweet Home Alabama actually in?"]
+  },
+  {
+    "name": "ear training",
+    "aliases": ["aural skills", "ear training exercises", "relative pitch training", "play by ear"],
+    "terms": ["interval recognition", "perfect pitch", "relative pitch", "solfege", "melodic dictation", "chord quality identification", "transcribing by ear", "movable do", "interval reference songs", "functional ear trainer", "hearing chord progressions"],
+    "examples": ["Can adults learn perfect pitch? I tried for 90 days", "Name that interval: 20-question quiz", "Hear the difference between major 7 and dominant 7", "Solfege with movable do, lesson one", "How to transcribe a solo without touching your instrument", "Daily 10-minute relative pitch workout", "Recognize the I-IV-V-vi in any pop song", "Melodic dictation drills, easy to brutal"]
+  },
+  {
+    "name": "sight reading",
+    "aliases": ["sight-reading", "reading sheet music", "how to read music", "read sheet music"],
+    "terms": ["treble and bass clef", "note values", "time signatures", "ledger lines", "rhythm counting", "grand staff", "landmark notes", "ABRSM grade exam", "Every Good Boy mnemonic", "dotted rhythms", "reading rhythms"],
+    "examples": ["Read notes on the grand staff in 15 minutes", "Counting dotted rhythms and ties without panic", "A conservatory pianist reads an impossible score cold", "Ledger lines: stop counting up from the staff", "ABRSM Grade 5 reading test, with a walkthrough", "The landmark-note method beats Every Good Boy", "6/8 vs 3/4: why they look alike and feel different", "30 days of reading one new page every morning"]
+  },
+  {
+    "name": "music composition",
+    "aliases": ["composing music", "composing", "how to compose", "music composing", "writing classical music"],
+    "terms": ["orchestration", "motif development", "writing a fugue", "score study", "Sibelius notation software", "Dorico", "theme and variations", "four-part harmony", "writing for strings", "instrument ranges", "MuseScore", "composer portfolio"],
+    "examples": ["Develop a 4-note motif into a full piece", "Orchestration 101: doubling melodies across sections", "I wrote a fugue in 24 hours", "Score study: how Ravel orchestrated Bolero", "Dorico vs Sibelius vs MuseScore for notation", "Writing idiomatic string parts players won't hate", "Four-part harmony rules, and when to break them", "My conservatory application portfolio, annotated"]
+  },
+  {
+    "name": "jazz",
+    "aliases": ["jazz music", "jazz musicians", "classic jazz", "jazz performances"],
+    "terms": ["Miles Davis", "John Coltrane", "Kind of Blue", "swing feel", "Blue Note Records", "big band", "Thelonious Monk", "bebop", "jazz fusion", "Duke Ellington", "jazz standards", "Village Vanguard"],
+    "examples": ["Why Kind of Blue changed everything", "Coltrane's A Love Supreme: a guided listen", "Bill Evans Trio - Sunday at the Village Vanguard", "Bebop vs hard bop vs cool: hear the difference", "The 10 albums to start with if you think you hate it", "How Monk made wrong notes sound right", "Snarky Puppy - Lingus (keyboard solo)", "What does swing actually mean?"]
+  },
+  {
+    "name": "jazz improvisation",
+    "aliases": ["jazz improv", "improvising jazz", "jazz soloing", "jazz improvisation lessons"],
+    "terms": ["ii-V-I licks", "chord tone soloing", "bebop scale", "guide tones", "playing the changes", "Coltrane changes", "enclosures", "rhythm changes", "jazz backing track", "jazz vocabulary", "altered scale", "Open Studio"],
+    "examples": ["Five ii-V-I lines you can use tonight", "Stop running scales: target the 3rds and 7ths", "Soloing over Autumn Leaves, chorus by chorus", "Enclosures: the bebop sound in one concept", "How to survive rhythm changes at 240 BPM", "Altered dominant vocabulary made simple", "Transcribe one Chet Baker chorus and steal everything", "Blues in F backing track, medium swing"]
+  },
+  {
+    "name": "blues",
+    "aliases": ["blues music", "the blues", "blues musicians", "blues playing"],
+    "terms": ["12-bar blues", "B.B. King", "Stevie Ray Vaughan", "slide guitar", "blues shuffle", "Robert Johnson", "blues guitar licks", "blues turnaround", "blues harp", "Muddy Waters", "Delta blues", "Joe Bonamassa"],
+    "examples": ["The 12-bar form every jam session expects you to know", "B.B. King's box: one position, endless phrases", "SRV's Texas Flood tone, decoded", "Slide in open G for beginners", "Robert Johnson and the crossroads myth", "3 turnarounds that end any shuffle in style", "Harp basics: bending your first note on a diatonic", "Bonamassa plays a 1959 burst through a Dumble"]
+  },
+  {
+    "name": "music production",
+    "aliases": ["music producing", "producing music", "music producer", "how to produce music"],
+    "terms": ["DAW", "MIDI programming", "arranging a track", "sound design", "VST plugins", "sample packs", "stock plugins", "sidechain compression", "producer workflow", "Splice", "vocal production", "exporting stems"],
+    "examples": ["Producing a full track from scratch in one sitting", "Why your songs sound amateur (it's the arrangement)", "Stock plugins only: a finished track with zero purchases", "Sidechain everything? When pumping helps and hurts", "How Finneas builds a vocal stack", "From 8-bar loop to finished song: the workflow", "10 free VSTs I use on every session", "I remade a Billboard hit in two hours"]
+  },
+  {
+    "name": "mixing and mastering",
+    "aliases": ["audio mixing", "mixing music", "audio mastering", "mix engineering", "how to mix music"],
+    "terms": ["EQ and compression", "LUFS loudness", "gain staging", "mix bus", "reverb sends", "multiband compression", "stereo imaging", "limiter ceiling", "low-end mud", "FabFilter Pro-Q", "iZotope Ozone", "mix referencing"],
+    "examples": ["Gain staging: the boring step that fixes your mix", "How loud should you master for Spotify? LUFS demystified", "Carve out low-end mud with one EQ move", "Vocal chain walkthrough: de-esser to delay throw", "Mix bus processing: what the pros leave on from the start", "Ozone one-click vs a real engineer", "Why your kick and 808 fight each other", "Parallel compression on drums, before and after"]
+  },
+  {
+    "name": "beat making",
+    "aliases": ["making beats", "beatmaking", "beat production", "hip hop production", "how to make beats"],
+    "terms": ["808 slides", "hi-hat rolls", "type beat", "MPC sampling", "producer drum kit", "melody loops", "chopping samples", "Metro Boomin style", "boom bap drums", "cookup", "BeatStars", "trap beat"],
+    "examples": ["Making a dark trap banger from scratch (cookup)", "How Metro Boomin gets his 808s to hit", "Flipping a 70s soul record on the MPC", "Hi-hat roll patterns that bounce", "I sold 100 leases on BeatStars: what worked", "Boom bap drums the J Dilla way", "5 melody tricks for when you don't know any theory", "Producers remake the same sample: who did it better?"]
+  },
+  {
+    "name": "FL Studio",
+    "aliases": ["FL Studio tutorial", "Fruity Loops", "FL Studio 21", "FL Studio 2025", "FLStudio"],
+    "terms": ["channel rack", "piano roll ghost notes", "Image-Line", "Fruity Limiter", "Gross Beat", "Sytrus", "FL playlist patterns", "FL Studio mixer", "FLEX presets", "Harmor", "step sequencer", "Producer Edition"],
+    "examples": ["Channel rack to full song: complete beginner course", "20 piano roll shortcuts you'll use every day", "Gross Beat half-time trick on any melody", "Producer vs Signature Edition: which should you buy?", "Mixer routing and sends, the Image-Line way", "Everything new in FL 2025 in 9 minutes", "Making a hyperpop track with only stock Sytrus", "Why your export sounds different from the playlist"]
+  },
+  {
+    "name": "Ableton Live",
+    "aliases": ["Ableton", "Ableton tutorial", "Ableton Live 12", "Ableton Live tutorial"],
+    "terms": ["session view", "clip launching", "warping audio", "Max for Live", "Push 3", "Operator synth", "Drum Rack", "Ableton Wavetable", "audio effect rack", "follow actions", "Simpler and Sampler", "arrangement view"],
+    "examples": ["Session view vs arrangement view: when to use which", "Warping a full song so it locks to the grid", "Push 3 standalone: six months later", "Build a Drum Rack from one-shots in 5 minutes", "Follow actions for generative live sets", "10 Max for Live devices you need right now", "Designing a reese bass in Wavetable", "My live performance template, free download"]
+  },
+  {
+    "name": "Logic Pro",
+    "aliases": ["Logic Pro X", "Logic Pro tutorial", "Apple Logic Pro", "Logic Pro 11"],
+    "terms": ["Drummer track", "Alchemy synth", "Flex Pitch", "Flex Time", "Smart Tempo", "Live Loops", "ChromaGlow", "Session Players", "channel strip settings", "Stem Splitter", "Quick Sampler", "Logic for iPad"],
+    "examples": ["Flex Pitch: tune a vocal without buying Melodyne", "Session Players made me a bassline. Is it any good?", "Moving from GarageBand: the 10 settings to change first", "Alchemy is the best free synth you already own", "Stem Splitter test: can it really isolate vocals?", "25 key commands that doubled my speed", "Build a custom Drummer track that doesn't sound robotic", "Logic Pro for iPad, one year later: worth the subscription?"]
+  },
+  {
+    "name": "synthesizers",
+    "aliases": ["synths", "synth", "synthesizer", "hardware synthesizers", "synth sound design"],
+    "terms": ["Moog", "Eurorack modular", "subtractive synthesis", "Serum wavetable", "Korg Minilogue", "ADSR envelope", "Prophet-5", "synth patch design", "FM synthesis", "LFO modulation", "Behringer clone", "analog polysynth"],
+    "examples": ["Subtractive synthesis in 10 minutes: osc, filter, envelope", "My first Eurorack case: mistakes that cost me $800", "Recreating the Stranger Things arp on a Minilogue", "Moog Subsequent 37 vs a $300 Behringer", "FM is not scary: build an electric piano patch", "Serum 2 from init: supersaw, pluck, growl", "A 30-minute generative ambient patch, no talking", "Prophet-5 sounds that defined the 80s"]
+  },
+  {
+    "name": "songwriting",
+    "aliases": ["writing songs", "how to write a song", "song writing", "songwriter"],
+    "terms": ["verse chorus bridge", "lyric rhyme scheme", "topline melody", "hook writing", "co-write session", "writing lyrics", "songwriter's block", "pre-chorus lift", "song demo", "prosody", "song structure", "melody writing"],
+    "examples": ["Write your first song today with three chords", "Why the pre-chorus is the most important 8 bars", "Lyrics feel cheesy? Show, don't tell", "How Taylor Swift builds a bridge", "Topline over a track: melody first or words first?", "I wrote one tune a day for 30 days", "Inside a Nashville co-write: hook to demo in 3 hours", "Beat writer's block with object writing"]
+  },
+  {
+    "name": "film scoring",
+    "aliases": ["film composing", "movie scoring", "scoring to picture", "film score composing", "media composing"],
+    "terms": ["Hans Zimmer", "John Williams", "leitmotif", "orchestral sample libraries", "Spitfire Audio", "spotting session", "temp track", "MIDI mockup", "ostinato strings", "trailer music", "Cinematic Studio Strings", "scoring hit points"],
+    "examples": ["How Hans Zimmer built the Interstellar organ sound", "Scoring a chase scene: full MIDI mockup breakdown", "John Williams and the art of the leitmotif", "Spitfire vs Cinematic Studio Strings: honest shootout", "Temp tracks are ruining movie soundtracks", "From spotting session to final cue in 48 hours", "Epic trailer ostinatos in under 10 minutes", "How to land your first indie feature as a composer"]
+  },
+  {
+    "name": "home recording",
+    "aliases": ["home studio", "home studio setup", "recording at home", "bedroom studio"],
+    "terms": ["audio interface", "Focusrite Scarlett", "condenser microphone", "Shure SM7B", "acoustic treatment", "studio monitors", "bass traps", "DIY vocal booth", "recording acoustic guitar", "Yamaha HS5", "recording vocals at home", "mic placement"],
+    "examples": ["Build a bedroom studio for under $500", "Scarlett 2i2 vs Volt 2: which interface in 2026?", "Acoustic treatment: foam is not the answer", "SM7B vs a $100 condenser on vocals", "Mic placement for acoustic guitar: 4 positions compared", "Where to put your monitors in a small room", "Record pro vocals in a closet (really)", "The gear I regret buying for my setup"]
+  },
+  {
+    "name": "AI music",
+    "aliases": ["AI generated music", "AI songs", "AI music generator", "AI-made music"],
+    "terms": ["Suno AI", "Udio", "AI cover", "AI voice cover", "text to music", "AI generated song", "prompt to song", "fake AI band", "AI vs human musicians", "AI music copyright", "Suno prompt", "AI singer"],
+    "examples": ["I made a full album with Suno in one afternoon", "Can producers tell which track was made by a robot?", "Frank Sinatra sings Gangsta's Paradise (AI cover)", "This band has 1 million listeners and doesn't exist", "Udio vs Suno: which prompt-to-song tool sounds less fake?", "Musicians react to a machine-written country hit", "Is generated music about to kill stock libraries?", "Text-to-song prompts that actually sound good"]
+  },
+  {
+    "name": "public piano",
+    "aliases": ["street piano", "piano in public", "public piano pranks", "street piano performances", "public piano reactions"],
+    "terms": ["train station piano", "pretends to be beginner", "public piano reaction", "boogie woogie", "airport piano", "song requests from strangers", "pianist shocks crowd", "undercover pianist", "public duet", "mall piano", "Brendan Kavanagh", "piano livestream requests"],
+    "examples": ["I pretended to be a beginner at the train station...", "Stranger asks for Rush E, then THIS happens", "Security guard sits down and shocks the whole mall", "Boogie woogie breaks out at St Pancras", "Two strangers improvise a duet at the airport", "Kid requests Rachmaninoff as a joke. Big mistake.", "Disguised as a janitor, then playing Liszt", "Taking requests from passersby for 3 hours"]
+  }
+]

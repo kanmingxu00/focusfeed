@@ -1,0 +1,302 @@
+[
+  {
+    "name": "cooking",
+    "aliases": ["home cooking", "cooking videos", "recipes", "cooking tutorials", "learn to cook", "cooking recipes"],
+    "terms": ["knife skills", "mise en place", "pan sauce", "deglazing the pan", "braising", "homemade chicken stock", "roast chicken", "sauteing", "home cook basics", "searing meat", "cooking techniques", "salt fat acid heat"],
+    "examples": ["The only roast chicken method you will ever need", "5 knife skills every home cook should master", "Why your food tastes flat (and how to fix it)", "I cooked dinner from scratch every night for 30 days", "How to make a pan sauce from whatever is in your fridge", "Stop overcrowding the pan: searing basics", "A chef teaches me to braise short ribs", "Kitchen basics nobody taught you"]
+  },
+  {
+    "name": "easy recipes",
+    "aliases": ["quick recipes", "simple recipes", "easy dinner ideas", "easy meals", "quick meals", "weeknight dinners"],
+    "terms": ["30 minute meals", "one pan dinner", "sheet pan dinner", "5 ingredient recipes", "one pot pasta", "lazy dinner ideas", "what's for dinner", "20 minute dinner", "family dinner ideas", "minimal cleanup", "quick weeknight meals"],
+    "examples": ["6 dinners I make when I don't feel like cooking", "15 minute garlic butter chicken and rice", "One pan creamy tuscan chicken", "What's for dinner? A week of simple family meals", "5 ingredient dinners that actually taste good", "Sheet pan sausage and veggies with zero cleanup", "Lazy pasta you can make in one pot", "Dinner on the table in 20 minutes, 4 ways"]
+  },
+  {
+    "name": "Italian food",
+    "aliases": ["Italian cooking", "Italian cuisine", "Italian recipes", "authentic Italian food"],
+    "terms": ["carbonara", "cacio e pepe", "fresh pasta dough", "ragu bolognese", "risotto", "guanciale", "pecorino romano", "San Marzano tomatoes", "nonna recipe", "lasagna", "tiramisu", "aglio e olio"],
+    "examples": ["Authentic carbonara with no cream, the Roman way", "Italian nonna reacts to my lasagna", "Fresh egg pasta by hand: no machine needed", "Why your cacio e pepe keeps clumping", "A 4 hour ragu bolognese worth every minute", "Risotto mistakes almost everyone makes", "Tiramisu the classic way: no cream, no shortcuts", "Aglio e olio in 10 minutes"]
+  },
+  {
+    "name": "Chinese food",
+    "aliases": ["Chinese cooking", "Chinese cuisine", "Chinese recipes", "authentic Chinese food"],
+    "terms": ["wok hei", "Sichuan peppercorn", "mapo tofu", "dim sum", "hand pulled noodles", "egg fried rice", "kung pao chicken", "soup dumplings", "Cantonese roast duck", "velveting chicken", "doubanjiang", "Sichuan hot pot"],
+    "examples": ["Egg fried rice the way a wok chef makes it", "Mapo tofu that numbs your whole mouth", "How Chinese restaurants make chicken so tender", "Hand pulled noodles from scratch: my 12th attempt", "Getting wok hei on a home stove", "Folding soup dumplings with 18 pleats", "Better than takeout kung pao chicken", "A full Cantonese dim sum breakfast"]
+  },
+  {
+    "name": "Indian food",
+    "aliases": ["Indian cooking", "Indian cuisine", "Indian recipes", "desi food"],
+    "terms": ["butter chicken", "biryani", "garam masala", "dal tadka", "paneer", "garlic naan", "tandoori chicken", "masala dosa", "chana masala", "pav bhaji", "aloo gobi", "tikka masala"],
+    "examples": ["Restaurant style butter chicken at home", "Hyderabadi dum biryani step by step", "Dal tadka: the comfort meal I eat every week", "Soft garlic naan without a tandoor", "Crispy dosa batter from scratch", "Why you should bloom your spices in ghee", "Paneer tikka masala in 30 minutes", "7 curries every home cook should know"]
+  },
+  {
+    "name": "Japanese food",
+    "aliases": ["Japanese cooking", "Japanese cuisine", "Japanese recipes", "washoku"],
+    "terms": ["tonkotsu ramen", "sushi rice", "nigiri", "dashi", "tonkatsu", "okonomiyaki", "omurice", "izakaya", "tempura", "onigiri", "takoyaki", "Japanese curry"],
+    "examples": ["18 hour tonkotsu ramen from scratch", "Sushi master shows how to shape nigiri", "Fluffy omurice: the tornado omelette technique", "Dashi is the secret to everything", "Crispy tonkatsu with homemade sauce", "A night at a tiny Tokyo izakaya", "Onigiri fillings ranked from worst to best", "Tempura batter mistakes that make it soggy"]
+  },
+  {
+    "name": "Mexican food",
+    "aliases": ["Mexican cooking", "Mexican cuisine", "Mexican recipes", "authentic Mexican food"],
+    "terms": ["birria tacos", "al pastor", "carnitas", "corn tortillas", "salsa verde", "mole poblano", "tamales", "pozole", "elote", "carne asada", "guajillo chiles", "nixtamal masa"],
+    "examples": ["Birria tacos with consome for dipping", "Homemade corn tortillas from fresh masa", "Al pastor without a trompo", "My abuela's red pozole", "Salsa roja vs salsa verde: which goes on what", "Crispy carnitas the Michoacan way", "Making tamales for the whole family", "Mole poblano with 25 ingredients"]
+  },
+  {
+    "name": "Korean food",
+    "aliases": ["Korean cooking", "Korean cuisine", "Korean recipes", "K-food", "hansik"],
+    "terms": ["kimchi jjigae", "tteokbokki", "bibimbap", "bulgogi", "gochujang", "Korean fried chicken", "banchan", "samgyeopsal", "japchae", "kimbap", "Korean BBQ", "sundubu"],
+    "examples": ["Spicy tteokbokki like the street stalls in Seoul", "Extra crispy Korean fried chicken, double fried", "Kimchi jjigae for a cold night", "10 banchan you can prep on Sunday", "Bulgogi marinade my mom swears by", "How to roll kimbap without it falling apart", "Samgyeopsal night at home", "Bibimbap in a sizzling stone bowl"]
+  },
+  {
+    "name": "Thai food",
+    "aliases": ["Thai cooking", "Thai cuisine", "Thai recipes", "authentic Thai food"],
+    "terms": ["pad thai", "green curry", "tom yum", "som tam", "pad kra pao", "massaman curry", "nam prik", "Thai basil", "mango sticky rice", "khao soi", "Thai red curry paste", "pad see ew"],
+    "examples": ["Pad kra pao: Thailand's real national dish", "Green curry paste pounded by hand", "Pad thai that tastes like Bangkok, not takeout", "Tom yum soup in 20 minutes", "Khao soi, the noodle soup of Chiang Mai", "Pad see ew with real smoky wok char at home", "Mango sticky rice with coconut cream", "Som tam with a mortar and pestle"]
+  },
+  {
+    "name": "Vietnamese food",
+    "aliases": ["Vietnamese cooking", "Vietnamese cuisine", "Vietnamese recipes", "Viet food"],
+    "terms": ["pho broth", "banh mi", "bun cha", "goi cuon", "nuoc cham", "bun bo Hue", "com tam", "banh xeo", "Vietnamese iced coffee", "lemongrass pork", "rice paper rolls", "bo kho"],
+    "examples": ["Beef pho broth simmered for 12 hours", "Crispy pork banh mi with pickled daikon and carrot", "Fresh summer rolls with peanut dipping sauce", "Bun cha like the stalls in Hanoi's old quarter", "Nuoc cham: the dipping sauce that goes on everything", "My mom's bun bo Hue, spicy and full of lemongrass", "Sizzling banh xeo crepes that stay crispy", "Grilled lemongrass pork over broken rice"]
+  },
+  {
+    "name": "French food",
+    "aliases": ["French cuisine", "French cooking", "French recipes", "classic French cooking"],
+    "terms": ["coq au vin", "beef bourguignon", "mother sauces", "beurre blanc", "French omelette", "cassoulet", "souffle", "duck confit", "quiche Lorraine", "hollandaise", "steak frites", "Escoffier"],
+    "examples": ["The five mother sauces every cook should know", "A perfect French omelette in 60 seconds", "Beef bourguignon, low and slow", "Why my souffle finally stopped collapsing", "Duck confit at home is easier than you think", "Coq au vin for a Sunday dinner", "Parisian bistro steak frites at home", "Hollandaise that never breaks"]
+  },
+  {
+    "name": "Middle Eastern food",
+    "aliases": ["Middle Eastern cuisine", "Middle Eastern cooking", "Middle Eastern recipes", "Arabic food", "Arab cuisine"],
+    "terms": ["hummus", "shawarma", "falafel", "tahini", "za'atar", "doner kebab", "baba ganoush", "shakshuka", "tabbouleh", "pita bread", "kofta", "baklava"],
+    "examples": ["The smoothest hummus you'll ever make", "Chicken shawarma without a rotisserie", "Crispy falafel that isn't dry inside", "Shakshuka for a lazy weekend brunch", "Lebanese mezze spread for 8 people", "Puffy pita bread that actually forms a pocket", "Turkish adana kebab on charcoal", "Baklava with 40 layers of phyllo"]
+  },
+  {
+    "name": "baking",
+    "aliases": ["baking recipes", "home baking", "baking tutorials", "baked goods"],
+    "terms": ["chocolate chip cookies", "brown butter", "laminated dough", "croissants", "cinnamon rolls", "pie crust", "creaming butter and sugar", "scones", "macarons", "puff pastry", "banana bread", "blind baking"],
+    "examples": ["I tested 9 chocolate chip cookie recipes", "Croissants at home: a 3 day project", "Why your cookies spread too much", "Gooey cinnamon rolls with the heavy cream trick", "Flaky all butter pie crust every time", "French macarons for people who keep failing", "Brown butter makes everything better", "The moistest banana bread I've ever made"]
+  },
+  {
+    "name": "bread baking",
+    "aliases": ["bread making", "homemade bread", "baking bread", "artisan bread", "bread recipes"],
+    "terms": ["sandwich loaf", "focaccia", "baguette", "brioche", "instant yeast", "kneading dough", "windowpane test", "dinner rolls", "bagels", "ciabatta", "no knead bread", "poolish"],
+    "examples": ["Soft white sandwich loaf for total beginners", "No knead crusty loaf with 4 ingredients", "Same day focaccia with crazy bubbles", "Why your dough isn't rising (and how to fix it)", "Baguettes in a home oven: steam is the secret", "Brioche buns that make any burger better", "New York bagels: boil, then bake", "Fluffy dinner rolls using the tangzhong method"]
+  },
+  {
+    "name": "sourdough",
+    "aliases": ["sourdough bread", "sourdough baking", "sourdough bread making", "sour dough"],
+    "terms": ["sourdough starter", "bulk fermentation", "stretch and fold", "open crumb", "hydration percentage", "sourdough discard", "scoring the loaf", "banneton", "autolyse", "oven spring", "levain", "coil folds"],
+    "examples": ["My starter is 7 days old. Now what?", "How to read bulk fermentation so you never underproof", "Open crumb at 80% hydration", "Scoring patterns for a dramatic ear", "Why your loaf came out flat and gummy", "Feeding schedule for a lazy baker", "Discard crackers so you never waste starter again", "Beginner country loaf: levain to bake in 24 hours"]
+  },
+  {
+    "name": "cake decorating",
+    "aliases": ["cake design", "cake decoration", "cake art", "decorating cakes"],
+    "terms": ["buttercream piping", "fondant", "piping tips", "crumb coat", "drip cake", "wedding cake tiers", "Swiss meringue buttercream", "cake topper", "sugar flowers", "cupcake piping", "hyperrealistic cake", "sharp buttercream edges"],
+    "examples": ["Sharp edges on buttercream: my full method", "Is it real or is it cake?", "Piping roses with a 104 tip", "Stacking a 3 tier wedding cake without it collapsing", "Chocolate drip that doesn't run to the bottom", "Fondant for people who are scared of fondant", "12 cupcake piping styles in 5 minutes", "Palette knife flowers on a two tier birthday cake"]
+  },
+  {
+    "name": "desserts",
+    "aliases": ["dessert recipes", "sweets", "sweet treats", "easy desserts"],
+    "terms": ["cheesecake", "brownies", "creme brulee", "homemade ice cream", "chocolate mousse", "no bake dessert", "panna cotta", "molten lava cake", "ganache", "caramel sauce", "tres leches cake", "mug cake"],
+    "examples": ["Fudgy brownies with the crackly top", "No bake cheesecake in a jar", "3 ingredient chocolate mousse", "Creme brulee without a blowtorch", "Homemade vanilla ice cream, no machine", "Molten lava cake in 15 minutes", "Burnt Basque cheesecake that jiggles", "Salted caramel that never crystallizes"]
+  },
+  {
+    "name": "barbecue",
+    "aliases": ["BBQ", "barbeque", "smoking meat", "smoked meat", "low and slow BBQ"],
+    "terms": ["smoked brisket", "pulled pork", "pellet smoker", "offset smoker", "Texas style BBQ", "bark and smoke ring", "burnt ends", "dry rub", "baby back ribs", "Texas crutch", "post oak", "pitmaster"],
+    "examples": ["16 hour brisket on an offset smoker", "3-2-1 ribs: does the method really work?", "Texas pitmaster shares his rub", "Pulled pork overnight on a pellet smoker", "Hot and fast vs low and slow: side by side", "Burnt ends that melt like candy", "Smoked beef ribs with just salt and pepper", "Butcher paper or foil? Wrapping brisket, tested"]
+  },
+  {
+    "name": "grilling",
+    "aliases": ["grilling recipes", "grill recipes", "cooking on the grill", "backyard grilling", "cookout"],
+    "terms": ["charcoal grill", "Weber kettle", "gas grill", "two zone fire", "grilled chicken thighs", "kebab skewers", "grill grates", "Blackstone griddle", "chimney starter", "grilled corn", "direct vs indirect heat", "cookout burgers"],
+    "examples": ["Charcoal vs gas: which one actually tastes better?", "Juicy grilled chicken thighs that never dry out", "Setting up a two zone fire on a Weber kettle", "7 mistakes everyone makes at their first cookout", "The best burger I've ever cooked over coals", "Grilled corn 4 ways for summer", "How to light a chimney starter without lighter fluid", "Smash burgers on the Blackstone for a crowd"]
+  },
+  {
+    "name": "steak",
+    "aliases": ["steaks", "cooking steak", "steak recipes", "steak cooking"],
+    "terms": ["ribeye", "wagyu A5", "reverse sear", "medium rare", "dry aged beef", "tomahawk steak", "filet mignon", "butter basting", "sous vide steak", "New York strip", "picanha", "Guga Foods"],
+    "examples": ["Butter basted ribeye in a cast iron pan", "I dry aged a steak for 100 days", "$10 vs $300 wagyu: is A5 worth it?", "Reverse sear vs sous vide: which is juicier?", "Why steakhouse ribeyes taste better than yours", "Every cut of beef explained by a butcher", "Picanha on the rotisserie, Brazilian style", "Stop cooking filet mignon like this"]
+  },
+  {
+    "name": "meal prep",
+    "aliases": ["meal prepping", "weekly meal prep", "meal prep ideas", "batch cooking", "food prep"],
+    "terms": ["meal prep containers", "high protein meal prep", "freezer meals", "Sunday prep", "work lunch prep", "macro friendly meals", "make ahead meals", "prep for the week", "overnight oats", "chicken and rice bowls", "freezer breakfast burritos", "make ahead lunches"],
+    "examples": ["I cook once on Sunday and eat all week", "20 freezer meals in 2 hours", "High protein lunches for under $3 each", "5 work lunches that reheat without getting soggy", "My weekly prep routine as a busy nurse", "Overnight oats 6 ways", "Chicken and rice bowls that don't get boring", "A full week of dinners in 90 minutes"]
+  },
+  {
+    "name": "slow cooker recipes",
+    "aliases": ["crockpot recipes", "Crock-Pot recipes", "slow cooker meals", "crock pot meals", "slow cooking"],
+    "terms": ["Crock-Pot", "dump and go dinner", "set and forget", "slow cooker pot roast", "8 hours on low", "slow cooker chili", "crockpot chicken", "freezer dump meals", "slow cooker liners", "Instant Pot recipes", "pressure cooker meals", "Mississippi pot roast"],
+    "examples": ["7 dump and go dinners for busy weeknights", "Mississippi pot roast with 5 ingredients", "Crockpot chicken tacos: set it and forget it", "Soups that cook themselves while you're at work", "Pulled pork on low for 8 hours", "Instant Pot vs Crock-Pot: same recipe, which wins?", "Freezer dump bags: 10 meals prepped in an hour", "Beef stew that simmers all day while you do nothing"]
+  },
+  {
+    "name": "vegan cooking",
+    "aliases": ["vegan recipes", "plant based cooking", "plant-based recipes", "vegan food", "vegan meals"],
+    "terms": ["tofu scramble", "nutritional yeast", "cashew cream", "seitan", "tempeh", "plant based protein", "oat milk", "jackfruit pulled pork", "vegan cheese", "lentil bolognese", "flax egg", "aquafaba"],
+    "examples": ["Crispy tofu that even meat eaters love", "A week of dinners with zero animal products", "Cashew mac and cheese with no dairy", "Seitan steak from scratch", "Lentil bolognese that fools my Italian dad", "Pulled jackfruit sandwiches that fooled the BBQ crowd", "Aquafaba meringue actually works", "Tempeh three ways if you think you hate it"]
+  },
+  {
+    "name": "vegetarian recipes",
+    "aliases": ["vegetarian cooking", "vegetarian food", "vegetarian meals", "meatless meals", "veggie recipes"],
+    "terms": ["meatless Monday", "veggie burger", "halloumi", "chickpea curry", "black bean tacos", "eggplant parmesan", "stuffed bell peppers", "vegetable lasagna", "lentil soup", "meat free dinner", "cauliflower steak", "veggie stir fry"],
+    "examples": ["A week of dinners without meat (and nobody complained)", "Crispy halloumi burgers with hot honey", "Chickpea curry from pantry staples", "Eggplant parmesan that's better than the chicken version", "High protein meals with no meat or fish", "Black bean tacos my carnivore husband requests", "Meatless Monday: 5 dinners under 30 minutes", "Spinach and ricotta stuffed shells"]
+  },
+  {
+    "name": "healthy recipes",
+    "aliases": ["healthy cooking", "healthy meals", "healthy eating", "healthy food", "clean eating"],
+    "terms": ["high protein low calorie", "low calorie meals", "whole foods", "macros per serving", "protein bowl", "healthy swaps", "refined sugar free", "anabolic recipes", "nutrient dense", "weight loss meals", "calorie deficit meals", "cottage cheese recipes"],
+    "examples": ["High protein dinners under 500 calories", "Healthy swaps for the junk food you crave", "Cottage cheese ice cream: 40g protein per pint", "What a dietitian actually cooks on weeknights", "Low calorie burger and fries that still hit", "5 nourishing breakfasts with no added sugar", "I ate clean for 30 days. Here's what I cooked", "Salads that actually keep you full"]
+  },
+  {
+    "name": "full day of eating",
+    "aliases": ["what I eat in a day", "WIEIAD", "day of eating", "food diary", "what I ate today"],
+    "terms": ["WIEIAD", "what I eat", "realistic day of eating", "intuitive eating", "calorie breakdown", "day of eating vlog", "food diary", "cheat day", "bulking diet", "model diet", "eating in a deficit", "macros for the day"],
+    "examples": ["What I eat in a day as a busy med student", "Full day of eating: 3,000 calories on a bulk", "Realistic food diary of a mom of three", "Everything I ate today to lose the last 10 pounds", "I ate like a Victoria's Secret model for a day", "What a marathon runner eats in 24 hours", "My 1,800 calorie day with macros", "Cheat day: everything I ate in 24 hours"]
+  },
+  {
+    "name": "budget cooking",
+    "aliases": ["cheap meals", "budget meals", "cooking on a budget", "frugal cooking", "cheap recipes"],
+    "terms": ["$5 dinner", "budget grocery list", "struggle meals", "feeding a family cheap", "rice and beans", "Dollar Tree dinners", "extreme budget challenge", "cost per serving", "pantry meals", "tight grocery budget", "cheap meal ideas", "SNAP budget meals"],
+    "examples": ["Feeding a family of 4 for $50 a week", "$1 dinners that don't taste sad", "I ate for $10 for an entire week", "Struggle meals that got me through college", "What $25 gets you at Aldi (and 7 dinners from it)", "Rice and beans, 5 ways, pennies per plate", "Dollar store dinner challenge", "Pantry clean out: zero spend week"]
+  },
+  {
+    "name": "grocery haul",
+    "aliases": ["grocery hauls", "grocery shopping haul", "grocery shop with me", "supermarket haul", "food haul"],
+    "terms": ["Costco haul", "Aldi haul", "Walmart grocery haul", "Trader Joe's haul", "shop with me", "weekly grocery haul", "restock and organize", "fridge restock", "grocery prices", "Sam's Club haul", "pantry restock", "large family haul"],
+    "examples": ["Costco shop with me: new finds this month", "$150 weekly shop for a family of five", "Everything I bought at Trader Joe's this week", "Massive monthly stock up for our large family", "Fridge and pantry restock after a big Walmart run", "Aldi finds you need to grab before they're gone", "Grocery prices are insane: what $100 got me", "Once a month Sam's Club run with prices"]
+  },
+  {
+    "name": "air fryer recipes",
+    "aliases": ["air fryer", "air fryer cooking", "air fryer meals", "airfryer recipes"],
+    "terms": ["air fryer chicken wings", "Ninja Foodi", "air fried", "air fryer basket", "crispy without oil", "air fryer salmon", "frozen to crispy", "air fryer liners", "Cosori", "air fryer fries", "air fryer chicken thighs"],
+    "examples": ["15 things you didn't know your air fryer could do", "Crispiest air fried wings with no oil at all", "Salmon in 8 minutes straight from the basket", "Is the Ninja worth it over a cheap one?", "Frozen foods ranked after air frying", "Stop making these 7 basket mistakes", "Air fried whole chicken in 45 minutes", "Air fried frozen fries vs fresh cut: crispiness test"]
+  },
+  {
+    "name": "pizza",
+    "aliases": ["pizza making", "homemade pizza", "pizza recipes", "making pizza"],
+    "terms": ["Neapolitan pizza", "Ooni oven", "New York slice", "Detroit style", "pizza stone", "cold ferment dough", "leoparding", "Chicago deep dish", "00 flour", "pizza peel", "margherita", "pizzaiolo"],
+    "examples": ["72 hour cold ferment dough changed everything", "Neapolitan margherita in a 900 degree oven", "New York slice at home in a regular oven", "Detroit style with the crispy cheese edge", "Stretching dough without tearing it", "I tried the top rated slice in every borough", "Ooni vs Gozney: which outdoor oven wins?", "Chicago deep dish is a casserole. Change my mind"]
+  },
+  {
+    "name": "street food",
+    "aliases": ["street food tour", "street food videos", "street eats", "food tour"],
+    "terms": ["night market", "street vendor", "hawker centre", "food stall", "Mark Wiens", "Bangkok street food", "Indian street food", "food cart", "pani puri vendor", "Best Ever Food Review", "roadside stall", "taco stand"],
+    "examples": ["$1 noodles at a Bangkok night market", "24 hours eating only from stalls in Mumbai", "The busiest taco stand in Mexico City", "Taiwan night market: 15 things to try", "Singapore hawker centre with a Michelin star", "Egg master cooks 500 omelettes a day", "Lahore's old city after midnight", "Everything I ate in Hanoi for $20"]
+  },
+  {
+    "name": "restaurant reviews",
+    "aliases": ["restaurant review", "food reviews", "dining reviews", "food critic", "restaurant critic"],
+    "terms": ["Michelin star", "tasting menu", "Keith Lee", "hidden gem restaurant", "worst rated restaurant", "omakase counter", "steakhouse", "hole in the wall", "Yelp reviews", "all-you-can-eat buffet", "chef's table", "prix fixe menu"],
+    "examples": ["I ate at the worst rated place in my city", "Is a $500 tasting menu ever worth it?", "3 Michelin stars vs a $10 diner", "This hole in the wall has a 2 hour line", "Rating every steakhouse in Las Vegas", "The buffet that lost money on me", "Honest thoughts on the most hyped spot in NYC", "A food critic eats at a celebrity chef's new place"]
+  },
+  {
+    "name": "fast food reviews",
+    "aliases": ["fast food", "fast food review", "fast food taste test", "drive thru reviews"],
+    "terms": ["McDonald's", "Taco Bell", "Chick-fil-A", "Popeyes", "new menu item", "drive thru", "limited time offer", "secret menu", "value meal", "chicken sandwich wars", "Wendy's", "Burger King Whopper"],
+    "examples": ["Trying the new Taco Bell menu so you don't have to", "Every chicken sandwich ranked from worst to best", "Is the $5 value meal actually a deal?", "McDonald's in Japan is on another level", "Popeyes brought it back. Is it still good?", "Secret menu items the staff hates making", "I ordered the most expensive thing at every drive thru", "Wendy's vs Burger King: blind fries test"]
+  },
+  {
+    "name": "mukbang",
+    "aliases": ["mukbangs", "eating show", "eating videos", "meokbang", "ASMR eating"],
+    "terms": ["eating sounds", "seafood boil", "spicy noodles", "eat with me", "cheese sauce dip", "king crab legs", "fire noodles", "big bites", "eating ASMR", "black bean noodles", "Bloves sauce", "Zach Choi"],
+    "examples": ["Giant seafood boil with extra butter sauce", "2x spicy fire noodles and fried chicken, eat with me", "King crab legs and lobster tails, no talking", "Eating 10 pounds of cheesy fries", "Black bean noodles and crispy pork cutlet", "Storytime while I eat an entire pizza", "Crunchy fried chicken eating sounds", "Enoki mushrooms in spicy sauce, big bites"]
+  },
+  {
+    "name": "eating challenges",
+    "aliases": ["food challenges", "eating challenge", "competitive eating", "food challenge videos"],
+    "terms": ["10,000 calorie challenge", "competitive eater", "undefeated challenge", "Nathan's hot dog contest", "one chip challenge", "spicy wings challenge", "world record eating", "Matt Stonie", "Carolina Reaper", "finish it eat free", "speed eating", "Joey Chestnut"],
+    "examples": ["Nobody has finished this 8 pound burrito", "10,000 calories in 24 hours", "I ate the world's hottest chip and regretted it", "72 oz steak in under an hour or you pay", "Pro eater vs 100 chicken nuggets", "Eating a raw Carolina Reaper", "This diner's pancake stack has beaten 400 people", "World record attempt: 50 hot dogs"]
+  },
+  {
+    "name": "food hacks",
+    "aliases": ["kitchen hacks", "cooking hacks", "food life hacks", "viral food hacks", "TikTok food hacks"],
+    "terms": ["TikTok food trend", "viral recipe test", "testing viral hacks", "5-Minute Crafts", "debunking food hacks", "giant food", "rage bait cooking", "weird food combos", "countertop spaghetti", "pasta chips", "baked feta pasta", "fake cooking videos"],
+    "examples": ["Testing 12 viral TikTok recipes: which ones work?", "You've been peeling garlic wrong your whole life", "Do these 5-Minute Crafts kitchen tricks work at all?", "I made a giant 50 pound gummy bear", "Baked feta pasta: overhyped or genius?", "25 kitchen tricks that will blow your mind", "Debunking fake cooking videos with millions of views", "Weird food combos people swear by"]
+  },
+  {
+    "name": "chef reactions",
+    "aliases": ["chef reacts", "chef reaction videos", "pro chef reacts", "chef reviews cooking videos"],
+    "terms": ["Uncle Roger", "chef reacts", "pro chef reviews", "reacting to cooking videos", "worst cooking videos", "haiyaa", "Kay's Cooking", "Jamie Oliver fried rice", "roasting TikTok chefs", "culinary crimes", "chef rates recipes"],
+    "examples": ["Uncle Roger disgusted by this egg fried rice video", "Pro chef reacts to the worst 5 minute recipes online", "Michelin chef reviews viral TikTok cooks", "Italian chef watches Americans make carbonara", "Sushi master reacts to supermarket sushi tutorials", "Haiyaa! Why would you rinse cooked rice?", "Chef roasts celebrity cooking shows", "Reacting to the most cursed kitchen videos ever"]
+  },
+  {
+    "name": "cooking competitions",
+    "aliases": ["cooking contest", "chef competition", "cook-off", "cooking competition shows", "culinary competition"],
+    "terms": ["MasterChef", "Hell's Kitchen", "Gordon Ramsay", "Great British Bake Off", "Top Chef", "Chopped mystery basket", "Iron Chef", "mystery box challenge", "elimination round", "Beat Bobby Flay", "pressure test", "quickfire challenge"],
+    "examples": ["Gordon Ramsay loses it over raw scallops", "Mystery box challenge ends in disaster", "The most brutal eliminations in MasterChef history", "Bake Off showstoppers that collapsed", "Judges can't believe this dish came from an amateur", "20 minutes, 5 ingredients, 3 chefs", "Home cooks battle for $10,000 in a live cook-off", "Top Chef finale: one dish decides everything"]
+  },
+  {
+    "name": "food science",
+    "aliases": ["science of cooking", "cooking science", "food chemistry", "kitchen science"],
+    "terms": ["Maillard reaction", "emulsification", "gluten development", "MSG", "protein denaturation", "brining", "caramelization", "umami", "starch gelatinization", "enzymatic browning", "carryover cooking", "molecular gastronomy"],
+    "examples": ["Why browned food tastes better: the Maillard reaction", "Is MSG actually bad for you?", "What salt really does to meat", "The chemistry of a stable mayonnaise", "Does searing lock in juices? I tested it", "Why resting a steak matters (with data)", "Sous vide at 5 temperatures, tasted blind", "How gluten works and when you don't want it"]
+  },
+  {
+    "name": "kitchen gear",
+    "aliases": ["kitchen gadgets", "kitchen equipment", "kitchen tools", "cooking equipment", "kitchen essentials"],
+    "terms": ["chef's knife", "carbon steel pan", "Dutch oven", "whetstone sharpening", "nonstick vs stainless", "Instant Pot", "KitchenAid stand mixer", "Japanese gyuto", "cast iron seasoning", "Le Creuset", "end grain cutting board", "kitchen gadget testing"],
+    "examples": ["The only 5 pans you need", "Testing 10 weird gadgets from late night infomercials", "$20 vs $200 chef's knife", "How to season cast iron properly", "Sharpening on a whetstone for the first time", "Is a Le Creuset worth the money?", "Stainless steel without sticking: the water drop test", "Tools pro kitchens use that home cooks ignore"]
+  },
+  {
+    "name": "coffee",
+    "aliases": ["coffee brewing", "specialty coffee", "coffee making", "home barista", "third wave coffee"],
+    "terms": ["pour over", "espresso machine", "latte art", "burr grinder", "V60", "AeroPress", "dialing in espresso", "light roast beans", "cold brew", "French press", "puck prep", "James Hoffmann"],
+    "examples": ["Dialing in a new bag: sour vs bitter shots", "The V60 recipe I use every morning", "Best budget grinder under $200", "Latte art for beginners: the heart", "AeroPress championship recipe, tested", "Why your French press tastes muddy", "I upgraded my home espresso setup for $1,500", "Cold brew concentrate that lasts 2 weeks"]
+  },
+  {
+    "name": "tea",
+    "aliases": ["tea brewing", "loose leaf tea", "tea drinking", "tea tasting"],
+    "terms": ["matcha", "oolong", "pu-erh", "gongfu brewing", "gaiwan", "green tea", "Earl Grey", "masala chai", "tea ceremony", "steeping time", "Darjeeling", "bubble tea"],
+    "examples": ["Gongfu brewing with a gaiwan for beginners", "Ceremonial vs culinary matcha: can you taste it?", "A 20 year old aged pu-erh cake", "Why your green tea tastes bitter", "Masala chai the way my grandmother makes it", "Oolong explained: from light to roasted", "Inside a Japanese tea ceremony in Kyoto", "Homemade brown sugar boba from scratch"]
+  },
+  {
+    "name": "wine",
+    "aliases": ["wine tasting", "wine education", "wine reviews", "wines"],
+    "terms": ["sommelier", "Cabernet Sauvignon", "Pinot Noir", "Bordeaux", "Burgundy", "tannins", "vineyard", "wine pairing", "natural wine", "decanting", "Champagne", "terroir"],
+    "examples": ["Sommelier guesses cheap vs expensive bottles", "Burgundy explained in 12 minutes", "$10 vs $100 Cabernet: is there a difference?", "How to taste like a sommelier in 4 steps", "Why natural wine tastes so funky", "Champagne vs Prosecco vs Cava", "Reading a French wine label without panicking", "Master somm blind tastes 6 reds"]
+  },
+  {
+    "name": "beer",
+    "aliases": ["craft beer", "beer reviews", "beer tasting", "beers"],
+    "terms": ["IPA", "Guinness stout", "hazy IPA", "lager", "taproom", "brewery tour", "hops", "sour ale", "pilsner", "Belgian tripel", "Oktoberfest", "barrel aged"],
+    "examples": ["Ranking 20 hazy IPAs from the grocery store", "Inside a Belgian Trappist monastery brewery", "Lager vs ale: what's the actual difference?", "Barrel aged imperial stout vertical tasting", "A day at Oktoberfest in Munich", "Why Czech pilsner is poured with so much foam", "Brewmaster tries cheap macro cans blind", "The rise and fall of craft taprooms"]
+  },
+  {
+    "name": "homebrewing",
+    "aliases": ["home brewing", "homebrew", "brewing beer at home", "beer brewing"],
+    "terms": ["all grain brewing", "wort", "fermenter", "mash tun", "dry hopping", "original gravity", "kegging", "brew in a bag", "yeast pitching", "carboy", "mead making", "hard cider"],
+    "examples": ["My first all grain brew day, start to finish", "Brew in a bag: the cheapest way to start", "Dry hopping without oxidizing your IPA", "Kegging vs bottling: which is less work?", "One gallon mead for total beginners", "Why your fermentation got stuck", "I cloned a famous pale ale. Here's how close I got", "Hard cider from store bought juice"]
+  },
+  {
+    "name": "cocktails",
+    "aliases": ["cocktail recipes", "mixology", "bartending", "mixed drinks", "cocktail making"],
+    "terms": ["Old Fashioned", "Negroni", "margarita", "shaken or stirred", "simple syrup", "Angostura bitters", "home bar setup", "espresso martini", "tiki drinks", "clear ice", "cocktail shaker", "mocktails"],
+    "examples": ["10 classics every home bartender should know", "The perfect Old Fashioned, 3 ways", "Bartender ranks the most ordered drinks", "Clear ice at home without special gear", "Espresso martini with a proper foam", "Building a home bar with just 6 bottles", "Tiki drinks that taste like vacation", "Negroni variations you haven't tried"]
+  },
+  {
+    "name": "whiskey",
+    "aliases": ["whisky", "whiskey reviews", "whisky reviews", "whiskey tasting"],
+    "terms": ["single malt Scotch", "Kentucky bourbon", "Islay peat", "rye whiskey", "cask strength", "distillery tour", "mash bill", "Buffalo Trace", "Japanese whisky", "barrel proof", "allocated bottles", "sherry cask"],
+    "examples": ["Best bourbons under $50 this year", "Peated Islay single malts ranked", "Is Pappy worth the hype? Blind tasting", "Scotch regions explained for beginners", "Bottle hunting: what I found on the shelf this week", "Japanese single malt vs Speyside", "Inside a Kentucky rickhouse", "Rye vs wheated mash bill, side by side"]
+  },
+  {
+    "name": "snack tasting",
+    "aliases": ["snack reviews", "candy tasting", "candy reviews", "trying snacks", "snack taste test"],
+    "terms": ["Japanese snacks", "candy haul", "Kit Kat flavors", "snack box unboxing", "trying foreign snacks", "name brand vs generic", "sour candy", "exotic chips", "freeze dried candy", "British vs American candy", "Trader Joe's snacks", "exotic soda flavors"],
+    "examples": ["Americans try Japanese convenience store treats", "Ranking every Kit Kat flavor from Tokyo", "Name brand vs generic: can we tell blind?", "Freeze dried Skittles are weirdly amazing", "Trying the sourest candy in the world", "British chocolate vs American chocolate", "Trader Joe's new items: buy or skip", "We tasted 30 discontinued sodas"]
+  },
+  {
+    "name": "food history",
+    "aliases": ["history of food", "culinary history", "historical recipes", "historical cooking"],
+    "terms": ["medieval recipes", "ancient Roman cooking", "garum", "18th century cooking", "Depression era recipes", "wartime rationing", "Tasting History", "hardtack", "Victorian dinner", "historical cookbook", "spice trade", "Townsends"],
+    "examples": ["What did Roman soldiers actually eat?", "Cooking a medieval feast from a 600 year old manuscript", "Depression era meals my great grandmother made", "The surprising origin of ketchup", "Hardtack: the bread that lasted a century", "A sailor's dinner in the 1700s", "How the spice trade changed what Europe ate", "WW2 ration week: could you survive it?"]
+  },
+  {
+    "name": "fermentation",
+    "aliases": ["fermenting", "fermented foods", "home fermentation", "fermenting at home"],
+    "terms": ["homemade kimchi", "sauerkraut", "kombucha SCOBY", "lacto fermentation", "brine percentage", "fermented hot sauce", "homemade miso", "koji", "fermented pickles", "kefir grains", "mason jar airlock", "kahm yeast"],
+    "examples": ["Napa cabbage kimchi, the traditional way", "Sauerkraut with just cabbage and salt", "Growing a kombucha SCOBY from scratch", "Lacto fermented hot sauce that beats store bought", "Is that mold or kahm yeast?", "I aged homemade miso for a year", "Half sour pickles: salt brine, no vinegar", "Koji: the mold behind soy sauce and sake"]
+  }
+]

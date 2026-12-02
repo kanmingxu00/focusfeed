@@ -1,0 +1,302 @@
+[
+  {
+    "name": "comedy",
+    "aliases": ["funny videos", "comedy videos", "humor", "funny stuff", "comedy content"],
+    "terms": ["comedy sketch", "stand-up set", "funny moments", "comedian", "hilarious", "comedy skit", "punchline", "comedy show", "funniest moments", "jokes", "laugh out loud"],
+    "examples": ["Funniest moments of the year (you will cry laughing)", "Comedian's bit about self-checkout machines is too real", "When your friend says they're five minutes away", "I can't stop laughing at this wedding toast", "10 jokes that never get old", "Comedy night highlights: the best sets from Friday", "The most hilarious thing ever said on live TV", "Dad's reaction to the surprise had the whole room howling"]
+  },
+  {
+    "name": "sketch comedy",
+    "aliases": ["comedy sketches", "comedy skits", "skits", "funny skits", "sketch shows"],
+    "terms": ["Key and Peele", "Tim Robinson", "Monty Python", "comedy troupe", "Smosh", "CollegeHumor", "Studio C", "Mitchell and Webb", "Almost Friday TV", "Kids in the Hall", "Viva La Dirt League", "sketch show cast"],
+    "examples": ["When your substitute teacher takes attendance way too seriously", "Every office meeting ever", "The world's most passive-aggressive roommate", "If your GPS was an actual person sitting in the car", "Job interview goes horribly wrong | Comedy short", "POV: your mom finds out you lied about the dishes", "When the group project has one person doing everything", "Medieval peasants discover the weekend"]
+  },
+  {
+    "name": "stand-up comedy",
+    "aliases": ["standup", "stand up comedy", "standup comedy", "stand-up", "stand-up comedians"],
+    "terms": ["crowd work", "comedy special", "Comedy Cellar", "heckler", "open mic", "Kill Tony", "Dave Chappelle", "Bill Burr", "Don't Tell Comedy", "tight five", "Nate Bargatze", "Matt Rife"],
+    "examples": ["Heckler gets destroyed in front of 2,000 people", "Why I can't fly budget airlines anymore | Full special", "Crowd work: the couple in the front row", "Growing up with immigrant parents (15 min set)", "Comedian bombs at open mic, then this happens", "My wife thinks I'm an idiot and she's right", "First time headlining the Comedy Cellar", "Is this the best opening joke of the decade?"]
+  },
+  {
+    "name": "pranks",
+    "aliases": ["prank videos", "pranking", "practical jokes", "prank compilations"],
+    "terms": ["hidden camera prank", "prank gone wrong", "scare prank", "prank call", "pranking strangers", "fake employee prank", "gold digger prank", "prank war", "public prank", "bushman prank", "Just For Laughs Gags", "elevator prank"],
+    "examples": ["I filled my brother's room with 10,000 balloons", "Fake mannequin scares shoppers at the mall", "Telling my girlfriend I crashed her car (she cried)", "Calling pizza places and ordering from the competition", "Pretending to be an employee at the Apple Store", "Scaring my dad every hour for 24 hours", "Invisible rope prank across a busy sidewalk", "He thought the statue was real..."]
+  },
+  {
+    "name": "challenge videos",
+    "aliases": ["challenges", "YouTube challenges", "big budget challenges", "giveaway videos", "MrBeast style videos"],
+    "terms": ["last to leave", "24 hour challenge", "overnight challenge", "extreme hide and seek", "elimination challenge", "$1 vs $1,000,000", "cash giveaway", "last one standing wins", "winner keeps it", "I survived 50 hours", "Airrack", "Ryan Trahan"],
+    "examples": ["Last person touching the Tesla drives it home", "I spent 50 hours sealed inside a glass box", "100 strangers compete for $250,000", "$1 hotel room vs $500,000 hotel room", "We survived 7 days on a deserted island with no food", "I'll pay for whatever you can carry out in 60 seconds", "Extreme hide and seek in an abandoned theme park", "I gave a random subscriber a fully furnished house"]
+  },
+  {
+    "name": "MrBeast",
+    "aliases": ["Mr Beast", "Mr. Beast", "Jimmy Donaldson", "MrBeast videos"],
+    "terms": ["Beast Games", "Feastables", "Beast Philanthropy", "Chandler Hallow", "Karl Jacobs", "MrBeast Gaming", "Team Trees", "Team Seas", "Beast Reacts", "MrBeast Burger", "Nolan Hansen", "Lunchly"],
+    "examples": ["MrBeast's biggest giveaway yet: 50 cars in one day", "Inside the Beast Games set: what really happened", "Is Feastables actually good? Honest taste test", "Jimmy explains how he plans a $5 million shoot", "Chandler finally wins one (Karl can't believe it)", "Beast Philanthropy rebuilds an entire village school", "Why Jimmy's thumbnails get 200 million clicks", "Every Beast Games contestant from episode 3, ranked"]
+  },
+  {
+    "name": "Sidemen",
+    "aliases": ["the Sidemen", "Sidemen videos", "SDMN", "Sidemen YouTube"],
+    "terms": ["Sidemen Sunday", "MoreSidemen", "Miniminter", "Zerkaa", "Behzinga", "Vikkstar123", "TBJZL", "W2S", "Sidemen charity match", "Sidemen Tinder", "Sidemen Inside", "Sidemen Reacts"],
+    "examples": ["Sidemen $20,000 vs $200 road trip (Europe edition)", "Harry forgets the rules again and Josh loses it", "Tinder in real life: the boys get rejected 40 times", "Charity match highlights: every goal and every miss", "Among Us but Vik is the imposter every round", "Ethan's cooking gets rated by a Michelin chef", "Inside season recap: who took the money?", "Tobi, Simon and JJ answer the internet's weirdest questions"]
+  },
+  {
+    "name": "reaction videos",
+    "aliases": ["reactions", "react videos", "reaction channels", "reacting to videos", "reactors"],
+    "terms": ["first time reaction", "first time hearing", "first time watching", "Kids React", "blind reaction", "reaction mashup", "watch along", "vocal coach reacts", "trailer reaction", "British guy reacts", "Americans react", "reacts to"],
+    "examples": ["First time hearing Bohemian Rhapsody (I was not ready)", "Americans react to British school dinners", "Reacting to my old cringey videos from 2014", "Vocal coach hears this singer for the first time", "Dad watches the Red Wedding | Blind watch along", "Elders play Elden Ring for the first time", "My honest reaction to the most viral clips this week", "Europeans see a Texas-sized gas station"]
+  },
+  {
+    "name": "commentary channels",
+    "aliases": ["commentary YouTubers", "commentary videos", "YouTube commentary", "commentary creators"],
+    "terms": ["penguinz0", "MoistCr1TiKaL", "Danny Gonzalez", "Drew Gooden", "Kurtis Conner", "Cody Ko", "Jarvis Johnson", "Eddy Burback", "Chad Chad", "Ted Nivison", "Noel Miller", "commentary YouTuber"],
+    "examples": ["The strangest family channel on YouTube", "This life coach's $2,000 course is unhinged", "I watched every straight-to-streaming Christmas movie", "The weird world of 5-minute life hack channels", "Hustle bros have gone too far", "Instagram ads are getting out of control", "Why are kids' cartoons like this now?", "This TikTok trend makes no sense"]
+  },
+  {
+    "name": "YouTuber drama",
+    "aliases": ["YouTube drama", "influencer drama", "creator drama", "drama channels", "internet drama"],
+    "terms": ["apology video", "YouTuber exposed", "influencer allegations", "creator cancelled", "response video", "DramaAlert", "Keemstar", "callout video", "leaked DMs", "tea channel", "influencer feud", "addressing the situation"],
+    "examples": ["The worst apology of the year, analyzed", "Everything you missed in this week's creator feud", "He finally responded... and made it worse", "The downfall of a 20 million subscriber channel", "Leaked messages change everything", "Why everyone is unsubscribing right now", "Full timeline of the situation (with receipts)", "Addressing the rumors about me"]
+  },
+  {
+    "name": "celebrity gossip",
+    "aliases": ["celeb gossip", "celebrity news", "tabloid news", "Hollywood gossip", "celebrity drama"],
+    "terms": ["TMZ", "paparazzi", "breakup rumors", "Kardashians", "blind items", "celebrity divorce", "PR relationship", "Page Six", "Entertainment Tonight", "A-list couple", "DeuxMoi", "celebrity feud"],
+    "examples": ["Sources say the engagement is officially OFF", "Body language expert breaks down that awkward red carpet", "Inside the messiest Hollywood divorce of the year", "She unfollowed him on Instagram: what it means", "10 A-list couples nobody saw coming", "Paparazzi catch surprise dinner date in Malibu", "The truth behind the feud on that movie set", "Blind items revealed: who is the mystery actor?"]
+  },
+  {
+    "name": "royal family",
+    "aliases": ["British royal family", "royals", "royal family news", "royal gossip", "British royals", "royal family drama"],
+    "terms": ["Prince Harry", "Meghan Markle", "Kate Middleton", "King Charles", "Buckingham Palace", "Prince William", "royal expert", "Sussexes", "palace insider", "royal protocol", "Princess of Wales", "royal rift"],
+    "examples": ["Palace insider reveals what William really said", "Harry and Meghan's latest interview backfires", "Royal expert reacts to the balcony snub", "Why Kate's tiara choice sent a message", "The Sussexes' Netflix deal: what went wrong", "King Charles breaks protocol at state banquet", "Inside the feud between the two brothers", "7 rules every royal must follow at Christmas"]
+  },
+  {
+    "name": "memes",
+    "aliases": ["meme videos", "meme compilations", "dank memes", "funny memes"],
+    "terms": ["meme review", "r/dankmemes", "shitpost", "Know Your Meme", "meme template", "unusual memes", "memes I found", "meme origins", "reddit memes", "meme of the month", "YouTube Poop", "cursed images"],
+    "examples": ["Unusual memes compilation V287", "Images that cured my depression", "Where did this cat picture actually come from?", "r/dankmemes top posts of the week", "The history of every viral image from 2016", "Offensive but harmless clips I watch instead of sleeping", "Shitposts to watch at 3am", "Why is everyone posting this frog again?"]
+  },
+  {
+    "name": "fail compilations",
+    "aliases": ["fails", "fail videos", "epic fails", "funny fails", "fail compilation"],
+    "terms": ["FailArmy", "fails of the week", "instant regret", "wipeouts", "expensive fails", "idiots at work", "funny falls", "gym fails", "faceplant", "skateboard fails", "total idiots", "ultimate fails"],
+    "examples": ["Instant regret: best wipeouts of the month", "Idiots at work #47: forklift edition", "Trampoline plus roof equals bad idea", "Expensive mistakes caught on camera", "Wedding disasters that ruined the big day", "They thought the ice was thick enough", "Total idiots on boats", "Gender reveals gone horribly wrong"]
+  },
+  {
+    "name": "bloopers",
+    "aliases": ["outtakes", "gag reels", "blooper reels", "behind the scenes bloopers"],
+    "terms": ["breaking character", "corpsing", "line flubs", "news bloopers", "cast can't stop laughing", "deleted takes", "on-set mistakes", "live TV bloopers", "ruined takes", "season gag reel", "actors laughing uncontrollably"],
+    "examples": ["Season 5 gag reel: nobody can get through this scene", "News anchors who completely lost it on air", "47 takes to say one line", "The cast keeps breaking character for 12 minutes straight", "Funniest outtakes from the sitcom's final season", "Reporter chased off by a goose mid-broadcast", "Every time the lead actor ruined a serious scene", "Bloopers that were so good they stayed in the movie"]
+  },
+  {
+    "name": "TikTok compilations",
+    "aliases": ["TikTok videos", "tiktoks", "funny TikToks", "TikTok mashups", "Shorts compilations"],
+    "terms": ["TikTok memes", "viral TikToks", "TikTok compilation", "TikTok dance", "For You page", "FYP", "TikTok trends", "best TikToks of", "TikTok POV", "Charli D'Amelio", "Vine energy", "funny Shorts compilation"],
+    "examples": ["TikToks that live in my head rent free", "Viral dances of the month mashup (clean)", "45 minutes of the funniest clips from my FYP", "TikToks with strong Vine energy", "POV compilations that are actually good", "Trends that took over the For You page this week", "TikToks to watch when you can't sleep", "Relatable school TikToks part 12"]
+  },
+  {
+    "name": "brainrot",
+    "aliases": ["brain rot", "brainrot content", "brainrot videos", "Gen Alpha brainrot"],
+    "terms": ["Skibidi Toilet", "Tralalero Tralala", "Italian brainrot", "skibidi rizz", "only in Ohio", "gyatt", "Subway Surfers gameplay", "split screen sludge", "Tung Tung Sahur", "fanum tax", "sludge content", "Bombardiro Crocodilo"],
+    "examples": ["Skibidi Toilet 1-77 all episodes", "Guess the Italian brainrot character by voice", "Only in Ohio moments #58", "Sigma rule number 492", "Tralalero Tralala vs Bombardiro Crocodilo: who wins?", "Family Guy clips with Subway Surfers gameplay", "Gen Alpha slang quiz: are you cooked?", "POV: you have level 1000 rizz"]
+  },
+  {
+    "name": "AI slop",
+    "aliases": ["AI generated videos", "AI slop videos", "AI generated content", "AI spam videos"],
+    "terms": ["Sora video", "Veo 3 video", "made with AI", "AI animal videos", "AI cat story", "fake AI trailer", "AI baby podcast", "AI glass fruit ASMR", "AI voiceover shorts", "AI bodycam", "Shrimp Jesus", "AI bigfoot vlog"],
+    "examples": ["Cat works night shift to feed her kittens (sad ending)", "Bigfoot starts a vlog: day 1 in the forest", "Cutting glass fruit with a hot knife | AI ASMR", "Gorilla rescues baby from flood, what happens next will shock you", "Avengers as 1950s sitcom characters | Concept trailer", "Babies host a podcast about office politics", "Security camera catches bunnies jumping on a trampoline", "Grandma interviews a shark at the bottom of the ocean"]
+  },
+  {
+    "name": "Reddit stories",
+    "aliases": ["Reddit story videos", "Reddit readings", "AITA stories", "r/AskReddit videos", "Reddit storytime"],
+    "terms": ["AITA", "r/AskReddit", "r/EntitledParents", "r/MaliciousCompliance", "r/ProRevenge", "r/pettyrevenge", "r/TIFU", "rSlash", "Am I the Jerk", "Reddit text to speech", "Minecraft parkour background", "Best of Redditor Updates"],
+    "examples": ["AITA for refusing to give up my plane seat to a toddler?", "My sister uninvited me from her wedding, so I cancelled the venue", "r/MaliciousCompliance: boss says follow the rules, so I did", "What's the creepiest thing a child has ever said to you?", "Entitled mom demands my dog. Instant regret.", "Update: I found out why my husband kept working late", "TIFU by replying all to the entire company", "Petty revenge stories to fall asleep to (3 hours)"]
+  },
+  {
+    "name": "roasts",
+    "aliases": ["roast videos", "comedy roasts", "roasting", "roast"],
+    "terms": ["Comedy Central Roast", "roast battle", "roasting my subscribers", "roast me", "roastmaster", "Jeff Ross", "savage insults", "roasted on stage", "Nikki Glaser", "roast jokes", "celebrity roast", "r/RoastMe"],
+    "examples": ["Every brutal joke aimed at the guest of honor last night", "Roasting my subscribers' Instagram profiles", "Comedian insults the entire front row", "He walked off stage after this joke", "Best insults of Roast Battle season 4", "My friends destroy me for my birthday", "r/RoastMe posts that went too far", "Roasting your setups (they are so bad)"]
+  },
+  {
+    "name": "streamer clips",
+    "aliases": ["Twitch clips", "stream highlights", "streamer highlights", "stream clips", "streamer moments"],
+    "terms": ["Kai Cenat", "xQc", "Adin Ross", "LivestreamFails", "Twitch chat", "stream sniper", "donation message", "subathon", "Kick streamer", "most viewed Twitch clips", "streamer banned", "streamer rage"],
+    "examples": ["Most viewed Twitch moments of the week #312", "Kai's reaction when the whole house gets raided by chat", "Chat tricks streamer into deleting his save file", "Donation message makes him leave the room", "Subathon day 23: he finally fell asleep on stream", "Streamer gets banned live for this", "xQc reacts to his own rage quit", "When stream snipers go too far"]
+  },
+  {
+    "name": "IShowSpeed",
+    "aliases": ["I Show Speed", "IShowSpeed clips", "Darren Watkins Jr", "Speed streamer"],
+    "terms": ["Speed barking", "Speed backflip", "Speed meets Ronaldo", "Speed Does America", "Speed China tour", "Speed Africa tour", "Speed Europe tour", "SEWEY", "Speed rage moments", "Speed live stream", "Speed funny moments"],
+    "examples": ["Speed finally meets Ronaldo and can't hold it together", "He raced an Olympic sprinter on stream and almost won", "Speed's China tour day 4: mobbed at the Great Wall", "IShowSpeed funniest rage moments of the month", "Backflip over a moving car goes wrong live", "35 days across America: every state ranked by Speed", "Chat convinces him the horror game is real", "Speed tries street food in Lagos and loses it"]
+  },
+  {
+    "name": "IRL streaming",
+    "aliases": ["IRL streams", "IRL streamers", "in real life streams", "IRL livestreams"],
+    "terms": ["IRL backpack", "walking stream", "Jinnytty", "Ice Poseidon", "text to speech donations", "travel stream", "viewers find streamer", "IRL marathon", "Kick IRL", "streamer swarmed", "stream sniped in public", "Japan IRL stream"],
+    "examples": ["Streamer gets swarmed by fans in Jakarta", "Walking across Tokyo live for 12 hours", "TTS donations get him kicked out of the restaurant", "Viewers found my location in 4 minutes", "Hitchhiking across Europe live: day 9", "Solo cycling across Vietnam with 20,000 people watching", "Stranger joins the broadcast and steals the show", "My camera backpack died in the middle of the desert"]
+  },
+  {
+    "name": "VTubers",
+    "aliases": ["vtuber", "virtual YouTubers", "VTubing", "virtual streamers", "vtuber clips"],
+    "terms": ["Hololive", "Nijisanji", "VShojo", "Gawr Gura", "Ironmouse", "Live2D model", "debut stream", "karaoke stream", "graduation stream", "Hololive EN", "translated clips", "Neuro-sama"],
+    "examples": ["Gura forgets she's live and starts singing", "Hololive EN funniest moments of the month", "New gen debut: everything you need to know", "Ironmouse can't stop laughing at chat", "Why this graduation hit fans so hard", "Neuro-sama roasts her own creator", "[Eng sub] Pekora gets jumpscared in a horror game", "I got a Live2D model made. Was it worth $3,000?"]
+  },
+  {
+    "name": "tier lists",
+    "aliases": ["tier list", "tier list videos", "ranking videos", "rankings", "tierlist"],
+    "terms": ["S tier", "F tier", "god tier", "bottom tier", "TierMaker", "ranked worst to best", "definitive ranking", "blind ranking", "ranking every", "controversial ranking", "official tier list"],
+    "examples": ["Ranking every fast food french fry (S to F)", "The definitive cereal ranking and you can't change my mind", "Every Disney villain ranked worst to best", "Blind ranking candy bars with my friends", "We ranked all 50 states and got angry comments", "Which 2000s cartoon deserves S tier?", "Every NBA mascot from terrifying to lovable", "Chat decides the most overrated holidays"]
+  },
+  {
+    "name": "storytime",
+    "aliases": ["storytime videos", "story time", "storytimes", "storytime YouTubers"],
+    "terms": ["animated storytime", "storytime animation", "Jaiden Animations", "TheOdd1sOut", "illymation", "Let Me Explain Studios", "GRWM storytime", "worst date ever", "crazy ex story", "roommate from hell", "my stalker story", "embarrassing moment"],
+    "examples": ["My roommate from hell (she stole my identity)", "I got kicked out of summer camp", "The worst first date of my life, not clickbait", "How I accidentally joined a pyramid scheme", "My Uber driver took a wrong turn on purpose", "The time I got locked in a mall overnight", "My substitute teacher was secretly famous", "I was the worst waitress ever (animated)"]
+  },
+  {
+    "name": "magic tricks",
+    "aliases": ["magic", "magicians", "magic trick videos", "illusionists", "magic shows"],
+    "terms": ["sleight of hand", "card trick", "Penn and Teller", "Fool Us", "David Blaine", "mentalism", "Shin Lim", "trick revealed", "levitation illusion", "close-up magic", "coin vanish", "street magic"],
+    "examples": ["This card trick fooled Penn and Teller", "Street magician makes phone appear inside a sealed bottle", "5 easy coin vanishes anyone can learn", "How David Blaine's levitation actually works", "Mentalist guesses the judge's ATM pin", "The ambitious card routine revealed", "Close-up sleight of hand that looks like CGI", "I performed for strangers with zero practice"]
+  },
+  {
+    "name": "trick shots",
+    "aliases": ["trickshots", "trick shot videos", "trick shot compilations", "impossible shots"],
+    "terms": ["Dude Perfect", "How Ridiculous", "That's Amazing", "ping pong trick shots", "basketball trick shots", "frisbee trick shots", "pool trick shots", "golf trick shots", "world record shot", "one in a million", "tower shot"],
+    "examples": ["We hit a basketball shot from the top of a 500 foot dam", "Ping pong ball bounces off 12 pans into a cup", "1 in a million frisbee catches on a moving boat", "Office edition: stapler, trash can, nothing but net", "Breaking 5 world records in one afternoon", "This pool shot took 3 days and 2,000 attempts", "Bowling ball dropped from a tower onto a trampoline", "Golf ball skips across the lake and into the hole"]
+  },
+  {
+    "name": "game shows",
+    "aliases": ["gameshows", "quiz shows", "TV game shows", "game show clips"],
+    "terms": ["Jeopardy", "Family Feud", "Wheel of Fortune", "The Price Is Right", "Millionaire lifeline", "Steve Harvey", "final answer", "Taskmaster", "Deal or No Deal", "Showcase Showdown", "The Chase", "Jet Lag The Game"],
+    "examples": ["Steve Harvey can't believe this answer", "Dumbest Wheel of Fortune guesses ever", "Contestant wins $1,000,000 on the final question", "Greatest Jeopardy comebacks of all time", "She bet it all on the Showcase Showdown", "Taskmaster's most creative solutions", "He used his last lifeline on a $500 question", "We made our own quiz show and it fell apart"]
+  },
+  {
+    "name": "talent shows",
+    "aliases": ["talent show auditions", "TV talent shows", "Got Talent", "talent competitions"],
+    "terms": ["America's Got Talent", "Britain's Got Talent", "golden buzzer", "Simon Cowell", "The Voice", "blind auditions", "American Idol", "The X Factor", "four chair turn", "AGT audition", "judges in tears", "standing ovation audition"],
+    "examples": ["Shy 12-year-old opens her mouth and the judges freeze", "Golden buzzer moments that made everyone cry", "Simon stops the song and asks for something else", "All four chairs turn in under 10 seconds", "Worst auditions ever: judges can't keep a straight face", "Ventriloquist stuns the panel with a singing puppet", "Dance crew's final routine wins the whole season", "Where are the past winners now?"]
+  },
+  {
+    "name": "dating shows",
+    "aliases": ["dating show", "YouTube dating shows", "dating game shows", "reality dating shows"],
+    "terms": ["blind dating", "pop the balloon", "speed dating", "20 vs 1", "The Button Cut", "Jubilee Versus 1", "dating based on outfits", "swipe in real life", "Love Island", "The Bachelor", "Love Is Blind", "blind date reveal"],
+    "examples": ["20 women compete for 1 guy", "Blind dating 6 guys based on their bedrooms", "She popped her balloon the second he walked in", "Speed dating 10 strangers without seeing them", "Mom picks a boyfriend for her daughter", "Swiping 30 guys in real life", "Love Island recap: the messiest recoupling of the season", "Exes meet their replacements on a blind date"]
+  },
+  {
+    "name": "social experiments",
+    "aliases": ["social experiment videos", "public experiments", "social experiment"],
+    "terms": ["Jubilee Middle Ground", "Jubilee Spectrum", "odd one out", "would you help", "homeless experiment", "What Would You Do", "strangers react", "honesty test", "dropped wallet", "bystander effect", "kindness experiment", "restoring faith in humanity"],
+    "examples": ["Dropping my wallet in 5 cities: who returns it?", "6 vegans vs 1 secret meat eater", "Would you stop to help a lost child?", "Strangers hold eye contact for 4 minutes", "I dressed as a homeless man in a luxury store", "Do all millionaires think the same?", "Asking 100 people to share their lunch", "Can 7 strangers find the liar in the room?"]
+  },
+  {
+    "name": "influencer boxing",
+    "aliases": ["YouTube boxing", "YouTuber boxing", "celebrity boxing", "crossover boxing", "influencer fights"],
+    "terms": ["Jake Paul", "KSI", "Logan Paul", "Misfits Boxing", "Creator Clash", "Tommy Fury", "Deji", "Salt Papi", "Slim Albaher", "AnEsonGib", "Paul vs Tyson", "influencer fight card"],
+    "examples": ["Press conference erupts after table gets flipped", "Jake Paul's next opponent: full breakdown", "KSI weigh-in face off gets heated", "Every knockout from Saturday's Misfits card", "Did he take a dive? Round 4 slowed down", "Ranking every creator's ring debut", "Pro coach breaks down the Paul brothers' technique", "TikToker vs streamer: full undercard highlights"]
+  },
+  {
+    "name": "oddly satisfying",
+    "aliases": ["satisfying videos", "oddly satisfying videos", "most satisfying videos", "satisfying compilations"],
+    "terms": ["hydraulic press", "pressure washing", "kinetic sand", "soap cutting", "slime mixing", "perfect fits", "carpet cleaning", "paint mixing", "satisfying factory machines", "shredding machine", "domino run", "powerwash timelapse"],
+    "examples": ["Pressure washing a driveway untouched for 20 years", "Hydraulic press vs 1,000 sheets of paper", "Kinetic sand cutting to relax before bed", "Perfect fits that will calm your mind", "Deep cleaning the dirtiest rug in the shop", "Factory machines working in perfect sync", "Crushing crunchy things with car tires", "Mixing every paint color into one"]
+  },
+  {
+    "name": "try not to laugh",
+    "aliases": ["try not to laugh challenge", "you laugh you lose", "YLYL", "TNTL", "don't laugh challenge"],
+    "terms": ["impossible laugh challenge","water in mouth challenge", "dad jokes face off", "if you laugh restart", "spit take", "Smosh TNTL", "try not to smile", "laugh and you lose", "funniest clips compilation", "hold your laugh"],
+    "examples": ["You laugh, you lose: impossible edition", "Dad jokes face off with water in our mouths", "If you smile you have to restart the video", "99% of people fail in the first 30 seconds", "Funniest clips of the year (clean, family friendly)", "We made each other spit take for an hour", "YLYL but the clips get worse every round", "Can a professional poker player keep a straight face?"]
+  },
+  {
+    "name": "viral challenges",
+    "aliases": ["internet challenges", "TikTok challenges", "challenge trends", "social media challenges", "viral internet challenges"],
+    "terms": ["Ice Bucket Challenge", "Mannequin Challenge", "One Chip Challenge", "bottle flip challenge", "cinnamon challenge", "Tide Pod challenge", "Harlem Shake", "Kiki challenge", "dangerous TikTok trend", "planking", "spicy noodle challenge", "chroming"],
+    "examples": ["Why doctors are warning about this new TikTok trend", "We tried the One Chip and regretted everything", "The Ice Bucket phenomenon: 10 years later", "Every internet craze of the 2010s ranked", "Our whole school did the Mannequin thing", "The most dangerous online dares of all time", "Bottle flip trick shots that took 400 tries", "Trying the 2x spicy noodles with my grandma"]
+  },
+  {
+    "name": "cringe",
+    "aliases": ["cringe compilations", "cringe videos", "cringe content", "cringey videos"],
+    "terms": ["TikTok cringe", "secondhand embarrassment", "awkward moments", "cringe TikToks", "try not to cringe", "main character syndrome", "LinkedIn cringe", "rejected proposals", "awkward live TV", "pick me", "alpha male podcast", "nice guys"],
+    "examples": ["Try not to look away: secondhand embarrassment edition", "Public proposals that got rejected", "Most awkward live TV interviews ever", "LinkedIn posts that went way too far", "Main character syndrome at the gym", "Alpha male podcasts are out of control", "Talent show auditions that should not have happened", "Nice guys of Reddit get rejected"]
+  },
+  {
+    "name": "Karen videos",
+    "aliases": ["Karens", "Karen compilations", "Karen meltdowns", "entitled Karens"],
+    "terms": ["public freakout", "entitled customer", "Karen gets arrested", "speak to the manager", "airport meltdown", "HOA Karen", "entitled parents", "kicked off flight", "entitled neighbor", "Karen vs", "store meltdown", "Karen gets instant karma"],
+    "examples": ["Woman demands manager over 50 cent coupon", "Passenger kicked off flight after meltdown at gate", "HOA president loses it over a mailbox", "Entitled customer vs calm employee: who wins?", "She called the cops on a lemonade stand", "Airport freakouts that got people banned for life", "Bodycam: driver insists the rules don't apply to her", "Neighbor screams at kids for chalk on the sidewalk"]
+  },
+  {
+    "name": "rage bait",
+    "aliases": ["ragebait", "outrage bait", "rage farming", "engagement bait"],
+    "terms": ["engagement farming", "gender war", "made everyone furious", "worst take", "fake cooking fails", "outrage clip", "internet is furious", "sparks outrage", "hot take", "triggers everyone", "men vs women debate", "controversial take"],
+    "examples": ["She said tipping 30% should be mandatory", "Worst takes on the internet this week", "Modern dating is broken and it's YOUR fault", "This recipe was made to make you angry", "Podcast host says something unbelievably dumb", "Unpopular opinion: your degree is worthless", "Men vs women: who actually has it harder?", "Influencer's morning routine has people furious"]
+  },
+  {
+    "name": "scambaiting",
+    "aliases": ["scam baiting", "scambaiters", "scammer payback videos", "trolling scammers"],
+    "terms": ["Kitboga", "Jim Browning", "Scammer Payback", "Pierogi", "Trilogy Media", "fake tech support", "call center scam", "refund scam", "gift card scam", "scammer rage", "wasting scammers' time", "hacking scammer CCTV"],
+    "examples": ["Scammer panics when I read out his real name", "I kept a fake tech support agent on the phone for 9 hours", "Deleting a call center's files while they watch", "Grandma voice vs refund scammer (he snapped)", "We watched the whole scam office through their own cameras", "He wanted $5,000 in gift cards. I sent him this instead.", "Fake bank website traps phone fraudsters in a maze", "Call center boss realizes he's been exposed live"]
+  },
+  {
+    "name": "parody",
+    "aliases": ["parodies", "parody videos", "spoofs", "spoof videos"],
+    "terms": ["song parody", "Weird Al", "Bad Lip Reading", "Honest Trailers", "music video parody", "HISHE", "fake commercial", "trailer spoof", "Screen Junkies", "The Key of Awesome", "movie spoof", "Pitch Meeting"],
+    "examples": ["If that superhero movie had an honest trailer", "Every pharmaceutical commercial ever", "A bad lip reading of the championship game", "That summer pop hit but it's about doing laundry (parody)", "How the trilogy should have ended", "Every true crime documentary in 3 minutes", "Fake perfume ad that makes no sense", "Every tech keynote, basically"]
+  },
+  {
+    "name": "satire",
+    "aliases": ["satirical comedy", "satire videos", "satirical videos", "satirical news"],
+    "terms": ["The Onion", "Onion News Network", "Babylon Bee", "ClickHole", "The Chaser", "The Daily Mash", "The Juice Media", "Honest Government Ad", "The Hard Times", "Betoota Advocate", "fake news report", "political satire"],
+    "examples": ["Area man confident he could land plane in emergency", "Honest government ad: housing policy", "Breaking: local CEO discovers employees are people", "Study finds meetings could have been emails", "A documentary about a man who replies all", "Nation's dads agree thermostat is fine where it is", "Startup disrupts the concept of chairs", "Congress forms committee to schedule a committee"]
+  },
+  {
+    "name": "improv",
+    "aliases": ["improv comedy", "improvisational comedy", "improvised comedy", "improv shows"],
+    "terms": ["Whose Line", "Upright Citizens Brigade", "yes and", "Game Changer", "Make Some Noise", "scene work", "audience suggestion", "Second City", "long form improv", "Colin Mochrie", "Scenes From a Hat", "Middleditch and Schwartz"],
+    "examples": ["Scenes From a Hat: best moments ever", "Colin and Ryan can't keep it together", "Audience shouts one word, cast builds a whole musical", "Yes, and... the one rule every performer learns first", "Sam Reich breaks the cast again", "Unscripted show goes completely off the rails", "Beginner scene work exercises from a Second City teacher", "They had to rap about a random object on the spot"]
+  },
+  {
+    "name": "late night shows",
+    "aliases": ["late night", "late-night talk shows", "late night talk shows", "late night comedy", "late night TV"],
+    "terms": ["Jimmy Fallon", "Stephen Colbert", "Jimmy Kimmel", "Conan O'Brien", "Seth Meyers", "opening monologue", "The Tonight Show", "Mean Tweets", "A Closer Look", "The Daily Show", "Last Week Tonight", "Graham Norton"],
+    "examples": ["Monologue: the week in headlines", "Celebrities read mean tweets #14", "Conan visits a medieval-themed restaurant", "A Closer Look at last night's debate", "Fallon and guest play Box of Lies", "Kimmel asks pedestrians to find any country on a map", "Colbert's cold open had the audience in tears", "Graham Norton's red chair stories that went wrong"]
+  },
+  {
+    "name": "Saturday Night Live",
+    "aliases": ["SNL", "SNL sketches", "Saturday Night Live sketches", "SNL clips"],
+    "terms": ["Weekend Update", "SNL cold open", "Studio 8H", "Lorne Michaels", "Please Don't Destroy", "SNL monologue", "Colin Jost", "Kenan Thompson", "SNL digital short", "Michael Che", "Bowen Yang", "cut for time"],
+    "examples": ["Weekend Update: Jost and Che swap jokes", "Cold open takes on the presidential debate", "Host breaks character three times in one scene", "Cut for time: airport sushi sequel", "Please Don't Destroy pitch a terrible idea", "Kenan's best characters of all time", "Five-timers club monologue with surprise cameos", "The digital short that changed TV comedy"]
+  },
+  {
+    "name": "celebrity interviews",
+    "aliases": ["celeb interviews", "celebrity interview shows", "interviews with celebrities", "actor interviews"],
+    "terms": ["Hot Ones", "Chicken Shop Date", "73 Questions", "WIRED Autocomplete Interview", "lie detector test", "press junket", "Sean Evans", "Amelia Dimoldenberg", "puppy interview", "Actors on Actors", "Between Two Ferns", "The Last Dab"],
+    "examples": ["She almost quits at wing number 8", "Cast answers the web's most searched questions", "Actor takes a lie detector test with co-star", "Awkward flirting over nuggets with a pop star", "73 questions inside a director's home", "Press junket goes off the rails after one question", "Co-stars play with puppies while answering fan questions", "He's never been asked this in 30 years of press"]
+  },
+  {
+    "name": "comedy podcasts",
+    "aliases": ["funny podcasts", "comedian podcasts", "comedy podcast clips", "podcasts with comedians"],
+    "terms": ["Theo Von", "This Past Weekend", "Bad Friends", "Your Mom's House", "2 Bears 1 Cave", "Tom Segura", "Bert Kreischer", "Flagrant", "Andrew Schulz", "SmartLess", "Tigerbelly", "Distractible"],
+    "examples": ["Theo tells the story about his cousin's pet raccoon", "Bobby can't breathe after Santino's impression", "Tom and Bert bet on who can lose 20 pounds first", "Comedian explains the worst gig he ever took | Podcast clip", "Schulz and the guys argue about airport etiquette for an hour", "Episode 212: we got kicked out of a water park", "Three hosts try to remember one movie plot", "The funniest guest stories of the year (podcast highlights)"]
+  },
+  {
+    "name": "street interviews",
+    "aliases": ["man on the street", "vox pops", "street interview videos", "public interviews"],
+    "terms": ["asking strangers", "what's your salary", "how much is rent", "Sidetalk", "Billy on the Street", "campus interviews", "asking couples", "Channel 5 Andrew Callaghan", "song you're listening to", "body count question", "trivia on the street", "School of Hard Knocks"],
+    "examples": ["Asking New Yorkers how much they pay for rent", "What do you do for a living? (Miami yacht owners)", "College students fail basic geography", "Asking strangers what song they're listening to", "How did you two meet? London edition", "Name any book for $100", "Asking millionaires for their best advice at a car show", "What's your biggest red flag? Spring break"]
+  },
+  {
+    "name": "video essays",
+    "aliases": ["video essay", "video essayists", "YouTube essays", "long form video essays", "video essay channels"],
+    "terms": ["Defunctland", "hbomberguy", "ContraPoints", "Folding Ideas", "Lindsay Ellis", "Jenny Nicholson", "iceberg explained", "lost media", "parasocial relationships", "rise and fall of", "a retrospective", "internet culture essay"],
+    "examples": ["The rise and fall of the 2016 vlog era", "Why nobody makes Flash animations anymore", "The internet iceberg, fully explained (4 hours)", "Parasocial relationships and the creator economy", "A retrospective on a forgotten kids' website", "What happened to Vine's biggest stars?", "The search for a lost 1990s commercial", "How the algorithm changed what funny means"]
+  },
+  {
+    "name": "celebrity impressions",
+    "aliases": ["impressions", "impersonations", "celebrity impersonations", "voice impressions"],
+    "terms": ["impressionist", "spot-on impression", "one guy 30 voices", "singing impressions", "Trump impression", "Morgan Freeman voice", "Christopher Walken impression", "Jim Carrey impressions", "Frank Caliendo", "Dana Carvey", "Jay Pharoah", "impersonator"],
+    "examples": ["One guy, 54 voices (with music)", "Doing famous actors ordering at a drive-thru", "He does Morgan Freeman better than Morgan Freeman", "Singing one song as 20 different pop stars", "Actor does his co-star's voice right in front of him", "Presidents play Minecraft: full voice cast by one guy", "Voice coach rates famous cartoon voices done by fans", "I called customer service as Christopher Walken"]
+  }
+]

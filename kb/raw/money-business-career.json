@@ -1,0 +1,302 @@
+[
+  {
+    "name": "personal finance",
+    "aliases": ["money management", "personal finances", "financial literacy", "managing money", "money advice"],
+    "terms": ["net worth tracking", "emergency fund", "high-yield savings account", "paycheck breakdown", "pay yourself first", "lifestyle inflation", "money habits", "compound interest", "savings rate", "financial order of operations", "money mistakes", "The Money Guy Show"],
+    "examples": ["What to do with your money in your 20s", "The order of operations for every dollar you earn", "7 money habits that keep you broke", "How much should you have saved by 30?", "I tracked my net worth for 5 years: here is what changed", "Emergency fund: 3 months or 6 months?", "Money rules I wish I knew at 18", "Personal finance basics in 15 minutes"]
+  },
+  {
+    "name": "budgeting",
+    "aliases": ["budget", "budgeting tips", "monthly budget", "how to budget"],
+    "terms": ["zero-based budget", "50/30/20 rule", "cash stuffing", "YNAB", "envelope method", "sinking funds", "budget with me", "paycheck to paycheck", "expense tracker spreadsheet", "low-income budget", "budget planner", "monthly budget reset"],
+    "examples": ["Budget with me: November paycheck 1", "The 50/30/20 rule is broken: do this instead", "Cash stuffing $1,200 into my envelopes", "How I plan every dollar on a $45k salary", "YNAB vs spreadsheet: which actually works?", "Living on $2,100 a month: every category broken down", "Zero-based budget walkthrough for irregular income", "Why you are always broke by the 20th"]
+  },
+  {
+    "name": "investing",
+    "aliases": ["investing for beginners", "how to invest", "long-term investing", "investments"],
+    "terms": ["index funds", "ETF portfolio", "S&P 500 index fund", "dollar cost averaging", "asset allocation", "expense ratio", "Vanguard VOO", "three-fund portfolio", "brokerage account", "total market fund", "Bogleheads", "portfolio rebalancing"],
+    "examples": ["How to invest your first $1,000", "VOO vs VTI: does it even matter?", "The three-fund portfolio is all you need", "Lump sum or dollar cost averaging? The data", "Why 90% of fund managers lose to the S&P 500", "My entire ETF portfolio revealed at 32", "Index funds for complete beginners", "What happens if you put $500 a month in the market for 30 years"]
+  },
+  {
+    "name": "stock market",
+    "aliases": ["stocks", "stock investing", "equities", "stock analysis", "share market"],
+    "terms": ["earnings report", "price target", "P/E ratio", "Nvidia stock", "Tesla stock", "Wall Street analysts", "Magnificent Seven stocks", "Nasdaq", "stock valuation", "Warren Buffett", "10-K filing", "growth stocks"],
+    "examples": ["Nvidia earnings: buy, hold or sell?", "5 undervalued stocks I am buying this month", "Why Tesla shares dropped 12% today", "How to read a balance sheet like Warren Buffett", "Is this the most overvalued company on the Nasdaq?", "Stock market recap: what moved this week", "Discounted cash flow valuation step by step", "Wall Street is wrong about this company"]
+  },
+  {
+    "name": "day trading",
+    "aliases": ["daytrading", "intraday trading", "day trader", "day trading strategies"],
+    "terms": ["prop firm challenge", "funded account", "VWAP", "scalping futures", "live trading recap", "ICT strategy", "smart money concepts", "opening range breakout", "pattern day trader rule", "NQ and ES futures", "small account challenge", "trading psychology"],
+    "examples": ["I made $4,300 in 20 minutes scalping NQ futures", "Opening range breakout: my 9:30 AM playbook", "Passing a $100k prop firm challenge live", "Why 95% of traders lose money", "My simple VWAP strategy for the market open", "Live trading recap: red day, lessons learned", "Smart money concepts made simple", "Growing a $500 account in 30 days: week 2"]
+  },
+  {
+    "name": "technical analysis",
+    "aliases": ["chart analysis", "TA", "reading stock charts", "charting"],
+    "terms": ["candlestick patterns", "support and resistance", "RSI divergence", "MACD", "moving average crossover", "Fibonacci retracement", "head and shoulders pattern", "trendlines", "Bollinger Bands", "Elliott Wave", "TradingView indicators", "price action"],
+    "examples": ["The only candlestick patterns you need", "RSI divergence: the signal most traders miss", "How to draw support and resistance correctly", "Head and shoulders, flags and wedges in 12 minutes", "The 50 and 200 moving average crossover, tested", "Fibonacci retracement levels made simple", "3 TradingView indicators I actually use", "Do chart patterns even work? I backtested 1,000 trades"]
+  },
+  {
+    "name": "options trading",
+    "aliases": ["stock options", "trading options", "options strategies", "options", "calls and puts"],
+    "terms": ["covered calls", "cash-secured puts", "the wheel strategy", "implied volatility", "the Greeks", "theta decay", "0DTE", "iron condor", "credit spreads", "strike price", "LEAPS", "SPX options"],
+    "examples": ["Selling covered calls for monthly income", "The wheel strategy on a $10k account", "Calls and puts finally make sense", "0DTE SPX: how I lost $8,000 in an hour", "Theta decay: why your contract loses value every day", "Iron condor setup from start to finish", "Delta, gamma, theta, vega in plain English", "Cash-secured puts vs buying shares outright"]
+  },
+  {
+    "name": "forex trading",
+    "aliases": ["forex", "FX trading", "currency trading", "foreign exchange trading"],
+    "terms": ["EURUSD", "XAUUSD gold", "pips", "MetaTrader 4", "London session", "lot size", "currency pairs", "FTMO", "forex broker spreads", "forex signals", "GBPJPY", "USDJPY"],
+    "examples": ["EURUSD weekly outlook: key levels to watch", "How I trade the London session open", "Gold XAUUSD analysis for Monday", "Turning $100 into $1,000 with tiny lot sizes", "Pips, lots and leverage for total beginners", "I passed FTMO in 9 days: full breakdown", "Are forex signal groups a scam?", "My GBPJPY strategy with a 70% win rate"]
+  },
+  {
+    "name": "meme stocks",
+    "aliases": ["wallstreetbets", "WSB", "meme stock trading", "YOLO stocks"],
+    "terms": ["GameStop GME", "AMC apes", "short squeeze", "r/wallstreetbets", "Roaring Kitty", "diamond hands", "YOLO options", "loss porn", "short interest", "gamma squeeze", "penny stocks", "Robinhood traders"],
+    "examples": ["GME is squeezing again: what is happening?", "Roaring Kitty is back and the internet lost it", "I put my life savings into AMC", "The next short squeeze nobody is watching", "Reacting to the worst WallStreetBets losses of the week", "Diamond hands or bag holder? 3 years later", "This penny stock is up 400% premarket", "How Reddit traders beat a hedge fund"]
+  },
+  {
+    "name": "cryptocurrency",
+    "aliases": ["crypto", "cryptocurrencies", "crypto investing", "crypto news", "digital assets"],
+    "terms": ["Ethereum", "Solana", "altcoin season", "DeFi", "staking rewards", "Binance", "Coinbase", "memecoins", "MetaMask wallet", "crypto airdrop", "stablecoins", "XRP"],
+    "examples": ["5 altcoins set to explode this bull run", "Ethereum vs Solana: which one wins?", "How to stake your coins and earn yield", "This memecoin made someone a millionaire overnight", "Is altseason finally here?", "DeFi for beginners: lending, pools and yield", "How to claim the next big airdrop", "Crypto market update: what just happened?"]
+  },
+  {
+    "name": "Bitcoin",
+    "aliases": ["BTC", "bitcoin investing", "bitcoin price", "bitcoin news"],
+    "terms": ["Bitcoin halving", "Satoshi Nakamoto", "BTC price prediction", "Bitcoin ETF", "Michael Saylor", "cold storage wallet", "Lightning Network", "Bitcoin mining", "self custody", "stacking sats", "21 million supply", "on-chain analysis"],
+    "examples": ["BTC to $200k? What the halving cycle says", "Why Michael Saylor keeps buying", "How mining actually works", "Spot ETF inflows just hit a record", "Moving my coins to cold storage: step by step", "Who is Satoshi Nakamoto?", "Stacking sats every week for 4 years: results", "Bitcoin is dead (again)? On-chain data says otherwise"]
+  },
+  {
+    "name": "NFTs",
+    "aliases": ["NFT", "non-fungible tokens", "NFT art", "NFT projects"],
+    "terms": ["Bored Ape Yacht Club", "OpenSea", "NFT mint", "floor price", "CryptoPunks", "rug pull", "NFT flipping", "NFT whitelist", "PFP collection", "digital collectibles", "Ordinals", "NFT marketplace"],
+    "examples": ["I minted 10 NFTs and lost everything", "What happened to Bored Ape Yacht Club?", "Floor price crashed 90%: are JPEGs dead?", "How to spot a rug pull before you mint", "Flipping digital collectibles on OpenSea for profit", "Top 5 upcoming mints this week", "The rise and fall of the PFP craze", "Bitcoin Ordinals in 8 minutes"]
+  },
+  {
+    "name": "dividend investing",
+    "aliases": ["dividend stocks", "dividends", "dividend income", "dividend portfolio"],
+    "terms": ["dividend yield", "SCHD", "dividend aristocrats", "DRIP", "payout ratio", "dividend growth", "JEPI", "Realty Income", "yield on cost", "monthly dividend ETF", "dividend snowball", "ex-dividend date"],
+    "examples": ["How much I earned from my portfolio this month", "SCHD vs JEPI: growth or yield?", "Living off $3,000 a month without selling shares", "7 dividend aristocrats to hold forever", "The snowball effect after 5 years of DRIP", "Is a 12% yield a trap?", "My $150k portfolio pays me every single month", "Payout ratio: the number that predicts a cut"]
+  },
+  {
+    "name": "gold and silver",
+    "aliases": ["precious metals", "gold investing", "silver investing", "bullion", "gold and silver investing"],
+    "terms": ["gold price", "silver stacking", "bullion coins", "American Silver Eagle", "gold bars", "spot price", "premiums over spot", "junk silver", "gold-silver ratio", "central bank gold buying", "Costco gold bars", "coin shop"],
+    "examples": ["Gold just hit a new all-time high: now what?", "My silver stack after 5 years", "Coin shop owner reveals what people are selling", "Is Costco gold actually a good deal?", "Why central banks are hoarding bullion", "Junk silver vs Eagles: which should you stack?", "The gold-silver ratio is screaming", "Unboxing a 1 kilo bar from the mint"]
+  },
+  {
+    "name": "stock market crash",
+    "aliases": ["market crash", "market crash predictions", "recession warnings", "economic collapse", "financial collapse"],
+    "terms": ["market crash warning", "recession incoming", "Michael Burry", "everything bubble", "dollar collapse", "Robert Kiyosaki", "yield curve inversion", "2008 all over again", "bank run", "Great Depression 2.0", "black swan event", "final warning"],
+    "examples": ["URGENT: the biggest crash of our lifetime is coming", "Michael Burry just bet against everything", "The everything bubble is about to pop", "It is 2008 all over again and nobody is talking about it", "Get your money out of the banks NOW", "The dollar is collapsing: how to prepare", "This chart predicted every recession since 1970", "My final warning before the market opens Monday"]
+  },
+  {
+    "name": "financial news",
+    "aliases": ["market news", "finance news", "business news", "economic news", "economy news"],
+    "terms": ["Federal Reserve rate decision", "Jerome Powell", "CPI inflation report", "jobs report", "CNBC", "Bloomberg", "Treasury yields", "Jim Cramer", "rate cuts", "GDP report", "premarket movers", "Dow Jones today"],
+    "examples": ["Fed cuts rates: what Powell just said", "CPI comes in hotter than expected", "Jobs report shocks Wall Street", "Markets today: Dow slides 600 points", "What the new tariffs mean for prices", "Treasury yields spike after weak auction", "Morning brief: 5 things to know before the open", "Why the dollar just hit a three-year low"]
+  },
+  {
+    "name": "real estate",
+    "aliases": ["realestate", "property", "real estate business", "real estate tips"],
+    "terms": ["real estate agent", "realtor commission", "real estate license", "open house", "MLS listings", "commercial real estate", "investment property", "house flipping", "Ryan Serhant", "Tom Ferry", "listing presentation", "brokerage"],
+    "examples": ["How much I made my first year as an agent", "Is getting your license still worth it?", "Day in the life of a luxury broker in Miami", "What the commission lawsuit settlement means for realtors", "The listing presentation that wins every seller", "Commercial property explained for beginners", "Should you buy an investment property this year?", "Realtor reacts to the worst listing photos ever"]
+  },
+  {
+    "name": "real estate investing",
+    "aliases": ["rental property investing", "property investing", "REI", "investing in real estate", "rental properties"],
+    "terms": ["rental property", "BRRRR method", "house hacking", "cash-on-cash return", "cap rate", "Airbnb arbitrage", "fix and flip", "wholesaling houses", "BiggerPockets", "short-term rentals", "multifamily", "landlord"],
+    "examples": ["How I bought my first rental property at 24", "House hacking a duplex: the real numbers", "The BRRRR method step by step", "Is Airbnb still profitable this year?", "Flipping a $90k house: full budget and profit", "Analyzing a deal: cap rate and cash-on-cash return", "Wholesaling houses with no money down", "Why I sold all 12 of my rentals"]
+  },
+  {
+    "name": "housing market",
+    "aliases": ["real estate market", "housing market update", "housing market forecast", "home prices"],
+    "terms": ["mortgage rates", "housing inventory", "home price drops", "housing crash", "Case-Shiller index", "Zillow forecast", "existing home sales", "housing affordability", "buyers market", "listing price cuts", "housing bubble", "Redfin data"],
+    "examples": ["Home prices are finally falling in these 10 cities", "Mortgage rates just dropped: what it means for buyers", "Is a 2008-style housing crash coming?", "Inventory is exploding in Florida and Texas", "Why nobody can afford a house anymore", "Zillow just changed its forecast", "Sellers are slashing prices: November update", "Will rates ever go back to 3%?"]
+  },
+  {
+    "name": "home buying",
+    "aliases": ["buying a house", "first-time home buyer", "buying a home", "homebuying", "home buying tips"],
+    "terms": ["down payment", "closing costs", "home inspection", "FHA loan", "mortgage pre-approval", "rent vs buy", "30-year fixed mortgage", "PMI", "earnest money", "home appraisal", "conventional loan", "buyer's agent"],
+    "examples": ["How much house can you afford on $80k?", "Rent vs buy: the math nobody shows you", "First-time buyer mistakes that cost us $20k", "FHA vs conventional loan", "Everything that happens at closing", "We waived the inspection and regret it", "Getting pre-approved: what lenders really check", "How we saved a 20% down payment in 3 years"]
+  },
+  {
+    "name": "retirement planning",
+    "aliases": ["retirement", "retirement savings", "retiring", "saving for retirement"],
+    "terms": ["401k", "Roth IRA", "Social Security benefits", "4% rule", "required minimum distributions", "401k employer match", "target date fund", "pension", "retirement income", "Roth conversion", "Medicare", "annuities"],
+    "examples": ["Roth IRA vs 401k: which first?", "How much do you need to retire at 60?", "When to claim Social Security: 62, 67 or 70", "The 4% rule might be wrong", "Roth conversion ladder walkthrough", "Average 401k balance by age: are you behind?", "5 mistakes new retirees make in year one", "Is $1 million enough to stop working?"]
+  },
+  {
+    "name": "FIRE movement",
+    "aliases": ["financial independence retire early", "FIRE", "early retirement", "retire early", "financial independence"],
+    "terms": ["lean FIRE", "fat FIRE", "coast FIRE", "barista FIRE", "FI number", "safe withdrawal rate", "Mr. Money Mustache", "geo arbitrage", "25x expenses", "early retiree", "retire in your 30s", "70% savings rate"],
+    "examples": ["I retired at 34 with $900k: one year later", "Coast FIRE: the number that lets you relax", "How to calculate your FI number", "Lean vs fat: which path fits you?", "Saving 70% of my income for 6 years", "Why I regret quitting work at 38", "Geo arbitrage: living on $2k a month abroad", "The dark side of retiring early"]
+  },
+  {
+    "name": "taxes",
+    "aliases": ["tax", "tax tips", "income tax", "tax filing", "tax strategy", "tax planning"],
+    "terms": ["tax deductions", "IRS", "capital gains tax", "tax brackets", "W-2 vs 1099", "tax write-offs", "tax refund", "TurboTax", "standard deduction", "tax loss harvesting", "S corp election", "CPA explains"],
+    "examples": ["How tax brackets actually work", "CPA explains: 9 write-offs for your LLC", "Why your refund is smaller this year", "Capital gains: short-term vs long-term", "How the rich legally pay almost nothing to the IRS", "W-2 vs 1099: what changes when you file", "Tax loss harvesting in 10 minutes", "S corp or LLC? When the election saves money"]
+  },
+  {
+    "name": "credit cards",
+    "aliases": ["credit card", "credit card rewards", "credit card reviews", "best credit cards"],
+    "terms": ["Chase Sapphire", "Amex Platinum", "sign-up bonus", "points and miles", "annual fee", "balance transfer card", "cash back card", "5/24 rule", "transfer partners", "Capital One Venture X", "airport lounge access", "credit card churning"],
+    "examples": ["Chase Sapphire Preferred vs Reserve", "How I flew business class to Tokyo for $58", "The best cash back setup with no annual fee", "Is the Amex Platinum still worth $695?", "My 5-card points strategy", "What is the 5/24 rule?", "Ranking every card with airport lounge access", "100,000-point sign-up bonuses you can still get"]
+  },
+  {
+    "name": "credit score",
+    "aliases": ["credit scores", "building credit", "credit repair", "improve credit score", "credit rating"],
+    "terms": ["FICO score", "credit utilization", "credit report", "hard inquiry", "secured credit card", "authorized user", "Experian", "collections removal", "dispute letter", "Credit Karma", "payment history", "800 credit score"],
+    "examples": ["From 520 to 780 in 12 months: what I did", "Utilization myths that are hurting you", "How to remove collections from your report", "Does checking your own score lower it?", "Building credit at 18 from nothing", "The fastest way to an 800", "Hard vs soft inquiries: what lenders see", "I disputed 7 errors with Experian: results"]
+  },
+  {
+    "name": "debt payoff",
+    "aliases": ["debt", "paying off debt", "debt free journey", "getting out of debt", "debt free"],
+    "terms": ["debt snowball", "debt avalanche", "student loans", "Ramsey baby steps", "debt consolidation", "credit card debt", "debt free scream", "minimum payments", "car loan payoff", "high-interest debt", "student loan forgiveness", "debt payoff tracker"],
+    "examples": ["How we paid off $87,000 in 26 months", "Snowball vs avalanche: which is faster?", "Should you pay off student loans or invest?", "I owe $42k on credit cards: my plan", "Is consolidation a trap?", "Paying off my car loan 3 years early", "Our debt free scream", "The minimum payment trap in one chart"]
+  },
+  {
+    "name": "Financial Audit",
+    "aliases": ["Caleb Hammer", "financial audit show", "budget roast shows", "money reaction shows"],
+    "terms": ["Hammer Financial", "The Ramsey Show", "Dave Ramsey reacts", "caller in debt", "George Kamel", "bank statement review", "DoorDash spending", "budget roast", "Ramit Sethi couple", "delusional guest", "worst guest ever", "car payment rant"],
+    "examples": ["She spends $1,400 a month on DoorDash", "Caller owes $300k and wants a new truck", "The most delusional guest I have ever had", "24-year-old with a $1,100 car payment", "Dave loses it at caller who cosigned a loan", "He hid $60k of debt from his wife", "Going through her bank statements line by line", "This couple makes $250k and is still broke"]
+  },
+  {
+    "name": "frugal living",
+    "aliases": ["frugality", "saving money", "living cheaply", "money saving tips", "frugal tips"],
+    "terms": ["frugal habits", "budget grocery haul", "frugal minimalism", "pantry challenge", "couponing", "extreme cheapskates", "cheap budget meals", "cutting the grocery bill", "no-buy year", "living below your means", "things I stopped buying", "underconsumption core"],
+    "examples": ["30 frugal habits that save me $10k a year", "Feeding a family of 4 on $75 a week", "Things I stopped buying to save money", "My no-buy year rules", "Living on $1,500 a month in a big city", "Old-fashioned thrifty tricks from my grandmother", "Extreme couponing haul: $210 of groceries for $12", "Underconsumption core: what I actually own"]
+  },
+  {
+    "name": "entrepreneurship",
+    "aliases": ["starting a business", "entrepreneur", "small business", "business advice", "how to start a business"],
+    "terms": ["Alex Hormozi", "business idea validation", "first customers", "Codie Sanchez", "profit margins", "small business owner", "Shark Tank", "sole proprietor", "LLC formation", "boring businesses", "solopreneur", "quit my 9-5"],
+    "examples": ["How I would start from zero with $1,000", "9 lessons from 9 years of being my own boss", "Getting your first 10 customers", "I quit my 9-5: month one income report", "Boring companies that quietly make millions", "Alex Hormozi on pricing your offer", "Should you form an LLC before your first sale?", "Why most small shops fail in year two"]
+  },
+  {
+    "name": "startups",
+    "aliases": ["startup", "tech startups", "startup advice", "startup founders", "building a startup"],
+    "terms": ["Y Combinator", "venture capital", "seed round", "product-market fit", "pitch deck", "SaaS metrics", "founder mode", "Series A", "MVP launch", "Paul Graham", "cap table", "indie hacker"],
+    "examples": ["How to find product-market fit", "Our seed round pitch deck, slide by slide", "What Y Combinator partners look for in applications", "From MVP to $1M ARR in 14 months", "Why VCs passed on us 40 times", "Founder mode vs manager mode", "Cap tables and dilution for first-time founders", "Building a SaaS in public: week 12"]
+  },
+  {
+    "name": "digital marketing",
+    "aliases": ["marketing", "online marketing", "internet marketing", "marketing strategy"],
+    "terms": ["Facebook ads", "Google Ads", "email marketing", "sales funnel", "copywriting", "customer acquisition cost", "content marketing", "lead generation", "landing page", "ROAS", "brand positioning", "retargeting campaigns"],
+    "examples": ["Facebook ads full course for this year", "The funnel that turned $5k of ads into $40k", "Copywriting formulas that double conversions", "Email list from 0 to 10,000 subscribers", "Why your landing page is not converting", "Google Ads vs Meta: where to spend first", "Lead generation for local service companies", "Customer acquisition cost: the number killing your campaigns"]
+  },
+  {
+    "name": "SEO",
+    "aliases": ["search engine optimization", "SEO tips", "Google SEO", "ranking on Google"],
+    "terms": ["keyword research", "backlinks", "Google algorithm update", "Ahrefs", "Semrush", "on-page SEO", "technical SEO", "Search Console", "link building", "local SEO", "domain authority", "AI Overviews"],
+    "examples": ["Keyword research in 10 minutes with free tools", "Google's latest core update: who won and who lost", "How I built 50 backlinks without paying for one", "Rank a local business in the map pack", "Is blogging dead because of AI Overviews?", "Technical audit checklist for any website", "Ahrefs vs Semrush: which one is worth it?", "From 0 to 100k organic visitors in 9 months"]
+  },
+  {
+    "name": "affiliate marketing",
+    "aliases": ["affiliate", "affiliate programs", "affiliate income", "affiliate marketer"],
+    "terms": ["Amazon Associates", "ClickBank", "affiliate links", "commission rates", "Digistore24", "affiliate niche site", "TikTok Shop affiliate", "recurring commissions", "Impact and ShareASale", "bridge page", "high-ticket affiliate", "Amazon Influencer Program"],
+    "examples": ["How I earned my first $100 in commissions", "Amazon Associates is cutting rates again", "ClickBank for beginners: honest results after 30 days", "Promote links without ever showing your face", "Best programs that pay recurring commissions", "My niche site income report", "TikTok Shop affiliate: $0 to $5k in a month", "Why 95% of affiliate marketers never make a sale"]
+  },
+  {
+    "name": "e-commerce",
+    "aliases": ["ecommerce", "online store", "selling online", "ecommerce business", "ecom"],
+    "terms": ["Shopify store", "Shopify theme", "store conversion rate", "Etsy shop", "print on demand", "TikTok Shop", "average order value", "DTC brand", "abandoned cart", "3PL fulfillment", "product sourcing", "Klaviyo flows"],
+    "examples": ["Building a Shopify store from scratch in one day", "How my Etsy shop makes $12k a month", "Print on demand: honest results after 6 months", "TikTok Shop changed my brand overnight", "Why shoppers abandon your cart", "Scaling a DTC brand from $0 to $1M", "Packing 300 orders: day in the life", "Email flows every store needs"]
+  },
+  {
+    "name": "dropshipping",
+    "aliases": ["drop shipping", "Shopify dropshipping", "dropship", "dropshipping business"],
+    "terms": ["winning products", "AliExpress", "dropshipping product research", "organic TikTok dropshipping", "one-product store", "CJ Dropshipping", "Zendrop", "supplier agent", "AutoDS", "branded dropshipping", "DSers", "$0 to $10k challenge"],
+    "examples": ["10 winning products to sell this month", "$0 to $10k in 30 days challenge", "I tried the AliExpress model for a week: realistic results", "How to find a private supplier agent", "One-product store teardown", "Is this model dead? The truth", "TikTok organic strategy with no ad spend", "Why my payment processor froze $30k"]
+  },
+  {
+    "name": "Amazon FBA",
+    "aliases": ["FBA", "selling on Amazon", "Amazon seller", "Amazon private label"],
+    "terms": ["Helium 10", "retail arbitrage", "online arbitrage", "Amazon PPC", "Seller Central", "Amazon listing optimization", "Alibaba supplier", "wholesale FBA", "Buy Box", "Jungle Scout", "FBA fees", "ACoS"],
+    "examples": ["How to find a private label product with Helium 10", "Retail arbitrage at Walmart: $600 profit in 3 hours", "My first shipment to the warehouse", "PPC campaign structure that cut my ACoS in half", "Negotiating with Alibaba suppliers", "Why sellers are leaving the platform", "Wholesale vs private label vs arbitrage", "Winning the Buy Box"]
+  },
+  {
+    "name": "side hustles",
+    "aliases": ["side hustle", "side hustle ideas", "make money online", "extra income", "side gigs"],
+    "terms": ["DoorDash driver", "reselling on eBay", "user testing sites", "faceless YouTube channel", "online surveys", "gig apps", "extra $1,000 a month", "money from your phone", "vending machine route", "flipping thrift finds", "Uber driver earnings", "weekend gigs"],
+    "examples": ["7 ways to earn an extra $1,000 a month", "I tried 5 gig apps for a week: what paid best", "Flipping thrift store finds on eBay", "Starting a vending machine route with $2,000", "Faceless channels: how much do they really make?", "What I earned delivering food for 40 hours", "Laziest ways to make money from your phone", "Weekend gigs that pay $50 an hour"]
+  },
+  {
+    "name": "passive income",
+    "aliases": ["passive income ideas", "passive income streams", "multiple income streams", "make money while you sleep"],
+    "terms": ["digital products", "Gumroad", "KDP low-content books", "Etsy printables", "Canva templates", "royalties", "online course sales", "stock photo licensing", "passive income report", "income streams breakdown", "automated online business"],
+    "examples": ["My 7 income streams at 29", "Selling digital products on Gumroad: $8k a month", "Etsy printables: 12 months of sales revealed", "The truth about earning while you sleep", "Publishing low-content books on KDP", "How much my online course made in year one", "9 assets that pay you every month", "Nothing is truly hands-off: what gurus leave out"]
+  },
+  {
+    "name": "get rich quick",
+    "aliases": ["get rich quick schemes", "fake gurus", "money gurus", "make money fast", "course sellers"],
+    "terms": ["fake guru", "multi-level marketing", "pyramid scheme", "Hustlers University", "rented Lamborghini", "trading signals scam", "millionaire in 90 days", "secret method", "AI money glitch", "high-ticket closing", "Coffeezilla", "copy and paste method"],
+    "examples": ["This secret method makes $900 a day on autopilot", "How I became a millionaire in 90 days (copy me)", "The AI money glitch banks hate", "Exposing the fake guru with the rented Lamborghini", "I joined an MLM so you do not have to", "Copy and paste this to earn $10k a month", "Inside a $5,000 course that teaches nothing", "Pyramid scheme or opportunity? Ex-member speaks out"]
+  },
+  {
+    "name": "hustle culture",
+    "aliases": ["grindset", "grind culture", "sigma grindset", "hustle motivation", "rise and grind"],
+    "terms": ["millionaire mindset", "5 AM club", "grind while they sleep", "success motivation", "billionaire habits", "Gary Vee", "Grant Cardone 10X", "no days off", "escape the matrix", "top 1% mindset", "100-hour work weeks", "outwork everyone"],
+    "examples": ["Billionaire morning routine: wake up at 4 AM", "Grind while they sleep", "Why you are still poor (harsh truth)", "Outwork everyone: 100-hour weeks", "10X your life: motivational speech", "Habits of the top 1%", "Stop being average", "No days off: 30 days of working like a CEO"]
+  },
+  {
+    "name": "freelancing",
+    "aliases": ["freelance", "freelance work", "freelancer", "freelance business"],
+    "terms": ["Upwork profile", "Fiverr gigs", "client proposals", "freelance rates", "retainer clients", "cold pitching clients", "freelance portfolio", "scope creep", "invoicing clients", "freelance writer", "raising your rates", "freelance contract"],
+    "examples": ["How I landed my first Upwork client in 48 hours", "Raising my rate from $25 to $120 an hour", "Fiverr gig setup that gets orders", "The cold email that booked 6 clients", "Dealing with scope creep and late payers", "Full-time employee to solo contractor: year one income", "Retainers vs one-off projects", "Proposal template that wins 40% of bids"]
+  },
+  {
+    "name": "sales",
+    "aliases": ["sales training", "selling", "sales techniques", "sales tips", "how to sell"],
+    "terms": ["cold calling", "objection handling", "closing techniques", "B2B sales", "sales pitch", "SDR", "discovery call", "Jordan Belfort", "tech sales", "door-to-door sales", "prospecting", "hitting quota"],
+    "examples": ["Cold calling script that books meetings", "Handling the price objection", "Live cold calls: 50 dials, 3 meetings", "How to run a discovery call", "Tech sales explained: SDR to AE salary path", "Sell me this pen: the right answer", "7 closing techniques that are not pushy", "Why top reps talk less"]
+  },
+  {
+    "name": "business case studies",
+    "aliases": ["business stories", "company breakdowns", "business documentaries", "company history", "business explainers"],
+    "terms": ["rise and fall", "business model breakdown", "how they make money", "corporate bankruptcy", "why it failed", "ColdFusion", "Wendover Productions", "Modern MBA", "Company Man", "hidden monopoly", "failed product", "brand turnaround"],
+    "examples": ["How Costco makes money selling $1.50 hot dogs", "The rise and fall of WeWork", "Why Starbucks is struggling", "How one decision killed Blockbuster", "The genius strategy behind Trader Joe's", "What went wrong at Boeing", "Why every mattress store looks the same", "How LEGO came back from the brink of bankruptcy"]
+  },
+  {
+    "name": "job interviews",
+    "aliases": ["job interview", "interview prep", "interview tips", "job interview questions", "interviewing"],
+    "terms": ["tell me about yourself", "behavioral questions", "STAR method", "salary negotiation", "hiring manager", "mock interview", "greatest weakness", "recruiter screen", "final round interview", "job offer", "post-interview follow-up", "panel interview"],
+    "examples": ["Tell me about yourself: the perfect answer", "STAR method with 5 sample answers", "Recruiter reveals what gets you rejected", "How to answer the greatest weakness question", "Negotiating salary: the exact script I used for +$22k", "Mock behavioral round with feedback", "Questions to ask at the end of a final round", "8 red flags hiring managers notice immediately"]
+  },
+  {
+    "name": "resume writing",
+    "aliases": ["resume", "resume tips", "CV writing", "CV tips", "resume help"],
+    "terms": ["ATS-friendly resume", "resume template", "cover letter", "LinkedIn profile", "bullet points with metrics", "resume review", "applicant tracking system", "one-page CV", "career gap", "job search", "resume keywords", "recruiter roast"],
+    "examples": ["The template that got me 9 callbacks", "Recruiter roasts subscriber CVs", "Beating the ATS: what actually matters", "Rewrite your bullet points with numbers", "Is the cover letter dead?", "LinkedIn profile makeover for job seekers", "Explaining a career gap on paper", "I applied to 300 jobs: here is the data"]
+  },
+  {
+    "name": "career advice",
+    "aliases": ["careers", "career tips", "career growth", "career development", "career guidance"],
+    "terms": ["getting promoted", "career change at 30", "getting laid off", "office politics", "quiet quitting", "asking for a raise", "job hopping", "toxic workplace", "corporate ladder", "career pivot", "performance review", "burnout at work"],
+    "examples": ["How to get promoted without working more hours", "I got laid off: what I am doing next", "Switching fields at 35 with no experience", "Is job hopping still the fastest way to a raise?", "Signs it is time to quit your job", "Office politics for people who hate politics", "What to say in your performance review", "Asking your boss for more money: word for word"]
+  },
+  {
+    "name": "remote work",
+    "aliases": ["work from home", "remote jobs", "working remotely", "WFH", "work from home jobs"],
+    "terms": ["remote job boards", "digital nomad", "hybrid work", "return to office", "async communication", "work from anywhere", "remote-first companies", "entry-level remote jobs", "Zoom fatigue", "overemployed", "coworking space", "time zone overlap"],
+    "examples": ["12 companies hiring fully remote right now", "How I landed a WFH job with no experience", "Return to office mandates are backfiring", "A realistic day working from my apartment", "Working two remote jobs at once: is it worth it?", "Where to find legit work-from-home listings", "Digital nomad visa countries ranked", "Why I went back to the office after 3 years"]
+  },
+  {
+    "name": "productivity",
+    "aliases": ["productivity tips", "productivity systems", "time management", "getting things done", "being productive"],
+    "terms": ["time blocking", "deep work", "Pomodoro technique", "GTD method", "to-do list system", "Ali Abdaal", "Cal Newport", "second brain", "weekly review", "beating procrastination", "task batching", "Eisenhower matrix"],
+    "examples": ["How I plan my week in 20 minutes", "Time blocking changed how I work", "Deep work: 4 hours of focus every day", "Why your to-do list keeps failing", "The 2-minute rule to beat procrastination", "Pomodoro vs flow state: which wins?", "My weekly review routine", "I tried Getting Things Done for 30 days"]
+  },
+  {
+    "name": "Notion",
+    "aliases": ["Notion setup", "Notion templates", "Notion app", "Notion workspace"],
+    "terms": ["Notion template", "Notion dashboard", "Notion databases", "Notion second brain", "linked databases", "Notion AI", "PARA method", "Thomas Frank", "Notion habit tracker", "Obsidian vs Notion", "life OS", "relations and rollups"],
+    "examples": ["My complete life OS tour", "Databases, relations and rollups in 12 minutes", "Build a second brain with the PARA method", "Free student dashboard template", "Why I left for Obsidian", "Aesthetic workspace setup with me", "Habit tracker from a blank page", "10 features you probably missed"]
+  },
+  {
+    "name": "luxury lifestyle",
+    "aliases": ["rich lifestyle", "billionaire lifestyle", "wealth lifestyle", "luxury living", "millionaire lifestyle"],
+    "terms": ["mega mansion tour", "superyacht", "private jet", "Rolex collection", "Patek Philippe", "penthouse tour", "supercar collection", "Dubai luxury", "Monaco Yacht Show", "world's most expensive", "Enes Yilmazer", "supercar owner interviews"],
+    "examples": ["Inside a $65 million mega mansion", "What $100,000 a night gets you in Dubai", "Touring a 90-meter superyacht", "Asking supercar owners what they do for a living", "My Rolex and Patek collection", "Flying private for the first time", "The most expensive penthouse in New York", "A day in Monaco with the ultra rich"]
+  }
+]

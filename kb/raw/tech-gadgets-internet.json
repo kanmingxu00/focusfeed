@@ -1,0 +1,302 @@
+[
+  {
+    "name": "tech reviews",
+    "aliases": ["tech", "gadget reviews", "consumer tech", "tech YouTube", "gadgets", "technology reviews"],
+    "terms": ["MKBHD", "Linus Tech Tips", "Mrwhosetheboss", "Dave2D", "ShortCircuit", "hands-on review", "long-term review", "tech buying guide", "tech of the year", "gadget roundup", "worth the upgrade", "everyday carry tech"],
+    "examples": ["The best tech I used all year (and the worst)", "I tried the $3500 gadget everyone is arguing about", "What's in my tech bag: 2026 edition", "Dope prototypes: the wildest hardware we got to try", "Is this the most overhyped product of the decade?", "10 gadgets I actually use every day", "One month later: what the launch-day reviews got wrong", "Why I stopped recommending this brand"]
+  },
+  {
+    "name": "smartphone reviews",
+    "aliases": ["phone reviews", "smartphones", "mobile phone reviews", "phones"],
+    "terms": ["flagship phone", "foldable phone", "Galaxy S Ultra", "OnePlus", "Nothing Phone", "Xiaomi", "Snapdragon 8 Elite", "midrange phone", "flagship killer", "phone camera test", "screen-on time", "budget phone"],
+    "examples": ["Galaxy S26 Ultra after 6 months: still worth it?", "The best midrange phone you have never heard of", "I switched to a foldable for 30 days", "Pixel vs Galaxy vs iPhone: blind camera test", "Top 5 phones under $400 right now", "This $200 phone embarrasses flagships", "OnePlus 15 long-term review: the honest truth", "Battery drain test: 8 flagships, one winner"]
+  },
+  {
+    "name": "iPhone",
+    "aliases": ["iPhones", "Apple iPhone", "iOS", "Apple phones"],
+    "terms": ["iOS 26", "iPhone Pro Max", "iPhone Air", "Dynamic Island", "Action Button", "MagSafe", "Face ID", "iOS hidden features", "iPhone battery health", "Liquid Glass", "iMessage", "ProRAW"],
+    "examples": ["iOS 26 hidden features you need to turn on", "17 Pro Max camera test: is the upgrade real?", "Stop charging your phone like this (battery health)", "Should you upgrade from the 14 Pro this year?", "25 iPhone settings to change right now", "Every MagSafe accessory I actually use", "How to turn down Liquid Glass (and fix the lag)", "Pro vs Pro Max vs Air: which one should you buy?"]
+  },
+  {
+    "name": "Android",
+    "aliases": ["Android phones", "Android OS", "Google Android", "Android devices"],
+    "terms": ["Google Pixel", "Samsung One UI", "custom ROM", "Material You", "Android 16", "Good Lock", "sideloading APKs", "Pixel feature drop", "Magisk root", "LineageOS", "Android launcher", "Galaxy AI"],
+    "examples": ["One UI 8 is here: every new feature", "Sideloading is changing: what Google's new rules mean", "15 Good Lock modules that change your Galaxy", "How to install LineageOS on an old phone", "My minimalist home screen setup (Niagara launcher)", "Android 16 hands-on: what actually changed", "Is rooting your phone still worth it?", "Why I left iPhone for a Pixel after 10 years"]
+  },
+  {
+    "name": "phone drop tests",
+    "aliases": ["drop tests", "durability tests", "phone durability tests", "phone torture tests"],
+    "terms": ["JerryRigEverything", "scratch test", "bend test", "drop test", "Mohs hardness picks", "Ceramic Shield", "Gorilla Glass Armor", "burn test", "cracked screen", "hinge durability", "water resistance test", "scratches at level 6"],
+    "examples": ["iPhone 17 Pro Max vs Galaxy S26 Ultra: 20 foot drop", "Will the hinge survive 200,000 folds? Live count", "Scratch, burn, bend: is the thinnest phone too fragile?", "Dropping every flagship until one breaks", "Is titanium actually tougher than aluminum? Concrete says no", "We froze it, boiled it and ran it over", "Case vs no case from 10 feet: slow motion results", "How deep can it really go? Water resistance pushed to failure"]
+  },
+  {
+    "name": "Apple",
+    "aliases": ["Apple products", "Apple ecosystem", "Apple tech", "Apple devices", "Apple Inc"],
+    "terms": ["AirPods", "iCloud", "Find My network", "Apple Intelligence", "AirTag", "Apple TV 4K", "HomePod", "Apple Silicon", "Continuity features", "Tim Cook", "Apple Store", "walled garden"],
+    "examples": ["The ecosystem trap: why leaving is so hard", "Ranking everything released out of Cupertino this year", "AirTag 2 review: small upgrade, big difference", "Is Apple Intelligence still behind? An honest look", "I bought the cheapest version of everything Apple sells", "HomePod mini vs Apple TV 4K as a home hub", "Late to every trend and still winning: how do they do it?", "15 Continuity tricks between your phone, laptop and watch"]
+  },
+  {
+    "name": "Apple events",
+    "aliases": ["Apple keynote", "Apple event", "Apple keynotes", "Apple announcements"],
+    "terms": ["WWDC keynote", "September iPhone event", "Apple Park", "Steve Jobs Theater", "keynote recap", "one more thing", "Craig Federighi", "event invite", "Apple event reaction", "everything Apple announced", "Apple livestream", "keynote in minutes"],
+    "examples": ["WWDC 2026 in 9 minutes: everything announced", "The September keynote: live reaction", "What to expect next week: full preview", "The one more thing that surprised everyone", "Winners and losers of the fall showcase", "Decoding the invite: hidden clues", "On stage it looked perfect. Was the demo misleading?", "The 5 biggest announcements you missed"]
+  },
+  {
+    "name": "Mac",
+    "aliases": ["MacBook", "macOS", "Apple Mac", "Macs", "Macintosh"],
+    "terms": ["MacBook Air", "MacBook Pro", "Apple Silicon Mac", "M5 chip", "Mac mini", "Mac Studio", "iMac", "macOS Tahoe", "Finder tricks", "menu bar apps", "Time Machine backup", "unified memory"],
+    "examples": ["M5 MacBook Air review: the default laptop", "20 macOS Tahoe settings every new owner should change", "Mac mini vs Mac Studio: who needs the extra power?", "Is 16GB of unified memory enough in 2026?", "My favorite menu bar apps this year", "14 inch vs 16 inch Pro: don't buy the wrong one", "Finder tricks you probably never knew about", "Switching from Windows after 20 years: first week"]
+  },
+  {
+    "name": "iPad",
+    "aliases": ["iPads", "Apple iPad", "iPadOS", "Apple tablet"],
+    "terms": ["Apple Pencil", "Magic Keyboard", "iPad Pro", "iPad Air", "iPad mini", "Stage Manager", "GoodNotes", "Procreate", "iPad laptop replacement", "paper-like screen protector", "Split View", "iPad note-taking"],
+    "examples": ["Can Apple's tablet really replace your laptop in 2026?", "Air vs Pro: stop overspending on your tablet", "How I take notes in GoodNotes for university", "iPadOS 26 finally fixes multitasking", "Apple Pencil Pro: every feature tested", "Procreate on the base model: enough for artists?", "The mini is the most underrated Apple product", "Which iPad should you buy? Full lineup compared"]
+  },
+  {
+    "name": "tablets",
+    "aliases": ["tablet reviews", "tablet computers", "best tablets", "tablet comparisons"],
+    "terms": ["Galaxy Tab S", "OnePlus Pad", "Surface Pro", "Amazon Fire tablet", "Lenovo Tab", "Xiaomi Pad", "Android tablet", "Kindle Scribe", "reMarkable Paper Pro", "Boox e-ink tablet", "stylus latency", "keyboard folio"],
+    "examples": ["Galaxy Tab S11 Ultra: the best big-screen Android slate?", "OnePlus Pad 3 vs iPad Air: the $500 question", "Surface Pro in 2026: laptop, slate or neither?", "The $100 Fire HD is better than it has any right to be", "reMarkable Paper Pro vs Kindle Scribe for note-taking", "Best budget slates for students (under $300)", "Why Android still struggles on big screens", "I read and wrote on e-ink for 60 days: Boox review"]
+  },
+  {
+    "name": "laptops",
+    "aliases": ["laptop reviews", "notebooks", "best laptops", "laptop computers", "notebook PCs"],
+    "terms": ["ThinkPad", "Dell XPS", "Framework Laptop", "ASUS Zenbook", "Snapdragon X Elite", "Panther Lake", "OLED laptop", "ultrabook", "gaming laptop", "student laptop", "Chromebook", "2-in-1 convertible"],
+    "examples": ["Best student notebooks for back to school 2026", "ThinkPad X1 Carbon Gen 14: still the business king", "Framework 13 one year later: was it worth it?", "Snapdragon X2 Elite vs Panther Lake battery showdown", "I bought the cheapest gaming laptop on Amazon", "XPS 14 review: gorgeous but flawed", "5 things to check before buying a new notebook", "Zenbook S 14: the MacBook Air killer?"]
+  },
+  {
+    "name": "PC building",
+    "aliases": ["PC builds", "build a PC", "custom PC", "gaming PC build", "computer building"],
+    "terms": ["PCPartPicker", "AM5 motherboard", "CPU cooler", "PC cable management", "PC case airflow", "thermal paste", "modular PSU", "small form factor", "AIO liquid cooler", "first-time builder", "budget gaming PC", "BIOS setup"],
+    "examples": ["The $800 gaming rig that beats a PS5 Pro", "First-time builder mistakes to avoid", "Fixing a subscriber's broken computer", "Small form factor build in a 10 liter case", "Step by step: assembling your first gaming computer", "How to apply thermal paste (we tested 7 methods)", "I let AI pick every part and it went badly", "Airflow case roundup: 12 cases tested"]
+  },
+  {
+    "name": "PC hardware",
+    "aliases": ["computer hardware", "PC components", "PC parts", "PC hardware news"],
+    "terms": ["Ryzen 9000 series", "Intel Core Ultra", "X3D processor", "CPU benchmarks", "NVMe SSD", "Gamers Nexus", "Hardware Unboxed", "AMD vs Intel", "Cinebench", "bottleneck test", "DDR5 prices", "Computex"],
+    "examples": ["Ryzen 7 9800X3D vs Core Ultra 9 285K: 40 game benchmark", "Why RAM prices doubled in three months", "Intel's comeback chip: full review and thermals", "Is your CPU bottlenecking your GPU? How to check", "Gen 5 SSDs: real-world difference or marketing?", "Everything announced at Computex in 10 minutes", "The worst hardware launches of the year", "AMD's new chipset explained: do you need a new board?"]
+  },
+  {
+    "name": "graphics cards",
+    "aliases": ["GPUs", "GPU", "video cards", "GPU reviews", "graphics card reviews"],
+    "terms": ["RTX 5090", "Radeon RX 9070", "Nvidia GeForce", "DLSS", "FSR upscaling", "ray tracing", "VRAM", "Intel Arc", "frame generation", "1440p benchmarks", "GPU prices", "12VHPWR connector"],
+    "examples": ["RTX 5070 review: 12GB of VRAM in 2026?", "Radeon RX 9070 XT vs RTX 5070 Ti: 30 games tested", "Is 8GB of VRAM finally dead?", "DLSS 4 frame generation: real or fake frames?", "Intel Arc B580 one year later", "Why GPU prices are completely broken", "Best used cards to buy right now", "The 5090 melted its connector again"]
+  },
+  {
+    "name": "handheld gaming PCs",
+    "aliases": ["gaming handhelds", "PC handhelds", "handheld PCs", "handheld gaming"],
+    "terms": ["Steam Deck OLED", "ROG Xbox Ally", "Legion Go", "SteamOS", "emulation handheld", "Retroid Pocket", "Anbernic", "TDP settings", "EmuDeck", "MSI Claw", "Bazzite", "AYANEO"],
+    "examples": ["Steam Deck OLED vs ROG Xbox Ally X: the real winner", "Installing Bazzite on the Legion Go", "Best settings for 40 fps and longer battery life", "Retroid Pocket 6 review: PS2 in your pocket", "EmuDeck setup from start to finish", "Is the MSI Claw 8 finally good?", "I replaced my desktop with a portable for a month", "Anbernic released 14 devices this year. Which is good?"]
+  },
+  {
+    "name": "gaming peripherals",
+    "aliases": ["gaming gear", "gaming accessories", "PC peripherals", "peripherals"],
+    "terms": ["gaming mouse", "Logitech G Pro", "Razer Viper", "8K polling rate", "glass mousepad", "gaming headset", "claw grip", "mouse skates", "SteelSeries Arctis", "rapid trigger", "Hall effect sticks", "click latency"],
+    "examples": ["The lightest mouse I have ever used (39 grams)", "Viper V3 Pro vs Superlight 2: still the top two?", "Glass vs cloth mousepads: which is better for aim?", "Best headsets for hearing footsteps in 2026", "Does 8K polling actually make you better?", "Top 5 budget mice under $50", "Pro controllers with Hall effect sticks, ranked", "What gear do the top 20 Valorant pros use?"]
+  },
+  {
+    "name": "mechanical keyboards",
+    "aliases": ["mech keyboards", "custom keyboards", "keyboard builds", "mechanical keyboard reviews", "keebs"],
+    "terms": ["linear switches", "keycaps", "lubing switches", "gasket mount", "hot-swappable", "thock", "Hall effect switches", "75% layout", "Keychron", "stabilizers", "typing sound test", "group buy"],
+    "examples": ["This $60 board sounds better than my $500 custom", "Lubing switches for the first time: full process", "Hall effect vs linear: what gamers should buy", "Building a thocky 75% for under $150", "Typing sound test: 12 switches compared", "Keychron Q1 Max review: the easy recommendation", "How to fix rattly stabilizers", "Top 5 budget boards of 2026 (all hot-swappable)"]
+  },
+  {
+    "name": "monitors",
+    "aliases": ["monitor reviews", "PC monitors", "computer monitors", "computer displays", "desktop monitors"],
+    "terms": ["OLED monitor", "ultrawide", "QD-OLED", "4K 240Hz", "refresh rate", "response time", "IPS panel", "mini LED monitor", "Dell UltraSharp", "LG UltraGear", "pixel density", "G-Sync"],
+    "examples": ["QD-OLED burn-in after 18 months: the results", "4K 240Hz is here and it is ridiculous", "Ultrawide vs dual screens: which is better for work?", "Best 1440p displays for gaming in 2026", "IPS vs VA vs OLED: panel types explained", "Don't buy a display for your MacBook until you see this", "The $300 mini LED panel that shocked me", "Is 27 inch 4K worth it? Pixel density explained"]
+  },
+  {
+    "name": "TVs",
+    "aliases": ["televisions", "TV reviews", "smart TVs", "4K TVs", "television reviews"],
+    "terms": ["LG OLED", "Samsung QLED", "Sony Bravia", "TCL mini LED", "Hisense", "Dolby Vision", "picture settings", "HDMI 2.1", "motion smoothing", "QD-OLED TV", "Google TV", "filmmaker mode"],
+    "examples": ["LG C5 vs Samsung S95F: OLED flagship battle", "Best 65 inch sets under $1000", "Turn off these picture settings immediately", "Why your new set looks like a soap opera", "TCL QM8 vs Hisense U8: budget mini LED fight", "75 vs 85 inch: how big should you go?", "Is 8K dead? What the manufacturers won't say", "Sony Bravia 9: Dolby Vision torture test"]
+  },
+  {
+    "name": "home theater",
+    "aliases": ["home cinema", "home theatre", "home theater setup", "home theater systems"],
+    "terms": ["soundbar", "AV receiver", "Dolby Atmos", "4K projector", "ultra short throw", "subwoofer placement", "5.1.2 surround", "projector screen", "Sonos Arc", "Denon receiver", "4K Blu-ray", "eARC"],
+    "examples": ["Soundbar vs AV receiver: what should you actually buy?", "Building a living room cinema for under $2000", "Ultra short throw projectors: can one replace your TV?", "Where to put your subwoofer (the crawl test)", "Dolby Atmos at home: are ceiling speakers worth it?", "Sonos Arc Ultra review: one bar to rule them all?", "My basement movie room tour: 120 inch screen, 7.2.4", "Why 4K discs still beat streaming"]
+  },
+  {
+    "name": "headphones",
+    "aliases": ["earbuds", "earphones", "headphone reviews", "wireless earbuds"],
+    "terms": ["AirPods Pro", "AirPods Max", "Sony WH-1000XM6", "active noise cancellation", "Bose QuietComfort", "transparency mode", "true wireless", "over-ear headphones", "IEMs", "Sennheiser Momentum", "LDAC codec", "Galaxy Buds"],
+    "examples": ["Sony WH-1000XM6 vs Bose QC Ultra: ANC showdown", "AirPods Pro 3 review: worth the upgrade?", "The best earbuds under $50 (I tested 20)", "Why I returned my AirPods Max", "Top 5 over-ears for travel in 2026", "Nothing Ear vs Galaxy Buds 3 Pro: mic test included", "These $25 IEMs sound unreal", "Sennheiser Momentum 4 two years later"]
+  },
+  {
+    "name": "hi-fi audio",
+    "aliases": ["audiophile", "hifi", "hi-fi", "audiophile gear", "stereo systems"],
+    "terms": ["DAC and amp", "bookshelf speakers", "turntable setup", "tube amplifier", "open-back headphones", "planar magnetic", "Sennheiser HD 600", "KEF LS50", "speaker placement", "lossless streaming", "integrated amplifier", "blind listening test"],
+    "examples": ["Do expensive DACs actually sound better?", "Best bookshelf speakers under $500", "My first turntable setup: what I got wrong", "HD 600 vs HD 650: the eternal debate", "Speaker placement tricks that cost nothing", "Tube amp vs solid state: blind listening test", "Building a budget stereo system for $1000", "Are speaker cables snake oil? We measured"]
+  },
+  {
+    "name": "smartwatches",
+    "aliases": ["smart watches", "smartwatch reviews", "wearables", "wearable tech", "fitness trackers"],
+    "terms": ["Apple Watch", "Apple Watch Ultra", "Garmin Fenix", "Galaxy Watch", "Pixel Watch", "Oura Ring", "Whoop band", "Fitbit", "watchOS", "Wear OS", "smart ring", "heart rate accuracy"],
+    "examples": ["Apple Watch Ultra 3 vs Garmin Fenix 8", "Oura Ring 4 after a year: honest thoughts", "Which wearable tracks sleep most accurately?", "Galaxy Watch 8 review: Wear OS grows up", "I wore Whoop and Garmin together for 90 days", "watchOS 26: 10 features worth using", "Smart rings compared: Oura vs RingConn vs Ultrahuman", "Pixel Watch 4: finally a two-day battery?"]
+  },
+  {
+    "name": "VR headsets",
+    "aliases": ["virtual reality", "VR", "VR reviews", "mixed reality headsets", "XR headsets"],
+    "terms": ["Meta Quest 3", "Apple Vision Pro", "PSVR2", "passthrough", "standalone headset", "SteamVR", "Steam Frame", "Ray-Ban Meta glasses", "hand tracking", "spatial computing", "PCVR", "Xreal glasses"],
+    "examples": ["Meta Quest 3S vs Quest 3: which should you buy?", "Apple Vision Pro two years later: was I wrong?", "I worked in spatial computing for a full week", "15 things every new Quest owner should do first", "Ray-Ban Meta glasses review: the future, quietly", "PCVR is not dead: Valve's new hardware tested", "Xreal One Pro: a 200 inch screen in your pocket", "Why passthrough quality matters more than resolution"]
+  },
+  {
+    "name": "smart home",
+    "aliases": ["home automation", "smart home tech", "smarthome", "connected home"],
+    "terms": ["Home Assistant", "Matter protocol", "Zigbee", "Philips Hue", "smart thermostat", "HomeKit", "Alexa routines", "smart lock", "video doorbell", "robot vacuum", "Z-Wave", "presence sensor"],
+    "examples": ["Home Assistant for beginners: start here", "10 automations that changed how I live", "Matter and Thread finally explained", "Best robot vacuums of 2026: we tested 14", "Don't buy a video doorbell before watching this", "I automated my entire apartment for $300", "Zigbee vs Z-Wave vs Wi-Fi: which should you use?", "mmWave presence sensors are a game changer"]
+  },
+  {
+    "name": "camera gear",
+    "aliases": ["camera reviews", "cameras", "photography gear", "camera equipment", "camera and lens reviews"],
+    "terms": ["Sony Alpha", "Fujifilm X100VI", "Canon RF mount", "Nikon Z", "mirrorless camera", "full frame sensor", "prime lens", "Sigma Art lens", "autofocus tracking", "vlogging camera", "action camera", "ND filter"],
+    "examples": ["Sony A7 V review: the hybrid king returns", "Fujifilm X100VI: is the hype justified?", "Best budget lenses for Sony E-mount", "Full frame vs APS-C: does it matter in 2026?", "GoPro vs Insta360 vs DJI: action cam showdown", "Canon R6 III vs Nikon Z6 III autofocus test", "My YouTube filming kit for under $1500", "Stop buying new bodies. Buy this lens instead"]
+  },
+  {
+    "name": "drones",
+    "aliases": ["drone reviews", "quadcopters", "consumer drones", "drone flying"],
+    "terms": ["DJI Mavic", "DJI Mini", "FPV goggles", "DJI Avata", "obstacle avoidance", "Part 107", "cinewhoop", "ActiveTrack", "FPV freestyle", "Remote ID", "sub-250g", "Betaflight"],
+    "examples": ["DJI Mini 5 Pro review: the sub-250g champion", "Mavic 4 Pro vs Air 3S: which should you fly?", "My first FPV crash (and what it cost me)", "Is DJI really getting banned in the US?", "Building a 5 inch freestyle quad from scratch", "10 cinematic shots every pilot should learn", "Avata 2 beginner settings: manual mode without crashing", "Do you need a license? Remote ID rules for 2026"]
+  },
+  {
+    "name": "desk setup",
+    "aliases": ["desk setups", "desk tour", "workspace setup", "home office setup", "setup tour", "battlestation"],
+    "terms": ["standing desk", "monitor arm", "desk mat", "under-desk cable tray", "monitor light bar", "ergonomic chair", "desk accessories", "pegboard", "minimal workspace", "setup makeover", "Herman Miller", "desk shelf"],
+    "examples": ["My dream workspace tour 2026", "15 desk accessories you didn't know you needed", "Hiding every cable: the ultimate clean look", "Building a cozy minimal home office on a budget", "Is a $1500 Herman Miller chair worth it?", "Rating my subscribers' workspaces", "Standing desks compared: Uplift vs Flexispot vs IKEA", "The productivity workstation of a software engineer"]
+  },
+  {
+    "name": "tech news",
+    "aliases": ["technology news", "tech news roundup", "tech industry news", "weekly tech news"],
+    "terms": ["CES", "Google I/O", "big tech", "antitrust ruling", "tech layoffs", "data breach", "Nvidia", "Microsoft", "Silicon Valley", "TechLinked", "this week in tech", "product launch event"],
+    "examples": ["Everything announced at CES 2026 in 12 minutes", "Google just lost its biggest antitrust case", "This week in tech: Nvidia, layoffs and a huge breach", "Microsoft's surprise hardware event recap", "Why every company is raising prices this fall", "The biggest announcements from Google I/O", "Intel is in serious trouble. Here's why", "Samsung, Meta and Amazon all had a terrible week"]
+  },
+  {
+    "name": "tech leaks",
+    "aliases": ["tech rumors", "tech leaks and rumors", "leaks and rumors", "gadget leaks"],
+    "terms": ["leaked renders", "supply chain report", "Mark Gurman", "Ming-Chi Kuo", "OnLeaks", "concept render", "dummy units", "release date rumor", "CAD leak", "rumor roundup", "leaked specs", "leaked prototype"],
+    "examples": ["iPhone 18 Pro leaked: the design is changing", "Galaxy S27 Ultra renders just dropped", "Everything we know about the folding iPhone", "Gurman says the next MacBook is delayed again", "Pixel 11 CAD files reveal a huge camera change", "Switch 3 already? Supply chain report explained", "New dummy units confirm the thinnest phone ever", "Weekly roundup: what's real and what's fake"]
+  },
+  {
+    "name": "Elon Musk",
+    "aliases": ["Elon", "Musk", "Elon Musk news"],
+    "terms": ["Tesla CEO", "SpaceX founder", "Twitter takeover", "Neuralink", "xAI", "Boring Company", "DOGE", "Tesla pay package", "Mars colony plan", "Musk tweets", "world's richest man", "Musk vs OpenAI lawsuit"],
+    "examples": ["The trillion dollar pay package, explained", "Elon Musk: the full 3 hour interview", "What actually happened to Twitter after the takeover", "How the world's richest man runs six companies at once", "He promised Mars by 2026. So where are we?", "Neuralink's first patients: one year later", "Musk vs Altman: the lawsuit that could reshape AI", "Genius or fraud? Every broken promise on one timeline"]
+  },
+  {
+    "name": "social media news",
+    "aliases": ["social media updates", "platform news", "social media changes", "social platform news"],
+    "terms": ["TikTok ban", "Instagram algorithm", "Twitter X", "Threads", "Bluesky", "YouTube policy change", "creator monetization", "Meta", "Reddit API", "content moderation", "Snapchat", "age verification law"],
+    "examples": ["The TikTok ban, explained in 8 minutes", "Instagram just changed the algorithm again", "Why everyone is leaving X for Bluesky", "YouTube's new monetization rules: what creators must know", "Meta's Threads hits 400 million users. Now what?", "Reddit's API changes one year later", "Every major platform update this month", "Is Snapchat dying? The numbers say otherwise"]
+  },
+  {
+    "name": "internet culture",
+    "aliases": ["internet history", "online culture", "internet explainers", "web culture"],
+    "terms": ["meme history", "dead internet theory", "old YouTube", "early web nostalgia", "Vine era", "4chan", "internet rabbit hole", "iceberg chart", "forum archives", "Know Your Meme", "MySpace", "Tumblr era"],
+    "examples": ["The rise and fall of Vine", "Dead internet theory: is anyone here real?", "The strangest forum thread ever archived", "A complete history of the Rickroll", "Why the old web felt so different", "The Tumblr iceberg, fully explained", "How one meme took over the world in 48 hours", "What happened to the 2012 YouTube front page?"]
+  },
+  {
+    "name": "unboxing",
+    "aliases": ["unboxings", "unboxing videos", "tech unboxing", "unbox"],
+    "terms": ["what's in the box", "unboxing and first impressions", "mystery tech box", "ASMR unboxing", "retail packaging", "press kit", "sealed in box", "day one setup", "box contents", "unboxing and setup", "special edition unboxing", "Unbox Therapy"],
+    "examples": ["Galaxy Z Fold 7: what's in the box and first impressions", "I bought a $5000 mystery tech box", "Opening the rarest limited edition PS5", "Steam Machine day one: first look and setup", "Opening every color of the new iPhone", "No talking: MacBook Pro M5 out of the box (ASMR)", "Apple sent me a press kit. Here's everything inside", "Opening a sealed iPod from 2001"]
+  },
+  {
+    "name": "Amazon gadgets",
+    "aliases": ["cool gadgets", "cheap gadgets", "Amazon finds", "gadget hauls", "viral gadgets", "Temu gadgets"],
+    "terms": ["Temu haul", "AliExpress finds", "gadgets under $20", "TikTok made me buy", "tech haul", "desk gadgets", "As Seen On TV", "knockoff AirPods", "useful or useless", "Amazon must-haves", "weird gadgets", "testing viral products"],
+    "examples": ["I bought 20 viral gadgets so you don't have to", "Testing the cheapest tech on Temu", "10 cool finds under $20 that are actually useful", "TikTok made me buy it: useful or useless?", "$3 AirPods from AliExpress vs the real thing", "25 tech gifts nobody asked for but everyone wants", "I spent $1000 on the weirdest stuff online", "Fake vs real: can you tell the difference?"]
+  },
+  {
+    "name": "tech deals",
+    "aliases": ["gadget deals", "tech sales", "best tech deals", "tech bargains", "electronics deals"],
+    "terms": ["Black Friday deals", "Prime Day", "Cyber Monday", "price drop", "lowest price ever", "deal roundup", "doorbuster", "Best Buy sale", "back to school sale", "open-box discount", "coupon code", "deals under $100"],
+    "examples": ["Black Friday 2026: the 25 discounts actually worth it", "Prime Day is full of fake discounts. Buy these instead", "Lowest price ever on the MacBook Air (limited time)", "Don't buy a TV this week. Wait for this sale", "Cyber Monday live: tracking every price drop", "Best Buy's open-box section, explained", "Top 10 accessories under $100 on sale right now", "Are these doorbusters a scam? I checked the price history"]
+  },
+  {
+    "name": "Excel",
+    "aliases": ["Microsoft Excel", "MS Excel", "Excel tutorials", "Excel tips", "Excel spreadsheets"],
+    "terms": ["XLOOKUP", "pivot tables", "VLOOKUP", "Power Query", "conditional formatting", "INDEX MATCH", "dynamic arrays", "VBA macros", "LAMBDA function", "Excel dashboard", "Flash Fill", "Excel charts"],
+    "examples": ["XLOOKUP in 5 minutes: forget VLOOKUP forever", "Pivot tables from zero to pro", "Build an interactive sales dashboard step by step", "10 formulas every analyst must know", "Power Query will save you hours every week", "Stop using merged cells. Do this instead", "Automate boring reports with VBA macros", "Dynamic arrays changed spreadsheets forever"]
+  },
+  {
+    "name": "Microsoft Office",
+    "aliases": ["MS Office", "Microsoft 365", "Office 365", "Office tutorials", "Office apps"],
+    "terms": ["PowerPoint presentation", "Microsoft Word", "Outlook email", "Microsoft Teams", "OneNote", "OneDrive", "SharePoint", "mail merge", "slide master", "Morph transition", "Word styles and headings", "Copilot in Office"],
+    "examples": ["Make slides that don't put people to sleep", "Mail merge from a spreadsheet in 6 minutes", "The Morph transition trick every presenter should know", "Format a long report properly: styles, headings, contents", "Outlook rules that clear your inbox automatically", "Teams tips for meetings you actually have to run", "OneNote vs Word for class notes", "Is Copilot in Microsoft 365 worth the extra money?"]
+  },
+  {
+    "name": "Notion",
+    "aliases": ["Notion app", "Notion tutorials", "Notion setup", "Notion workspace"],
+    "terms": ["Notion template", "Notion database", "relations and rollups", "Notion AI", "life OS template", "linked database view", "Notion Calendar", "Notion habit tracker", "second brain", "Notion formulas", "Notion workspace tour", "Notion dashboard"],
+    "examples": ["My complete second brain setup (free template)", "Databases explained: relations and rollups made easy", "Build a habit tracker from scratch in 15 minutes", "Workspace tour: how I organize my whole life", "The PARA method inside one dashboard", "7 formulas that make your pages feel like an app", "Why I quit my all-in-one workspace after 4 years", "Student life OS: classes, assignments and notes"]
+  },
+  {
+    "name": "Photoshop",
+    "aliases": ["Adobe Photoshop", "Photoshop tutorials", "Photoshop tips", "photo editing in Photoshop"],
+    "terms": ["layer masks", "generative fill", "clone stamp", "adjustment layers", "pen tool", "smart objects", "frequency separation", "blend modes", "Camera Raw", "content-aware fill", "Select Subject", "Photoshop actions"],
+    "examples": ["Layer masks finally explained for beginners", "Generative fill: 8 tricks you haven't tried", "Remove any background in 30 seconds", "Master the pen tool in 10 minutes", "Frequency separation skin retouching, the right way", "Blend modes: what each one actually does", "Create a movie poster composite from scratch", "15 hidden shortcuts Adobe never told you about"]
+  },
+  {
+    "name": "productivity apps",
+    "aliases": ["productivity tools", "productivity software", "best productivity apps", "apps for productivity"],
+    "terms": ["Obsidian", "Todoist", "TickTick", "Things 3", "Raycast", "to-do list app", "calendar app", "Apple Notes", "app stack", "Arc browser", "personal knowledge management", "Apple Shortcuts"],
+    "examples": ["My 2026 app stack: 9 tools I use every single day", "Obsidian for beginners: the only setup you need", "Todoist vs Things 3 vs TickTick: I tried them all", "Raycast replaced six utilities on my computer", "Why I went back to Apple Notes", "The calendar tool that fixed my time blocking", "Stop collecting tools. Build a system instead", "7 free utilities that feel illegal to know"]
+  },
+  {
+    "name": "Windows",
+    "aliases": ["Windows 11", "Microsoft Windows", "Windows 10", "Windows tips", "Windows PC tips"],
+    "terms": ["Windows 11 25H2", "debloat Windows", "PowerToys", "registry tweak", "Task Manager", "blue screen of death", "clean install", "Copilot Plus PC", "File Explorer", "Windows Recall", "Windows Update", "startup apps"],
+    "examples": ["Debloat your PC in 10 minutes (safe method)", "The 25H2 update is breaking PCs: how to fix it", "15 settings you should change after a clean install", "PowerToys: the free tools Microsoft hides from you", "How to fix any blue screen error", "Microsoft Recall is back. Should you turn it off?", "Make your slow computer fast again for free", "End of support for 10: what are your options?"]
+  },
+  {
+    "name": "Linux",
+    "aliases": ["Linux desktop", "Linux distros", "GNU/Linux", "desktop Linux"],
+    "terms": ["Ubuntu", "Arch Linux", "Linux Mint", "Fedora", "Pop!_OS", "KDE Plasma", "GNOME", "distro hopping", "Hyprland", "Wayland", "Proton gaming", "ricing"],
+    "examples": ["I switched from Windows 11 and I'm not going back", "Mint vs Ubuntu vs Fedora: best distro for beginners", "Installing Arch the hard way (it took 6 hours)", "My Hyprland rice: full dotfiles walkthrough", "KDE Plasma 6.5 is absurdly good", "Gaming with Proton in 2026: what works, what doesn't", "20 terminal commands you'll use every day", "Why distro hopping is ruining your productivity"]
+  },
+  {
+    "name": "home lab",
+    "aliases": ["homelab", "self-hosting", "home server", "selfhosted"],
+    "terms": ["Proxmox", "TrueNAS", "Unraid", "Plex server", "Jellyfin", "Immich", "NAS build", "mini PC server", "reverse proxy", "Pi-hole", "Tailscale", "server rack"],
+    "examples": ["My rack tour 2026: everything I run at home", "Build a silent NAS for under $400", "Proxmox for beginners: your first virtual machine", "15 Docker containers I can't live without", "Ditch Google Photos: host Immich yourself", "Jellyfin vs Plex: which media server wins?", "Turning a $100 mini PC into a powerful server", "TrueNAS or Unraid? I ran both for a year"]
+  },
+  {
+    "name": "home networking",
+    "aliases": ["home network", "home Wi-Fi", "Wi-Fi setup", "networking gear", "home network setup"],
+    "terms": ["mesh Wi-Fi", "Ubiquiti UniFi", "Wi-Fi 7 router", "ethernet cabling", "network switch", "pfSense", "VLANs", "access point", "2.5 gigabit", "fiber internet", "router settings", "patch panel"],
+    "examples": ["Why your Wi-Fi is slow (and how to fix it)", "UniFi Dream Machine setup from start to finish", "Wi-Fi 7 routers tested: is it worth upgrading?", "Running ethernet through my whole house", "Mesh systems compared: Eero vs Deco vs Orbi", "VLANs made simple: isolate your smart devices", "Upgrading to 2.5 gigabit on a budget", "Starlink vs fiber: real speed tests"]
+  },
+  {
+    "name": "online privacy",
+    "aliases": ["digital privacy", "internet privacy", "data privacy", "privacy"],
+    "terms": ["password manager", "VPN", "two-factor authentication", "data brokers", "passkeys", "browser fingerprinting", "encrypted messaging", "Signal app", "ad tracking", "GrapheneOS", "Proton Mail", "de-Google"],
+    "examples": ["Do you actually need a VPN? The honest answer", "How to delete yourself from data broker sites", "Passkeys explained: the end of passwords", "The best password managers compared", "Your phone is tracking you. Here is how to stop it", "I de-Googled my life for 30 days", "10 browser settings that stop ad tracking", "Signal vs WhatsApp vs Telegram: which is safest?"]
+  },
+  {
+    "name": "scam baiting",
+    "aliases": ["scambaiting", "scam baiters", "scam bait", "scammer baiting"],
+    "terms": ["call center raid", "refund scam", "Kitboga", "Jim Browning", "Scammer Payback", "gift card scam", "tech support scam", "fake virus popup", "wasting scammers' time", "deleting scammer files", "syskey", "scammer CCTV"],
+    "examples": ["I hacked a call center's CCTV and watched them panic", "Scammer loses it after I delete his files", "Pretending to be a confused grandma for 6 hours", "Fake refund goes wrong for them (hilarious)", "Calling the number on a fake virus popup", "Inside a fraud operation: the boss gets exposed", "He wanted $5000 in gift cards. He got nothing", "We tracked their office and called the police"]
+  },
+  {
+    "name": "retro tech",
+    "aliases": ["vintage tech", "old tech", "retro electronics", "vintage electronics", "retro computers"],
+    "terms": ["Commodore 64", "CRT monitor", "Windows 98", "floppy disk", "iPod Classic", "MS-DOS", "Apple II", "retrobrite", "VCR", "IBM PC", "MiniDisc", "Sony Walkman"],
+    "examples": ["Restoring a yellowed Commodore 64 with retrobrite", "Using only Windows 98 for a week", "I found a sealed IBM PC at a thrift store", "Why CRTs still look better for old games", "The MiniDisc deserved better", "Modding an iPod Classic with 1TB of flash storage", "This 1984 Apple II still boots: full teardown", "The strangest laptops of the 1990s"]
+  },
+  {
+    "name": "tech repair",
+    "aliases": ["electronics repair", "gadget repair", "fixing electronics", "device repair", "phone and laptop repair"],
+    "terms": ["screen replacement", "micro soldering", "logic board repair", "battery replacement", "teardown", "liquid damage repair", "iFixit kit", "multimeter diagnosis", "reballing", "faulty eBay lot", "charging port", "data recovery"],
+    "examples": ["I bought 10 broken phones from eBay: can I fix them?", "MacBook logic board fix: no power, liquid damage", "Replacing a cracked screen at home, step by step", "Dead console trade-in: finding the short", "Micro soldering for beginners: your first joint", "This laptop was thrown in a lake. Let's revive it", "Swollen battery swap without destroying the display", "Teardown: what's inside the new Steam Deck?"]
+  },
+  {
+    "name": "right to repair",
+    "aliases": ["right-to-repair", "repair rights", "right to repair movement", "fair repair"],
+    "terms": ["Louis Rossmann", "parts pairing", "planned obsolescence", "repairability score", "self service repair", "serialized parts", "repair legislation", "John Deere tractors", "anti-consumer practices", "iFixit", "authorized repair", "software locks"],
+    "examples": ["Apple's parts pairing is worse than you think", "The new repair law that changes everything", "Why you can't fix your own tractor", "Planned obsolescence is real. Here's the proof", "Louis Rossmann testifies: full hearing highlights", "Repairability scores: who is best and worst in 2026?", "They locked the battery with software. Again", "How one small shop took on a trillion dollar company"]
+  }
+]

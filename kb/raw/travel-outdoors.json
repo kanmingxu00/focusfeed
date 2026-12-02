@@ -1,0 +1,302 @@
+[
+  {
+    "name": "travel vlogs",
+    "aliases": ["travel vlog", "travel videos", "travel vlogging", "travel diaries", "travel vloggers"],
+    "terms": ["country first impressions", "48 hours in", "travel diary", "arrival day", "border crossing", "local guesthouse", "night market", "tuk tuk ride", "hostel check-in", "travel couple", "exploring the old town", "one way ticket"],
+    "examples": ["We Flew to a Country Nobody Visits (first impressions)", "48 Hours in Tbilisi: Is It Worth the Hype?", "Our First Day in Morocco Did NOT Go as Planned", "Crossing the Border into Albania by Bus", "Week 3 on the Road: Night Markets, Scooters and a Missed Ferry", "Why We Left Bali After Only Four Days", "Landing in Uzbekistan With No Plan", "Is This the Friendliest Country on Earth?"]
+  },
+  {
+    "name": "Japan travel",
+    "aliases": ["traveling in Japan", "Japan trip", "Japan travel vlog", "visiting Japan", "Japan tourism"],
+    "terms": ["Shinkansen", "JR Pass", "Kyoto temples", "Shibuya crossing", "ryokan stay", "onsen etiquette", "capsule hotel", "Osaka Dotonbori", "Tokyo itinerary", "konbini haul", "Fushimi Inari", "Hokkaido winter"],
+    "examples": ["14 Days in Tokyo, Kyoto and Osaka: Full Itinerary and Costs", "I Stayed in a $20 Capsule Hotel in Shinjuku", "Is the JR Pass Still Worth It After the Price Hike?", "12 Mistakes First-Timers Make in Kyoto", "Riding the Shinkansen Green Car from Tokyo to Hiroshima", "A Night in a Traditional Ryokan with Private Onsen", "Rural Hokkaido by Local Train in Deep Winter", "What $100 a Day Gets You in Osaka"]
+  },
+  {
+    "name": "Korea travel",
+    "aliases": ["South Korea travel", "traveling in Korea", "Korea trip", "Korea travel vlog", "visiting Korea"],
+    "terms": ["Seoul itinerary", "Myeongdong", "Hongdae", "Jeju Island", "Busan Haeundae", "Gyeongbokgung hanbok", "KTX train", "T-money card", "Gwangjang Market", "jjimjilbang", "DMZ tour", "Seoul cafe hopping"],
+    "examples": ["7 Days in Seoul: Full Itinerary and What It Cost", "Seoul to Busan on the KTX: Is First Class Worth It?", "I Spent a Night in a 24 Hour Jjimjilbang", "Jeju Island by Rental Car: Volcano Hikes and Black Pork", "15 Things I Wish I Knew Before Landing at Incheon", "Visiting the DMZ: How Close Can You Get?", "Myeongdong vs Hongdae: Where Should You Stay?", "Busan in 48 Hours: Beaches, Markets and a Temple by the Sea"]
+  },
+  {
+    "name": "Southeast Asia travel",
+    "aliases": ["SE Asia travel", "backpacking Southeast Asia", "South East Asia travel", "Southeast Asia trip"],
+    "terms": ["Banana Pancake Trail", "Ha Giang Loop", "Thai islands", "Bali Canggu", "Angkor Wat", "Chiang Mai", "sleeper bus", "Palawan island hopping", "Hanoi Old Quarter", "Koh Phangan", "Full Moon Party", "Luang Prabang"],
+    "examples": ["Riding the Ha Giang Loop With Zero Motorbike Experience", "Thailand vs Vietnam: Which One for Your First Trip?", "3 Months, 5 Countries, $3,200: Full Budget Breakdown", "The Thai Island Nobody Told You About", "Is Bali Ruined? An Honest Look at Canggu", "Sunrise at Angkor Wat Without the Crowds", "24 Hours on a Sleeper Bus Across Laos", "Island Hopping in Palawan: El Nido to Coron"]
+  },
+  {
+    "name": "India travel",
+    "aliases": ["traveling in India", "India trip", "India travel vlog", "visiting India", "India tourism"],
+    "terms": ["Golden Triangle", "Taj Mahal sunrise", "Varanasi ghats", "Indian sleeper train", "Rajasthan forts", "Kerala backwaters", "Old Delhi", "Ladakh road trip", "Goa beaches", "Rishikesh", "Jaipur Pink City", "Mumbai local train"],
+    "examples": ["First 24 Hours in Delhi: Total Sensory Overload", "Sleeper Class for 30 Hours: Mumbai to Kolkata", "Is the Taj Mahal Worth the Chaos? Sunrise Visit", "Varanasi Shocked Me in Ways I Didn't Expect", "Kerala by Houseboat: The Calm Side of the Country", "Two Weeks in Rajasthan: Jaipur, Jodhpur and Udaipur Costs", "Riding a Royal Enfield Over Ladakh's Highest Pass", "What $10 a Day Gets You in Goa"]
+  },
+  {
+    "name": "Europe travel",
+    "aliases": ["traveling Europe", "Europe trip", "European travel", "Europe travel vlog", "Eurotrip"],
+    "terms": ["Interrail pass", "Eurail", "Amalfi Coast", "Schengen visa", "Swiss Alps", "Greek islands", "Tuscany hill towns", "Lisbon Alfama", "Dubrovnik old town", "Christmas markets", "Cinque Terre", "Balkans itinerary"],
+    "examples": ["10 European Cities That Are Actually Affordable", "Two Weeks in Italy: Rome, Florence and the Amalfi Coast", "Is Interrail Worth It? One Month, 9 Countries", "Santorini vs Naxos: Which Greek Island Should You Pick?", "The Most Underrated Country in the Balkans", "Driving Tuscany's Hill Towns in a Tiny Fiat", "Lisbon in 3 Days: What to Skip and What to See", "Ranking Every Christmas Market I Visited in Germany"]
+  },
+  {
+    "name": "South America travel",
+    "aliases": ["traveling South America", "South America trip", "backpacking South America", "South America travel vlog"],
+    "terms": ["Machu Picchu", "Patagonia", "Salar de Uyuni", "Inca Trail", "Torres del Paine", "Galapagos", "Cartagena", "Buenos Aires", "Atacama Desert", "Iguazu Falls", "Carretera Austral", "Rio de Janeiro"],
+    "examples": ["Machu Picchu Without a Tour: Tickets, Trains and Costs", "4 Days on the Salt Flats of Bolivia by Jeep", "Is Colombia Safe? Three Weeks from Cartagena to Medellin", "Hiking the W Trek in Torres del Paine", "Buenos Aires Is Absurdly Cheap Right Now", "6 Months from Ecuador to Patagonia: Full Route and Budget", "The Death Road by Mountain Bike in La Paz", "Rio in 5 Days: Beaches, Favelas and Sugarloaf"]
+  },
+  {
+    "name": "safari",
+    "aliases": ["African safari", "safari vlogs", "safari trips", "wildlife safari", "safari travel"],
+    "terms": ["game drive", "Big Five", "Serengeti", "Maasai Mara", "Kruger National Park", "Okavango Delta", "Great Migration", "tented camp", "self-drive safari", "Ngorongoro Crater", "gorilla trekking", "Etosha"],
+    "examples": ["Our First Game Drive in the Serengeti (lions at 5 meters)", "Kruger on a Budget: Self-Drive for $60 a Day", "Kenya or Tanzania? How to Choose Your First Trip", "Watching the Great Migration River Crossing in the Mara", "Gorilla Trekking in Uganda: Was It Worth $800?", "We Saw the Big Five Before Breakfast", "A Night in a Tented Camp in the Okavango Delta", "10 Safari Mistakes First-Timers Make in Africa"]
+  },
+  {
+    "name": "road trips",
+    "aliases": ["road trip", "road tripping", "road trip vlog", "driving trip", "driving holiday"],
+    "terms": ["Route 66", "Pacific Coast Highway", "scenic byway", "roadside attractions", "great American road trip", "Ring Road Iceland", "North Coast 500", "Great Ocean Road", "Icefields Parkway", "Wild Atlantic Way", "Blue Ridge Parkway", "Overseas Highway"],
+    "examples": ["Driving Route 66 from Chicago to Santa Monica in 10 Days", "Coast to Coast in a $900 Car", "Iceland Ring Road: 8 Days, Every Stop Worth Making", "The Weirdest Roadside Attractions in the Midwest", "Scotland's North Coast 500 in a Rental Car", "Is the Pacific Coast Highway Overrated?", "5,000 Miles Across America With No Interstates", "What a Two-Week Drive Through Utah Really Costs"]
+  },
+  {
+    "name": "city guides",
+    "aliases": ["city travel guides", "travel guides", "city break guides", "destination guides", "travel itineraries"],
+    "terms": ["things to do in", "3 day itinerary", "where to stay", "neighborhood breakdown", "local's city guide", "getting around the city", "airport to city center", "free attractions", "day trips from", "city pass worth it", "best viewpoints", "first-time visitor mistakes"],
+    "examples": ["25 Things to Do in Lisbon (From Someone Who Lives Here)", "Which Neighborhood Should You Stay In? Paris Arrondissements Ranked", "The Perfect 3 Day Itinerary for Mexico City", "Getting from Heathrow to Central London: Every Option Compared", "Istanbul for First-Timers: What to See, Eat and Skip", "Hidden Gems in Rome Most Tourists Walk Right Past", "Is Prague Still Worth Visiting? A Local's Honest Take", "Best Day Trips from Barcelona by Train"]
+  },
+  {
+    "name": "travel tips",
+    "aliases": ["travel hacks", "travel advice", "travel tips and tricks", "tips for travelers"],
+    "terms": ["airport hacks", "TSA PreCheck", "Global Entry", "jet lag", "travel insurance", "eSIM abroad", "long haul flight survival", "baggage fees", "airport security line", "foreign transaction fees", "flight delay compensation", "tight layover"],
+    "examples": ["27 Airport Hacks That Actually Save Time", "How to Beat Jet Lag: What Finally Worked for Me", "Stop Making These Booking Mistakes Before Your Next Flight", "Do You Really Need Travel Insurance? A Blunt Answer", "eSIM vs Local SIM vs Roaming: Cheapest Way to Get Data Abroad", "What Flight Attendants Wish Passengers Knew", "Your Flight Got Cancelled. Here's Exactly What to Do", "How to Survive a 14 Hour Flight in Economy"]
+  },
+  {
+    "name": "packing tips",
+    "aliases": ["travel packing", "what to pack", "packing guides", "pack with me", "packing hacks"],
+    "terms": ["carry-on only", "one bag travel", "packing cubes", "packing list", "personal item bag", "capsule travel wardrobe", "toiletry bag", "40L travel backpack", "compression cubes", "minimalist packing", "rolling vs folding", "liquids bag"],
+    "examples": ["Two Weeks in Europe in a Carry-On: Everything I Brought", "Pack With Me for 10 Days in Japan", "Rolling vs Folding vs Cubes: Which Fits More?", "15 Things I No Longer Bring on Any Trip", "One Bag for Six Months: My Entire 35L Setup", "The Personal Item That Beats Every Budget Airline Sizer", "Capsule Wardrobe for a Month Abroad: 12 Pieces, 30 Outfits", "What's in My Toiletry Bag After 60 Countries"]
+  },
+  {
+    "name": "budget travel",
+    "aliases": ["cheap travel", "travel on a budget", "backpacker travel", "shoestring travel", "low cost travel"],
+    "terms": ["hostel dorm", "$30 a day", "cheap flights", "Skyscanner", "overnight bus", "couchsurfing", "work exchange", "Workaway", "travel cost breakdown", "cheapest countries", "daily travel budget", "free walking tour"],
+    "examples": ["How I Travel Full Time on $1,000 a Month", "The 12 Cheapest Countries to Visit Right Now", "I Survived on $10 a Day in Vietnam", "How to Find Flights for Half the Price (my exact method)", "Hostel Dorms at 35: Still Worth It?", "A Month in Georgia Cost Me Less Than My Rent", "Every Dollar I Spent on a 6 Month Trip", "Free Accommodation Through Work Exchange: The Truth"]
+  },
+  {
+    "name": "luxury travel",
+    "aliases": ["luxury travel vlog", "luxury vacations", "high end travel", "five star travel", "luxury trips"],
+    "terms": ["overwater villa", "private butler", "Aman resorts", "Four Seasons", "private island", "Maldives resort", "presidential suite", "luxury safari lodge", "yacht charter", "private jet charter", "Belmond", "$10,000 a night"],
+    "examples": ["Inside a $12,000 a Night Overwater Villa in the Maldives", "Is Aman Tokyo Worth $2,000 a Night?", "Private Island Resort Tour: Fiji's Most Exclusive Stay", "I Stayed in the Most Expensive Suite in Dubai", "A Week at a Five Star Lodge in Botswana", "Ranking the World's Top Resort Brands After 40 Stays", "What a Private Butler Actually Does for You", "Chartering a Yacht in the Greek Islands: Full Cost"]
+  },
+  {
+    "name": "solo travel",
+    "aliases": ["traveling alone", "solo traveling", "solo trip", "travelling solo", "solo traveler"],
+    "terms": ["solo female traveler", "first solo trip", "meeting people in hostels", "travel loneliness", "group tours for solos", "single supplement", "solo trip safety", "woman traveling alone", "solo dining abroad", "solo backpacking Asia", "solo travel anxiety", "gap year alone"],
+    "examples": ["My First Trip Alone at 28: What Nobody Tells You", "Is It Safe? A Woman Alone in Egypt for Two Weeks", "How to Make Friends on the Road When You're an Introvert", "The Lonely Side of Traveling by Yourself", "10 Easiest Countries for a First Trip on Your Own", "I Booked a Group Tour as a Single Traveler: Awkward or Great?", "Eating Dinner Alone in Paris Changed How I Travel", "Safety Habits I Use in Every New City When I'm by Myself"]
+  },
+  {
+    "name": "van life",
+    "aliases": ["vanlife", "living in a van", "van living", "camper van life", "van dwelling"],
+    "terms": ["Sprinter van conversion", "van build", "van tour", "Promaster", "boondocking", "Ford Transit camper", "composting toilet", "diesel heater", "park-up spot", "full-time van living", "BLM land", "self-converted camper"],
+    "examples": ["Tour of Our Self-Built Sprinter Conversion After 2 Years", "The Real Cost of Living in a Van for One Year", "Why We're Quitting After 3 Years on the Road", "A Rainy Day Parked Up on the Scottish Coast", "Diesel Heater Install: Staying Warm at -15", "Where Do You Shower? Answering the Awkward Questions", "Promaster vs Sprinter vs Transit: What I'd Buy Now", "Knocked On at 2am: Our Worst Night Parked in a City"]
+  },
+  {
+    "name": "RV living",
+    "aliases": ["RV life", "full time RVing", "RVing", "motorhome living", "RV lifestyle"],
+    "terms": ["fifth wheel", "Class A motorhome", "travel trailer", "Airstream", "full hookups", "dump station", "black tank", "RV park", "Harvest Hosts", "snowbirds", "Thousand Trails", "tow vehicle"],
+    "examples": ["Full-Time in a Fifth Wheel: Our Monthly Expenses", "Class A vs Class C: What We Wish We Knew Before Buying", "First Time Emptying the Black Tank (it went badly)", "Touring a 45 Foot Luxury Motorhome", "10 Mistakes New Travel Trailer Owners Make", "Is Thousand Trails Worth the Membership?", "Campground Setup Day From Arrival to Full Hookups", "We Sold the House and Moved Into an Airstream"]
+  },
+  {
+    "name": "digital nomads",
+    "aliases": ["digital nomad", "digital nomad lifestyle", "remote work travel", "nomad life", "location independent"],
+    "terms": ["digital nomad visa", "coworking space", "coliving", "Chiang Mai nomads", "Medellin El Poblado", "Nomad List", "geoarbitrage", "nomad hub cities", "nomad tax residency", "slowmad", "Bansko", "working remotely abroad"],
+    "examples": ["A Day Working Remotely from Da Nang, Vietnam", "Top 10 Cities for Remote Workers This Year", "The Dark Side of the Laptop Lifestyle", "Portugal's Remote Worker Visa: Step by Step", "How Much I Spend Per Month Working from Medellin", "Coliving vs Airbnb: Where Should Remote Workers Stay?", "Why So Many Nomads Are Moving to Bansko", "Taxes When You Have No Home Base"]
+  },
+  {
+    "name": "living abroad",
+    "aliases": ["expat life", "moving abroad", "life abroad", "expat living", "moving overseas"],
+    "terms": ["expat", "culture shock", "residency permit", "cost of living abroad", "retire abroad", "reverse culture shock", "apartment hunting abroad", "language barrier", "leaving the US", "golden visa", "homesickness", "immigration paperwork"],
+    "examples": ["Why I Left America for Portugal (and what I miss)", "Culture Shocks After One Year in Germany", "Our Monthly Cost of Living in Mexico as a Family of Four", "10 Things I Regret About Moving to Japan", "Retiring in Thailand on $1,500 a Month", "Apartment Hunting in Madrid as a Foreigner", "Reverse Culture Shock: Going Home After 5 Years Away", "The Easiest Countries to Get Residency In"]
+  },
+  {
+    "name": "flight reviews",
+    "aliases": ["airline reviews", "flight review", "trip reports", "airline trip reports", "flight trip reports"],
+    "terms": ["business class", "first class suite", "lie-flat seat", "airport lounge", "Qatar Qsuite", "Emirates A380", "Singapore Airlines Suites", "premium economy", "trip report", "amenity kit", "inflight meal", "ultra long haul"],
+    "examples": ["17 Hours in Singapore Airlines Suites", "The Worst Rated Airline in Europe: Was It Really That Bad?", "Qatar Qsuite vs ANA The Room: Which Is Better?", "Economy on the World's Longest Flight", "Emirates A380 First Class With the Onboard Shower", "Is Premium Economy Worth the Upgrade? Three Airlines Tested", "Flying a $29 Ultra Low Cost Carrier Across the Atlantic", "Inside the Most Exclusive Airport Lounge in Doha"]
+  },
+  {
+    "name": "points and miles",
+    "aliases": ["travel hacking", "credit card points", "airline miles", "travel rewards", "award travel"],
+    "terms": ["Chase Sapphire", "Amex Platinum", "transfer partners", "award availability", "sign-up bonus", "elite status", "sweet spot redemption", "companion pass", "Hyatt points", "cents per point", "lounge access", "status match"],
+    "examples": ["How I Booked a $14,000 First Class Ticket for $86", "The Only Three Cards You Need for Free Flights", "Chase vs Amex Transfer Partners: Full Comparison", "Is Airline Elite Status Still Worth Chasing?", "8 Sweet Spot Redemptions Most People Miss", "I Earned One Million Miles in a Year: Here's How", "Southwest Companion Pass Strategy for Couples", "Stop Redeeming for Cash Back (do this instead)"]
+  },
+  {
+    "name": "train travel",
+    "aliases": ["train journeys", "rail travel", "train trips", "train travel vlog", "railway journeys"],
+    "terms": ["sleeper train", "Amtrak roomette", "Trans-Siberian", "scenic railway", "Glacier Express", "dining car", "night train", "California Zephyr", "couchette", "Orient Express", "high-speed rail", "Caledonian Sleeper"],
+    "examples": ["52 Hours on Amtrak's California Zephyr in a Roomette", "Europe's New Night Train: Vienna to Paris in a Private Cabin", "The World's Most Luxurious Sleeper: Is It Worth $8,000?", "Riding the Glacier Express Through the Swiss Alps", "India's Longest Rail Journey in Sleeper Class", "First Class on China's 350 km/h Bullet Train", "London to Istanbul Without Flying", "I Spent 3 Days on a Soviet-Era Overnight Service"]
+  },
+  {
+    "name": "cruises",
+    "aliases": ["cruise vlogs", "cruise ships", "cruising", "cruise travel", "cruise ship vlogs"],
+    "terms": ["Royal Caribbean", "Icon of the Seas", "Carnival", "balcony cabin", "shore excursion", "embarkation day", "drink package", "port of call", "sea day", "Norwegian Cruise Line", "muster drill", "inside cabin"],
+    "examples": ["7 Nights on Icon of the Seas: Honest Verdict", "Inside Cabin vs Balcony: Is the Upgrade Worth It?", "Embarkation Day Mistakes That Ruin Your First Sailing", "I Took the Cheapest Carnival Sailing I Could Find", "Is the Drink Package Worth It? I Did the Math", "Alaska by Ship: Glacier Bay and Every Port Ranked", "What a Sea Day Actually Looks Like", "15 Things First-Time Cruisers Always Get Wrong"]
+  },
+  {
+    "name": "hotel reviews",
+    "aliases": ["hotel tours", "hotel review", "hotel room tours", "resort reviews", "hotel stays"],
+    "terms": ["hotel room tour", "suite upgrade", "breakfast buffet", "Marriott Bonvoy", "all-inclusive resort", "boutique hotel", "club lounge", "check-in experience", "Hyatt", "Ritz-Carlton", "minibar", "resort fee"],
+    "examples": ["I Stayed at the Worst Rated Hotel in Las Vegas", "Full Room Tour: Park Hyatt Corner Suite", "$50 vs $500 vs $5,000 Hotel Rooms in New York", "All-Inclusive in Cancun: What You Actually Get", "Is the Club Lounge Upgrade Worth Paying For?", "Staying at the Tallest Hotel in the World", "Budget Chain Showdown: Which One Is Cleanest?", "This Tiny Boutique Stay in Kyoto Beat Every Five Star"]
+  },
+  {
+    "name": "theme parks",
+    "aliases": ["amusement parks", "theme park vlogs", "amusement park vlogs", "theme park videos"],
+    "terms": ["roller coaster POV", "Universal Orlando", "Epic Universe", "Cedar Point", "Six Flags", "Kings Island", "coaster credits", "dark ride", "Express Pass", "Europa-Park", "B&M hyper coaster", "Intamin giga coaster"],
+    "examples": ["Front Row POV on the World's Tallest Coaster", "Epic Universe Opening Day: Every Land Ranked", "Ranking Every Coaster at Cedar Point", "Is Express Pass Worth It at Universal? Wait Times Tested", "Six Flags Just Announced Its Biggest New Ride in Years", "I Rode 30 Coasters in One Day", "Europa-Park vs Efteling: Europe's Best?", "Why This New Dark Ride Keeps Breaking Down"]
+  },
+  {
+    "name": "Disney parks",
+    "aliases": ["Disney theme parks", "Disney World", "Disneyland", "Disney parks vlogs", "WDW"],
+    "terms": ["Magic Kingdom", "EPCOT", "Lightning Lane", "Hollywood Studios", "rope drop", "Galaxy's Edge", "Disney resort hotel", "Imagineering", "Tokyo DisneySea", "Disney Springs", "park hopper", "Dole Whip"],
+    "examples": ["Rope Drop to Fireworks: A Full Day at Magic Kingdom", "Is Lightning Lane Worth It? We Tested All Three Tiers", "Everything New at EPCOT This Year", "Tokyo DisneySea Might Be the Greatest Park Ever Built", "What a Family of Four Really Spends in Orlando", "Ranking Every Deluxe Resort on the Monorail Loop", "25 Snacks You Have to Try at Disneyland", "Why Imagineering Scrapped This Ride"]
+  },
+  {
+    "name": "hiking",
+    "aliases": ["hikes", "hiking vlogs", "hiking trails", "hill walking", "trekking"],
+    "terms": ["trailhead", "elevation gain", "day hike", "summit views", "AllTrails", "switchbacks", "trail runners vs boots", "trekking poles", "alpine lake", "ridge walk", "10 essentials", "scrambling"],
+    "examples": ["The Most Beautiful Day Hike in the Canadian Rockies", "Angels Landing: Is It Really That Scary?", "What's in My Daypack for a 15 Mile Day", "Trail Runners or Boots? 2,000 Miles of Testing", "Climbing Scotland's Scariest Ridge in Bad Weather", "10 Mistakes New Hikers Make on Their First Summit", "Half Dome Cables Start to Finish", "A Silent Walk to a Hidden Alpine Lake"]
+  },
+  {
+    "name": "backpacking",
+    "aliases": ["wilderness backpacking", "backcountry backpacking", "backpacking trips", "overnight hiking", "multi-day hiking"],
+    "terms": ["backcountry campsite", "bear canister", "wilderness permit", "ultralight backpacking", "backpacking gear list", "trekking pole tent", "Wind River Range", "freeze-dried meals", "pack shakedown", "bear hang", "backpacking quilt", "High Sierra loop"],
+    "examples": ["3 Days Alone in the Wind River Range", "My Full Gear List for a Weekend in the Backcountry", "First Overnight Trip: 9 Mistakes I Made So You Don't Have To", "Is a $600 Ultralight Tent Worth It? 40 Nights Later", "Bear Canister vs Bear Hang: What Rangers Actually Recommend", "Rained On for 4 Days Straight in the Olympic Wilderness", "What I Eat on a 5 Day Trip (3,000 calories a day, 1.5 lb)", "Backpacking Glacier's Northern Loop in Late September"]
+  },
+  {
+    "name": "thru-hiking",
+    "aliases": ["thru hiking", "through hiking", "long distance hiking", "thruhiking", "thru-hike vlogs"],
+    "terms": ["Appalachian Trail", "Pacific Crest Trail", "Continental Divide Trail", "thru-hiker gear list", "base weight", "resupply", "trail magic", "zero day", "trail name", "hiker hunger", "NOBO", "Triple Crown"],
+    "examples": ["PCT Day 1: Leaving the Mexican Border", "My 9 lb Base Weight Gear List for the Appalachian Trail", "Why I Quit the CDT After 1,200 Miles", "What 2,650 Miles Did to My Body", "Resupply Strategy for the Sierra Section", "Trail Magic Saved Our Day in Virginia", "How Much a Five Month Walk Across America Costs", "Katahdin Summit: The Last Day of a 2,198 Mile Walk"]
+  },
+  {
+    "name": "mountaineering",
+    "aliases": ["alpinism", "mountain climbing", "alpine climbing", "high altitude climbing"],
+    "terms": ["Mount Everest", "K2", "summit push", "crampons", "ice axe", "acclimatization", "Sherpa guides", "death zone", "crevasse rescue", "8000 meter peaks", "Mont Blanc", "fixed ropes"],
+    "examples": ["Everest Summit Day: The Full Push from Camp 4", "What Happens to Your Body in the Death Zone", "Climbing Mont Blanc Without a Guide", "The Traffic Jam at the Hillary Step Explained", "First 6,000 Meter Peak: Everything That Went Wrong", "Crevasse Rescue Practice on Mount Rainier", "K2 in Winter: Why It Took So Long", "Glacier Travel Gear List for the Cascades"]
+  },
+  {
+    "name": "camping",
+    "aliases": ["camping vlogs", "tent camping", "camping trips", "camping videos", "overnight camping"],
+    "terms": ["hot tent", "campfire cooking", "solo overnight camp", "rain camping", "winter camping", "tent setup", "car camping setup", "family campsite", "hammock camping", "truck camping", "camp kitchen", "storm in a tent"],
+    "examples": ["Solo Overnight in a Hot Tent During a Blizzard", "Heavy Rain All Night in a One-Person Shelter", "Car Camp Setup Tour: Everything in a Small SUV", "Campfire Steak and Potatoes by the River", "First Time Sleeping in a Hammock at -5C", "20 Things I Bring on Every Family Weekend in the Woods", "Caught in a Thunderstorm in a $40 Tent", "Cozy Truck Bed Night with a Wood Stove"]
+  },
+  {
+    "name": "camping gear",
+    "aliases": ["outdoor gear", "outdoor gear reviews", "camping gear reviews", "hiking gear", "camping equipment"],
+    "terms": ["tent review", "sleeping pad R-value", "Big Agnes", "MSR", "Jetboil stove", "budget Amazon camping gear", "down sleeping bag", "REI haul", "Osprey pack", "camp stove comparison", "Nemo", "Garmin inReach"],
+    "examples": ["I Tested 9 Budget Tents in a Rainstorm: Only 2 Stayed Dry", "Best Sleeping Pads This Year: R-Value vs Weight vs Price", "Amazon's Cheapest Camp Stove vs a Jetboil", "12 Pieces of Outdoor Kit I Regret Buying", "REI Anniversary Sale: What's Actually a Good Deal", "Osprey vs Gregory: 65 Liter Packs Compared", "This $40 Down Quilt Shouldn't Be This Good", "New Camping Gear This Season That's Actually Worth Buying"]
+  },
+  {
+    "name": "stealth camping",
+    "aliases": ["urban camping", "stealth camp", "urban stealth camping", "hidden camping"],
+    "terms": ["roundabout camping", "camping in plain sight", "stealth car camping", "hidden shelter", "urban overnight", "no trace by morning", "camo tarp", "rooftop overnight", "camping behind a store", "almost caught by security", "minivan stealth setup", "stealth bivvy"],
+    "examples": ["I Slept on a Roundabout in the Middle of Rush Hour", "Hidden Overnight Behind a Shopping Center", "Sleeping in My Car in a Hospital Parking Garage", "Security Almost Found My Bivvy at 3am", "24 Hours Living Inside a Hedge", "Overnight on a Billboard Platform Above the Highway", "Minivan Setup Nobody Notices in the City", "Is This the Dumbest Place I've Ever Slept?"]
+  },
+  {
+    "name": "bushcraft",
+    "aliases": ["bushcrafting", "woodcraft", "bushcraft skills", "bushcraft camping"],
+    "terms": ["ferro rod", "feather sticks", "tarp shelter", "debris hut", "batoning", "Mora knife", "bow drill", "spoon carving", "cordage making", "natural shelter build", "axe work", "Swedish torch"],
+    "examples": ["Building a Log Cabin Shelter with Hand Tools Only", "Friction Fire with a Bow Drill in Wet Conditions", "5 Knots Every Woodsman Should Know", "Three Days in the Forest with a Knife, a Tarp and a Pot", "Carving a Spoon by the Fire", "My Mora Has Outlasted Every Expensive Blade I Own", "Debris Hut Overnight With No Sleeping Bag", "Making Cordage from Nettles"]
+  },
+  {
+    "name": "survival skills",
+    "aliases": ["wilderness survival", "survival", "outdoor survival", "survival videos", "survival techniques"],
+    "terms": ["7 day survival challenge", "primitive technology", "emergency shelter", "water purification", "foraging wild edibles", "snare traps", "bug out bag", "Alone show", "signal fire", "no food no water", "island survival", "primitive tools"],
+    "examples": ["7 Days Stranded on a Desert Island with Nothing", "How to Find Drinkable Water Anywhere", "I Tried to Live Off Foraged Food for a Week", "Former Alone Contestant Rates Movie Wilderness Scenes", "Lost in the Woods? Do These Five Things First", "30 Days in the Jungle with Only a Machete", "What to Actually Pack in a 72 Hour Emergency Bag", "Building a Mud Hut from Scratch with Stone Tools"]
+  },
+  {
+    "name": "survival stories",
+    "aliases": ["true survival stories", "outdoor disaster stories", "wilderness horror stories", "hiking gone wrong stories", "lost in the wilderness stories"],
+    "terms": ["Nutty Putty Cave", "Missing 411", "Dyatlov Pass", "1996 Everest disaster", "lost hiker found", "cave diving gone wrong", "search and rescue mission", "stranded at sea", "national park disappearance", "last known photo", "hiker's final messages", "mountaineering tragedy"],
+    "examples": ["The Hiker Who Vanished 200 Feet from the Trail", "Trapped Upside Down: The Nutty Putty Cave Tragedy", "76 Days Adrift in a Life Raft", "What Really Happened on Everest in 1996", "The Cave Dive Where Everything Went Wrong", "5 National Park Disappearances That Still Have No Answer", "Her Last Texts from Death Valley", "They Took a Wrong Turn in the Outback. Only One Came Back"]
+  },
+  {
+    "name": "off grid living",
+    "aliases": ["off-grid living", "off the grid", "living off grid", "off grid life", "off-grid lifestyle"],
+    "terms": ["off grid cabin", "remote homestead", "log cabin build", "rainwater collection", "wood stove heating", "Alaska cabin", "solar battery bank", "root cellar", "alone in the woods", "outhouse", "winter firewood", "raw land build"],
+    "examples": ["One Year Alone in a Cabin in the Alaskan Wilderness", "Building a Log Home by Hand: Start to Finish", "Our Solar and Rainwater System After 4 Winters", "A Quiet Winter Day at a Remote Cabin", "We Bought 40 Acres of Raw Land with No Road Access", "Stocking 8 Cords of Firewood Before the Snow", "What It Costs to Live with No Utility Bills", "Why I Left the City to Live Alone in the Forest"]
+  },
+  {
+    "name": "fishing",
+    "aliases": ["fishing videos", "fishing vlogs", "angling", "sport fishing"],
+    "terms": ["bass fishing", "largemouth", "topwater lures", "catch and cook", "pond fishing", "saltwater fishing", "ice fishing", "baitcaster", "kayak fishing", "personal best catch", "tackle haul", "catfish rig"],
+    "examples": ["Topwater Frogs for Giant Largemouth at Sunrise", "Catch and Cook: Snapper on the Beach", "I Fished a Hidden Farm Pond and Broke My Personal Best", "Spinning Reel vs Baitcaster: Which Should You Buy?", "Ice Hut Overnight for Walleye", "Offshore Tuna Trip Gone Wrong", "$20 Walmart Tackle Challenge", "Monster Catfish from the Bank at Night"]
+  },
+  {
+    "name": "fly fishing",
+    "aliases": ["fly-fishing", "flyfishing", "fly angling", "fly fishing videos"],
+    "terms": ["dry fly", "nymphing", "fly tying", "trout stream", "streamers", "tippet and leader", "euro nymphing", "brown trout", "fly casting", "hatch matching", "tenkara", "steelhead"],
+    "examples": ["Dry Flies on a Tiny Mountain Creek", "Euro Nymphing Basics: Rig, Drift and Hook Set", "Tying the Woolly Bugger Step by Step", "Chasing Big Browns on Streamers in Montana", "Why Your Cast Keeps Collapsing (and the fix)", "Backcountry Cutthroat in Wyoming's High Lakes", "Matching the Hatch on a Spring Creek", "Winter Steelhead on the Swing"]
+  },
+  {
+    "name": "hunting",
+    "aliases": ["hunting videos", "hunting vlogs", "hunting shows", "game hunting"],
+    "terms": ["whitetail deer hunt", "bowhunting", "elk bugle", "public land hunt", "tree stand", "whitetail rut", "duck hunting", "field dressing", "turkey calling", "trail cameras", "backcountry elk", "shot placement"],
+    "examples": ["Public Land Whitetail from the Ground on Opening Day", "Bugling Bull at 20 Yards with a Bow", "The Rut Is On: Giant Buck at First Light", "How to Field Dress a Deer in 10 Minutes", "Spring Gobblers: Calling One in Across a Field", "Limits of Mallards in Flooded Timber", "10 Day Backcountry Elk Trip in Idaho", "What My Trail Cameras Caught This Summer"]
+  },
+  {
+    "name": "sailing",
+    "aliases": ["sailing vlogs", "sailboat life", "sailing channel", "sailing videos", "boat life"],
+    "terms": ["liveaboard sailboat", "catamaran", "bluewater cruising", "Atlantic crossing", "at anchor", "boat refit", "monohull", "sailing couple", "haul out", "passage making", "circumnavigation", "marina life"],
+    "examples": ["Crossing the Atlantic in a 38 Foot Monohull", "We Bought a Hurricane-Damaged Catamaran for $40k", "Dragging Anchor at 3am in a 45 Knot Squall", "What It Costs to Live on a Boat in the Caribbean", "Boat Refit Episode 12: Replacing the Rigging", "Catamaran or Monohull? After 20,000 Miles We Switched", "18 Days at Sea: Pacific Passage Diary", "Haul Out Day and the Problems We Found Below the Waterline"]
+  },
+  {
+    "name": "scuba diving",
+    "aliases": ["scuba", "scuba diving vlogs", "scuba dives", "dive vlogs", "underwater diving"],
+    "terms": ["PADI Open Water", "liveaboard dive trip", "wreck dive", "reef dive", "dive computer", "buoyancy control", "cave diving", "divemaster", "dive regulator", "nitrox", "manta night dive", "Great Barrier Reef"],
+    "examples": ["My First Open Water Certification Dive", "Inside a Sunken WWII Wreck in Truk Lagoon", "Swimming with Whale Sharks in the Maldives", "5 Buoyancy Mistakes New Divers Make", "A Week on a Liveaboard in Raja Ampat", "Cave Divers React to Near-Miss Footage", "Manta Night Dive in Kona", "Which Dive Computer Should You Buy First?"]
+  },
+  {
+    "name": "kayaking",
+    "aliases": ["kayak", "kayaking videos", "kayak trips", "paddling", "canoeing"],
+    "terms": ["whitewater kayaking", "sea kayaking", "canoe trip", "Boundary Waters", "portage", "paddle stroke", "packraft", "class V rapids", "kayak roll", "river expedition", "touring kayak", "paddle camping"],
+    "examples": ["Running a 60 Foot Waterfall in a Creek Boat", "7 Day Canoe Trip Through the Boundary Waters", "How to Roll: The Drill That Finally Worked", "Paddling Alone Around a Remote Scottish Island", "Class V Carnage: Worst Swims of the Season", "My First Packraft Descent of an Alaskan River", "Forward Stroke Technique Most Paddlers Get Wrong", "Overnight Paddle Camp on a Glassy Lake"]
+  },
+  {
+    "name": "bikepacking",
+    "aliases": ["bike touring", "bicycle touring", "cycle touring", "bike packing", "bikepacking trips"],
+    "terms": ["Tour Divide", "frame bag", "bikepacking gravel setup", "Great Divide route", "panniers", "bivvy by the bike", "Silk Road Mountain Race", "EuroVelo route", "sub-24 overnighter", "handlebar roll", "dynamo hub", "cycling across a continent"],
+    "examples": ["Cycling from London to Istanbul: Week One", "My Full Gravel Bike Setup for the Tour Divide", "I Rode 4,000 km Across Europe on a $300 Bike", "Frame Bags or Panniers? What 20,000 km Taught Me", "Solo Overnighter: 100 Miles, One Bivvy, Zero Plan", "Pedaling Across Kyrgyzstan's Loneliest Mountain Passes", "What I Pack for a Two-Week Ride (and what I ditched)", "Is EuroVelo 6 the Easiest Long Ride in Europe?"]
+  },
+  {
+    "name": "overlanding",
+    "aliases": ["overland travel", "overlanding vlogs", "4x4 touring", "vehicle expeditions", "overland"],
+    "terms": ["rooftop tent", "4x4 build", "Toyota Land Cruiser", "Tacoma build", "recovery gear", "Pan-American Highway", "expedition vehicle", "Mojave Road", "winch recovery", "dual battery", "trail rig walkaround", "Simpson Desert crossing"],
+    "examples": ["Driving the Pan-American Highway: Alaska to Argentina", "Full Walkaround of My Tacoma Trail Rig", "Stuck in the Mud 200 Miles from Help", "Rooftop Tent vs Ground Tent After 3 Years", "Crossing the Sahara in a 30 Year Old Land Cruiser", "The Mojave Road in Two Days", "Recovery Gear You Actually Need (and what to skip)", "Africa West Coast by 4x4: Border Chaos in Nigeria"]
+  },
+  {
+    "name": "national parks",
+    "aliases": ["US national parks", "national park trips", "national park travel", "national park guides"],
+    "terms": ["Yellowstone", "Yosemite", "Zion", "Grand Canyon", "Glacier National Park", "timed entry reservation", "park ranger", "Going-to-the-Sun Road", "Old Faithful", "Banff", "Grand Teton", "America the Beautiful pass"],
+    "examples": ["Yellowstone in 3 Days: The Only Itinerary You Need", "Ranking All 63 After Visiting Every One", "Zion Is Overcrowded. Go Here Instead", "Driving Going-to-the-Sun Road at Sunrise", "Grand Canyon Rim to Rim in One Day", "Timed Entry Reservations: What Changed This Year", "A Ranger Explains What Tourists Keep Doing Wrong", "The Least Visited Park in the Lower 48"]
+  },
+  {
+    "name": "urban exploration",
+    "aliases": ["urbex", "abandoned places", "abandoned exploration", "exploring abandoned buildings", "urban exploring"],
+    "terms": ["abandoned mansion", "abandoned mall", "abandoned hospital", "time capsule house", "everything left behind", "Chernobyl exclusion zone", "abandoned asylum", "ghost town", "decaying factory", "untouched for decades", "abandoned theme park", "derelict building"],
+    "examples": ["Abandoned Millionaire's Mansion with Everything Left Behind", "Inside a Dead Mall Frozen in 1998", "We Found a Time Capsule House Untouched for 40 Years", "Exploring a Derelict Asylum at Night", "Japan's Ghost Island: Hashima from the Inside", "Illegal Climb Through a Soviet Power Plant", "The Forgotten Water Park Rotting in the Desert", "Two Days Inside the Chernobyl Exclusion Zone"]
+  },
+  {
+    "name": "walking tours",
+    "aliases": ["city walks", "4K walking tours", "virtual walks", "walking videos", "city walking tour"],
+    "terms": ["4K walk", "binaural city sounds", "no talking", "rainy night walk", "virtual walk", "ambient street sounds", "Shinjuku at night", "Manhattan walk", "treadmill scenery", "evening stroll", "60fps HDR", "walking POV"],
+    "examples": ["Tokyo Shinjuku Night Walk in the Rain [4K HDR]", "New York City: Midtown to Central Park, Binaural Audio", "Paris Evening Stroll Along the Seine, No Talking", "Seoul Hongdae Street Ambience at Midnight", "Venice Early Morning Before the Crowds [60fps]", "3 Hour Virtual Treadmill Scenery: Swiss Villages", "Snowfall in Old Quebec, Ambient Street Sounds", "London Soho on a Saturday Night POV"]
+  },
+  {
+    "name": "tourist scams",
+    "aliases": ["travel scams", "scams abroad", "tourist scam videos", "scammers targeting tourists", "street scams"],
+    "terms": ["pickpockets", "taxi scam", "rigged meter", "bracelet scam", "fake police", "shell game", "overcharging tourists", "scam confrontation", "tourist trap restaurant", "scammer caught on camera", "tuk tuk gem scam", "currency exchange trick"],
+    "examples": ["Confronting Pickpockets on the Paris Metro", "This Taxi Driver Tried to Charge Me $200", "The Tea House Trick That Cost Me $300 in Shanghai", "12 Tricks Thieves Use in Barcelona", "Catching the Shell Game Crew on Camera in London", "Fake Police Stopped Me in Bangkok", "The Friendship Bracelet Hustle at Sacre-Coeur", "Rigged Meter Exposed: Driver Loses It"]
+  },
+  {
+    "name": "extreme travel",
+    "aliases": ["dangerous countries travel", "danger tourism", "visiting dangerous places", "dangerous travel vlogs", "travel to dangerous countries"],
+    "terms": ["most dangerous city", "North Korea tour", "Afghanistan under Taliban", "no-go zone", "least visited country", "war zone tourism", "unrecognized country", "Darien Gap", "visiting every country", "do not travel advisory", "favela tour", "Somaliland"],
+    "examples": ["3 Days Inside North Korea (what they let me film)", "Walking Through the Most Dangerous Neighborhood in Caracas", "I Went to Afghanistan as a Tourist", "The Country That Doesn't Officially Exist", "100 Hours in Mogadishu with Armed Guards", "Crossing the Darien Gap on Foot", "Why Nobody Visits Turkmenistan", "What Syria Looks Like Right Now"]
+  }
+]

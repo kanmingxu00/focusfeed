@@ -1,0 +1,77 @@
+KNOWN (verifier implementation, must equal final.mjs)
+   card              mAP  89.0  F1@3.5  79.9  own best tau 3.40 →  80.0  cvAll  78.4  persona  96.8 / shown   4.9 / hidden  19.5
+   card+channel      mAP  90.7  F1@3.5  84.0  own best tau 3.65 →  84.3  cvAll  83.1  persona  97.1 / shown   4.3 / hidden  10.7
+   watch             mAP  93.7  F1@3.5  86.0  own best tau 3.65 →  86.3  cvAll  85.0  persona  97.6 / shown   3.5 / hidden   8.0
+   watch+transcript  mAP  94.3  F1@3.5  88.7  own best tau 3.40 →  88.8  cvAll  88.2  persona  98.2 / shown   3.3 / hidden   8.4
+   mean of four tiers: F1@3.5  84.6  cvAll  83.7  persona  97.4
+
+UNKNOWN, integrator protocol (final.mjs switch)
+   card              mAP  85.7  F1@3.5  74.6 ( -5.3)  own best tau 3.10 →  76.1  cvAll  73.9  persona  96.2 / shown   5.6 / hidden  26.6
+   card+channel      mAP  86.9  F1@3.5  81.0 ( -3.0)  own best tau 3.55 →  81.1  cvAll  80.1  persona  96.9 / shown   4.8 / hidden  17.2
+   watch             mAP  91.1  F1@3.5  82.1 ( -3.9)  own best tau 3.50 →  82.1  cvAll  80.3  persona  97.1 / shown   3.9 / hidden  14.2
+   watch+transcript  mAP  90.9  F1@3.5  82.4 ( -6.3)  own best tau 3.45 →  83.2  cvAll  82.1  persona  97.5 / shown   4.1 / hidden  17.0
+   mean of four tiers: F1@3.5  80.0 ( -4.6)  cvAll  79.1  persona  96.9
+
+UNKNOWN, strict: removed 16 knowledge-base entries, 7 lexicon entries; phrasings that still get terms: 0
+   card              mAP  85.7  F1@3.5  74.6 ( -5.3)  own best tau 3.10 →  76.1  cvAll  73.9  persona  96.2 / shown   5.6 / hidden  26.6
+   card+channel      mAP  86.9  F1@3.5  81.0 ( -3.0)  own best tau 3.55 →  81.1  cvAll  80.1  persona  96.9 / shown   4.8 / hidden  17.2
+   watch             mAP  91.1  F1@3.5  82.1 ( -3.9)  own best tau 3.50 →  82.1  cvAll  80.3  persona  97.1 / shown   3.9 / hidden  14.2
+   watch+transcript  mAP  90.9  F1@3.5  82.4 ( -6.3)  own best tau 3.45 →  83.2  cvAll  82.1  persona  97.5 / shown   4.1 / hidden  17.0
+   mean of four tiers: F1@3.5  80.0 ( -4.6)  cvAll  79.1  persona  96.9
+   removed knowledge-base entries: basketball, Bitcoin, cooking, cryptocurrency, eating challenges, guitar lessons, investing, learn Chinese, learn Spanish, mukbang, NBA, personal finance, piano, programming, system design, tech news
+
+UNKNOWN, siblings 0.8: removed 25 knowledge-base entries, 7 lexicon entries; phrasings that still get terms: 0
+   card              mAP  85.6  F1@3.5  74.4 ( -5.5)  own best tau 3.15 →  76.2  cvAll  74.0  persona  96.2 / shown   5.5 / hidden  26.5
+   card+channel      mAP  86.8  F1@3.5  80.9 ( -3.1)  own best tau 3.55 →  81.1  cvAll  80.2  persona  96.9 / shown   4.7 / hidden  16.8
+   watch             mAP  91.1  F1@3.5  82.0 ( -4.0)  own best tau 3.45 →  82.3  cvAll  80.6  persona  97.1 / shown   4.0 / hidden  14.0
+   watch+transcript  mAP  90.8  F1@3.5  82.7 ( -6.0)  own best tau 3.45 →  83.8  cvAll  82.6  persona  97.6 / shown   4.1 / hidden  16.5
+   mean of four tiers: F1@3.5  80.0 ( -4.6)  cvAll  79.3  persona  96.9
+
+UNKNOWN, siblings 0.7: removed 77 knowledge-base entries, 10 lexicon entries; phrasings that still get terms: 0
+   card              mAP  85.0  F1@3.5  74.9 ( -4.9)  own best tau 3.40 →  75.3  cvAll  72.9  persona  96.1 / shown   5.6 / hidden  24.9
+   card+channel      mAP  85.9  F1@3.5  79.7 ( -4.3)  own best tau 3.50 →  79.7  cvAll  78.3  persona  96.6 / shown   4.8 / hidden  16.1
+   watch             mAP  90.8  F1@3.5  81.5 ( -4.5)  own best tau 3.65 →  81.7  cvAll  80.2  persona  96.8 / shown   4.3 / hidden  12.7
+   watch+transcript  mAP  90.7  F1@3.5  83.0 ( -5.7)  own best tau 3.45 →  83.3  cvAll  82.3  persona  97.4 / shown   4.2 / hidden  14.8
+   mean of four tiers: F1@3.5  79.8 ( -4.9)  cvAll  78.4  persona  96.7
+
+UNKNOWN, siblings 0.6: removed 167 knowledge-base entries, 13 lexicon entries; phrasings that still get terms: 0
+   card              mAP  85.2  F1@3.5  76.1 ( -3.8)  own best tau 3.50 →  76.1  cvAll  73.6  persona  96.0 / shown   5.3 / hidden  23.2
+   card+channel      mAP  86.2  F1@3.5  80.3 ( -3.7)  own best tau 3.55 →  80.6  cvAll  79.4  persona  96.4 / shown   4.8 / hidden  14.2
+   watch             mAP  90.9  F1@3.5  80.5 ( -5.5)  own best tau 3.75 →  82.5  cvAll  81.2  persona  96.5 / shown   4.5 / hidden  11.5
+   watch+transcript  mAP  91.3  F1@3.5  83.5 ( -5.2)  own best tau 3.60 →  84.0  cvAll  83.2  persona  97.3 / shown   3.8 / hidden  12.9
+   mean of four tiers: F1@3.5  80.1 ( -4.6)  cvAll  79.3  persona  96.6
+
+UNKNOWN, siblings 0.5: removed 382 knowledge-base entries, 18 lexicon entries; phrasings that still get terms: 0
+   card              mAP  84.4  F1@3.5  73.6 ( -6.3)  own best tau 3.60 →  74.5  cvAll  72.3  persona  95.5 / shown   5.8 / hidden  22.7
+   card+channel      mAP  86.2  F1@3.5  77.6 ( -6.4)  own best tau 3.70 →  79.3  cvAll  77.4  persona  95.8 / shown   5.3 / hidden  12.5
+   watch             mAP  90.1  F1@3.5  78.0 ( -8.0)  own best tau 4.00 →  81.2  cvAll  79.7  persona  95.9 / shown   4.9 / hidden  10.3
+   watch+transcript  mAP  90.7  F1@3.5  81.5 ( -7.2)  own best tau 3.65 →  82.5  cvAll  81.3  persona  96.8 / shown   4.1 / hidden  11.7
+   mean of four tiers: F1@3.5  77.7 ( -7.0)  cvAll  77.7  persona  96.0
+
+integrator protocol removes 16 knowledge-base entries (system design, programming, tech news, piano, guitar lessons, learn Chinese, learn Spanish, personal finance, investing, cryptocurrency, Bitcoin, cooking, mukbang, eating challenges, basketball, NBA).
+entries it leaves in place although a label is at cosine ≥ 0.7 of an evaluated phrasing: 61, e.g. programming drama (0.89), acoustic guitar (0.89), electric guitar (0.88), stock market (0.87), easy recipes (0.86), learn to code (0.84), public piano (0.83), food science (0.81), Blender (0.80), healthy recipes (0.80), tech leaks (0.79), streetball (0.79), bass guitar (0.78), college basketball (0.78), food history (0.78), classical music (0.77), classical guitar (0.77), guitar gear (0.77), clean code (0.77), competitive programming (0.77), forex trading (0.77), Arduino (0.77), architecture (0.76), budget cooking (0.76), language learning (0.76)
+
+=== crowd-only removals: topics keep their terms, only the crowd vectors lose entries (calibration dependence) ===
+crowd without entries at cosine ≥ 0.7 of an evaluated phrasing (77 removed)
+   card              mAP  88.0  F1@3.5  78.1 ( -1.8)  own best tau 3.75 →  79.5  cvAll  77.7  persona  96.3 / shown   5.1 / hidden  18.3
+   card+channel      mAP  90.0  F1@3.5  81.2 ( -2.8)  own best tau 3.75 →  84.5  cvAll  83.7  persona  96.5 / shown   4.5 / hidden   8.2
+   watch             mAP  93.4  F1@3.5  82.5 ( -3.5)  own best tau 3.80 →  86.4  cvAll  85.4  persona  96.8 / shown   4.0 / hidden   7.2
+   watch+transcript  mAP  93.7  F1@3.5  86.8 ( -1.9)  own best tau 3.60 →  87.9  cvAll  87.1  persona  97.9 / shown   3.4 / hidden   6.7
+   mean of four tiers: F1@3.5  82.1 ( -2.5)  cvAll  83.5  persona  96.9
+crowd without entries at cosine ≥ 0.5 of an evaluated phrasing (382 removed)
+   card              mAP  87.6  F1@3.5  75.1 ( -4.7)  own best tau 3.95 →  78.9  cvAll  77.5  persona  95.4 / shown   5.4 / hidden  15.8
+   card+channel      mAP  89.8  F1@3.5  76.6 ( -7.4)  own best tau 3.95 →  82.7  cvAll  81.3  persona  95.4 / shown   5.2 / hidden   7.6
+   watch             mAP  92.9  F1@3.5  77.2 ( -8.8)  own best tau 4.10 →  86.3  cvAll  85.3  persona  95.5 / shown   5.1 / hidden   5.3
+   watch+transcript  mAP  93.7  F1@3.5  82.9 ( -5.8)  own best tau 4.10 →  86.2  cvAll  84.8  persona  96.9 / shown   3.7 / hidden   4.5
+   mean of four tiers: F1@3.5  78.0 ( -6.7)  cvAll  82.2  persona  95.8
+
+=== random thinning of the crowd (topics keep their terms) ===
+crowd keeps 75% (seed 1): F1@3.5 per tier  80.4  84.1  85.7  88.5  mean  84.7 ( +0.0)  own best tau 3.45 3.60 3.70 3.60  persona  97.4  shown   3.8
+crowd keeps 75% (seed 2): F1@3.5 per tier  79.4  83.5  84.9  88.7  mean  84.1 ( -0.5)  own best tau 3.60 3.75 3.75 3.65  persona  97.2  shown   4.1
+crowd keeps 75% (seed 3): F1@3.5 per tier  79.3  82.9  84.2  88.6  mean  83.8 ( -0.9)  own best tau 3.75 3.65 3.75 3.50  persona  97.3  shown   4.0
+crowd keeps 50% (seed 1): F1@3.5 per tier  79.1  81.2  82.4  85.8  mean  82.1 ( -2.5)  own best tau 3.90 3.90 3.95 3.70  persona  96.7  shown   4.2
+crowd keeps 50% (seed 2): F1@3.5 per tier  78.9  79.4  81.3  85.6  mean  81.3 ( -3.3)  own best tau 3.55 3.80 4.10 3.70  persona  96.4  shown   4.6
+crowd keeps 50% (seed 3): F1@3.5 per tier  78.3  80.0  81.7  85.8  mean  81.5 ( -3.2)  own best tau 3.80 3.80 3.95 3.70  persona  96.6  shown   4.3
+crowd keeps 25% (seed 1): F1@3.5 per tier  76.7  75.6  77.4  82.7  mean  78.1 ( -6.5)  own best tau 3.95 3.95 4.15 4.15  persona  95.5  shown   4.8
+crowd keeps 25% (seed 2): F1@3.5 per tier  75.3  75.0  76.0  82.5  mean  77.2 ( -7.4)  own best tau 4.05 4.05 4.20 4.20  persona  95.5  shown   4.9
+crowd keeps 25% (seed 3): F1@3.5 per tier  77.3  76.5  79.0  83.9  mean  79.2 ( -5.5)  own best tau 3.90 3.90 4.05 3.80  persona  95.9  shown   4.5

@@ -1,0 +1,302 @@
+[
+  {
+    "name": "movie reviews",
+    "aliases": ["film reviews", "movie review", "film review", "film critic reviews", "movie critics"],
+    "terms": ["spoiler-free review", "Rotten Tomatoes score", "Letterboxd", "Metacritic score", "CinemaScore", "spoiler review", "Certified Fresh", "worth seeing in theaters", "worst-reviewed movie", "film festival review", "Roger Ebert", "movie critic"],
+    "examples": ["Dune: Part Three is a masterpiece (no spoilers)", "I watched the worst-rated film of the year so you don't have to", "Is the new Nolan epic worth seeing in IMAX?", "Every 2026 release ranked from worst to best", "This sequel has no reason to exist", "Out of the theater reaction: 4/10, deeply disappointed", "The best film nobody saw this year", "Wicked: For Good - spoiler-free thoughts, then spoiler talk"]
+  },
+  {
+    "name": "movie trailers",
+    "aliases": ["film trailers", "trailers", "official trailers", "teaser trailers", "new trailers"],
+    "terms": ["official trailer", "teaser trailer", "final trailer", "red band trailer", "international trailer", "Super Bowl spot", "TV spot", "trailer breakdown", "first look footage", "only in theaters", "official teaser", "trailer 2"],
+    "examples": ["AVENGERS: DOOMSDAY - Official Teaser (2026)", "The Batman Part II | Final Trailer | In Theaters October", "Every new trailer this week in 12 minutes", "Official Teaser | Coming Soon to IMAX", "Shot by shot: 27 details you missed in the new teaser", "First look footage from CinemaCon just leaked", "Red band trailer: the horror event of the summer", "New movies coming in 2027 - all the first looks"]
+  },
+  {
+    "name": "film analysis",
+    "aliases": ["movie analysis", "film video essays", "film essays", "film criticism", "cinema analysis", "movie video essays"],
+    "terms": ["mise-en-scene", "auteur theory", "visual storytelling", "shot-by-shot breakdown", "Stanley Kubrick", "Andrei Tarkovsky", "film studies", "themes and symbolism", "three-act structure", "character study", "scene analysis", "Every Frame a Painting"],
+    "examples": ["Why the ending of Parasite hits so hard", "How Kubrick uses one-point perspective", "The hidden meaning of There Will Be Blood", "What makes a great opening scene?", "Denis Villeneuve and the art of scale", "Why modern blockbusters look so flat", "The screenwriting trick behind every Coen brothers script", "No Country for Old Men: a study in silence"]
+  },
+  {
+    "name": "behind the scenes",
+    "aliases": ["making of", "movie making of", "how movies are made", "behind the scenes footage", "making-of featurette"],
+    "terms": ["practical effects", "VFX breakdown", "stunt coordinator", "on-set footage", "gag reel", "production design", "motion capture", "making-of featurette", "director's commentary", "prosthetic makeup", "bloopers and outtakes", "VFX artists react"],
+    "examples": ["How they filmed the plane stunt in Mission: Impossible", "VFX artists break down the worst CGI of the decade", "The making of Mad Max: Fury Road", "Gag reel: the cast cannot stop laughing", "How the Dune sandworms were actually built", "Stunt performers explain the hallway fight", "Inside the creature shop: 6 months of prosthetics", "On set with the director for the final day of shooting"]
+  },
+  {
+    "name": "box office",
+    "aliases": ["box office news", "box office analysis", "movie box office", "box office numbers", "weekend box office"],
+    "terms": ["opening weekend gross", "box office bomb", "worldwide gross", "production budget", "break-even point", "second weekend drop", "domestic total", "box office flop", "billion dollar club", "theatrical window", "studio losses", "movie ticket sales"],
+    "examples": ["Why this $300M blockbuster is losing the studio a fortune", "Weekend numbers: a 68% second-week drop", "The biggest flops of 2026 so far", "How much does a film need to make to break even?", "Nobody expected this indie horror to make $200 million", "Is the theatrical model dying? The numbers say otherwise", "Opening weekend predictions for Thanksgiving", "Disney just lost half a billion dollars on one release"]
+  },
+  {
+    "name": "movie news",
+    "aliases": ["film news", "Hollywood news", "movie news and rumors", "film industry news", "upcoming movie news"],
+    "terms": ["casting rumors", "casting announcement", "release date delayed", "reshoots", "plot leak", "sequel confirmed", "director exits", "test screening", "greenlit", "Comic-Con announcements", "studio merger", "reboot announced"],
+    "examples": ["HUGE casting leak for the next Bond just dropped", "Reshoots confirmed: what went wrong behind closed doors", "This sequel was just quietly cancelled", "Test screening reactions are in and they are brutal", "Director walks off troubled production", "Everything announced at Comic-Con in 9 minutes", "The studio is panicking: release date pushed again", "Who is playing the new Wolverine? Every rumor so far"]
+  },
+  {
+    "name": "Marvel",
+    "aliases": ["MCU", "Marvel Cinematic Universe", "Marvel movies", "Marvel Studios", "Marvel Comics"],
+    "terms": ["Avengers", "Spider-Man", "Kevin Feige", "Doctor Doom", "X-Men", "Multiverse Saga", "Iron Man", "MCU Phase 6", "Deadpool and Wolverine", "Thanos", "Secret Wars", "Fantastic Four"],
+    "examples": ["Avengers: Doomsday trailer breakdown and easter eggs", "Every MCU film ranked after Phase 5", "How Feige plans to fix the Multiverse Saga", "Why Iron Man still matters 18 years later", "Secret Wars cast leak: every returning X-Men actor", "Spider-Man: Brand New Day ending explained", "What went wrong after Endgame?", "Doctor Doom's comic history in 15 minutes"]
+  },
+  {
+    "name": "DC",
+    "aliases": ["DC Comics", "DCU", "DC movies", "DC Studios", "DC Universe", "DCEU"],
+    "terms": ["Batman", "Superman", "James Gunn", "Justice League", "The Joker", "Snyder Cut", "Wonder Woman", "Matt Reeves", "Gotham City", "Peacemaker", "The Flash", "Lex Luthor"],
+    "examples": ["James Gunn reveals the full Chapter One slate", "The Batman Part II: every villain theory", "Why the Snyder Cut movement still won't die", "Superman ending explained and what comes next", "Every live-action Joker ranked", "The Dark Knight is still unmatched: here's why", "Peacemaker season finale breakdown", "How Gotham looks in every Batman era"]
+  },
+  {
+    "name": "Star Wars",
+    "aliases": ["starwars", "Star Wars movies", "Star Wars universe", "Star Wars saga"],
+    "terms": ["Jedi", "Sith", "Darth Vader", "The Mandalorian", "lightsaber", "Clone Wars", "Skywalker", "Andor", "Lucasfilm", "the Force", "Order 66", "Ahsoka"],
+    "examples": ["Why Andor is the best thing Lucasfilm ever made", "Every lightsaber duel ranked", "What happened to the Jedi who survived Order 66?", "The complete history of the Sith", "Darth Vader's suit explained in detail", "The Mandalorian and Grogu: full breakdown", "How the sequel trilogy lost its way", "Clone Wars arcs you should never skip"]
+  },
+  {
+    "name": "Harry Potter",
+    "aliases": ["Wizarding World", "Harry Potter movies", "Harry Potter books", "Harry Potter series", "Potterhead"],
+    "terms": ["Hogwarts", "Voldemort", "Dumbledore", "Hermione Granger", "Severus Snape", "Quidditch", "Horcrux", "Gryffindor and Slytherin", "Fantastic Beasts", "Harry Potter HBO series", "Marauders", "Deathly Hallows"],
+    "examples": ["Why Snape's story hits differently as an adult", "Everything the films left out of Goblet of Fire", "Every Horcrux explained", "Which Hogwarts house is actually the best?", "The HBO series cast: first look at the new trio", "Dumbledore's plan makes no sense (or does it?)", "The Marauders era: the full timeline", "Ranking all 8 films from worst to best"]
+  },
+  {
+    "name": "Lord of the Rings",
+    "aliases": ["LOTR", "The Lord of the Rings", "Tolkien", "Middle-earth", "LOTR movies"],
+    "terms": ["Gandalf", "Sauron", "Frodo and Sam", "Silmarillion", "Rings of Power", "Peter Jackson", "Mordor", "Aragorn", "Gollum", "The Hobbit", "Fellowship of the Ring", "Tom Bombadil"],
+    "examples": ["Who was Tom Bombadil really?", "The complete history of the Second Age", "Why Peter Jackson's trilogy can never be remade", "What happened to the Blue Wizards?", "Rings of Power season 3: what the show got wrong", "The Silmarillion explained in 20 minutes", "How powerful is Sauron without the Ring?", "Extended edition scenes that should have stayed in"]
+  },
+  {
+    "name": "Disney",
+    "aliases": ["Disney movies", "Walt Disney", "Disney animation", "Disney films"],
+    "terms": ["Disney princesses", "live-action remake", "Frozen", "The Lion King", "Disney Renaissance", "Walt Disney Animation", "Moana", "Disney villains", "Zootopia", "Encanto", "Mickey Mouse", "Lilo and Stitch"],
+    "examples": ["Every live-action remake ranked from worst to least bad", "The Renaissance era: how The Little Mermaid saved the studio", "Why Frozen 3 has so much riding on it", "Dark origins of your favorite princess stories", "The villain songs, ranked", "What happened to hand-drawn animation at the Mouse House?", "Moana vs Encanto: which soundtrack is better?", "Zootopia 2's hidden jokes for adults"]
+  },
+  {
+    "name": "Pixar",
+    "aliases": ["Pixar movies", "Pixar films", "Pixar Animation Studios", "Disney Pixar"],
+    "terms": ["Toy Story", "Inside Out", "Finding Nemo", "Pete Docter", "The Incredibles", "Monsters Inc", "Pixar theory", "Luxo lamp", "A113 easter egg", "Ratatouille", "WALL-E", "Pixar shorts"],
+    "examples": ["Every A113 easter egg in 30 years of films", "Why Ratatouille is a perfect screenplay", "Toy Story 5: can Woody and Buzz still work?", "The first ten minutes of Up, shot by shot", "How Inside Out 2 animated anxiety", "WALL-E and the power of silent storytelling", "Coco's Remember Me scene still wrecks me", "The unified theory connecting every film, explained"]
+  },
+  {
+    "name": "horror movies",
+    "aliases": ["horror films", "scary movies", "horror", "horror cinema", "horror film"],
+    "terms": ["slasher films", "found footage horror", "A24 horror", "Blumhouse", "final girl", "The Conjuring", "body horror", "Halloween franchise", "supernatural horror", "Jordan Peele", "elevated horror", "Stephen King adaptation"],
+    "examples": ["The scariest film I have ever seen", "Hereditary: the ending finally explained", "Every Halloween timeline, untangled", "10 found footage gems you have never heard of", "Why jump scares stopped working", "Michael Myers vs Jason Voorhees: who has the higher kill count?", "The body horror renaissance", "Ranking every Conjuring universe entry"]
+  },
+  {
+    "name": "sci-fi movies",
+    "aliases": ["science fiction movies", "sci-fi films", "scifi movies", "sci fi", "science fiction films"],
+    "terms": ["Blade Runner", "Dune", "Interstellar", "The Matrix", "Alien franchise", "dystopian future", "time travel paradox", "Ex Machina", "2001: A Space Odyssey", "first contact", "hard sci-fi", "Arrival"],
+    "examples": ["Blade Runner 2049 is better than the original", "The time travel in Tenet, finally made simple", "Why Arrival's twist works so well", "10 underrated hard sci-fi films from the 2010s", "The xenomorph life cycle explained", "How Interstellar got the black hole right", "The Matrix sequels deserve a second chance", "What 2001 was really about"]
+  },
+  {
+    "name": "superhero movies",
+    "aliases": ["superhero films", "comic book movies", "comic book films", "superhero genre", "CBM"],
+    "terms": ["superhero fatigue", "comic book adaptation", "Marvel vs DC", "The Boys", "Invincible series", "superhero origin story", "comic-accurate suit", "supervillain", "Raimi Spider-Man trilogy", "The Dark Knight trilogy", "Homelander", "Kick-Ass"],
+    "examples": ["Is superhero fatigue real, or are the films just worse?", "Every comic book film of the 2000s, ranked", "Why The Boys works when other capes don't", "The best suit-up scenes of all time", "Marvel vs DC: who is actually winning 2026?", "Raimi's Spider-Man 2 is still the genre's high point", "10 origin stories that got it completely wrong", "Why every third act ends with a sky beam"]
+  },
+  {
+    "name": "action movies",
+    "aliases": ["action films", "action movie", "action flicks", "action cinema"],
+    "terms": ["John Wick", "fight choreography", "Mission: Impossible", "Die Hard", "car chase scene", "Jackie Chan", "Fast and Furious", "James Bond", "martial arts film", "gun-fu", "one-take fight scene", "80s action heroes"],
+    "examples": ["Why the fights in John Wick feel so different", "The 10 greatest car chases ever filmed", "How Jackie Chan builds a gag into every punch", "Is Die Hard the perfect script?", "Every Bond actor ranked from worst to best", "The Raid: still the most brutal 100 minutes on screen", "What happened to the 80s one-man-army hero?", "Tom Cruise really did hang off that plane"]
+  },
+  {
+    "name": "classic movies",
+    "aliases": ["classic films", "old movies", "classic cinema", "Old Hollywood", "Golden Age of Hollywood"],
+    "terms": ["Casablanca", "Alfred Hitchcock", "film noir", "Citizen Kane", "Turner Classic Movies", "Technicolor", "Humphrey Bogart", "silent film era", "Criterion Collection", "Audrey Hepburn", "Billy Wilder", "black-and-white film"],
+    "examples": ["Why Casablanca still works 80 years later", "A beginner's guide to film noir", "Hitchcock's Rear Window: suspense in a single room", "10 black-and-white films that feel shockingly modern", "The studio system and how it collapsed", "Buster Keaton did his own stunts and nearly died doing them", "What I grabbed in the Criterion sale: 12 blind buys", "Citizen Kane: is it really the greatest ever made?"]
+  },
+  {
+    "name": "short films",
+    "aliases": ["short film", "short movies", "indie short films", "award-winning short films"],
+    "terms": ["sci-fi short film", "DUST", "Omeleto", "animated short film", "student thesis film", "Sundance short", "Vimeo Staff Pick", "proof of concept short", "horror short film", "CGI animated short", "live-action short", "48 hour film project"],
+    "examples": ["The Last Signal | Sci-Fi Short Film", "A lonely lighthouse keeper finds a robot | CGI Animated Short", "Award-winning horror short: Don't Look Under the Bed", "I made a film in 48 hours with no budget", "Student thesis film: The Paper Boat (2026)", "This 6-minute drama says more than most features", "Proof of concept for a feature we want to make", "Sundance jury prize winner - watch the full short"]
+  },
+  {
+    "name": "movie clips",
+    "aliases": ["movie scenes", "film clips", "movie scene clips", "iconic movie scenes"],
+    "terms": ["Movieclips", "full scene HD", "4K movie clip", "iconic scene", "final battle scene", "opening scene", "deleted scene", "best scenes compilation", "courtroom scene", "interrogation scene", "ending scene", "fight scene clip"],
+    "examples": ["The Dark Knight (2008) - The Interrogation Scene (5/10) | HD", "You can't handle the truth! | A Few Good Men courtroom scene", "Top Gun: Maverick - Final Dogfight (4K)", "John Wick - Red Circle club shootout | Full Scene", "Best of Tony Stark: every one-liner", "Gladiator opening battle in 4K HDR", "Deleted scene: the original ending you never saw", "Whiplash - Final drum solo (ending scene)"]
+  },
+  {
+    "name": "TV shows",
+    "aliases": ["TV series", "television shows", "television series", "TV show discussion", "streaming series"],
+    "terms": ["season finale", "episode breakdown", "Breaking Bad", "The Sopranos", "HBO drama", "showrunner", "series finale", "renewed or cancelled", "Succession", "Severance", "pilot episode", "The White Lotus"],
+    "examples": ["Severance season 3 episode 5 breakdown", "Why The Sopranos finale is perfect", "The best pilot episodes ever written", "Every Breaking Bad season ranked", "This cancelled series deserved three more seasons", "Succession: how the writers built Kendall's downfall", "The Last of Us finale: every change from the game", "What made The Wire different from every other cop drama"]
+  },
+  {
+    "name": "Game of Thrones",
+    "aliases": ["GoT", "A Song of Ice and Fire", "ASOIAF", "Game of Thrones series", "GOT show"],
+    "terms": ["House Targaryen", "Westeros", "George R.R. Martin", "Jon Snow", "Daenerys", "Winds of Winter", "Iron Throne", "House Stark", "House of the Dragon", "Night King", "Tyrion Lannister", "Dunk and Egg"],
+    "examples": ["House of the Dragon season 3: every dragon ranked by size", "How season 8 should have ended", "The full Targaryen family tree explained", "Will Winds of Winter ever come out?", "Who really was Azor Ahai?", "The Dance of the Dragons: complete history", "Tyrion's best scenes and why they work", "A Knight of the Seven Kingdoms episode 1 breakdown"]
+  },
+  {
+    "name": "Star Trek",
+    "aliases": ["Trek", "Star Trek series", "Star Trek movies", "startrek", "Trekkie"],
+    "terms": ["Starfleet", "USS Enterprise", "Captain Picard", "Spock", "Klingons", "Deep Space Nine", "The Next Generation", "Strange New Worlds", "the Borg", "warp drive", "Vulcan", "Gene Roddenberry"],
+    "examples": ["Why Deep Space Nine was ahead of its time", "Every Enterprise from NCC-1701 to the J", "The Borg: complete history", "Strange New Worlds season 4 review", "Picard's best speeches, ranked", "How does warp drive actually work in canon?", "The Dominion War in chronological order", "Kirk vs Picard: who was the better captain?"]
+  },
+  {
+    "name": "Doctor Who",
+    "aliases": ["Dr Who", "Dr. Who", "Doctor Who series", "Whovian"],
+    "terms": ["TARDIS", "Daleks", "regeneration episode", "Time Lord", "David Tennant", "Cybermen", "Russell T Davies", "Gallifrey", "sonic screwdriver", "the Master", "Weeping Angels", "Ncuti Gatwa"],
+    "examples": ["Every regeneration ranked from worst to best", "Why Blink is the perfect standalone episode", "The Time War explained", "Tennant vs Smith: who was the definitive incarnation?", "What went wrong with the Disney era?", "The complete history of the Daleks", "Classic serials every new fan should start with", "The Master's timeline finally makes sense"]
+  },
+  {
+    "name": "sitcoms",
+    "aliases": ["sitcom", "sitcom clips", "situation comedy", "TV comedies", "comedy series"],
+    "terms": ["The Office", "Friends", "Seinfeld", "Parks and Recreation", "Brooklyn Nine-Nine", "Michael Scott", "laugh track", "Schitt's Creek", "Modern Family", "The Big Bang Theory", "It's Always Sunny", "Abbott Elementary"],
+    "examples": ["Michael Scott's most painful moments", "Best cold opens of Brooklyn Nine-Nine", "Jim's pranks on Dwight: the complete collection", "Why Seinfeld still feels modern", "Ross and Rachel were never on a break: the evidence", "Ron Swanson being Ron Swanson for 15 minutes", "The Gang at their absolute worst", "Chandler's funniest lines from every season"]
+  },
+  {
+    "name": "late night shows",
+    "aliases": ["late night TV", "late night clips", "late night talk shows", "late-night comedy", "late night television"],
+    "terms": ["Jimmy Fallon", "Stephen Colbert", "Jimmy Kimmel", "Conan O'Brien", "late night monologue", "Saturday Night Live", "The Tonight Show", "Seth Meyers", "Graham Norton", "John Oliver", "The Daily Show", "Jon Stewart"],
+    "examples": ["Conan's most chaotic remote segments", "Kimmel's monologue on last night's debate", "Celebrities read mean tweets: 2026 edition", "SNL cold open: the holiday dinner", "Fallon and his guest lose it during a game of Box of Lies", "Graham Norton's red chair stories that went too far", "A Closer Look: the week in review", "Colbert's final Late Show sign-off, in full"]
+  },
+  {
+    "name": "reality TV",
+    "aliases": ["reality shows", "reality television", "reality series", "unscripted TV"],
+    "terms": ["Love Island", "The Bachelor", "Real Housewives", "Survivor", "Big Brother", "reunion episode", "Love Is Blind", "rose ceremony", "90 Day Fiance", "The Kardashians", "The Traitors", "Below Deck"],
+    "examples": ["Love Island recap: the most brutal recoupling yet", "The Bachelor finale was a total disaster", "Real Housewives reunion: every fight, ranked", "Survivor's greatest blindsides of all time", "Love Is Blind couples: where are they now?", "90 Day couple has a meltdown at the airport", "Big Brother eviction night reaction", "The Traitors roundtable that broke the whole castle"]
+  },
+  {
+    "name": "K-dramas",
+    "aliases": ["kdrama", "Korean dramas", "k-drama", "Korean TV series", "kdramas"],
+    "terms": ["Crash Landing on You", "Squid Game", "tvN drama", "second lead syndrome", "chaebol heir", "Lee Min-ho", "Song Hye-kyo", "Baeksang Arts Awards", "webtoon adaptation", "Queen of Tears", "Descendants of the Sun", "Korean romance drama"],
+    "examples": ["10 romance series that will ruin your sleep schedule", "Second lead syndrome hit hard in this one", "Squid Game finale explained", "Best enemies-to-lovers stories on Netflix Korea", "Queen of Tears episode 16 reaction: I am not okay", "Underrated tvN gems from 2025", "The chaebol trope, ranked from best to worst", "Park Bo-gum's best roles so far"]
+  },
+  {
+    "name": "short dramas",
+    "aliases": ["vertical dramas", "micro dramas", "microdramas", "mini dramas", "drama shorts", "ReelShort dramas"],
+    "terms": ["ReelShort", "DramaBox", "billionaire CEO husband", "contract marriage", "secret heiress", "flash marriage", "alpha werewolf mate", "hidden identity reveal", "mafia boss romance", "Chinese short drama", "vertical series", "divorced billionaire heiress"],
+    "examples": ["She married a janitor - he was secretly the CEO [Full Episodes]", "The Divorced Billionaire Heiress | EP 1-60", "Fired on Monday, owns the company by Friday", "My Alpha rejected me, then begged for a second chance", "Flash marriage with a stranger who turned out to be a tycoon", "Poor waitress humiliated at gala, then her father arrives", "After the divorce, three powerful brothers came for her", "Contract wife of the cold mafia boss - full series"]
+  },
+  {
+    "name": "Bollywood",
+    "aliases": ["Hindi movies", "Bollywood films", "Bollywood movies", "Hindi cinema", "Hindi films"],
+    "terms": ["Shah Rukh Khan", "Salman Khan", "Yash Raj Films", "item song", "Karan Johar", "Deepika Padukone", "Ranbir Kapoor", "masala film", "Filmfare Awards", "Alia Bhatt", "Dharma Productions", "Aamir Khan"],
+    "examples": ["Shah Rukh Khan's comeback: how Pathaan changed everything", "Jawan full film review in Hindi", "The nepotism debate: star kids vs outsiders", "Top 10 highest grossing Hindi films of all time", "Ranbir Kapoor's Animal: toxic or brilliant?", "Salman Khan Eid release: public reaction outside the theatre", "The decline of the Karan Johar formula", "Best dance numbers of the 2000s, ranked"]
+  },
+  {
+    "name": "South Indian movies",
+    "aliases": ["South Indian cinema", "South Indian films", "South movies", "South dubbed movies"],
+    "terms": ["Tollywood", "Kollywood", "S.S. Rajamouli", "Allu Arjun", "Prabhas", "Thalapathy Vijay", "Rajinikanth", "Hindi dubbed full movie", "Pushpa", "RRR", "KGF", "Malayalam cinema"],
+    "examples": ["Pushpa 2 interval scene: the whole theatre goes wild", "Rajamouli explains how he shot the Naatu Naatu sequence", "New released Hindi dubbed action film 2026 | full HD", "Why Malayalam thrillers are the best in India right now", "Thalapathy's final film: first day first show public talk", "Prabhas vs Allu Arjun: who rules the pan-India box office?", "Top 10 Tamil films of the decade", "KGF Chapter 3: everything we know"]
+  },
+  {
+    "name": "anime",
+    "aliases": ["Japanese animation", "anime series", "anime shows", "animes"],
+    "terms": ["shonen", "Crunchyroll", "Attack on Titan", "Jujutsu Kaisen", "Demon Slayer", "isekai", "seasonal anime", "MAPPA", "sub vs dub", "sakuga", "Frieren", "My Hero Academia"],
+    "examples": ["Every Winter 2027 seasonal ranked after three episodes", "Why Attack on Titan's ending divided everyone", "The Gojo vs Sukuna fight, animated", "10 isekai that are actually good", "MAPPA is overworking its animators again", "Frieren is a once-in-a-decade series", "Sub or dub? Settling the debate", "Demon Slayer Infinity Castle: sakuga breakdown"]
+  },
+  {
+    "name": "manga",
+    "aliases": ["Japanese comics", "mangas", "manga series", "reading manga"],
+    "terms": ["Shonen Jump", "manga chapter review", "mangaka", "Berserk", "Chainsaw Man", "tankobon volumes", "manga collection", "scanlations", "Viz Media", "seinen manga", "Vagabond", "manga panels"],
+    "examples": ["Chainsaw Man chapter 210 review: Fujimoto has lost it", "My 2,000 volume collection tour", "Why Berserk is the greatest dark fantasy ever drawn", "Shonen Jump's next big hit is already here", "Vagabond: the art of Takehiko Inoue", "10 seinen series for readers who are tired of shonen", "This series got axed after 19 chapters", "Murata's best double-page spreads in One-Punch Man"]
+  },
+  {
+    "name": "One Piece",
+    "aliases": ["One Piece anime", "One Piece manga", "onepiece"],
+    "terms": ["Luffy", "Straw Hat Pirates", "Eiichiro Oda", "Devil Fruit", "Gear 5", "Roronoa Zoro", "Egghead arc", "Joy Boy", "Blackbeard", "Wano arc", "Grand Line", "Im-sama"],
+    "examples": ["Chapter 1170 breakdown: Oda finally reveals it", "Gear 5 Luffy vs Kaido full fight reaction", "Who is Joy Boy? Every clue so far", "Blackbeard's three Devil Fruits theory", "The Void Century explained", "Zoro's lineage and the Shimotsuki connection", "Every Straw Hat bounty after Egghead", "Is the live action season 2 better than the first?"]
+  },
+  {
+    "name": "Naruto",
+    "aliases": ["Naruto Shippuden", "Naruto anime", "Naruto manga", "Naruto series"],
+    "terms": ["Sasuke Uchiha", "Hidden Leaf Village", "Akatsuki", "Sharingan", "Kakashi", "Itachi", "Hokage", "Nine-Tails", "Rasengan", "Madara", "Boruto Two Blue Vortex", "jutsu"],
+    "examples": ["Itachi's true story still breaks me", "Every Hokage ranked by strength", "Pain's assault on the Leaf: why it is peak shonen", "Two Blue Vortex chapter 30 review", "Madara vs the Shinobi Alliance: full analysis", "All Sharingan abilities explained", "Was Sasuke right all along?", "The Akatsuki members, weakest to strongest"]
+  },
+  {
+    "name": "Dragon Ball",
+    "aliases": ["DBZ", "Dragon Ball Z", "Dragon Ball Super", "Dragonball", "DBS"],
+    "terms": ["Goku", "Vegeta", "Super Saiyan", "Akira Toriyama", "Frieza", "Kamehameha", "Ultra Instinct", "Dragon Ball Daima", "Gohan", "Piccolo", "Tournament of Power", "Broly"],
+    "examples": ["Goku goes Super Saiyan for the first time: still the best moment", "Power levels explained (and why they stopped mattering)", "Vegeta's character arc is the best in shonen", "Daima finale review: a fitting farewell to Toriyama", "Ultra Instinct vs Ultra Ego: which is stronger?", "Every Frieza transformation ranked", "Why Gohan was robbed after the Cell Saga", "Broly vs Jiren: who actually wins?"]
+  },
+  {
+    "name": "Studio Ghibli",
+    "aliases": ["Ghibli", "Ghibli movies", "Studio Ghibli films", "Miyazaki films"],
+    "terms": ["Hayao Miyazaki", "Spirited Away", "My Neighbor Totoro", "Princess Mononoke", "Howl's Moving Castle", "Joe Hisaishi", "Isao Takahata", "Boy and the Heron", "Kiki's Delivery Service", "Ponyo", "Nausicaa", "Grave of the Fireflies"],
+    "examples": ["Why Miyazaki's food looks so delicious", "Spirited Away: the meaning behind No-Face", "Every Miyazaki film ranked", "The Boy and the Heron explained", "How Joe Hisaishi writes a score", "Princess Mononoke has no villains, and that is the point", "The quiet moments: what Miyazaki calls 'ma'", "Takahata's Grave of the Fireflies destroyed me"]
+  },
+  {
+    "name": "anime edits",
+    "aliases": ["AMV", "AMVs", "anime AMVs", "anime music videos", "anime edit"],
+    "terms": ["AMV edit", "4K twixtor", "After Effects edit", "scenepack", "phonk edit", "manga animation edit", "CapCut edit", "velocity edit", "flow edit", "badass anime moments", "sad anime edit", "Alight Motion"],
+    "examples": ["Gojo Satoru [AMV/Edit] 4K - Memory Reboot", "Sukuna vs Mahoraga x phonk | quick!", "Levi Ackerman twixtor clips for editing (no CC)", "When the manga panel hits harder [MMV]", "This transition took me 14 hours (After Effects)", "Sad AMV - A Silent Voice - Let Me Down Slowly", "Zoro badass moments | velocity + shake", "Free 4K scenepack: Demon Slayer Infinity Castle"]
+  },
+  {
+    "name": "power scaling",
+    "aliases": ["powerscaling", "who would win", "versus debates", "VS battles", "character matchups"],
+    "terms": ["Goku vs Saitama", "Death Battle", "feats and scaling", "outerversal", "multiversal feats", "FTL speed feats", "power levels", "hax abilities", "anti-feats", "VS Battles Wiki", "low diff", "strongest character ranked"],
+    "examples": ["Goku vs Superman: the debate is finally over", "Saitama solos your favorite verse (with feats)", "How strong is Gojo, really? Scaling every feat", "Top 10 strongest characters in all of fiction", "Thor vs Vegeta: who would actually win?", "Stop saying this character is outerversal", "Luffy vs Naruto: every form compared", "Why speed feats break every matchup"]
+  },
+  {
+    "name": "cartoons",
+    "aliases": ["animated series", "cartoon shows", "western cartoons", "animated shows", "cartoon series"],
+    "terms": ["SpongeBob SquarePants", "Cartoon Network", "Nickelodeon", "Avatar The Last Airbender", "Adventure Time", "Rick and Morty", "The Simpsons", "Family Guy", "Gravity Falls", "Looney Tunes", "Regular Show", "South Park"],
+    "examples": ["The golden age of SpongeBob: seasons 1 to 3", "Why Avatar's Zuko has the best redemption arc ever", "Gravity Falls secrets you still haven't noticed", "The Simpsons predicted it again", "Every Rick and Morty season ranked", "Cartoon Network shows that were cancelled too soon", "South Park's most controversial episodes", "Peter Griffin's best cutaway gags"]
+  },
+  {
+    "name": "animation",
+    "aliases": ["animated films", "animated movies", "animated features", "animation industry"],
+    "terms": ["Spider-Verse", "DreamWorks", "stop motion", "2D vs 3D animation", "animating on twos", "12 principles of animation", "Laika", "storyboard artist", "Best Animated Feature", "stylized CG", "Annecy festival", "Illumination"],
+    "examples": ["How Spider-Verse changed the look of every studio's films", "Why stop motion refuses to die", "The 12 principles, shown with one bouncing ball", "DreamWorks is on a hot streak nobody saw coming", "Animating on twos vs ones: what is the difference?", "The Wild Robot's painterly style, broken down", "Is 2D feature filmmaking ever coming back to Hollywood?", "Laika spent a year on this three-minute sequence"]
+  },
+  {
+    "name": "documentaries",
+    "aliases": ["documentary", "documentary films", "documentary movies", "full documentaries", "docuseries"],
+    "terms": ["full documentary", "Netflix docuseries", "archival footage", "investigative documentary", "Ken Burns", "PBS Frontline", "nature documentary", "David Attenborough", "DW Documentary", "BBC documentary", "Werner Herzog", "Louis Theroux"],
+    "examples": ["Inside the world's largest container port | Full Film", "The rise and fall of a billion-dollar startup", "Life in the coldest town on Earth | Full Documentary", "A year with the last nomads of Mongolia (4K)", "The untold story behind the 1986 disaster", "Free feature: the secret lives of deep sea creatures", "How one family controlled a city for 40 years", "Frontline investigates the hidden cost of fast fashion"]
+  },
+  {
+    "name": "celebrity interviews",
+    "aliases": ["celebrity interview", "actor interviews", "cast interviews", "press junket interviews", "interviews with actors"],
+    "terms": ["press junket", "Hot Ones", "Actors on Actors", "lie detector test", "most searched questions", "actors roundtable", "red carpet interview", "WIRED Autocomplete Interview", "73 Questions", "cast interview", "BFF test", "iconic characters breakdown"],
+    "examples": ["Zendaya and Tom Holland answer the web's most searched questions", "The cast takes a lie detector test", "Cillian Murphy breaks down his most iconic characters", "Actors on Actors: full conversation", "Pedro Pascal can't handle the last wing", "The Dune cast plays who's most likely to", "Roundtable: six directors on the year in cinema", "Florence Pugh rewatches her early roles"]
+  },
+  {
+    "name": "celebrity gossip",
+    "aliases": ["celebrity drama", "celeb news", "celebrity news", "Hollywood gossip", "celebrity tea", "tabloid news"],
+    "terms": ["TMZ", "Page Six", "breakup rumors", "paparazzi", "celebrity feud", "divorce filing", "cheating scandal", "relationship timeline", "blind item", "body language expert", "PR relationship", "Deuxmoi"],
+    "examples": ["Their marriage is OVER: the full timeline", "Body language expert reacts to the awkward red carpet moment", "The feud nobody is talking about just got worse", "Insiders reveal why they really split", "She finally breaks her silence on the cheating rumors", "Was the whole relationship a PR stunt?", "Paparazzi catch A-list couple in heated argument", "10 stars who destroyed their careers in seconds"]
+  },
+  {
+    "name": "award shows",
+    "aliases": ["awards shows", "awards season", "award ceremonies", "film awards", "awards ceremonies"],
+    "terms": ["Oscars", "Academy Awards", "Best Picture", "Oscar nominations", "acceptance speech", "Golden Globes", "Emmys", "snubs and surprises", "Oscar predictions", "BAFTA", "SAG Awards", "Grammy Awards"],
+    "examples": ["Final Best Picture predictions: who wins and who should", "The biggest snubs of this year's nominations", "Acceptance speech leaves the whole room in tears", "Every Best Actress winner of the 2010s, ranked", "The host's opening monologue, in full", "Why the Academy keeps getting it wrong", "Red carpet looks from the Golden Globes", "Emmys 2026: the wins nobody predicted"]
+  },
+  {
+    "name": "fan theories",
+    "aliases": ["fan theory", "movie theories", "film theories", "theory videos"],
+    "terms": ["ending explained", "easter eggs", "hidden details", "foreshadowing clues", "MatPat Film Theory", "secretly the villain", "plot hole explained", "theory confirmed", "post-credits clues", "retcon", "details you missed", "shared universe theory"],
+    "examples": ["Jar Jar was always meant to be a Sith Lord", "This one detail changes the entire trilogy", "The ending explained: he was dead the whole time", "42 hidden details you missed in the finale", "Is Ferris Bueller a figment of Cameron's imagination?", "Proof the two franchises share a universe", "The plot hole that isn't actually a plot hole", "What the post-credits clue really sets up"]
+  },
+  {
+    "name": "movie recaps",
+    "aliases": ["film recaps", "movie recap", "movie summaries", "story recaps", "movies explained"],
+    "terms": ["story recap", "full plot summary", "movie recap narration", "movie in 10 minutes", "movie explained in Hindi", "season recap", "full saga recap", "spoiler summary", "AI narrated recap", "horror movie recap"],
+    "examples": ["A man wakes up in a room with no doors and 24 hours to escape", "The entire Fast saga in 15 minutes", "Everything you need to remember before season 5", "Girl discovers her whole town is a simulation", "Stranger Things: the story so far", "He was bullied for years until he found a mysterious watch", "All 9 saga episodes summarized before you see the new one", "Family moves into a cheap house, ignores every warning sign"]
+  },
+  {
+    "name": "movie reactions",
+    "aliases": ["movie reaction", "film reactions", "first time watching", "movie reaction videos", "movie and TV reactions"],
+    "terms": ["first time watching", "blind reaction", "full reaction on Patreon", "reaction and review", "watch along", "episode reaction", "group reaction", "trailer reaction", "anime reaction", "reaction mashup", "first time reaction", "reacting to the finale"],
+    "examples": ["FIRST TIME WATCHING The Shawshank Redemption (I was not ready)", "Film student sees Interstellar for the first time", "My wife watches Endgame and sobs for 40 minutes", "The Red Wedding broke us | blind watch", "Attack on Titan 1x05 left me speechless", "Gen Z watches The Godfather with zero context", "We finally saw Whiplash and our jaws are on the floor", "Trailer drop live: our honest first response"]
+  },
+  {
+    "name": "woke Hollywood",
+    "aliases": ["anti-woke movie commentary", "woke movies", "go woke go broke", "Hollywood culture war"],
+    "terms": ["go woke go broke", "forced diversity", "race-swapped casting", "Mary Sue", "modern audiences", "review bombing", "Critical Drinker", "Nerdrotic", "DEI in Hollywood", "toxic fandom", "fan backlash", "woke remake"],
+    "examples": ["Disney's latest remake is a woke DISASTER", "Go woke, go broke: another $200M flop", "Hollywood hates its own audience", "They ruined another beloved character for the message", "Why modern writers can't write strong female leads", "The studio blames toxic fans (again)", "Actress attacks fans, then the box office collapses", "The anti-woke grift is ruining film discourse"]
+  },
+  {
+    "name": "Netflix",
+    "aliases": ["Netflix shows", "Netflix series", "Netflix movies", "Netflix originals"],
+    "terms": ["Netflix original", "Stranger Things", "new on Netflix", "Wednesday", "leaving Netflix", "Netflix Top 10", "password sharing crackdown", "Bridgerton", "Netflix limited series", "Tudum", "Netflix cancellations", "KPop Demon Hunters"],
+    "examples": ["Everything new on Netflix this December", "Stranger Things final season: full breakdown", "10 limited series you can binge in a weekend", "Hidden gems buried in the catalog right now", "Wednesday season 3 first look", "Why your favorite original keeps getting cancelled after two seasons", "Bridgerton season 4 ending explained", "This week's Top 10 row, ranked by whether it deserves it"]
+  }
+]

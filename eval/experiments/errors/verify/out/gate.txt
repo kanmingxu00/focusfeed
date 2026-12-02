@@ -1,0 +1,30 @@
+(node:6090) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+--- card+channel, kbFallback=true, tau 3.07
+ungated                                        card+channel   mAP  90.6 mF1  80.6 cv  80.5 cvMulti  79.0 | pAcc  96.9 (A  96.7 B  97.1) shown   5.4 hidden  19.3 tau 3.07
+gated, band 0.5 (pairs in band 1.8%)           card+channel   mAP  88.3 mF1  78.8 cv  78.4 cvMulti  78.1 | pAcc  96.6 (A  96.2 B  97.0) shown   5.7 hidden  20.8 tau 3.03
+gated, band 1 (pairs in band 4.0%)             card+channel   mAP  88.8 mF1  80.2 cv  80.1 cvMulti  78.8 | pAcc  96.9 (A  96.7 B  97.1) shown   4.8 hidden  18.6 tau 3.06
+gated, band 1.5 (pairs in band 6.6%)           card+channel   mAP  89.0 mF1  80.6 cv  80.5 cvMulti  79.2 | pAcc  96.9 (A  96.7 B  97.1) shown   4.8 hidden  18.4 tau 3.07
+gated, band 2 (pairs in band 10.0%)            card+channel   mAP  89.1 mF1  80.6 cv  80.5 cvMulti  79.2 | pAcc  96.9 (A  96.7 B  97.1) shown   4.8 hidden  18.4 tau 3.07
+gated, band 3 (pairs in band 21.6%)            card+channel   mAP  89.6 mF1  80.6 cv  80.5 cvMulti  79.1 | pAcc  96.9 (A  96.7 B  97.1) shown   4.8 hidden  18.4 tau 3.07
+--- watch+channel, kbFallback=true, tau 3.45
+ungated                                        watch+channel  mAP  93.1 mF1  83.4 cv  82.0 cvMulti  82.0 | pAcc  97.6 (A  97.5 B  97.6) shown   4.3 hidden  12.8 tau 3.45
+gated, band 0.5 (pairs in band 1.8%)           watch+channel  mAP  92.9 mF1  83.0 cv  82.1 cvMulti  81.8 | pAcc  97.5 (A  97.5 B  97.5) shown   4.3 hidden  13.5 tau 3.43
+gated, band 1 (pairs in band 3.9%)             watch+channel  mAP  92.8 mF1  83.2 cv  81.8 cvMulti  82.1 | pAcc  97.5 (A  97.5 B  97.6) shown   4.3 hidden  13.2 tau 3.43
+gated, band 1.5 (pairs in band 6.8%)           watch+channel  mAP  92.9 mF1  83.4 cv  82.0 cvMulti  82.0 | pAcc  97.6 (A  97.5 B  97.6) shown   4.3 hidden  12.8 tau 3.45
+gated, band 2 (pairs in band 9.8%)             watch+channel  mAP  93.0 mF1  83.4 cv  82.0 cvMulti  82.0 | pAcc  97.6 (A  97.5 B  97.6) shown   4.3 hidden  12.8 tau 3.45
+gated, band 3 (pairs in band 20.4%)            watch+channel  mAP  93.0 mF1  83.4 cv  82.0 cvMulti  82.0 | pAcc  97.6 (A  97.5 B  97.6) shown   4.3 hidden  12.8 tau 3.45
+--- card+channel, kbFallback=false, tau 2.82
+ungated                                        card+channel   mAP  89.4 mF1  78.2 cv  76.4 cvMulti  76.4 | pAcc  96.6 (A  96.6 B  96.6) shown   6.0 hidden  20.2 tau 2.82
+gated, band 0.5 (pairs in band 1.4%)           card+channel   mAP  87.0 mF1  76.8 cv  76.0 cvMulti  74.8 | pAcc  96.5 (A  96.7 B  96.4) shown   6.3 hidden  23.0 tau 2.77
+gated, band 1 (pairs in band 3.1%)             card+channel   mAP  87.5 mF1  78.1 cv  77.2 cvMulti  76.1 | pAcc  96.7 (A  96.8 B  96.6) shown   5.8 hidden  20.8 tau 2.68
+gated, band 1.5 (pairs in band 4.8%)           card+channel   mAP  87.6 mF1  78.2 cv  77.3 cvMulti  76.2 | pAcc  96.7 (A  96.9 B  96.5) shown   6.1 hidden  21.0 tau 2.70
+gated, band 2 (pairs in band 7.1%)             card+channel   mAP  87.9 mF1  78.2 cv  76.8 cvMulti  76.6 | pAcc  96.5 (A  96.6 B  96.4) shown   6.1 hidden  21.4 tau 2.82
+gated, band 3 (pairs in band 16.4%)            card+channel   mAP  88.7 mF1  78.2 cv  76.1 cvMulti  76.6 | pAcc  96.5 (A  96.6 B  96.4) shown   6.1 hidden  21.4 tau 2.82
+--- watch+channel, kbFallback=false, tau 2.88
+ungated                                        watch+channel  mAP  92.0 mF1  79.6 cv  77.5 cvMulti  76.9 | pAcc  96.8 (A  96.6 B  97.0) shown   6.0 hidden  14.5 tau 2.88
+gated, band 0.5 (pairs in band 1.6%)           watch+channel  mAP  91.5 mF1  78.9 cv  76.1 cvMulti  76.6 | pAcc  96.8 (A  96.8 B  96.8) shown   6.1 hidden  15.0 tau 3.01
+gated, band 1 (pairs in band 3.6%)             watch+channel  mAP  91.7 mF1  79.3 cv  76.2 cvMulti  77.0 | pAcc  96.7 (A  96.6 B  96.8) shown   6.1 hidden  14.1 tau 2.86
+gated, band 1.5 (pairs in band 5.6%)           watch+channel  mAP  91.7 mF1  79.6 cv  76.4 cvMulti  77.2 | pAcc  96.8 (A  96.7 B  96.9) shown   6.1 hidden  14.3 tau 2.87
+gated, band 2 (pairs in band 8.3%)             watch+channel  mAP  91.7 mF1  79.6 cv  76.4 cvMulti  77.0 | pAcc  96.7 (A  96.7 B  96.8) shown   6.2 hidden  14.4 tau 2.88
+gated, band 3 (pairs in band 19.4%)            watch+channel  mAP  91.8 mF1  79.6 cv  76.4 cvMulti  77.1 | pAcc  96.7 (A  96.7 B  96.8) shown   6.2 hidden  14.4 tau 2.88

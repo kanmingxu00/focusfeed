@@ -1,0 +1,302 @@
+[
+  {
+    "name": "strength training",
+    "aliases": ["weight training", "lifting weights", "resistance training", "weightlifting", "gym workouts", "lifting"],
+    "terms": ["progressive overload", "compound lifts", "barbell squat form", "5x5 program", "push pull legs", "Starting Strength", "romanian deadlift", "overhead press", "deload week", "barbell row", "linear progression", "upper lower split"],
+    "examples": ["The only 5 lifts you need to get strong", "Why your squat is stuck (and how to fix it)", "Push pull legs vs upper lower: which split wins?", "Complete beginner gym routine, 3 days a week", "How to deadlift without wrecking your back", "Progressive overload: the mistake everyone makes", "I followed a 5x5 program for 12 weeks", "Full body barbell workout for busy people"]
+  },
+  {
+    "name": "bodybuilding",
+    "aliases": ["body building", "bodybuilders", "competitive bodybuilding", "physique competitions"],
+    "terms": ["Mr. Olympia", "classic physique", "contest prep", "posing routine", "off-season bulk", "peak week", "Arnold Classic", "IFBB pro", "men's open", "stage conditioning", "golden era physiques", "Ronnie Coleman"],
+    "examples": ["5 weeks out: full day of eating on prep", "Olympia prejudging breakdown: who really won?", "Arnold's golden era chest routine, tested", "Why classic physique is taking over men's open", "Peak week explained: water, carbs and sodium", "Off-season arm day with an IFBB pro", "My first show: stepping on stage at 6% body fat", "Posing practice: nailing the front double biceps"]
+  },
+  {
+    "name": "powerlifting",
+    "aliases": ["power lifting", "powerlifter", "squat bench deadlift", "SBD", "big three lifts"],
+    "terms": ["one rep max", "IPF Worlds", "raw vs equipped", "sumo deadlift", "competition bench press", "USAPL", "RPE training", "Dots score", "meet day attempts", "Wilks score", "powerlifting total", "paused bench"],
+    "examples": ["My first meet: 9 for 9 and a 500 kg total", "Sumo vs conventional: is sumo actually cheating?", "How to pick your attempts on meet day", "World record squat attempt at IPF Worlds", "Fixing your bench arch and leg drive", "RPE vs percentage programs for a bigger total", "Why your deadlift lockout keeps failing", "Peaking for a 1RM: the final four weeks"]
+  },
+  {
+    "name": "strongman",
+    "aliases": ["strongman competition", "strongman training", "strong man", "strongwoman"],
+    "terms": ["World's Strongest Man", "atlas stones", "log press", "yoke carry", "Eddie Hall", "Hafthor Bjornsson", "Brian Shaw", "Arnold Strongman Classic", "farmers walk", "axle deadlift", "Mitchell Hooper", "truck pull"],
+    "examples": ["Atlas stone technique for your first competition", "A 510 kg deadlift attempt: how close was it?", "World's Strongest Man final: event by event", "What a 200 kg athlete eats in a day", "Log press: how to add 20 kg to your overhead", "Yoke and farmers carry day in a garage", "Novice comp recap: I zeroed the stone event", "Truck pull training with a 20 ton lorry"]
+  },
+  {
+    "name": "CrossFit",
+    "aliases": ["cross fit", "crossfit workouts", "crossfit training", "WODs"],
+    "terms": ["CrossFit Games", "workout of the day", "AMRAP", "Murph", "kipping pull-ups", "double unders", "thrusters", "EMOM", "Fran time", "CrossFit Open", "wall balls", "Rich Froning"],
+    "examples": ["Open workout 26.3 strategy and tips", "I tried Murph with a weight vest and regretted it", "How to string together double unders", "Games athlete full training day (5 sessions)", "Sub 3 minute Fran: pacing breakdown", "20 minute AMRAP you can do in a garage", "Are kipping pull-ups ruining your shoulders?", "First week at a CrossFit box: what to expect"]
+  },
+  {
+    "name": "Hyrox",
+    "aliases": ["Hyrox training", "Hyrox race", "Hyrox workouts", "fitness racing"],
+    "terms": ["sled push", "sled pull", "SkiErg", "burpee broad jumps", "sandbag lunges", "farmers carry", "roxzone", "Hyrox doubles", "Hyrox World Championships", "compromised running", "Hunter McIntyre", "Hyrox pro division"],
+    "examples": ["My first race: 1:28 in the open division", "Sled push tips so your legs survive the run after", "8 x 1 km plus 8 stations: full simulation session", "Pacing the roxzone: where races are won and lost", "Doubles strategy: who takes which station?", "Hyrox for beginners: every station explained", "How to train compromised running for race day", "Is this the next CrossFit? Fitness racing explained"]
+  },
+  {
+    "name": "calisthenics",
+    "aliases": ["bodyweight training", "street workout", "bodyweight strength", "callisthenics", "calisthenics workout"],
+    "terms": ["muscle-up progression", "front lever", "planche", "handstand push-up", "human flag", "pistol squat", "parallettes", "gymnastic rings", "one arm pull-up", "L-sit hold", "back lever", "straight arm strength"],
+    "examples": ["From zero to muscle-up in 30 days", "Planche progression: every step explained", "Can you build big legs with bodyweight only?", "Front lever tutorial: the 5 drills that work", "Why rings beat the bar for upper body size", "My first freestanding handstand took 200 days", "Park routine for pulling strength, no weights", "10 pull-up variations ranked easiest to hardest"]
+  },
+  {
+    "name": "home workouts",
+    "aliases": ["workout at home", "at home workouts", "home workout", "no gym workouts", "home exercise"],
+    "terms": ["no equipment workout", "follow along workout", "resistance bands", "dumbbell only", "apartment friendly", "no jumping", "full body burn", "low impact cardio", "living room workout", "Chloe Ting challenge", "Pamela Reif", "no repeat workout"],
+    "examples": ["20 min full body burn, no equipment needed", "Apartment friendly cardio (no jumping, no noise)", "Dumbbell only upper body, follow along", "30 minute no repeat sweat session", "Resistance band leg day you can do anywhere", "Day 1 of 30: total body toning for beginners", "Quiet low impact routine for small spaces", "Single kettlebell flow in your living room"]
+  },
+  {
+    "name": "home gym",
+    "aliases": ["garage gym", "home gym setup", "home gym equipment", "basement gym"],
+    "terms": ["power rack", "adjustable dumbbells", "Rogue Fitness", "REP Fitness", "Garage Gym Reviews", "functional trainer", "squat rack", "budget barbell", "bumper plates", "stall mats", "all-in-one trainer", "Titan Fitness"],
+    "examples": ["I built a complete garage setup for under $1,000", "Best power racks of the year: 14 tested", "Adjustable dumbbells compared: which set is worth it?", "Garage gym tour: 5 years of upgrades", "Budget barbell vs $400 bar: can you tell?", "Horse stall mats: the cheapest flooring that works", "All-in-one trainer review after 6 months", "Small space setup: a full gym in a spare bedroom"]
+  },
+  {
+    "name": "HIIT",
+    "aliases": ["high intensity interval training", "interval training", "HIIT workouts", "HIIT cardio"],
+    "terms": ["Tabata", "burpees", "mountain climbers", "work rest intervals", "afterburn effect", "EPOC", "sprint intervals", "jump squats", "calorie torching", "Norwegian 4x4", "interval timer", "fat burning cardio"],
+    "examples": ["15 minute Tabata that will leave you on the floor", "40 seconds on, 20 off: sweaty cardio circuit", "Does the afterburn effect actually exist?", "Sprint intervals vs steady state for fat loss", "Killer 10 minute burpee challenge with timer", "Norwegian 4x4: the best protocol for VO2 max?", "Low impact intervals for bad knees", "How often should you really do intense cardio?"]
+  },
+  {
+    "name": "yoga",
+    "aliases": ["yoga practice", "yoga classes", "yoga workout", "yoga routine"],
+    "terms": ["vinyasa flow", "yin yoga", "sun salutation", "downward dog", "hatha", "ashtanga", "pranayama", "savasana", "pigeon pose", "chaturanga", "restorative yoga", "Yoga With Adriene"],
+    "examples": ["20 minute morning vinyasa flow to wake up", "Yin practice for deep hip release", "Sun salutation A and B, step by step", "Bedtime wind down sequence for better rest", "How to hold crow pose without falling", "Gentle hatha class for stiff beginners", "30 day journey: day 12, breath and balance", "Ashtanga primary series: your first class"]
+  },
+  {
+    "name": "pilates",
+    "aliases": ["pilates workout", "pilates class", "pilates exercises", "pilates routine"],
+    "terms": ["reformer pilates", "mat pilates", "wall pilates challenge", "pilates hundred", "powerhouse core", "pilates ring", "Lagree", "classical pilates", "Joseph Pilates", "lengthen and tone", "Move With Nicole", "pilates ball"],
+    "examples": ["25 minute mat class for a strong core", "Reformer vs mat: is the studio worth the money?", "28 day wall challenge: my honest results", "Lengthen and tone: full body with ankle weights", "How to do the hundred without neck strain", "Classical sequence, intermediate level", "I swapped the gym for the reformer for 3 months", "Slow controlled lower body burn, no equipment"]
+  },
+  {
+    "name": "stretching",
+    "aliases": ["mobility", "mobility training", "flexibility", "flexibility training", "stretching routine", "stretching and mobility"],
+    "terms": ["hip mobility", "tight hamstrings", "front splits", "foam rolling", "middle splits", "90/90 stretch", "ankle dorsiflexion", "dynamic warm-up", "couch stretch", "shoulder dislocates", "PNF stretching", "deep squat hold"],
+    "examples": ["15 minute daily routine to unlock tight hips", "How I got my front splits at 35", "Static or dynamic: what to do before lifting", "Fix your ankles to finally squat deep", "Foam rolling: what it does and does not do", "Full body follow along for desk workers", "The 90/90 drill everyone is doing wrong", "Touch your toes in 4 weeks: hamstring plan"]
+  },
+  {
+    "name": "ab workouts",
+    "aliases": ["abs workout", "abs", "core workout", "six pack abs", "core training"],
+    "terms": ["lower abs", "obliques", "plank variations", "hanging leg raise", "ab wheel rollout", "hollow body hold", "bicycle crunches", "love handles", "visible abs", "russian twists", "dead bug", "cable crunch"],
+    "examples": ["10 minute six pack routine, no equipment", "Why you still can't see your lower abs", "The 3 best core exercises according to EMG data", "Stop doing crunches: do these instead", "Hanging leg raises: fix the swing", "Intense oblique burn in 8 minutes", "What body fat do you need for a visible six pack?", "Dead bugs and hollow holds: a bulletproof midsection"]
+  },
+  {
+    "name": "glute workouts",
+    "aliases": ["booty workout", "glute training", "butt workout", "glute exercises", "booty building"],
+    "terms": ["hip thrusts", "glute bridge", "glute activation", "Bulgarian split squats", "cable kickbacks", "booty bands", "glute medius", "hip dips", "Bret Contreras", "grow your glutes", "donkey kicks", "frog pumps"],
+    "examples": ["Hip thrust mistakes killing your growth", "15 minute booty band burn, no squats", "The 4 exercises that actually grew my glutes", "Can you fix hip dips? An honest answer", "Bulgarian split squats: quad or glute focused setup", "Activation warm-up to do before every leg day", "Why your butt isn't growing despite heavy squats", "Cable kickbacks done right: feel it every rep"]
+  },
+  {
+    "name": "muscle building",
+    "aliases": ["hypertrophy", "building muscle", "muscle growth", "gaining muscle", "hypertrophy training"],
+    "terms": ["training to failure", "mechanical tension", "weekly volume", "Jeff Nippard", "muscle protein synthesis", "lengthened partials", "mind muscle connection", "newbie gains", "lean bulk", "junk volume", "reps in reserve", "time under tension"],
+    "examples": ["How many sets per week do you actually need?", "Training to failure: new study changes things", "Lengthened partials: hype or real gains?", "Science-based tier list of biceps exercises", "Why you stopped growing after year one", "Lean bulk vs dirty bulk: what the research says", "The optimal rep range is a myth", "Rest 1 minute or 3? Rest times and growth"]
+  },
+  {
+    "name": "weight loss",
+    "aliases": ["fat loss", "losing weight", "lose weight", "burn fat", "fat burning"],
+    "terms": ["calorie deficit", "belly fat", "weight loss plateau", "TDEE", "body fat percentage", "metabolism slowdown", "tracking calories", "maintenance calories", "stubborn fat", "10k steps", "body recomposition", "reverse dieting"],
+    "examples": ["Why you're not losing fat in a calorie deficit", "How to break through a plateau that won't budge", "The truth about stubborn belly fat", "I walked 10,000 steps a day for 90 days", "Calculate your TDEE in 5 minutes", "7 mistakes keeping you stuck at the same number", "Does your metabolism really slow down after 30?", "Recomp explained: drop fat and gain muscle at once"]
+  },
+  {
+    "name": "weight loss drugs",
+    "aliases": ["Ozempic", "GLP-1", "GLP-1 drugs", "semaglutide", "weight loss injections", "GLP-1 medications"],
+    "terms": ["Wegovy", "Mounjaro", "tirzepatide", "Zepbound", "GLP-1 agonist", "Ozempic face", "compounded semaglutide", "microdosing GLP-1", "food noise", "weekly injection pen", "retatrutide", "rebound weight gain"],
+    "examples": ["6 months on Mounjaro: everything I wish I knew", "Doctor explains how GLP-1 medications really work", "What happens when you stop taking semaglutide?", "The food noise is gone: week 4 update", "Tirzepatide vs semaglutide: head to head data", "Are these injections making people lose muscle?", "Ozempic face and other side effects nobody warned me about", "Retatrutide trial results: the strongest one yet?"]
+  },
+  {
+    "name": "body transformations",
+    "aliases": ["body transformation", "fitness transformation", "weight loss transformation", "physique transformation", "before and after fitness"],
+    "terms": ["before and after physique", "1 year transformation", "skinny to muscular", "fat to fit", "progress photos", "100 lb weight loss", "natural transformation", "day 1 vs now", "weight loss journey", "skinny fat", "physique update", "time lapse progress"],
+    "examples": ["My 1 year natural progress, 60 kg to 78 kg", "From 300 lbs to shredded: my full story", "Skinny fat to lean in 6 months (with photos)", "I took a photo every day for 2 years", "How I lost 100 pounds without a gym", "Day 1 vs day 365 in the gym", "Age 40 dad gets in the best shape of his life", "16 to 19: three years of lifting in 4 minutes"]
+  },
+  {
+    "name": "fitness challenges",
+    "aliases": ["workout challenges", "exercise challenges", "30 day fitness challenge", "fitness experiments"],
+    "terms": ["100 push-ups a day", "75 Hard", "push-ups for 30 days", "Navy SEAL fitness test", "Murph every day", "One Punch Man workout", "untrained vs trained", "Army fitness test", "10,000 calorie challenge", "plank every day", "pro athlete's workout", "marathon without training"],
+    "examples": ["I did 100 push-ups a day for 30 days", "Finishing 75 Hard: was it worth it?", "Trying the Navy SEAL fitness test with zero training", "I ran a mile every day for a year, here's what happened", "Eating 10,000 calories in 24 hours", "One Punch Man workout for 100 days: results", "Average guy tries a pro athlete's training day", "200 squats daily for a month changed my legs"]
+  },
+  {
+    "name": "gym motivation",
+    "aliases": ["workout motivation", "fitness motivation", "gym edits", "gym motivation videos", "bodybuilding motivation"],
+    "terms": ["David Goggins", "workout motivation speech", "gym edit", "discipline over motivation", "stay hard", "Zyzz", "gym phonk", "CT Fletcher", "carry the boats", "winter arc", "gym hype music", "gym hardstyle"],
+    "examples": ["STAY HARD: the speech that will get you to the gym", "When you don't feel like training, watch this", "Zyzz legacy edit (hardstyle)", "Discipline beats motivation every single time", "4 am, raining, nobody watching: go anyway", "Best phonk mix for heavy lifting", "They laughed at him until he transformed", "Goggins on why comfort is killing you"]
+  },
+  {
+    "name": "fitness influencer drama",
+    "aliases": ["fitness drama", "fitness youtuber drama", "gym influencer drama", "gym drama", "fitness YouTube drama"],
+    "terms": ["fake natty", "natty or not", "fake weights", "Liver King", "steroid accusations", "photoshopped physique", "supplement brand scam", "Gymshark athlete dropped", "fitness influencer exposed", "gym influencer apology", "fitness YouTuber beef", "influencer coaching scam"],
+    "examples": ["He finally admitted it: the fake natty era is over", "Natty or not? Analyzing his suspicious bulk", "Exposed for using fake plates on camera", "The supplement scam that fooled millions", "My response to the fake natty accusations", "Why everyone is turning on this gym influencer", "His coaching program was a scam: clients speak out", "Fitness YouTube is at war again"]
+  },
+  {
+    "name": "gym fails",
+    "aliases": ["gym fail compilation", "gym fail videos", "workout fails", "gym cringe"],
+    "terms": ["ego lifter humbled", "ego lifting", "cringe gym TikToks", "Planet Fitness lunk alarm", "gym Karen", "gym creeps", "Joey Swoll", "worst form ever", "gym etiquette violations", "filming in the gym", "gym idiots", "treadmill wipeout"],
+    "examples": ["Ego lifters getting humbled compilation", "The worst form I have ever seen, part 47", "She filmed a stranger and it backfired", "Lunk alarm goes off: funniest moments", "Reacting to the dumbest gym clips on the internet", "Treadmill wipeouts that hurt to watch", "People who should be banned from the squat rack", "Cringe gym TikToks that went too far"]
+  },
+  {
+    "name": "gym pranks",
+    "aliases": ["gym prank", "gym prank videos", "pranks in the gym", "gym trolling"],
+    "terms": ["Anatoly", "fake cleaner prank", "elite powerlifter pretends", "old man gym prank", "pretends to be beginner", "fake janitor", "fake weights prank", "nerd shocks bodybuilders", "Vladimir Shmondenko", "bodybuilders' reactions", "Muscle Beach prank", "fake trainer prank"],
+    "examples": ["Elite powerlifter pretends to be a cleaner #32", "Old man shocks bodybuilders at Muscle Beach", "Nerd asks to work in, then lifts 300 kg", "Fake janitor moves their weights with one hand", "Grandpa disguise: their reactions were priceless", "Pretending to be a beginner in front of gym bros", "Skinny delivery guy outlifts the whole gym"]
+  },
+  {
+    "name": "steroids",
+    "aliases": ["PEDs", "anabolic steroids", "performance enhancing drugs", "anabolics", "steroid use", "steroids and PEDs"],
+    "terms": ["testosterone cycle", "trenbolone", "SARMs", "TRT", "post cycle therapy", "anavar", "HGH", "enhanced vs natural", "steroid bloodwork", "gyno", "first steroid cycle", "More Plates More Dates"],
+    "examples": ["What a first cycle actually does to your body", "Tren: the truth about the harshest compound", "SARMs are not the safe alternative you think", "Enhanced vs natural: how big is the gap?", "My bloodwork after 5 years on gear", "TRT at 30: life changing or a mistake?", "Why so many young bodybuilders are dying", "Coming off everything: my post cycle recovery"]
+  },
+  {
+    "name": "nutrition",
+    "aliases": ["nutrition science", "healthy eating", "healthy diet", "diet science", "evidence-based nutrition"],
+    "terms": ["macronutrients", "protein intake", "seed oils", "ultra-processed foods", "glycemic index", "artificial sweeteners", "saturated fat", "fiber intake", "micronutrients", "added sugar", "registered dietitian", "dietary guidelines"],
+    "examples": ["How much protein do you really need per day?", "Are seed oils actually toxic? A look at the evidence", "Dietitian debunks 9 food myths", "What ultra-processed food does to your brain", "Sugar vs fat: which one is worse for you?", "Is breakfast the most important meal?", "Reading a food label like a scientist", "Are artificial sweeteners worse than sugar?"]
+  },
+  {
+    "name": "keto diet",
+    "aliases": ["keto", "ketogenic diet", "low carb diet", "low carb high fat"],
+    "terms": ["ketosis", "net carbs", "keto flu", "ketones", "MCT oil", "fat adapted", "keto recipes", "dirty keto", "keto macros", "exogenous ketones", "Dr. Eric Berg", "bulletproof coffee"],
+    "examples": ["What happens in your first week of ketosis", "Beating the low carb flu with electrolytes", "Under 20 g net carbs: full day of eating", "Is long-term low carb safe for your heart?", "How to tell if you are fat adapted", "10 mistakes that kick you out of ketosis", "Cardiologist reviews high fat eating", "Low carb for 2 years: my blood test results"]
+  },
+  {
+    "name": "vegan diet",
+    "aliases": ["vegan", "veganism", "plant-based diet", "plant based eating", "vegan nutrition"],
+    "terms": ["plant-based protein", "vitamin B12", "whole food plant-based", "tofu and tempeh", "The Game Changers", "vegan athlete", "nutritional yeast", "algae omega-3", "ex-vegan", "seitan", "vegan meal ideas", "lentils and chickpeas"],
+    "examples": ["Where do you get your protein? A plant-based answer", "Why I quit eating plants only after 6 years", "Building muscle without meat or dairy", "The supplements every plant-based eater needs", "Whole food plant-based for 30 days: bloodwork", "Is soy bad for men? The actual research", "Debating a carnivore doctor on meat and health", "Cheap high-protein tofu and lentil dinners"]
+  },
+  {
+    "name": "carnivore diet",
+    "aliases": ["carnivore", "all meat diet", "meat only diet", "zero carb diet", "lion diet"],
+    "terms": ["meat only", "beef and butter", "organ meats", "zero carb", "ribeye every day", "animal-based", "raw liver", "Shawn Baker", "oxalates", "Paul Saladino", "beef tallow", "nose to tail"],
+    "examples": ["I ate only beef, salt and water for 90 days", "My cholesterol after a year of zero plants", "Doctor reacts to eating nothing but steak", "Are vegetables actually trying to hurt you?", "Ribeye and butter: full day of eating", "Why I added fruit and honey back in", "Nose to tail on a budget: organs explained", "The all-meat trend has a fiber problem"]
+  },
+  {
+    "name": "intermittent fasting",
+    "aliases": ["fasting", "IF", "intermittent fast", "time restricted eating", "time restricted feeding"],
+    "terms": ["16:8 fasting", "OMAD", "one meal a day", "eating window", "autophagy", "extended water fast", "72 hour fast", "breaking a fast", "alternate day fasting", "5:2 diet", "fasted training", "Dr. Jason Fung"],
+    "examples": ["I ate one meal a day for a month", "Does skipping breakfast cost you muscle?", "72 hours with no food: what happened to my body", "Autophagy: when does it really kick in?", "The best foods to eat after a long water fast", "16:8 vs calorie counting: new trial results", "What can you drink without ruining your window?", "Why time restricted eating stopped working for me"]
+  },
+  {
+    "name": "meal prep",
+    "aliases": ["meal prepping", "healthy meal prep", "weekly meal prep", "meal prep ideas", "meal prep recipes"],
+    "terms": ["high protein recipes", "macro friendly", "meal prep containers", "batch cooking", "chicken and rice", "under 500 calories", "freezer burritos", "anabolic recipes", "low calorie recipes", "overnight oats", "sheet pan meals", "prep for the week"],
+    "examples": ["5 high protein lunches for the work week", "Sunday batch cooking: 20 meals in 2 hours", "Anabolic breakfast burritos you can freeze", "150 g of protein a day on a student budget", "Low calorie chicken and rice that isn't boring", "Macro friendly dinners under 500 calories", "Cook once, eat all week: cutting edition", "Overnight oats 4 ways, 30 g protein each"]
+  },
+  {
+    "name": "full day of eating",
+    "aliases": ["what I eat in a day", "WIEIAD", "what I eat", "day of eating", "FDOE"],
+    "terms": ["day on my plate", "realistic day of eating", "everything I ate today", "intuitive eating", "model diet", "calories and macros", "cheat day", "balanced meals", "eating vlog", "in a calorie deficit", "bulking day of eating", "high protein day"],
+    "examples": ["What I eat in a day at 1,800 calories", "Everything I ate today as a nutritionist", "Realistic day on my plate, no restriction", "Epic cheat day: every craving in 24 hours", "Day on my plate as a busy mom losing weight", "3,500 calorie bulking day, all meals shown", "Eating like a Victoria's Secret model for a day", "Every meal I had today while cutting for summer"]
+  },
+  {
+    "name": "supplements",
+    "aliases": ["dietary supplements", "workout supplements", "sports supplements", "vitamins and supplements", "vitamins"],
+    "terms": ["creatine monohydrate", "whey protein", "pre-workout", "vitamin D3", "magnesium glycinate", "fish oil", "ashwagandha", "BCAAs", "greens powder", "third-party tested", "proprietary blend", "multivitamin"],
+    "examples": ["Creatine: what 500 studies actually say", "The only 4 pills worth your money", "Is your greens powder a complete waste?", "Whey vs casein vs plant protein, lab tested", "Ashwagandha: benefits, risks and who should skip it", "Ranking every pre-workout ingredient", "Magnesium glycinate vs citrate: which form?", "Stuff I stopped taking after reading the research"]
+  },
+  {
+    "name": "gut health",
+    "aliases": ["gut microbiome", "digestive health", "microbiome", "gut healing"],
+    "terms": ["probiotics", "fermented foods", "bloating", "IBS", "leaky gut", "prebiotic fiber", "SIBO", "low FODMAP", "gut-brain axis", "kefir and kimchi", "gastroenterologist", "stool test"],
+    "examples": ["Gastroenterologist: 5 foods I eat every day", "Why you are bloated after every meal", "Do probiotics do anything? What trials show", "Low FODMAP explained for IBS sufferers", "Your microbiome and your mood are connected", "Leaky gut: real diagnosis or wellness myth?", "I ate 30 different plants a week for a month", "Kefir, kimchi, kombucha: which is worth it?"]
+  },
+  {
+    "name": "sleep",
+    "aliases": ["better sleep", "sleep science", "sleep hygiene", "sleep quality", "sleep health"],
+    "terms": ["circadian rhythm", "insomnia", "REM and deep sleep", "melatonin", "sleep apnea", "Matthew Walker", "blue light at night", "sleep tracker", "caffeine half-life", "CBT-I", "sleep debt", "morning sunlight"],
+    "examples": ["Why you wake up at 3 am every night", "Neuroscientist: how to fall asleep in 10 minutes", "Is melatonin safe to take long term?", "I fixed my circadian rhythm in one week", "What 6 hours a night does to your brain", "Signs you might have undiagnosed apnea", "Can you really catch up on lost rest at weekends?", "The evening routine that ended my insomnia"]
+  },
+  {
+    "name": "longevity",
+    "aliases": ["anti-aging", "healthy aging", "lifespan extension", "healthspan", "living longer"],
+    "terms": ["Peter Attia", "epigenetic clock", "VO2 max", "zone 2 cardio", "Blue Zones", "biological age", "rapamycin", "David Sinclair", "Bryan Johnson", "centenarians", "NAD+", "grip strength"],
+    "examples": ["The 4 exercises that predict how long you'll live", "What centenarians eat every single day", "Zone 2 cardio: the minimum dose for a long life", "Can you really reverse your biological age?", "Rapamycin: miracle drug or risky bet?", "Why VO2 max matters more than cholesterol", "Lessons from the world's longest-lived people", "A doctor's plan for being strong at 90"]
+  },
+  {
+    "name": "biohacking",
+    "aliases": ["biohacks", "biohacker", "health optimization", "human optimization", "body hacking"],
+    "terms": ["cold plunge", "red light therapy", "continuous glucose monitor", "Andrew Huberman", "sauna protocol", "nootropics", "Oura ring", "HRV", "BPC-157 peptides", "mouth taping", "hyperbaric oxygen", "methylene blue"],
+    "examples": ["I did an ice bath every morning for 60 days", "Red light panels: science or expensive lamp?", "Wearing a glucose monitor as a non-diabetic", "My full morning protocol, backed by neuroscience", "Sauna 4 times a week: what it does to your heart", "Mouth taping at night: I tracked the data", "Nootropic stack I use for deep focus", "Raising your HRV: what moved the needle"]
+  },
+  {
+    "name": "physical therapy",
+    "aliases": ["physiotherapy", "physio", "injury rehab", "rehab exercises", "sports injury recovery"],
+    "terms": ["rotator cuff", "ACL rehab", "tendonitis", "plantar fasciitis", "knee pain", "tennis elbow", "shoulder impingement", "eccentric loading", "patellar tendon", "return to sport", "meniscus tear", "physical therapist"],
+    "examples": ["Shoulder impingement: 3 exercises that fix it", "ACL surgery recovery: week 1 to month 9", "Knees over toes: is it actually safe?", "Stop resting your tendonitis and do this", "Plantar fasciitis relief in 5 minutes a day", "Tennis elbow rehab a physio actually prescribes", "Sprained ankle? What to do in the first 48 hours", "Why your rotator cuff keeps flaring up"]
+  },
+  {
+    "name": "back pain",
+    "aliases": ["lower back pain", "low back pain", "back pain relief", "back pain exercises", "backache"],
+    "terms": ["sciatica", "herniated disc", "lumbar spine", "McGill big 3", "piriformis", "bulging disc", "SI joint", "spinal decompression", "nerve flossing", "McKenzie method", "QL muscle", "spinal stenosis"],
+    "examples": ["Sciatica gone in 3 moves (physio approved)", "Herniated disc: what never to do", "The McGill big 3 for a resilient spine", "Why your lumbar spine hurts after sitting", "Piriformis release you can do on the floor", "I avoided surgery for a bulging disc: my plan", "Morning stiffness routine, 7 minutes in bed", "Is your SI joint the real problem?"]
+  },
+  {
+    "name": "posture",
+    "aliases": ["posture correction", "fix your posture", "better posture", "posture exercises"],
+    "terms": ["forward head posture", "rounded shoulders", "anterior pelvic tilt", "hunchback", "tech neck", "kyphosis", "desk ergonomics", "wall angels", "chin tucks", "posture corrector brace", "upper crossed syndrome", "scapular retraction"],
+    "examples": ["Fix forward head and tech neck in 10 minutes", "Anterior pelvic tilt: the complete fix", "Do corrector braces work? A chiropractor answers", "Rounded shoulders from desk work? Try this daily", "How I got rid of my hunchback", "Set up your desk so your neck stops hurting", "Wall angels and chin tucks: 5 minute reset", "Standing taller: is slouching actually harmful?"]
+  },
+  {
+    "name": "chiropractic adjustments",
+    "aliases": ["chiropractor", "chiropractor videos", "chiropractor cracking", "back cracking", "chiropractic care"],
+    "terms": ["full body adjustment", "neck crack", "Y-strap adjustment", "ring dinger", "loud cracks", "spinal adjustment", "first time adjustment", "cracking compilation", "ASMR cracks", "jaw adjustment", "atlas adjustment", "scoliosis adjustment"],
+    "examples": ["LOUDEST cracks of the year compilation", "Y-strap decompression on a 6'8 athlete", "First time getting adjusted: she was terrified", "Full body crack for years of desk pain", "Ring dinger relief after 10 years of tension", "Powerlifter gets his neck cracked (insane release)", "ASMR back cracking session, no talking", "Is neck cracking dangerous? A neurologist weighs in"]
+  },
+  {
+    "name": "running",
+    "aliases": ["running training", "distance running", "long distance running", "road running", "jogging"],
+    "terms": ["marathon training plan", "couch to 5K", "easy runs", "tempo run", "long run", "running cadence", "carbon plate shoes", "shin splints", "sub 20 5K", "weekly mileage", "half marathon", "Boston qualifier"],
+    "examples": ["How to run a sub 20 minute 5K", "My first marathon: 16 week plan and race recap", "Why slowing down made me faster", "Couch to 5K week 1: follow along", "Carbon plate super shoes tested by a slow runner", "Fix shin splints before they stop your season", "80 km weeks: what I learned building mileage", "Cadence, foot strike and form myths"]
+  },
+  {
+    "name": "women's health",
+    "aliases": ["womens health", "female health", "women's hormones", "women's wellness"],
+    "terms": ["menopause", "perimenopause", "PCOS", "menstrual cycle", "endometriosis", "pelvic floor", "hormone replacement therapy", "cycle syncing", "OB-GYN", "postpartum recovery", "birth control", "estrogen"],
+    "examples": ["Perimenopause symptoms nobody tells you about", "OB-GYN answers the questions you're scared to ask", "Managing PCOS without extreme dieting", "Cycle syncing your training: does it work?", "Is HRT safe? What the newest data says", "Pelvic floor exercises after having a baby", "Living with endometriosis: my diagnosis story", "Coming off the pill: what to expect"]
+  },
+  {
+    "name": "men's health",
+    "aliases": ["mens health", "male health", "health for men", "men's wellness"],
+    "terms": ["low testosterone", "prostate health", "erectile dysfunction", "hair loss", "finasteride", "urologist", "sperm count", "enlarged prostate", "vasectomy", "PSA test", "testicular self-exam", "male fertility"],
+    "examples": ["Urologist: 7 signs your testosterone is low", "Finasteride after 3 years: results and side effects", "Why sperm counts are falling worldwide", "Naturally raising T levels: what works, what doesn't", "Prostate screening: when should you start?", "The honest truth about getting a vasectomy", "Enlarged prostate: symptoms men over 50 ignore", "Doctor explains ED in men under 40"]
+  },
+  {
+    "name": "heart health",
+    "aliases": ["cardiovascular health", "cardiac health", "healthy heart", "heart disease prevention"],
+    "terms": ["high blood pressure", "LDL cholesterol", "ApoB", "statins", "cardiologist", "heart attack warning signs", "coronary calcium score", "atrial fibrillation", "plaque buildup", "hypertension", "triglycerides", "lipoprotein(a)"],
+    "examples": ["Cardiologist: 5 things I would never do", "Lower your blood pressure without medication", "LDL, HDL, ApoB: which number actually matters?", "Early signs of a heart attack you should not ignore", "Should you take a statin? Risks and benefits", "My calcium score was 400 at age 45", "What AFib feels like and when to see a doctor", "Foods that clear your arteries: fact or fiction?"]
+  },
+  {
+    "name": "diabetes",
+    "aliases": ["diabetic", "diabetes management", "living with diabetes", "blood sugar control"],
+    "terms": ["type 2 diabetes", "type 1 diabetes", "insulin resistance", "A1C", "prediabetes", "blood sugar levels", "metformin", "insulin pump", "Dexcom", "fasting glucose", "diabetes reversal", "diabetic neuropathy"],
+    "examples": ["How I brought my A1C from 9.2 to 5.6", "Prediabetes: the warning signs most people miss", "Can type 2 actually be reversed? What studies say", "Endocrinologist explains insulin resistance simply", "A day with type 1: pump, sensor and carb counting", "7 breakfasts that won't spike your glucose", "Metformin side effects and how to handle them", "Newly diagnosed? Start with these 5 steps"]
+  },
+  {
+    "name": "doctor reacts",
+    "aliases": ["doctors reacting", "doctors react", "doctor reaction videos", "real doctor reacts", "medical reactions"],
+    "terms": ["Doctor Mike", "medical drama review", "Grey's Anatomy accuracy", "House MD", "ER doctor reacts", "surgeon reacts", "medical memes", "TikTok health trends", "real doctor watches", "The Good Doctor", "nurse reacts", "The Pitt"],
+    "examples": ["Real doctor watches Grey's Anatomy season 1", "Surgeon rates operating scenes in movies", "ER physician reviews The Pitt for accuracy", "Reacting to the wildest TikTok health trends", "How realistic is House MD? Episode breakdown", "Medical memes that are a little too accurate", "Paramedic watches TV CPR and loses it", "Is The Good Doctor anything like residency?"]
+  },
+  {
+    "name": "medical myths",
+    "aliases": ["health myths", "health misinformation", "debunking health myths", "wellness myths"],
+    "terms": ["health myths debunked", "detox cleanse", "alkaline water", "pseudoscience", "wellness grifters", "medical misinformation", "placebo effect", "quackery", "juice cleanse", "anti-vaccine claims", "evidence-based medicine", "homeopathy"],
+    "examples": ["12 health beliefs that are completely false", "Detox teas do nothing: here is the proof", "Why alkaline water is a scam", "Fact checking a viral wellness guru", "Cracking your knuckles and 9 other old wives' tales", "The juice cleanse industry is lying to you", "How quackery spreads faster than real medicine", "Do you really need 8 glasses of water a day?"]
+  },
+  {
+    "name": "pimple popping",
+    "aliases": ["pimple popping videos", "pimple popper", "zit popping", "popping videos"],
+    "terms": ["Dr. Pimple Popper", "blackhead extraction", "cyst removal", "lipoma removal", "dilated pore of Winer", "comedone extractor", "ingrown hair removal", "abscess drainage", "milia extraction", "satisfying extractions", "earwax removal", "nose pore strips"],
+    "examples": ["Giant cyst on the back finally removed", "Blackhead extractions: 20 minutes of pure satisfaction", "Dermatologist drains a 10 year old lipoma", "The biggest dilated pore I have ever seen", "Ingrown hair hiding under the skin for months", "Milia removal around the eyes, close up", "Most satisfying pops of the month compilation", "Massive earwax plug comes out in one piece"]
+  },
+  {
+    "name": "addiction recovery",
+    "aliases": ["sobriety", "getting sober", "sober life", "quitting addiction", "recovering addict"],
+    "terms": ["alcohol free", "relapse", "12 steps", "withdrawal symptoms", "Alcoholics Anonymous", "drug rehab", "quit vaping", "days clean", "sober curious", "rock bottom", "nicotine addiction", "quit drinking"],
+    "examples": ["1 year without alcohol: what changed", "What rock bottom looked like for me", "Quitting vaping cold turkey: day by day", "I relapsed after 3 years and here is what I learned", "The first 30 days sober are the hardest", "How withdrawal affects your brain and body", "My honest experience in a 28 day rehab", "Why I stopped drinking at 25"]
+  }
+]
