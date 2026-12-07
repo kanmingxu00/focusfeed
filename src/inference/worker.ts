@@ -42,9 +42,9 @@ const api: EngineApi = {
     embedder.setDevice(device);
     return classifier.explainTopic(topic);
   },
-  async suggestTopics({ video, config, device }) {
+  async suggestTopics({ video, config, deepCheck, device }) {
     embedder.setDevice(device);
-    return classifier.suggestTopics(video, config);
+    return classifier.suggestTopics(video, config, { deepCheck });
   },
   async warmup({ device }) {
     embedder.setDevice(device);

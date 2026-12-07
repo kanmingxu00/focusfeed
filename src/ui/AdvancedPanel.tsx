@@ -41,7 +41,11 @@ export function AdvancedPanel({
         />
         <SettingRow
           title="Suggest topics on the block screen"
-          hint="When a video you open is hidden, offers up to three topics it is about. One tap adds one to “Show me”."
+          hint={
+            'When a video you open is hidden for matching nothing on “Show me”, offers up to three topics that would show it. ' +
+            'One tap adds one to “Show me”.' +
+            (settings.allow.length === 0 ? ' Needs at least one “Show me” topic.' : '')
+          }
           control={
             <Switch
               label="Suggest topics on the block screen"

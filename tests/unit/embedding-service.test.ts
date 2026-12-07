@@ -61,6 +61,20 @@ describe('EmbeddingService', () => {
     await expect(service.get(req(1))).resolves.toBeInstanceOf(Float32Array);
   });
 
+  it('remembers vectors computed under other keys, in memory and across restarts, without the model', async () => {
+    const cache = new MemoryVectorCache();
+    const embedder = new FakeEmbedder();
+    const service = new EmbeddingService(embedder, cache);
+    const [tried] = await service.getMany([{ key: 'suggestion:a', text: 'piano' }]);
+    service.remember([{ key: 'topic:a', vector: tried! }]);
+    expect(await service.get({ key: 'topic:a', text: 'piano' })).toBe(tried);
+    await new Promise((r) => setTimeout(r, 0)); // let the best-effort write land
+
+    const later = new FakeEmbedder();
+    expect(await new EmbeddingService(later, cache).get({ key: 'topic:a', text: 'piano' })).toEqual(tried);
+    expect(embedder.textCount + later.textCount).toBe(1);
+  });
+
   it('survives a failing persistent cache', async () => {
     const embedder = new FakeEmbedder();
     const broken = {
@@ -69,5 +83,6 @@ describe('EmbeddingService', () => {
       clear: () => Promise.resolve(),
     };
     await expect(new EmbeddingService(embedder, broken).get(req(1))).resolves.toBeInstanceOf(Float32Array);
+    expect(() => new EmbeddingService(embedder, broken).remember([{ key: 'topic:a', vector: new Float32Array(2) }])).not.toThrow();
   });
 });

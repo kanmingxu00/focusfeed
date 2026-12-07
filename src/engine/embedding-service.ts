@@ -67,6 +67,17 @@ export class EmbeddingService {
     return Promise.all(requests.map((r) => this.get(r)));
   }
 
+  /**
+   * Stores vectors that were computed under other keys under these keys too, in memory and (best-effort)
+   * on disk. The model does not quite give a text the same vector in every batch, so this is how a topic
+   * keeps the exact vectors it was judged with when it moves to its long-lived keys.
+   */
+  remember(entries: { key: string; vector: Float32Array }[]): void {
+    if (entries.length === 0) return;
+    for (const { key, vector } of entries) this.memorize(key, vector);
+    void this.cache.putMany(entries).catch(() => {});
+  }
+
   async clear(): Promise<void> {
     this.memory.clear();
     await this.cache.clear();
@@ -108,11 +119,15 @@ export class EmbeddingService {
   }
 
   private settle(key: string, pending: Pending, vector: Float32Array): void {
+    this.memorize(key, vector);
+    pending.resolve(vector);
+  }
+
+  private memorize(key: string, vector: Float32Array): void {
     this.memory.set(key, vector);
     if (this.memory.size > this.memoryLimit) {
       const oldest = this.memory.keys().next().value;
       if (oldest !== undefined) this.memory.delete(oldest);
     }
-    pending.resolve(vector);
   }
 }

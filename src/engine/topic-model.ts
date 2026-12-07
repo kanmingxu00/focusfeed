@@ -1,5 +1,5 @@
 import type { EmbeddingService } from './embedding-service';
-import { normLabel, type KnowledgeBase } from './kb';
+import { foldLabel, normLabel, type KnowledgeBase } from './kb';
 import { LEXICON } from './lexicon';
 import { dot } from './math';
 import { SCORING } from './params';
@@ -11,6 +11,8 @@ export interface Anchor {
   kind: 'name' | 'term';
   /** What to show a person: the typed topic, or the related term. */
   label: string;
+  /** The exact text embedded for it: a knowledge-base term is embedded with the topic in front of it. */
+  text: string;
   vector: Float32Array;
   /**
    * How well this phrase matches its best-matching generic titles. Abstract phrases
@@ -117,8 +119,9 @@ export async function prepareTopic(typed: string, deps: Deps): Promise<TopicMode
   const anchors = vectors.map((vector, i): Anchor => ({
     kind: i === 0 ? 'name' : 'term',
     label: i === 0 ? topic : related.terms[i - 1]!,
+    text: texts[i]!,
     vector,
-    ceiling: topMean(deps.reference.map((title) => dot(vector, title)), SCORING.ceilingK),
+    ceiling: ceilingOf(vector, deps.reference),
   }));
   return {
     topic,
@@ -128,4 +131,46 @@ export async function prepareTopic(typed: string, deps: Deps): Promise<TopicMode
     matched: related.matched,
     related: related.terms,
   };
+}
+
+/** How well a phrase matches its best-matching generic titles (see Anchor.ceiling). */
+function ceilingOf(vector: Float32Array, reference: readonly Float32Array[]): number {
+  return topMean(
+    reference.map((title) => dot(vector, title)),
+    SCORING.ceilingK,
+  );
+}
+
+const NAME_STOPWORDS = new Set(['the', 'a', 'an', 'of', 'and', 'for', 'in', 'on', 'to', 'with', 'vs', 'my', 'your', 'how']);
+const words = (text: string) => normLabel(text).split(/[^a-z0-9+#]+/);
+
+/** The words of a topic's name that say something (no stopwords or single letters), plurals folded. */
+export function nameWords(name: string): Set<string> {
+  return new Set(
+    words(name)
+      .filter((word) => word.length > 1 && !NAME_STOPWORDS.has(word))
+      .map(foldLabel),
+  );
+}
+
+/** A name that is a single word ("Rust", "Netflix", "K-pop"): the kind most often shared by unrelated things. */
+export function isOneWord(name: string): boolean {
+  return !/\s/.test(name.trim()) && nameWords(name).size === 1;
+}
+
+/**
+ * The topic without its name: its related terms, each embedded on its own, leaving out any that contain a
+ * word of the name ("Tesla Autopilot" would only repeat it). Scored against a video, they tell whether the
+ * video is about the topic or only uses the same word ("Tesla" the cars, or Nikola Tesla). Embedded under
+ * `namespace` (default 'topic').
+ */
+export async function prepareSense(
+  model: TopicModel,
+  deps: { embeddings: EmbeddingService; reference: Float32Array[]; namespace?: CacheNamespace },
+): Promise<Anchor[]> {
+  const name = nameWords(model.topic);
+  const terms = model.related.filter((term) => !words(term).some((word) => name.has(foldLabel(word))));
+  const namespace = deps.namespace ?? 'topic';
+  const vectors = await deps.embeddings.getMany(terms.map((text) => ({ key: cacheKey(namespace, text), text })));
+  return vectors.map((vector, i): Anchor => ({ kind: 'term', label: terms[i]!, text: terms[i]!, vector, ceiling: ceilingOf(vector, deps.reference) }));
 }

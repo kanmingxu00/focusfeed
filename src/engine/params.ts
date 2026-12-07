@@ -81,8 +81,8 @@ export const SUGGESTIONS = {
   /** At most this many knowledge-base topics nearest the video are tried. */
   candidates: 8,
   /**
-   * Only topics whose names are within this cosine of the nearest one are tried. Further down, names that
-   * merely share a word with the video take over ("FIRE movement" for a channel called Fireship).
+   * Only topics whose names are within this cosine of the nearest one are tried. Further down the names are
+   * less and less about the video: trying them mostly added unrelated offers.
    */
   window: 0.05,
   /** At most this many are offered, nearest first. */
@@ -93,6 +93,18 @@ export const SUGGESTIONS = {
    * neighbouring topics ("investing", "stock market") score up to about 4 and stay possible.
    */
   sameAsNeverShow: 4.5,
+  /**
+   * A one-word name can belong to something else that the video is about ("Tesla" the cars for a film on
+   * Nikola Tesla, "Netflix" the shows for a talk on Netflix's servers). Its related terms, embedded without
+   * the name and leaving out any that contain a word of it, must then score the video at least this high, on
+   * the usual scale. On the development videos this takes out the "Netflix" offers (1.0 to 1.7) and
+   * "cryptids" for a crypto coin list (1.98), and no offer of the right meaning (the lowest scored 2.15). It
+   * is fooled when the terms themselves look like the video, often through a shared word: "cleaning" (4.2,
+   * through "clean with me") for a clean-tone guitar video, "wildfires" (4.4) for a Fireship video,
+   * "anthropology" (3.4) for one on Anthropic, "Rust" (2.5, through "rustc compiler") on a rust-removal page.
+   * Longer names say what they mean and are not checked, nor is a name whose every term repeats it ("TOPIK").
+   */
+  senseSupport: 2,
 } as const;
 
 /** The default strictness: about 1% of unrelated topic-video pairs score this high. */

@@ -6,6 +6,7 @@ import {
   inChannelBand,
   inTranscriptBand,
   quantile,
+  scoreAnchors,
   scoreText,
   topMean,
   transcriptOpinion,
@@ -22,7 +23,7 @@ const { localWeight: w, unit, ceilingReference: ref, termWeight: hint } = SCORIN
 
 /** A unit vector at angle θ from the x axis, in four dimensions: cos(a, b) is cos(θa − θb). */
 const at = (theta: number) => new Float32Array([Math.cos(theta), Math.sin(theta), 0, 0]);
-const anchor = (kind: Anchor['kind'], theta: number, ceiling: number = ref, label: string = kind): Anchor => ({ kind, label, vector: at(theta), ceiling });
+const anchor = (kind: Anchor['kind'], theta: number, ceiling: number = ref, label: string = kind): Anchor => ({ kind, label, text: label, vector: at(theta), ceiling });
 const model = (anchors: Anchor[], termPenalty = 0): TopicModel => ({ topic: 't', anchors, termPenalty, source: null, matched: null, related: [] });
 
 const x = at(0);
@@ -62,6 +63,21 @@ describe('scoreText', () => {
   it('subtracts the term penalty in score units, after scaling', () => {
     const plain = scoreText(x, 0, model([anchor('name', Math.PI / 3)])).score;
     expect(scoreText(x, 0, model([anchor('name', Math.PI / 3)], 0.4)).score).toBeCloseTo(plain - 0.4, 6);
+  });
+});
+
+describe('scoreAnchors', () => {
+  it('counts the best anchor in full, scaled like a typed topic, with nothing blended in', () => {
+    const terms = [anchor('term', Math.PI / 3), anchor('term', Math.PI / 6, ref + 0.2)];
+    expect(scoreAnchors(x, 0, terms)).toBeCloseTo(Math.max(cos60, Math.cos(Math.PI / 6) - w * 0.2) / unit, 6);
+    // The same correction for a crowded text as scoreText makes.
+    expect(scoreAnchors(x, 0.1, terms)).toBeCloseTo(scoreAnchors(x, 0, terms) - (w * 0.1) / unit, 6);
+    // Equal to scoreText for a single anchor taken as the name.
+    expect(scoreAnchors(x, 0.1, [anchor('name', Math.PI / 4)])).toBeCloseTo(scoreText(x, 0.1, model([anchor('name', Math.PI / 4)])).score, 6);
+  });
+
+  it('is -Infinity without anchors', () => {
+    expect(scoreAnchors(x, 0, [])).toBe(-Infinity);
   });
 });
 

@@ -1,6 +1,6 @@
 import { dot } from './math';
 import { SCORING } from './params';
-import type { TopicModel } from './topic-model';
+import type { Anchor, TopicModel } from './topic-model';
 
 /**
  * Scoring
@@ -76,6 +76,17 @@ export function scoreText(vector: Float32Array, excess: number, model: TopicMode
     similarity: viaTerm ? term!.similarity : name.similarity,
     term: viaTerm ? term!.label : null,
   };
+}
+
+/**
+ * Scores one piece of text against anchors that each count in full: no name to blend with, and no penalty
+ * (the caller knows which applies). -Infinity when there are no anchors.
+ */
+export function scoreAnchors(vector: Float32Array, excess: number, anchors: readonly Anchor[]): number {
+  const w = SCORING.localWeight;
+  let best = -Infinity;
+  for (const anchor of anchors) best = Math.max(best, dot(vector, anchor.vector) - w * (anchor.ceiling - SCORING.ceilingReference));
+  return (best - w * excess) / SCORING.unit;
 }
 
 /**

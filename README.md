@@ -82,28 +82,43 @@ match far from the threshold, but never lower one, and never raise a show-me mat
 ## Topic suggestions
 
 Off by default (**Advanced settings → Suggest topics on the block screen**). With it on, when a video you open is
-hidden only because it matches nothing on your "Show me" list, the block screen offers up to three named topics it is
-about. One tap adds one to "Show me". Nothing is ever added by itself.
+hidden only because it matches nothing on your "Show me" list, the block screen offers up to three named topics that
+would show it, below its buttons. One tap adds one to "Show me". Nothing is ever added by itself.
 
-<img src="docs/screenshots/youtube-blocked-suggestions.png" alt="The block screen offering two topics, “music videos” and “lyric videos”" width="560">
+<img src="docs/screenshots/youtube-blocked-suggestions.png" alt="The block screen offering two topics below its buttons, “music videos” and “lyric videos”" width="560">
 
 - **Only named topics from the knowledge base**, never words picked out of titles: the topics whose names are nearest
-  the video, and only those about as near as the nearest one ("Rust", "budgeting", "Italian food", "retirement
-  planning").
-- **Each is checked like a typed topic.** It is offered only if adding it really shows this video, without waiting
-  for more evidence. It is never already on either list (aliases included), and never the same thing as one of your
-  "never show me" topics ("Bitcoin" when you never want "crypto").
-- **Only for misses.** Nothing is offered for a video hidden by a "never show me" topic or an override, or when you
-  have only "never show me" topics.
+  the video, and only those about as near as the nearest one ("budgeting", "Italian food", "retirement planning").
+- **Each is checked like a typed topic.** It is offered only if adding it shows this video, judged on what has been
+  read so far; with **Look closer when unsure** on, a topic whose score still hangs on the transcript is left out,
+  since the transcript could lower it. It is never already on either list (other names for the same topic
+  included), and never the same thing as one of your "never show me" topics ("Bitcoin" when you never want
+  "crypto"). If looking closer later lifts a "never show me" topic above it, the video stays hidden: that list keeps
+  the last word.
+- **Namesakes.** A one-word name can belong to something else that the video is about: "Tesla" (the cars) for a film
+  about Nikola Tesla, "Netflix" (the shows) for a talk on how Netflix's servers scale. Such a topic is offered only
+  when the video also fits its related terms, not just its name. That catches many namesakes, not all: "Rust" (the
+  programming language) is still offered for a video on removing rust from old tools, and "jazz" for a Utah Jazz
+  game. Read a topic before you tap it.
+- **Only for misses.** Nothing is offered for a video hidden by a "never show me" topic or an override, when you
+  have only "never show me" topics, or when "Show me" is full (40 topics).
 - **On the device, from what was already read.** Suggestions make no requests of their own.
 
 Measured on the development set (`tests/classification/suggestions.test.ts`; the rules were tuned on these videos, so
-the numbers are optimistic): 55 wanted videos were hidden on the watch page for matching nothing. Every one got at
-least one suggestion (1.3 on average), and every suggestion would have shown its video. The price is that a topic
-also shows other videos: accepting a suggestion showed 1.6 unwanted videos on average (+0.8 points of "wrongly
-shown") and brought back 2.2 wanted ones, this one included; 57 % of suggestions let in nothing unwanted. Broad
-suggestions cost the most: "tech deals", offered for a video about a tech sell-off, let in 12. The same test has a
-held-out half that has not been run yet.
+the numbers are optimistic). 14 personas, each with its topics phrased three ways, judged the 215 development videos
+as opened watch pages. A wanted video was hidden for matching nothing 55 times (25 distinct videos). Every time, at
+least one topic was suggested (1.3 on average), and every suggestion would have shown its video. The price is that a
+topic also shows other videos: accepting a suggestion also showed 1.6 unwanted videos out of the 215, on average (+0.8
+points of "wrongly shown"), and brought back 2.2 wanted ones, this one included; 57 % of suggestions let in nothing
+unwanted. Broad suggestions cost the most: "tech deals", offered for a video about a tech sell-off, let in 12. The
+namesake check's bar was set on the same videos. Across all their hidden watch pages it removes 4 of the 360 (topic,
+video) pairs offered, all four namesakes ("Netflix" three times for talks on Netflix's architecture, "cryptids" for a
+list of crypto coins), and no suggestion of the right meaning. It leaves namesakes whose related terms fit the video
+too: "wildfires" for a Fireship video, "cleaning" for a guitar video on clean and dirty tone, "anthropology" for one
+about Anthropic. On 18 pages written while designing it, it keeps out "Tesla", "Netflix", "Swift", "Apple", "sumo" and
+"Blender" where they mean something else, still offers "coffee", "fishing", "TypeScript", "Bitcoin" and three others
+on pages about them, and misses "Rust", "jazz", "sharks", "nails", "React" and "Fallout". The same test has a held-out
+half that has not been run yet.
 
 ## What FocusFeed reads, and why
 

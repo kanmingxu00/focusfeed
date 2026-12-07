@@ -1,17 +1,29 @@
 import type { EmbeddingService } from './embedding-service';
-import { normLabel, type KnowledgeBase } from './kb';
+import { foldLabel, normLabel, type KnowledgeBase } from './kb';
+import { LEXICON } from './lexicon';
 import { resolveOverride } from './overrides';
 import { SCORING, SUGGESTIONS } from './params';
 import { REFERENCE_CORPUS } from './reference-corpus';
 import { isShown, relevanceBar, resolveTopics } from './resolution';
-import { bestOf, channelLift, inChannelBand, inTranscriptBand, quantile, scoreText, transcriptOpinion, type Score } from './scoring';
+import { bestOf, channelLift, inChannelBand, inTranscriptBand, quantile, scoreAnchors, scoreText, transcriptOpinion, type Score } from './scoring';
 import { cacheKey, cardText, cleanText, transcriptChunks, uploadTitles, watchTexts, type WatchSource } from './text';
-import { prepareTopic, type TopicModel } from './topic-model';
+import { isOneWord, prepareSense, prepareTopic, type Anchor, type TopicModel } from './topic-model';
 import type { ClassifierConfig, EvidenceKind, TextVerdict, TopicExplanation, TopicMatch, Verdict, VideoMeta } from './types';
 
 export interface ClassifyOptions {
   /** Compute scores even when an override already decides the outcome (debug mode). */
   alwaysScore?: boolean;
+}
+
+export interface SuggestOptions {
+  /**
+   * Whether the caller looks closer at close calls (fetches the transcript a verdict asks for). Then a
+   * candidate whose score still waits on the transcript is left out, since the transcript could lower it.
+   * Default true.
+   */
+  deepCheck?: boolean;
+  /** At most this many. Default SUGGESTIONS.count. */
+  limit?: number;
 }
 
 /** A text, embedded: its vector, and how much more crowded than usual its neighbourhood is. */
@@ -58,6 +70,8 @@ export class Classifier {
   private readonly topics = new Map<string, Promise<TopicModel>>();
   /** Topics prepared only to be tried as suggestions, kept apart so they never push out the user's own. */
   private readonly candidates = new Map<string, Promise<TopicModel>>();
+  /** A candidate's name-free terms, prepared when its name is a single word. */
+  private readonly senses = new WeakMap<TopicModel, Promise<Anchor[]>>();
   private reference: Promise<Float32Array[]> | null = null;
   private kb: Promise<KnowledgeBase> | null = null;
   private crowding: Promise<(vector: Float32Array) => number> | null = null;
@@ -123,48 +137,60 @@ export class Classifier {
   }
 
   /**
-   * Named topics a hidden video is about, any one of which would get it shown: the block screen's
-   * one-tap suggestions, best first.
+   * Named topics that would get a hidden video shown: the block screen's one-tap suggestions, nearest first.
    *
-   * Nothing is picked out of the video's words. Candidates are the knowledge-base topics whose names
-   * sit nearest the video's own texts, about as near as the nearest one. Each is scored exactly as if
-   * the user had typed it, on the same evidence, and kept only if adding it to "show me" would show
-   * this video: a suggestion is never a dead end, and once added it is an ordinary topic like any
-   * other. Left out: anything already on a list, a candidate whose score still waits on a transcript
-   * (which could lower it), and any topic that is a never-show topic under another name.
+   * Nothing is picked out of the video's words. Candidates are the knowledge-base topics whose names sit
+   * nearest the video's own texts, about as near as the nearest one. Each is scored exactly as if the user
+   * had typed it, on the same evidence, and kept only if adding it to "show me" would show the video on what
+   * has been read so far. Once added it is an ordinary topic like any other (added soon after, it keeps the
+   * vectors it was tried with). Left out:
+   *  - anything already on a list: as typed, as the known topic it was recognised as, or as another name of
+   *    the same lexicon entry ("entrepreneurship" when "startups" or "startup" is listed);
+   *  - a never-show topic under another name;
+   *  - with `deepCheck`, a candidate whose score still waits on the transcript, which could lower it;
+   *  - a one-word name whose related terms, without the name, do not fit the video: most namesakes, not all
+   *    (see SUGGESTIONS.senseSupport).
    *
-   * Empty unless the video is hidden for matching nothing on a "show me" list: a video hidden by a
-   * never-show topic stays the user's own decision.
+   * Looking closer can still raise a never-show topic over an added one: the never-show list keeps the last
+   * word. Empty unless the video is hidden for matching nothing on a non-empty "show me" list: a video hidden
+   * by a never-show topic or an override stays the user's own decision.
    */
-  async suggestTopics(
-    video: VideoMeta,
-    config: Pick<ClassifierConfig, 'allow' | 'block' | 'threshold'>,
-    limit: number = SUGGESTIONS.count,
-  ): Promise<string[]> {
+  async suggestTopics(video: VideoMeta, config: ClassifierConfig, options: SuggestOptions = {}): Promise<string[]> {
+    const { deepCheck = true, limit = SUGGESTIONS.count } = options;
     const allow = cleanTopics(config.allow);
     const block = cleanTopics(config.block);
-    if (allow.length === 0 || limit <= 0) return [];
+    if (allow.length === 0 || limit <= 0 || resolveOverride(video, config)) return [];
     const evidence = await this.evidence(video);
     if (!evidence) return [];
 
     const decision: DecisionOptions = { whitelist: true, threshold: config.threshold };
-    const [kb, allowScores, blockScores, blockModels] = await Promise.all([
+    const [kb, allowScores, blockScores, listed] = await Promise.all([
       this.knowledgeBase(),
       this.scoreList(evidence, allow, 'allow', relevanceBar('allow', decision)),
       this.scoreList(evidence, block, 'block', relevanceBar('block', decision)),
-      Promise.all(block.map((topic) => this.topic(topic))),
+      Promise.all([...allow, ...block].map((topic) => this.topic(topic))),
     ]);
     const allowBest = best(allowScores);
     const blockBest = best(blockScores);
     if (resolveTopics(allowBest, blockBest, decision).reason !== 'no-match') return [];
 
-    // Never what is already on a list, whether as typed or as the known topic it was recognised as.
+    // Never what is already on a list: as typed, as the known topic it was recognised as, or under another
+    // name of its lexicon entry (an entry's names are synonyms), however the listed topic was recognised:
+    // "startup" is the knowledge base's "startups", and "entrepreneurship" is the same entry.
     const taken = new Set<string>();
-    for (const typed of [...allow, ...block]) {
-      taken.add(normLabel(typed));
-      const known = kb.lookup(typed);
+    const take = (name: string) => {
+      taken.add(normLabel(name));
+      const known = kb.lookup(name);
       if (known) taken.add(normLabel(known.name));
-    }
+    };
+    const entryOf = new Map(LEXICON.flatMap((entry) => entry.names.map((name) => [foldLabel(name), entry] as const)));
+    [...allow, ...block].forEach((typed, i) => {
+      take(typed);
+      for (const name of [typed, listed[i]!.matched, kb.lookup(typed)?.name]) {
+        if (name) entryOf.get(foldLabel(name))?.names.forEach(take);
+      }
+    });
+
     const texts = [evidence.card, ...evidence.watch.map((w) => w.text), ...(evidence.transcript ? [evidence.transcript] : [])];
     const nearest = kb
       .nearest(
@@ -178,6 +204,7 @@ export class Classifier {
 
     const a = allowBest?.score ?? -Infinity;
     const b = blockBest?.score ?? -Infinity;
+    const blockModels = listed.slice(allow.length);
     const excess = await this.crowdExcess();
     const tried = await Promise.all(
       candidates.map(async ({ topic }) => {
@@ -191,8 +218,14 @@ export class Classifier {
         };
       }),
     );
-    return tried
-      .filter(({ match, awaits, neverShown }) => isShown(Math.max(a, match.score), b, decision) && !awaits.includes('transcript') && !neverShown)
+    const shown = tried.filter(
+      ({ match, awaits, neverShown }) => !neverShown && isShown(Math.max(a, match.score), b, decision) && !(deepCheck && awaits.includes('transcript')),
+    );
+    const meant = await Promise.all(
+      shown.map(async ({ model }) => !isOneWord(model.topic) || (await this.senseSupport(evidence, model)) >= SUGGESTIONS.senseSupport),
+    );
+    return shown
+      .filter((_, i) => meant[i])
       .slice(0, limit)
       .map(({ model }) => model.topic);
   }
@@ -272,31 +305,70 @@ export class Classifier {
     const existing = this.topics.get(topic);
     if (existing) return existing;
 
-    const promise = (async () => {
-      const [kb, reference] = await Promise.all([this.knowledgeBase(), this.referenceVectors()]);
-      return prepareTopic(topic, { embeddings: this.embeddings, kb, reference });
-    })();
+    const tried = this.candidates.get(topic);
+    const promise = tried
+      ? this.adopt(topic, tried)
+      : (async () => {
+          const [kb, reference] = await Promise.all([this.knowledgeBase(), this.referenceVectors()]);
+          return prepareTopic(topic, { embeddings: this.embeddings, kb, reference });
+        })();
     this.topics.set(topic, promise);
     promise.catch(() => this.topics.delete(topic));
     if (this.topics.size > 200) this.topics.delete(this.topics.keys().next().value!);
     return promise;
   }
 
+  /**
+   * A topic that was just tried as a suggestion (most likely the one the user tapped) keeps the vectors it
+   * was tried with: embedded again, in another batch, its score could move by a few hundredths and miss the
+   * bar it was offered on. Its vectors are also kept under its long-lived keys, for later sessions.
+   */
+  private async adopt(topic: string, tried: Promise<TopicModel>): Promise<TopicModel> {
+    this.candidates.delete(topic);
+    const model = await tried;
+    this.embeddings.remember(model.anchors.map((anchor) => ({ key: cacheKey('topic', anchor.text), vector: anchor.vector })));
+    return model;
+  }
+
   /** Prepares (once) a knowledge-base topic that is only being tried as a suggestion. */
   private candidate(name: string): Promise<TopicModel> {
-    const own = this.topics.get(name);
+    const topic = cleanText(name);
+    const own = this.topics.get(topic);
     if (own) return own;
-    const existing = this.candidates.get(name);
-    if (existing) return existing;
+    const existing = this.candidates.get(topic);
+    if (existing) {
+      // Most recently tried last: the cap drops the one unused longest.
+      this.candidates.delete(topic);
+      this.candidates.set(topic, existing);
+      return existing;
+    }
 
     const promise = (async () => {
       const [kb, reference] = await Promise.all([this.knowledgeBase(), this.referenceVectors()]);
-      return prepareTopic(name, { embeddings: this.embeddings, kb, reference, namespace: 'suggestion' });
+      return prepareTopic(topic, { embeddings: this.embeddings, kb, reference, namespace: 'suggestion' });
     })();
-    this.candidates.set(name, promise);
-    promise.catch(() => this.candidates.delete(name));
+    this.candidates.set(topic, promise);
+    promise.catch(() => this.candidates.delete(topic));
     if (this.candidates.size > 64) this.candidates.delete(this.candidates.keys().next().value!);
     return promise;
+  }
+
+  /**
+   * How well a video supports what a candidate means apart from its name: the best of its texts against the
+   * candidate's name-free terms (see prepareSense), with the watch page's extra texts handicapped as usual.
+   * Infinite for a topic whose every term repeats its name: there is nothing to check it against.
+   */
+  private async senseSupport(e: Evidence, model: TopicModel): Promise<number> {
+    let sense = this.senses.get(model);
+    if (!sense) {
+      sense = this.referenceVectors().then((reference) => prepareSense(model, { embeddings: this.embeddings, reference, namespace: 'suggestion' }));
+      this.senses.set(model, sense);
+      sense.catch(() => this.senses.delete(model));
+    }
+    const anchors = await sense;
+    if (anchors.length === 0) return Infinity;
+    const score = (text: Embedded) => scoreAnchors(text.vector, text.excess, anchors) - model.termPenalty;
+    return Math.max(score(e.card), ...e.watch.map((w) => score(w.text) - SCORING.watchHandicap), e.transcript ? score(e.transcript) : -Infinity);
   }
 
   private knowledgeBase(): Promise<KnowledgeBase> {

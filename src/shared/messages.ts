@@ -45,7 +45,8 @@ export interface EngineApi {
   classify(params: { videos: VideoMeta[]; config: ClassifierConfig; device: Device; alwaysScore: boolean }): Promise<Verdict[]>;
   scoreText(params: { text: string; config: ClassifierConfig; device: Device }): Promise<TextVerdict>;
   explainTopic(params: { topic: string; device: Device }): Promise<TopicExplanation>;
-  suggestTopics(params: { video: VideoMeta; config: ClassifierConfig; device: Device }): Promise<string[]>;
+  /** `deepCheck`: whether the watch guard looks closer (it then fetches what a close call asks for). */
+  suggestTopics(params: { video: VideoMeta; config: ClassifierConfig; deepCheck: boolean; device: Device }): Promise<string[]>;
   warmup(params: { device: Device }): Promise<EngineStatus>;
   status(params: Record<string, never>): Promise<EngineStatus>;
   clearCache(params: Record<string, never>): Promise<true>;

@@ -5,7 +5,7 @@
  */
 import { commitAbandonedDrafts } from '@/shared/drafts';
 import { DRAFT_PORT, type ClientMessage, type EngineApi, type EngineMethod, type OffscreenRequest, type RpcResult } from '@/shared/messages';
-import { isFilteringActive, loadSettings, toClassifierConfig, watchSettings, type Settings } from '@/shared/settings';
+import { isFilteringActive, loadSettings, MAX_TOPICS, toClassifierConfig, watchSettings, type Settings } from '@/shared/settings';
 import { addToStats, emptyStats, loadStats, saveStats } from '@/shared/stats';
 
 const OFFSCREEN_URL = 'offscreen.html';
@@ -104,9 +104,17 @@ export default defineBackground(() => {
         return engine('explainTopic', { topic: message.topic, device: (await getSettings()).device });
       case 'suggest-topics': {
         const s = await getSettings();
-        // Only for someone who chose to see suggestions, and only while filtering is on.
-        if (!s.suggestTopics || !isFilteringActive(s)) return { topics: [] };
-        return { topics: await engine('suggestTopics', { video: message.video, config: toClassifierConfig(s), device: s.device }) };
+        // Only for someone who chose to see suggestions, only while filtering is on, and only while there is
+        // room on "show me" for one more topic (a full list would silently drop it).
+        if (!s.suggestTopics || !isFilteringActive(s) || s.allow.length >= MAX_TOPICS) return { topics: [] };
+        return {
+          topics: await engine('suggestTopics', {
+            video: message.video,
+            config: toClassifierConfig(s),
+            deepCheck: s.deepCheck,
+            device: s.device,
+          }),
+        };
       }
       case 'engine-status':
         return engine('status', {});

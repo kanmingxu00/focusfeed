@@ -69,7 +69,8 @@ export function App({ variant }: { variant: 'popup' | 'page' }) {
     </header>
   );
   const consent = settings.consent ? null : <ConsentCard onAccept={() => update((s) => ({ ...s, consent: true }))} />;
-  // On the main screen the model is mentioned only while it holds things up; Advanced always shows its state.
+  // On the main screen the model is mentioned only while it holds things up; Advanced always shows its state,
+  // so while Advanced is on screen that is the only place it is mentioned.
   const engineNotice = status.state === 'error' || slow ? <EngineLine status={status} onRetry={retry} /> : null;
   const advancedPanel = <AdvancedPanel settings={settings} update={update} status={status} onRetry={retry} />;
 
@@ -85,7 +86,7 @@ export function App({ variant }: { variant: 'popup' | 'page' }) {
           {header}
         </div>
         {consent}
-        {engineNotice}
+        {!advanced && engineNotice}
         <Card className="p-4">
           <TopicsPanel settings={settings} update={update} />
         </Card>
@@ -115,9 +116,10 @@ export function App({ variant }: { variant: 'popup' | 'page' }) {
     );
   }
 
+  // The two screens are keyed apart, so each opens at its own top rather than where the other was scrolled to.
   if (advanced) {
     return (
-      <main className="flex h-[560px] w-[384px] flex-col">
+      <main key="advanced" className="flex h-[560px] w-[384px] flex-col">
         <div className="flex items-center gap-2 border-b border-line px-3 py-2.5">
           <IconButton
             label="Back to topics"
@@ -137,7 +139,7 @@ export function App({ variant }: { variant: 'popup' | 'page' }) {
   }
 
   return (
-    <main className="flex h-[560px] w-[384px] flex-col">
+    <main key="topics" className="flex h-[560px] w-[384px] flex-col">
       <div className="space-y-3 px-4 pt-4">
         {header}
         {engineNotice}

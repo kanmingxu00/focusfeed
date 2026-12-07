@@ -418,6 +418,7 @@ try {
     assert.ok(chips.length >= 1 && chips.length <= 3, `expected one to three topics, got ${chips.length}`);
     const labels = await Promise.all(chips.map((chip) => chip.evaluate((el) => el.textContent.replace(/^\+ /, ''))));
     await yt.screenshot({ path: join(shots, 'youtube-blocked-suggestions.png') });
+    await sleep(600); // offered topics ignore pointer clicks for half a second after they appear
     await chips[0].click();
     await page.waitForFunction(async (topic) => (await chrome.storage.local.get('settings')).settings.allow.includes(topic), { timeout: 5000 }, labels[0]);
     // Every suggestion is checked first: once added, the video it was offered for plays.

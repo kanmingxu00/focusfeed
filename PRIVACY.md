@@ -29,8 +29,9 @@ into numbers (embeddings) and compared with the topics you typed. FocusFeed does
 person or service other than you ever sees any of it.
 
 With **Suggest topics on the block screen** turned on (it is off by default), a video you opened that was hidden is
-also compared, on your device, with the topic names built into FocusFeed, to offer a few you could add to your list.
-Nothing is added unless you tap it, and suggestions read and send nothing beyond what is described here.
+also compared, on your device, with the topics built into FocusFeed (their names and related terms), to offer a few
+you could add to your list. Nothing is added unless you tap it, and suggestions read and send nothing beyond what is
+described here.
 
 ## Network requests
 

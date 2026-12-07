@@ -8,6 +8,13 @@ export interface OverlayAction {
   onClick(): void;
 }
 
+/** A topic offered on the block screen. */
+export interface OverlayTopic {
+  label: string;
+  /** Adds it; resolves to a note to show instead when it could not be added. */
+  onAdd(): Promise<string | null>;
+}
+
 export interface OverlayContent {
   heading: string;
   title?: string;
@@ -17,6 +24,11 @@ export interface OverlayContent {
 }
 
 const HOST_ID = 'focusfeed-overlay';
+/**
+ * Offered topics ignore pointer clicks for this long after they appear: a click already on its way to
+ * whatever was there before must not add a topic.
+ */
+const TOPICS_ARM_MS = 500;
 const PILL_ID = 'focusfeed-pill';
 const NOTICE_ID = 'focusfeed-notice';
 
@@ -24,12 +36,14 @@ const OVERLAY_CSS = `
 :host { all: initial; }
 .backdrop {
   position: fixed; inset: 0; top: 56px; z-index: 2147483000;
-  display: grid; place-items: center; padding: 24px;
+  display: grid; place-items: center; padding: 24px; overflow-y: auto; overscroll-behavior: contain;
+  /* Room for a scrollbar on both sides, kept whether or not one shows: topics that make the screen scroll move nothing. */
+  scrollbar-gutter: stable both-edges;
   background: radial-gradient(1200px 600px at 50% -10%, #17201c 0%, #0b0c0c 55%);
   color: #f4f5f4; font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
-.card { width: min(520px, 100%); text-align: center; }
+.card { position: relative; width: min(520px, 100%); text-align: center; }
 .mark {
   width: 44px; height: 44px; margin: 0 auto 20px; border-radius: 12px;
   display: grid; place-items: center; background: #14231c; border: 1px solid #1f3a2d;
@@ -49,8 +63,11 @@ button:hover { background: #171a19; border-color: #3a3f3d; }
 button:focus-visible { outline: 2px solid #6ee7a8; outline-offset: 2px; }
 button.primary { color: #06140d; background: #6ee7a8; border-color: #6ee7a8; }
 button.primary:hover { background: #8cf0bd; border-color: #8cf0bd; }
-.topics { margin-top: 22px; }
+/* Below the buttons and out of the flow: the card keeps its size and place when topics arrive, so nothing moves. */
+.topics { position: absolute; top: 100%; left: 0; right: 0; padding: 22px 0 24px; }
 .topics .label { color: #8b918e; font-size: 13px; margin-bottom: 10px; }
+.topics .note { color: #d5d9d7; font-size: 13px; margin-top: 10px; }
+.topics .note:empty { margin: 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
 button.chip { padding: 6px 12px; border-radius: 999px; color: #c8f5dc; background: #101914; border-color: #1f3a2d; }
 button.chip:hover { background: #14231c; border-color: #2c5a43; }
@@ -106,7 +123,7 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, te
 }
 
 /** The block screen on display, so that topics can be offered on it once they are known. */
-let shown: { card: HTMLElement; actions: HTMLElement } | null = null;
+let shown: { card: HTMLElement } | null = null;
 
 export function showOverlay(content: OverlayContent): void {
   const root = mount(HOST_ID, OVERLAY_CSS);
@@ -136,7 +153,7 @@ export function showOverlay(content: OverlayContent): void {
   card.append(actions);
   backdrop.append(card);
   root.append(backdrop);
-  shown = { card, actions };
+  shown = { card };
 }
 
 export function hideOverlay(): void {
@@ -145,10 +162,10 @@ export function hideOverlay(): void {
 }
 
 /**
- * Offers topics on the block screen on display, above its buttons: one tap adds one. Replaces any
- * offered before; does nothing when no block screen is up.
+ * Offers topics on the block screen on display, below its buttons: one tap adds one. Replaces any
+ * offered before; does nothing when no block screen is up. Nothing already on screen moves.
  */
-export function showOverlayTopics(label: string, topics: OverlayAction[]): void {
+export function showOverlayTopics(label: string, topics: OverlayTopic[]): void {
   if (!shown?.card.isConnected) return;
   hideOverlayTopics();
   const section = el('div', 'topics');
@@ -156,18 +173,34 @@ export function showOverlayTopics(label: string, topics: OverlayAction[]): void 
   section.setAttribute('aria-label', label);
   section.append(el('div', 'label', label));
   const chips = el('div', 'chips');
+  const armed = performance.now() + TOPICS_ARM_MS;
+  const note = el('div', 'note');
+  note.setAttribute('role', 'status');
+  let adding = false;
   const buttons = topics.map((topic) => {
     const button = el('button', 'chip', `+ ${topic.label}`);
-    button.addEventListener('click', () => {
+    button.addEventListener('click', (event) => {
+      // A pointer click (detail > 0) this soon was aimed at something else; keyboard presses always count.
+      if (adding || (event.detail > 0 && event.timeStamp < armed)) return;
       // One tap is one topic: the screen goes as soon as the video is judged again.
+      adding = true;
       for (const other of buttons) other.disabled = true;
-      topic.onClick();
+      topic.onAdd().then(
+        (problem) => {
+          if (problem) note.textContent = problem;
+        },
+        () => {
+          adding = false;
+          for (const other of buttons) other.disabled = false;
+          note.textContent = 'Couldn’t add it. Try again.';
+        },
+      );
     });
     return button;
   });
   chips.append(...buttons);
-  section.append(chips);
-  shown.card.insertBefore(section, shown.actions);
+  section.append(chips, note);
+  shown.card.append(section);
 }
 
 export function hideOverlayTopics(): void {

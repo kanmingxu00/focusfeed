@@ -3,6 +3,8 @@ import type { EvidenceKind, Verdict, VideoMeta } from '@/engine/types';
 import {
   addToList,
   filterMode,
+  hasTopic,
+  MAX_TOPICS,
   updateSettings,
   upsertChannelOverride,
   upsertVideoOverride,
@@ -354,8 +356,7 @@ export class WatchGuard {
         if (!still() || topics.length === 0) return;
         showOverlayTopics(
           SUGGESTIONS_LABEL,
-          // Added like a typed topic; the video is judged again under it, and plays.
-          topics.map((topic) => ({ label: topic, onClick: () => void updateSettings((s) => addToList(s, 'allow', [topic]).settings) })),
+          topics.map((topic) => ({ label: topic, onAdd: () => addSuggestion(topic) })),
         );
       },
       // A nicety: when it cannot be had, the block screen simply has no offer.
@@ -542,6 +543,16 @@ export class WatchGuard {
       video.pause();
     }
   }
+}
+
+/**
+ * Adds a suggested topic to "show me" like a typed one; the video is then judged again under it, and
+ * plays. Resolves to what to tell the user when it could not be added: the list filled up after the
+ * offer was made (suggestions are only asked for while there is room).
+ */
+async function addSuggestion(topic: string): Promise<string | null> {
+  const saved = await updateSettings((s) => addToList(s, 'allow', [topic]).settings);
+  return hasTopic(saved.allow, topic) ? null : `“Show me” is full (${MAX_TOPICS} topics). Remove one to add another.`;
 }
 
 /** Heading and detail of the block screen, both from the reason, so they cannot contradict each other. */

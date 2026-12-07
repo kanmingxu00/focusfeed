@@ -9,6 +9,11 @@
  *   works        the video really is shown once the topic is added (every suggestion must)
  *   lets in      how many videos the persona does not want are shown because of it (the price)
  *   brings back  how many wanted videos it shows that were hidden, this one included (the gain)
+ *
+ * A "miss" is one persona phrasing and one video, so the same video can count more than once. Every
+ * video is judged as an opened watch page, so the price is the price on watch pages.
+ *
+ * Then namesakes: hand-written watch pages whose words belong to a one-word topic of another meaning.
  */
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -182,8 +187,8 @@ describe.skipIf(!hasCorpus)('topic suggestions on the block screen (development 
     expect(summarise(measured).works).toBe(1);
   });
 
-  // Measured when this was written: suggestions for every one of 55 such videos (1.3 each); each lets in 1.6
-  // unwanted videos on average (+0.8% wrongly shown) and brings back 2.2 wanted ones.
+  // Measured when this was written: 55 misses (25 distinct videos), every one with a suggestion (1.3 each);
+  // each suggestion lets in 1.6 unwanted videos on average (+0.8% wrongly shown) and brings back 2.2 wanted ones.
   it('suggests something for nearly every wanted video that was hidden, and lets little in', () => {
     const s = summarise(measured);
     expect(s.offered).toBeGreaterThanOrEqual(0.9);
@@ -203,4 +208,69 @@ describe.skipIf(!hasCorpus || !hasHoldout)('topic suggestions on topics they wer
     expect(s.wronglyShownRise).toBeLessThan(0.02);
     expect(s.bringsBack).toBeGreaterThan(s.letsIn);
   }, 1_200_000);
+});
+
+/** Watch pages with only a title, channel and category, as a video looks before anything else is read. */
+interface Probe {
+  title: string;
+  channel: string;
+  category: string;
+}
+
+/** A one-word topic of another meaning that the page only shares a word with. */
+const NAMESAKES: (Probe & { not: string })[] = [
+  { title: 'Nikola Tesla: the genius who lit the world', channel: 'Biographics', category: 'Education', not: 'Tesla' },
+  { title: 'Netflix system design: how it scales to millions of users', channel: 'ByteByteGo', category: 'Science & Technology', not: 'Netflix' },
+  { title: 'Swift river rafting adventure in Colorado', channel: 'Outdoor Adventures', category: 'Travel & Events', not: 'Swift' },
+  { title: 'How to grow an apple tree from seed', channel: 'Garden Answer', category: 'Howto & Style', not: 'Apple' },
+  { title: 'Sumo deadlift form guide', channel: 'Jeff Nippard', category: 'Sports', not: 'sumo' },
+  { title: 'Best blender for smoothies in 2024', channel: 'Consumer Reports', category: 'Howto & Style', not: 'Blender' },
+];
+
+/** A one-word topic the page is about: still offered. */
+const MEANT: (Probe & { offers: string })[] = [
+  { title: 'Java coffee beans: tasting notes and brewing', channel: 'Coffee Corner', category: 'Howto & Style', offers: 'coffee' },
+  { title: 'Bass fishing tips: catching largemouth bass in summer', channel: 'Googan Squad', category: 'Sports', offers: 'fishing' },
+  { title: 'Sumo deadlift form guide', channel: 'Jeff Nippard', category: 'Sports', offers: 'powerlifting' },
+  { title: 'TypeScript in 100 seconds', channel: 'Fireship', category: 'Science & Technology', offers: 'TypeScript' },
+  { title: 'Why Bitcoin dropped 20% this week', channel: 'Coin Bureau', category: 'Education', offers: 'Bitcoin' },
+  { title: 'Fish tank setup for beginners', channel: 'Aquarium Co-Op', category: 'Pets & Animals', offers: 'aquarium' },
+  { title: 'Mercury: the planet closest to the sun', channel: 'Astrum', category: 'Science & Technology', offers: 'astronomy' },
+];
+
+/**
+ * Namesakes known to get through: the related terms of these topics happen to fit the page too ("Rust" through
+ * "rustc compiler", whose first word is the name with a letter added). Reported only.
+ */
+const LIMITS: Probe[] = [
+  { title: 'How to remove rust from old hand tools', channel: 'Hand Tool Rescue', category: 'Howto & Style' },
+  { title: 'Utah Jazz vs Lakers full game highlights', channel: 'NBA', category: 'Sports' },
+  { title: 'Shark Tank: the best pitches ever', channel: 'Shark Tank Global', category: 'Entertainment' },
+  { title: 'How to hammer nails without bending them', channel: 'Essential Craftsman', category: 'Howto & Style' },
+  { title: 'Kids react to old computers', channel: 'REACT', category: 'Entertainment' },
+  { title: 'Nuclear fallout explained: what happens after a blast', channel: 'Kurzgesagt', category: 'Education' },
+];
+
+describe.skipIf(!hasCorpus)('topic suggestions and namesakes', () => {
+  it('a one-word topic is not offered for a page that only shares its word, and is offered for one about it', async () => {
+    const classifier = loadClassifier();
+    // Someone whose topics have nothing to do with any of these pages.
+    const config: ClassifierConfig = { allow: ['chess openings', 'piano performances'], block: [], threshold: DEFAULT_THRESHOLD, channelOverrides: [], videoOverrides: [] };
+    const suggest = (probe: Probe, i: number) =>
+      classifier.suggestTopics({ videoId: `probe${String(i).padStart(6, '0')}`, ...probe, surface: 'watch' }, config);
+    const run = (probes: Probe[], set: number) => Promise.all(probes.map((probe, i) => suggest(probe, set * 100 + i)));
+    const [namesakes, meant, limits] = await Promise.all([run(NAMESAKES, 0), run(MEANT, 1), run(LIMITS, 2)]);
+    const line = (probe: Probe, topics: string[]) => `${probe.title.slice(0, 58).padEnd(58)} | ${topics.join(' · ') || '—'}`;
+    console.log(
+      [
+        'Suggestions and namesakes (show me: chess openings, piano performances)',
+        ...NAMESAKES.map((probe, i) => `${line(probe, namesakes[i]!)}   (not "${probe.not}")`),
+        ...MEANT.map((probe, i) => `${line(probe, meant[i]!)}   (wants "${probe.offers}")`),
+        'Known to get through:',
+        ...LIMITS.map((probe, i) => line(probe, limits[i]!)),
+      ].join('\n'),
+    );
+    NAMESAKES.forEach((probe, i) => expect(namesakes[i], probe.title).not.toContain(probe.not));
+    MEANT.forEach((probe, i) => expect(meant[i], probe.title).toContain(probe.offers));
+  }, 600_000);
 });

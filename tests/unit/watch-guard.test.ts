@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { Verdict, VideoMeta } from '@/engine/types';
-import { normalizeSettings, updateSettings, type Settings } from '@/shared/settings';
+import { MAX_TOPICS, normalizeSettings, updateSettings, type Settings } from '@/shared/settings';
 import type { PlayerVideos } from '@/youtube/bridge-protocol';
 import { gatherEvidence } from '@/youtube/gather';
 import { hideOverlayTopics, hidePill, showOverlay, showOverlayTopics, showPill, type OverlayContent } from '@/youtube/overlay';
@@ -477,7 +477,8 @@ describe('topic suggestions on the block screen', () => {
     expect(label).toBe(SUGGESTIONS_LABEL);
     expect(topics.map((t) => t.label)).toEqual(['sourdough', 'bread baking']);
 
-    topics[1]!.onClick();
+    vi.mocked(updateSettings).mockImplementation(async (patch) => normalizeSettings(patch(ON)));
+    await expect(topics[1]!.onAdd()).resolves.toBeNull();
     const patch = vi.mocked(updateSettings).mock.calls.at(-1)![0];
     expect(patch(ON).allow).toEqual(['system design', 'bread baking']);
 
@@ -485,15 +486,51 @@ describe('topic suggestions on the block screen', () => {
     expect(hideOverlayTopics).toHaveBeenCalled();
   });
 
-  it('are not offered for a video a never-show topic or an override hid', async () => {
+  it('say so when the topic could not be added because "show me" filled up after the offer', async () => {
+    at(`/watch?v=${A}`);
+    const suggest = vi.fn(async () => ['sourdough']);
+    const { guard, details } = setup(async (videos) => videos.map((v) => verdict(v.videoId, false)), { suggest });
+    details.set(A, { videoId: A, title: 'Easy sourdough starter' });
+    guard.setSuggestTopics(true);
+    guard.configure(ON);
+    await settle();
+    const full = normalizeSettings({ ...ON, allow: Array.from({ length: MAX_TOPICS }, (_, i) => `topic ${i}`) });
+    vi.mocked(updateSettings).mockImplementation(async (patch) => normalizeSettings(patch(full)));
+    await expect(offered()![1][0]!.onAdd()).resolves.toBe(`“Show me” is full (${MAX_TOPICS} topics). Remove one to add another.`);
+  });
+
+  it.each([
+    ['a never-show topic', 'blocked-topic', 'This is on your never-show list'],
+    ['a video override', 'video-override', 'You blocked this video'],
+    ['a channel override', 'channel-override', 'You blocked this channel'],
+  ] as const)('are not offered for a video %s hid, even when switched off and on again', async (_, reason, heading) => {
     at(`/watch?v=${A}`);
     const suggest = vi.fn(async () => ['anything']);
-    const { guard, details } = setup(async (videos) => videos.map((v) => verdict(v.videoId, false, { reason: 'blocked-topic' })), { suggest });
+    const { guard, details } = setup(async (videos) => videos.map((v) => verdict(v.videoId, false, { reason })), { suggest });
     details.set(A, { videoId: A, title: 'T' });
     guard.setSuggestTopics(true);
     guard.configure(ON);
     await settle();
-    expect(overlay()?.heading).toBe('This is on your never-show list');
+    expect(overlay()?.heading).toBe(heading);
+    guard.setSuggestTopics(false);
+    guard.setSuggestTopics(true);
+    await settle();
+    expect(suggest).not.toHaveBeenCalled();
+    expect(showOverlayTopics).not.toHaveBeenCalled();
+  });
+
+  it('are not offered when the video could not be checked', async () => {
+    at(`/watch?v=${A}`);
+    const suggest = vi.fn(async () => ['anything']);
+    const { guard, details } = setup(async () => Promise.reject(new Error('engine down')), { suggest });
+    details.set(A, { videoId: A, title: 'T' });
+    guard.setSuggestTopics(true);
+    guard.configure(ON);
+    await settle();
+    expect(overlay()?.heading).toBe('Couldn’t check this video');
+    guard.setSuggestTopics(false);
+    guard.setSuggestTopics(true);
+    await settle();
     expect(suggest).not.toHaveBeenCalled();
     expect(showOverlayTopics).not.toHaveBeenCalled();
   });

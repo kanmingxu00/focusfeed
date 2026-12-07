@@ -6,7 +6,7 @@ import { MemoryVectorCache } from '@/engine/memory-cache';
 import { DEFAULT_THRESHOLD, SCORING } from '@/engine/params';
 import { REFERENCE_CORPUS } from '@/engine/reference-corpus';
 import { blockOnlyThreshold } from '@/engine/resolution';
-import { transcriptChunks } from '@/engine/text';
+import { cacheKey, transcriptChunks } from '@/engine/text';
 import type { ClassifierConfig, VideoMeta } from '@/engine/types';
 import { FakeEmbedder } from '../helpers/fake-embedder';
 
@@ -353,7 +353,7 @@ describe('Classifier: playground and explanations', () => {
 
 describe('Classifier: topic suggestions for the block screen', () => {
   /** A knowledge base of these topics, with the toy embedder's vectors packed as the real one packs them. */
-  async function withKnowledgeBase(topics: { name: string; aliases?: string[] }[]) {
+  async function knowledgeBase(topics: { name: string; aliases?: string[]; terms?: string[] }[]) {
     const vectors = await new FakeEmbedder(512).embed(topics.map((t) => t.name));
     const names = new Int8Array(topics.length * 512);
     const nameScales = vectors.map((v, t) => {
@@ -361,7 +361,11 @@ describe('Classifier: topic suggestions for the block screen', () => {
       v.forEach((x, i) => (names[t * 512 + i] = Math.round(x / scale)));
       return scale;
     });
-    const kb = new KnowledgeBase({ dims: 512, nameScales, topics: topics.map((t) => ({ name: t.name, aliases: t.aliases ?? [], terms: [] })), names });
+    return new KnowledgeBase({ dims: 512, nameScales, topics: topics.map((t) => ({ name: t.name, aliases: t.aliases ?? [], terms: t.terms ?? [] })), names });
+  }
+
+  async function withKnowledgeBase(topics: { name: string; aliases?: string[]; terms?: string[] }[]) {
+    const kb = await knowledgeBase(topics);
     return new Classifier(new EmbeddingService(new FakeEmbedder(512), new MemoryVectorCache()), async () => kb);
   }
 
@@ -393,7 +397,7 @@ describe('Classifier: topic suggestions for the block screen', () => {
     // "bread" would show it too, but its name is much further from the video than the nearest one.
     expect(await shown(classifier, { ...cfg, allow: [...cfg.allow, 'bread'] })).toBe(true);
     expect(suggested).not.toContain('bread');
-    expect(await classifier.suggestTopics(bread, cfg, 1)).toEqual(['sourdough bread']);
+    expect(await classifier.suggestTopics(bread, cfg, { limit: 1 })).toEqual(['sourdough bread']);
   });
 
   it('never offers a topic already on a list, also when it was typed under another name', async () => {
@@ -439,5 +443,147 @@ describe('Classifier: topic suggestions for the block screen', () => {
     expect(await classifier.suggestTopics(bread, byNeverShow)).toEqual([]);
     expect(await classifier.suggestTopics(bread, config({ allow: [], block: ['kubernetes'], threshold }))).toEqual([]);
     expect(await classifier.suggestTopics({ videoId: 'eeeeeeeeeee', title: '  ' }, config({ threshold }))).toEqual([]);
+  });
+
+  it('offers nothing for a video an override decides, whatever its scores', async () => {
+    const classifier = await withKnowledgeBase(KB_TOPICS);
+    const s = await scores(classifier, ['sourdough bread', 'starter guide']);
+    const cfg = config({ threshold: Math.min(s['sourdough bread']!, s['starter guide']!) - 0.01 });
+    expect(await classifier.suggestTopics(bread, cfg)).not.toEqual([]);
+    const channel = { ...cfg, channelOverrides: [{ key: 'Bakery', label: '', mode: 'block' as const }] };
+    const video = { ...cfg, videoOverrides: [{ videoId: bread.videoId, label: '', mode: 'block' as const }] };
+    // Adding a topic could never show these: an override beats every topic.
+    expect((await classifier.classify([bread], { ...channel, allow: [...cfg.allow, 'sourdough bread'] }))[0]).toMatchObject({ allowed: false, reason: 'channel-override' });
+    expect(await classifier.suggestTopics(bread, channel)).toEqual([]);
+    expect(await classifier.suggestTopics(bread, video)).toEqual([]);
+  });
+
+  it('never offers another name of a listed topic\'s lexicon entry: its names are synonyms', async () => {
+    // "startups" is the lexicon entry "entrepreneurship": same terms, another name. Typed "startup", it is the
+    // knowledge base's "startups" (by its alias), and still that entry.
+    const classifier = await withKnowledgeBase([{ name: 'entrepreneurship' }, { name: 'startups', aliases: ['startup'] }, { name: 'bread' }]);
+    expect(await classifier.explainTopic('startup')).toMatchObject({ matched: 'startups' });
+    const pitch: VideoMeta = { videoId: 'ppppppppppp', title: 'Entrepreneurship: a business case study', channel: 'Founders' };
+    const score = async (topic: string) => (await classifier.classify([pitch], config({ allow: [topic], threshold: -1e9 })))[0]!.allow!.score;
+    const [entrepreneurship, startups] = [await score('entrepreneurship'), await score('startups')];
+    const threshold = (entrepreneurship + startups) / 2;
+    expect(await classifier.suggestTopics(pitch, config({ threshold }))).toContain('entrepreneurship');
+    for (const typed of ['startups', 'startup']) {
+      expect(await score(typed)).toBeLessThan(threshold);
+      expect(await classifier.suggestTopics(pitch, config({ allow: [typed], threshold }))).not.toContain('entrepreneurship');
+      // The same on the never-show list, where offering it would put the never-show topic on "show me" under another name.
+      expect((await classifier.classify([pitch], config({ block: [typed], threshold })))[0]).toMatchObject({ reason: 'no-match' });
+      expect(await classifier.suggestTopics(pitch, config({ block: [typed], threshold }))).not.toContain('entrepreneurship');
+    }
+  });
+
+  describe('on a watch page', () => {
+    const page: VideoMeta = { ...bread, surface: 'watch' };
+
+    it('leaves out a candidate that still waits on the transcript, unless the caller will not look closer', async () => {
+      const classifier = await withKnowledgeBase(KB_TOPICS);
+      const own = (await classifier.classify([page], config({ allow: ['sourdough bread'], threshold: -1e9 })))[0]!.allow!.score;
+      // Shown on the page alone, but close enough to the bar for the transcript to have its say.
+      const threshold = own - SCORING.transcriptBand / 2;
+      const cfg = config({ threshold });
+      const added = (await classifier.classify([page], { ...cfg, allow: [...cfg.allow, 'sourdough bread'] }))[0]!;
+      expect(added).toMatchObject({ allowed: true, wants: ['transcript'] });
+      expect(await classifier.suggestTopics(page, cfg)).not.toContain('sourdough bread');
+      expect(await classifier.suggestTopics(page, cfg, { deepCheck: false })).toContain('sourdough bread');
+
+      // Once the transcript is in, it counts like any other evidence: one that agrees keeps the offer, one
+      // that does not takes it away.
+      const agrees = { ...page, transcript: speech('sourdough bread starter') };
+      const disagrees = { ...page, transcript: speech('kubernetes cluster networking pods') };
+      const after = async (video: VideoMeta) => (await classifier.classify([video], { ...cfg, allow: [...cfg.allow, 'sourdough bread'] }))[0]!.allowed;
+      expect([await after(agrees), await after(disagrees)]).toEqual([true, false]);
+      expect(await classifier.suggestTopics(agrees, cfg)).toContain('sourdough bread');
+      expect(await classifier.suggestTopics(disagrees, cfg)).not.toContain('sourdough bread');
+    });
+
+    it('looks for candidates near the watch page\'s own texts, not just the title', async () => {
+      const classifier = await withKnowledgeBase([...KB_TOPICS, { name: 'weekend trips' }]);
+      const plain: VideoMeta = { videoId: 'wwwwwwwwwww', title: 'My weekend at home', channel: 'Home', surface: 'watch' };
+      const described = { ...plain, description: 'Sourdough bread, sourdough bread, sourdough bread.' };
+      const own = (await classifier.classify([described], config({ allow: ['sourdough bread'], threshold: -1e9 })))[0]!.allow!.score;
+      const cfg = config({ threshold: own - SCORING.transcriptBand - 0.01 });
+      expect((await classifier.classify([described], cfg))[0]).toMatchObject({ allowed: false, reason: 'no-match' });
+      expect(await classifier.suggestTopics(described, cfg)).toContain('sourdough bread');
+      // Without the description the title alone brings up only the name nearest to it.
+      const piano = (await classifier.classify([plain], config({ allow: ['piano'], threshold: -1e9 })))[0]!.allow!.score;
+      const hidden = config({ allow: ['piano'], threshold: piano + 0.01 });
+      expect((await classifier.classify([plain], hidden))[0]).toMatchObject({ allowed: false, reason: 'no-match' });
+      expect(await classifier.suggestTopics(plain, hidden)).toEqual(['weekend trips']);
+    });
+  });
+
+  it('offers a topic even while a never-show topic awaits evidence: looking closer gives the never-show list the last word', async () => {
+    const classifier = await withKnowledgeBase(KB_TOPICS);
+    const s = await scores(classifier, ['sourdough bread', 'starter guide']);
+    expect(s['sourdough bread']!).toBeGreaterThan(s['starter guide']!);
+    // "starter guide" is never shown and sits just under the bar: the channel could still raise it.
+    const threshold = s['starter guide']! + SCORING.channelBand / 2;
+    expect(s['sourdough bread']!).toBeGreaterThan(threshold);
+    const cfg = config({ block: ['starter guide'], threshold });
+    expect(await classifier.suggestTopics(bread, cfg)).toContain('sourdough bread');
+
+    const added = { ...cfg, allow: [...cfg.allow, 'sourdough bread'] };
+    expect((await classifier.classify([bread], added))[0]).toMatchObject({ allowed: true, wants: ['channel'] });
+    // The channel turns out to post starter guides: the never-show topic now wins.
+    const channelRecent = Array.from({ length: 5 }, (_, i) => ({ title: `Starter guide ${i + 1}` }));
+    expect((await classifier.classify([{ ...bread, channelRecent }], added))[0]).toMatchObject({ allowed: false, reason: 'blocked-topic' });
+  });
+
+  it('a topic added from a suggestion is judged with the very vectors it was offered on, now and after a restart', async () => {
+    const kb = await knowledgeBase(KB_TOPICS);
+    const s = await scores(await withKnowledgeBase(KB_TOPICS), ['sourdough bread', 'starter guide']);
+    const cfg = config({ threshold: Math.min(s['sourdough bread']!, s['starter guide']!) - 0.01 });
+    const cache = new MemoryVectorCache();
+    const embedder = new FakeEmbedder(512);
+    const classifier = new Classifier(new EmbeddingService(embedder, cache), async () => kb);
+    const [first] = await classifier.suggestTopics(bread, cfg);
+    expect(first).toBe('sourdough bread');
+    const offered = cache.store.get(cacheKey('suggestion', first!));
+    expect(offered).toBeDefined();
+
+    // The tap: judged again with the topic added. Embedding it again, in another batch, could move its score.
+    const before = embedder.calls.length;
+    expect((await classifier.classify([bread], { ...cfg, allow: [...cfg.allow, first!] }))[0]!.allowed).toBe(true);
+    expect(embedder.calls.slice(before).flat()).not.toContain(first);
+    expect(cache.store.get(cacheKey('topic', first!))).toBe(offered);
+
+    // A later session reads the same vectors under the topic's long-lived keys.
+    const restarted = new FakeEmbedder(512);
+    await new Classifier(new EmbeddingService(restarted, cache), async () => kb).classify([bread], { ...cfg, allow: [...cfg.allow, first!] });
+    expect(restarted.calls.flat()).not.toContain(first);
+  });
+
+  describe('a one-word name', () => {
+    const TESLA = { name: 'Tesla', terms: ['Model Y', 'Cybertruck', 'Supercharger network', 'Tesla Autopilot'] };
+    const nikola: VideoMeta = { videoId: 'nnnnnnnnnnn', title: 'Nikola Tesla the genius inventor', channel: 'Biographics' };
+    const truck: VideoMeta = { videoId: 'ttttttttttt', title: 'Tesla Cybertruck road trip', channel: 'Drives' };
+
+    it('is offered only when the video supports its meaning, not just its word', async () => {
+      const classifier = await withKnowledgeBase([TESLA, { name: 'kubernetes networking' }]);
+      const score = async (video: VideoMeta) => (await classifier.classify([video], config({ allow: ['Tesla'], threshold: -1e9 })))[0]!.allow!.score;
+      const threshold = Math.min(await score(nikola), await score(truck)) - SCORING.transcriptBand - 0.01;
+      const cfg = config({ threshold });
+      // Added, "Tesla" would show both videos; only one is about Tesla the company.
+      for (const video of [nikola, truck]) {
+        expect((await classifier.classify([video], { ...cfg, allow: [...cfg.allow, 'Tesla'] }))[0]!.allowed).toBe(true);
+      }
+      expect(await classifier.suggestTopics(truck, cfg)).toEqual(['Tesla']);
+      expect(await classifier.suggestTopics(nikola, cfg)).toEqual([]);
+      // A term that only repeats the name ("Tesla Autopilot") is no support.
+      const autopilot: VideoMeta = { videoId: 'aaaaaaaaaab', title: 'Tesla Autopilot of the mind: Nikola Tesla', channel: 'Biographics' };
+      expect(await classifier.suggestTopics(autopilot, config({ threshold: (await score(autopilot)) - SCORING.transcriptBand - 0.01 }))).toEqual([]);
+    });
+
+    it('is offered as before when every related term repeats the name: there is nothing to check it against', async () => {
+      const classifier = await withKnowledgeBase([{ name: 'TOPIK', terms: ['TOPIK II', 'TOPIK reading'] }, { name: 'kubernetes networking' }]);
+      const exam: VideoMeta = { videoId: 'kkkkkkkkkkk', title: 'TOPIK study plan', channel: 'Korean' };
+      const own = (await classifier.classify([exam], config({ allow: ['TOPIK'], threshold: -1e9 })))[0]!.allow!.score;
+      expect(await classifier.suggestTopics(exam, config({ threshold: own - SCORING.transcriptBand - 0.01 }))).toEqual(['TOPIK']);
+    });
   });
 });

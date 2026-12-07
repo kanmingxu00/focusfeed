@@ -86,7 +86,8 @@ export function removeTopic(list: readonly string[], topic: string): string[] {
 
 export type TopicList = 'allow' | 'block';
 
-const hasTopic = (list: readonly string[], topic: string) => removeTopic(list, topic).length < list.length;
+/** Whether a list holds a topic, ignoring case and spacing. */
+export const hasTopic = (list: readonly string[], topic: string) => removeTopic(list, topic).length < list.length;
 const otherList = (list: TopicList): TopicList => (list === 'allow' ? 'block' : 'allow');
 
 /**

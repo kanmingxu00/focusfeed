@@ -81,9 +81,10 @@ export function uploadTitles(meta: Pick<VideoMeta, 'channelRecent'>): string[] {
 export type CacheNamespace = 'video' | 'topic' | 'suggestion' | 'reference' | 'channel' | 'adhoc';
 
 /**
- * Cache key: namespace + fingerprint of the exact text embedded. A vector depends only on its text,
- * so the key carries no video id: the cache never records which videos were on screen, and a title
- * seen in two places is embedded once. The namespace decides how long an entry is kept.
+ * Cache key: namespace + fingerprint of the exact text embedded. A vector depends on its text (and very
+ * slightly on what else was in its batch), so the key carries no video id: the cache never records which
+ * videos were on screen, and a title seen in two places is embedded once. The namespace decides how long
+ * an entry is kept.
  */
 export function cacheKey(namespace: CacheNamespace, text: string): string {
   return `${namespace}:${fingerprint(text)}`;
