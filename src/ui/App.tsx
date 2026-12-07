@@ -1,19 +1,11 @@
-import { useState } from 'react';
-import type { EngineStatus } from '@/shared/messages';
+import { useEffect, useRef, useState } from 'react';
 import { filterMode, type Settings } from '@/shared/settings';
 import { dayKey, type Stats } from '@/shared/stats';
+import { AdvancedPanel } from './AdvancedPanel';
+import { EngineLine } from './EngineLine';
 import { useEngineStatus, useSettings, useStats } from './hooks';
-import { OverridesPanel } from './OverridesPanel';
-import { Button, Card, cx, Logo, Switch } from './primitives';
+import { Button, Card, ChevronIcon, cx, IconButton, Logo, Switch } from './primitives';
 import { TopicsPanel } from './TopicsPanel';
-import { TunePanel } from './TunePanel';
-
-type Tab = 'topics' | 'overrides' | 'tune';
-const TABS: { id: Tab; label: string }[] = [
-  { id: 'topics', label: 'Topics' },
-  { id: 'overrides', label: 'Overrides' },
-  { id: 'tune', label: 'Tune' },
-];
 
 const topicCount = (n: number) => `${n} topic${n === 1 ? '' : 's'}`;
 
@@ -31,11 +23,33 @@ function summary(settings: Settings): string {
   }
 }
 
+/** True once `active` has held for `ms`, so a model that is ready in a moment never flashes a progress bar. */
+function useAfter(active: boolean, ms: number): boolean {
+  const [elapsed, setElapsed] = useState(false);
+  useEffect(() => {
+    if (!active) return;
+    const timer = setTimeout(() => setElapsed(true), ms);
+    return () => {
+      clearTimeout(timer);
+      setElapsed(false);
+    };
+  }, [active, ms]);
+  return active && elapsed;
+}
+
+/**
+ * The popup and the options page. The main screen is only ever about topics: the two lists, an on/off
+ * switch and one line of numbers. Strictness, the title tester, the switches and overrides live under
+ * "Advanced settings".
+ */
 export function App({ variant }: { variant: 'popup' | 'page' }) {
   const [settings, update] = useSettings();
   const stats = useStats();
   const [status, retry] = useEngineStatus(settings?.device);
-  const [tab, setTab] = useState<Tab>('topics');
+  const [advanced, setAdvanced] = useState(false);
+  // In the popup, focus follows the switch between the two screens.
+  const returning = useRef(false);
+  const slow = useAfter(status.state === 'loading' || status.state === 'idle', 400);
 
   if (!settings) return <div className={variant === 'popup' ? 'h-[560px] w-[384px]' : 'min-h-screen'} />;
 
@@ -55,12 +69,9 @@ export function App({ variant }: { variant: 'popup' | 'page' }) {
     </header>
   );
   const consent = settings.consent ? null : <ConsentCard onAccept={() => update((s) => ({ ...s, consent: true }))} />;
-
-  const panels = {
-    topics: <TopicsPanel settings={settings} update={update} />,
-    overrides: <OverridesPanel settings={settings} update={update} />,
-    tune: <TunePanel settings={settings} update={update} />,
-  };
+  // On the main screen the model is mentioned only while it holds things up; Advanced always shows its state.
+  const engineNotice = status.state === 'error' || slow ? <EngineLine status={status} onRetry={retry} /> : null;
+  const advancedPanel = <AdvancedPanel settings={settings} update={update} status={status} onRetry={retry} />;
 
   if (variant === 'page') {
     return (
@@ -74,13 +85,19 @@ export function App({ variant }: { variant: 'popup' | 'page' }) {
           {header}
         </div>
         {consent}
-        <StatsRow stats={stats} />
-        <EngineLine status={status} onRetry={retry} />
-        {TABS.map((t) => (
-          <Card key={t.id} className="p-4">
-            {panels[t.id]}
+        {engineNotice}
+        <Card className="p-4">
+          <TopicsPanel settings={settings} update={update} />
+        </Card>
+        <div className="flex items-center justify-between gap-3 px-0.5">
+          <TodayLine stats={stats} />
+          <AdvancedToggle expanded={advanced} onClick={() => setAdvanced((open) => !open)} />
+        </div>
+        {advanced && (
+          <Card id="advanced-settings" className="p-4">
+            {advancedPanel}
           </Card>
-        ))}
+        )}
         <p className="pt-2 text-center text-xs text-muted">
           Everything runs on this device. No account, no server, no telemetry. The only site it ever contacts is YouTube itself.
         </p>
@@ -98,120 +115,88 @@ export function App({ variant }: { variant: 'popup' | 'page' }) {
     );
   }
 
+  if (advanced) {
+    return (
+      <main className="flex h-[560px] w-[384px] flex-col">
+        <div className="flex items-center gap-2 border-b border-line px-3 py-2.5">
+          <IconButton
+            label="Back to topics"
+            autoFocus
+            onClick={() => {
+              returning.current = true;
+              setAdvanced(false);
+            }}
+          >
+            <ChevronIcon direction="left" />
+          </IconButton>
+          <h1 className="text-[13px] font-semibold tracking-tight">Advanced settings</h1>
+        </div>
+        <div className="min-h-0 flex-1 overflow-y-auto p-4">{advancedPanel}</div>
+      </main>
+    );
+  }
+
   return (
     <main className="flex h-[560px] w-[384px] flex-col">
       <div className="space-y-3 px-4 pt-4">
         {header}
-        <StatsRow stats={stats} />
-        <EngineLine status={status} onRetry={retry} />
-        <nav
-          className="flex gap-1 rounded-[10px] bg-inset p-1"
-          role="tablist"
-          aria-label="Sections"
-          onKeyDown={(event) => {
-            // The tabs are one tab stop; the arrow keys move between them.
-            const step = event.key === 'ArrowRight' ? 1 : event.key === 'ArrowLeft' ? -1 : 0;
-            if (step === 0) return;
-            event.preventDefault();
-            const next = TABS[(TABS.findIndex((t) => t.id === tab) + step + TABS.length) % TABS.length]!;
-            setTab(next.id);
-            event.currentTarget.querySelector<HTMLElement>(`#tab-${next.id}`)?.focus();
+        {engineNotice}
+      </div>
+      <div className="min-h-0 flex-1 overflow-y-auto px-4 pt-5 pb-4">
+        <TopicsPanel settings={settings} update={update} />
+      </div>
+      <footer className="flex items-center justify-between gap-3 border-t border-line px-4 py-2">
+        <TodayLine stats={stats} />
+        <AdvancedToggle
+          autoFocus={returning.current}
+          onClick={() => {
+            returning.current = false;
+            setAdvanced(true);
           }}
-        >
-          {TABS.map((t) => (
-            <button
-              key={t.id}
-              type="button"
-              role="tab"
-              id={`tab-${t.id}`}
-              aria-selected={tab === t.id}
-              aria-controls="tab-panel"
-              tabIndex={tab === t.id ? 0 : -1}
-              onClick={() => setTab(t.id)}
-              className={cx(
-                'h-7 flex-1 cursor-pointer rounded-[7px] text-xs font-medium transition-colors',
-                tab === t.id ? 'bg-surface text-fg shadow-sm' : 'text-muted hover:text-fg',
-              )}
-            >
-              {t.label}
-            </button>
-          ))}
-        </nav>
-      </div>
-      <div id="tab-panel" role="tabpanel" aria-labelledby={`tab-${tab}`} className="min-h-0 flex-1 overflow-y-auto px-4 pt-4 pb-4">
-        {panels[tab]}
-      </div>
+        />
+      </footer>
     </main>
   );
 }
 
-function StatsRow({ stats }: { stats: Stats | null }) {
-  const today = stats?.days[dayKey()] ?? { allowed: 0, blocked: 0 };
-  const seen = today.allowed + today.blocked;
-  const items = [
-    { label: 'Hidden today', value: today.blocked },
-    { label: 'Shown today', value: today.allowed },
-    { label: 'Hidden all time', value: stats?.blocked ?? 0 },
-  ];
+/** The way into the advanced settings: deliberately small, at the bottom. */
+function AdvancedToggle({ expanded, autoFocus, onClick }: { expanded?: boolean; autoFocus?: boolean; onClick(): void }) {
   return (
-    <Card className="grid grid-cols-3">
-      {items.map((item, i) => (
-        <div key={item.label} className={cx('px-3 py-2.5', i > 0 && 'border-l border-line')}>
-          <div className="text-lg leading-tight font-semibold tabular-nums tracking-tight">{item.value.toLocaleString()}</div>
-          <div className="text-[11px] text-muted">{item.label}</div>
-        </div>
-      ))}
-      <div className="col-span-3 border-t border-line px-3 py-1.5 text-[11px] text-muted">
-        {seen === 0 ? 'Nothing filtered yet today.' : `${Math.round((today.blocked / seen) * 100)}% of today’s recommendations were hidden.`}
-      </div>
-    </Card>
+    <button
+      type="button"
+      autoFocus={autoFocus}
+      aria-expanded={expanded}
+      aria-controls={expanded === undefined ? undefined : 'advanced-settings'}
+      onClick={onClick}
+      className="-mr-1 inline-flex shrink-0 cursor-pointer items-center gap-1 rounded-md px-1 py-1 text-xs text-muted transition-colors hover:text-fg"
+    >
+      Advanced settings
+      <ChevronIcon direction={expanded === undefined ? 'right' : expanded ? 'up' : 'down'} size={12} />
+    </button>
   );
 }
 
-function EngineLine({ status, onRetry }: { status: EngineStatus; onRetry(): void }) {
-  if (status.state === 'ready') {
-    return (
-      <div className="flex items-center gap-2 px-0.5 text-[11px] text-muted" title={status.detail}>
-        <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-        On-device model ready · {status.device === 'webgpu' ? 'WebGPU' : 'WebAssembly'}
-        {status.detail && <span className="truncate">· {status.detail}</span>}
-      </div>
-    );
-  }
-  if (status.state === 'error') {
-    return (
-      <div className="flex items-center gap-2 rounded-lg bg-danger-soft px-2.5 py-1.5 text-xs text-danger">
-        <span className="min-w-0 flex-1 truncate" title={status.detail}>
-          Model failed to load: {status.detail}
-        </span>
-        <button type="button" className="cursor-pointer font-medium underline" onClick={onRetry}>
-          Retry
-        </button>
-      </div>
-    );
-  }
-  const percent = Math.round(status.progress * 100);
+/** Today's count of hidden videos, in one quiet line. */
+function TodayLine({ stats }: { stats: Stats | null }) {
+  const hiddenToday = stats?.days[dayKey()]?.blocked ?? 0;
+  const hiddenEver = stats?.blocked ?? 0;
   return (
-    <div className="px-0.5" role="status">
-      <div className="mb-1 flex justify-between text-[11px] text-muted">
-        <span>Loading on-device model…</span>
-        <span className="tabular-nums">{percent}%</span>
-      </div>
-      <div className="h-1 overflow-hidden rounded-full bg-inset" role="progressbar" aria-valuenow={percent} aria-valuemin={0} aria-valuemax={100}>
-        <div className="h-full rounded-full bg-accent transition-[width] duration-300" style={{ width: `${Math.max(4, percent)}%` }} />
-      </div>
-    </div>
+    <p className="min-w-0 truncate text-[11px] text-muted tabular-nums">
+      {hiddenToday === 0
+        ? 'Nothing hidden yet today'
+        : `${hiddenToday.toLocaleString()} hidden today · ${hiddenEver.toLocaleString()} all time`}
+    </p>
   );
 }
 
 /** First-run disclosure. FocusFeed reads nothing on YouTube until the user has seen this and chosen to start. */
 function ConsentCard({ onAccept }: { onAccept(): void }) {
   const points = [
-    ['What it reads', 'Titles, channel names, descriptions, tags and chapter titles of videos on the YouTube pages you visit.'],
+    ['What it reads', 'Titles, channel names, descriptions and tags of videos on the YouTube pages you visit.'],
     ['Where it goes', 'Nowhere. A model inside this extension compares them with your topics on this device. There is no server, account or tracking.'],
     [
       'Looking closer',
-      'For close calls it can also ask YouTube, without your cookies, for the start of a video’s transcript or a channel’s public feed. You can turn this off under Tune.',
+      'For close calls it can also ask YouTube, without your cookies, for the start of a video’s transcript or a channel’s public feed. You can turn this off in Advanced settings.',
     ],
     ['What it keeps', 'Your topics and settings, simple counters, and a cache of numbers computed from video text. All stay in this browser.'],
   ] as const;

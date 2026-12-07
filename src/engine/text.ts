@@ -78,7 +78,7 @@ export function uploadTitles(meta: Pick<VideoMeta, 'channelRecent'>): string[] {
   return titles;
 }
 
-export type CacheNamespace = 'video' | 'topic' | 'reference' | 'channel' | 'adhoc';
+export type CacheNamespace = 'video' | 'topic' | 'suggestion' | 'reference' | 'channel' | 'adhoc';
 
 /**
  * Cache key: namespace + fingerprint of the exact text embedded. A vector depends only on its text,

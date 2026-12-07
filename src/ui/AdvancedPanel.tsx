@@ -1,30 +1,59 @@
 import { useEffect, useEffectEvent, useRef, useState, type CSSProperties } from 'react';
 import type { TextVerdict, TopicMatch } from '@/engine/types';
-import { send } from '@/shared/messages';
+import { send, type EngineStatus } from '@/shared/messages';
 import { DEFAULT_THRESHOLD, THRESHOLD_MAX, THRESHOLD_MIN, THRESHOLD_STEP, type Device, type Settings } from '@/shared/settings';
+import { EngineLine } from './EngineLine';
 import type { UpdateSettings } from './hooks';
+import { OverridesPanel } from './OverridesPanel';
 import { Button, cx, SectionTitle, SettingRow, Switch, TextInput } from './primitives';
 import { isBlocklistOnly, relevanceBars, strictnessLabel } from './strictness';
 
-export function TunePanel({ settings, update }: { settings: Settings; update: UpdateSettings }) {
+/**
+ * Everything except the two topic lists: how strict matching is, a title tester, the switches, and
+ * overrides. Kept off the main screen, which is only ever about topics.
+ */
+export function AdvancedPanel({
+  settings,
+  update,
+  status,
+  onRetry,
+}: {
+  settings: Settings;
+  update: UpdateSettings;
+  status: EngineStatus;
+  onRetry(): void;
+}) {
   const [cleared, setCleared] = useState(false);
 
   return (
     <div className="space-y-5">
+      <EngineLine status={status} onRetry={onRetry} />
+
       <Strictness settings={settings} update={update} />
 
       <Playground settings={settings} />
 
       <div className="divide-y divide-line border-t border-line">
         <SettingRow
-          title="Look closer when unsure"
-          hint="For close calls, also reads the channel’s public feed or the start of the video’s transcript from YouTube. Nothing is sent anywhere else."
-          control={<Switch label="Look closer when unsure" checked={settings.deepCheck} onChange={(v) => update((s) => ({ ...s, deepCheck: v }))} />}
-        />
-        <SettingRow
           title="Hide Shorts"
           hint="Removes Shorts shelves, tabs and the Shorts player."
           control={<Switch label="Hide Shorts" checked={settings.disableShorts} onChange={(v) => update((s) => ({ ...s, disableShorts: v }))} />}
+        />
+        <SettingRow
+          title="Suggest topics on the block screen"
+          hint="When a video you open is hidden, offers up to three topics it is about. One tap adds one to “Show me”."
+          control={
+            <Switch
+              label="Suggest topics on the block screen"
+              checked={settings.suggestTopics}
+              onChange={(v) => update((s) => ({ ...s, suggestTopics: v }))}
+            />
+          }
+        />
+        <SettingRow
+          title="Look closer when unsure"
+          hint="For close calls, also reads the channel’s public feed or the start of the video’s transcript from YouTube. Nothing is sent anywhere else."
+          control={<Switch label="Look closer when unsure" checked={settings.deepCheck} onChange={(v) => update((s) => ({ ...s, deepCheck: v }))} />}
         />
         <SettingRow
           title="Debug mode"
@@ -62,6 +91,10 @@ export function TunePanel({ settings, update }: { settings: Settings; update: Up
             </Button>
           }
         />
+      </div>
+
+      <div className="border-t border-line pt-5">
+        <OverridesPanel settings={settings} update={update} />
       </div>
     </div>
   );

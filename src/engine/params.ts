@@ -73,6 +73,28 @@ export const SCORING = {
   transcriptBand: 0.5,
 } as const;
 
+/**
+ * One-tap topic suggestions on the block screen (an opt-in setting). They come from the fixed knowledge base,
+ * never from words picked out of a video, and each is checked by scoring it exactly as a typed topic.
+ */
+export const SUGGESTIONS = {
+  /** At most this many knowledge-base topics nearest the video are tried. */
+  candidates: 8,
+  /**
+   * Only topics whose names are within this cosine of the nearest one are tried. Further down, names that
+   * merely share a word with the video take over ("FIRE movement" for a channel called Fireship).
+   */
+  window: 0.05,
+  /** At most this many are offered, nearest first. */
+  count: 3,
+  /**
+   * A topic is never suggested when a never-show topic scores its name, read as a title, at least this high:
+   * then it is the same thing under another name ("Bitcoin" when "crypto" is never shown, about 5). Merely
+   * neighbouring topics ("investing", "stock market") score up to about 4 and stay possible.
+   */
+  sameAsNeverShow: 4.5,
+} as const;
+
 /** The default strictness: about 1% of unrelated topic-video pairs score this high. */
 export const DEFAULT_THRESHOLD = 2.75;
 export const THRESHOLD_MIN = 1.25;

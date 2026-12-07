@@ -103,6 +103,26 @@ export class KnowledgeBase {
     for (const value of top) total += value;
     return total / top.length;
   }
+
+  /**
+   * The k topics whose names sit closest to any of the given texts, closest first: a topic's
+   * similarity is its best cosine to one of them.
+   */
+  nearest(vectors: readonly Float32Array[], k: number): { topic: KbTopic; similarity: number }[] {
+    const { names, dims, nameScales, topics } = this.data;
+    if (vectors.length === 0 || k <= 0) return [];
+    const scored: { topic: KbTopic; similarity: number }[] = [];
+    for (let t = 0, offset = 0; t < topics.length; t++, offset += dims) {
+      let best = -Infinity;
+      for (const vector of vectors) {
+        let sum = 0;
+        for (let i = 0; i < dims; i++) sum += names[offset + i]! * vector[i]!;
+        if (sum > best) best = sum;
+      }
+      scored.push({ topic: topics[t]!, similarity: best * nameScales[t]! });
+    }
+    return scored.sort((a, b) => b.similarity - a.similarity).slice(0, k);
+  }
 }
 
 /** Builds a knowledge base from the two packaged files (public/kb/topics.json and names.i8). */

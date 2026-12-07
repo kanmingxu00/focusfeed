@@ -49,6 +49,12 @@ button:hover { background: #171a19; border-color: #3a3f3d; }
 button:focus-visible { outline: 2px solid #6ee7a8; outline-offset: 2px; }
 button.primary { color: #06140d; background: #6ee7a8; border-color: #6ee7a8; }
 button.primary:hover { background: #8cf0bd; border-color: #8cf0bd; }
+.topics { margin-top: 22px; }
+.topics .label { color: #8b918e; font-size: 13px; margin-bottom: 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+button.chip { padding: 6px 12px; border-radius: 999px; color: #c8f5dc; background: #101914; border-color: #1f3a2d; }
+button.chip:hover { background: #14231c; border-color: #2c5a43; }
+button:disabled { opacity: .5; cursor: default; }
 `;
 
 const PILL_CSS = `
@@ -99,6 +105,9 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, te
   return node;
 }
 
+/** The block screen on display, so that topics can be offered on it once they are known. */
+let shown: { card: HTMLElement; actions: HTMLElement } | null = null;
+
 export function showOverlay(content: OverlayContent): void {
   const root = mount(HOST_ID, OVERLAY_CSS);
   const backdrop = el('div', 'backdrop');
@@ -127,10 +136,42 @@ export function showOverlay(content: OverlayContent): void {
   card.append(actions);
   backdrop.append(card);
   root.append(backdrop);
+  shown = { card, actions };
 }
 
 export function hideOverlay(): void {
   document.getElementById(HOST_ID)?.remove();
+  shown = null;
+}
+
+/**
+ * Offers topics on the block screen on display, above its buttons: one tap adds one. Replaces any
+ * offered before; does nothing when no block screen is up.
+ */
+export function showOverlayTopics(label: string, topics: OverlayAction[]): void {
+  if (!shown?.card.isConnected) return;
+  hideOverlayTopics();
+  const section = el('div', 'topics');
+  section.setAttribute('role', 'group');
+  section.setAttribute('aria-label', label);
+  section.append(el('div', 'label', label));
+  const chips = el('div', 'chips');
+  const buttons = topics.map((topic) => {
+    const button = el('button', 'chip', `+ ${topic.label}`);
+    button.addEventListener('click', () => {
+      // One tap is one topic: the screen goes as soon as the video is judged again.
+      for (const other of buttons) other.disabled = true;
+      topic.onClick();
+    });
+    return button;
+  });
+  chips.append(...buttons);
+  section.append(chips);
+  shown.card.insertBefore(section, shown.actions);
+}
+
+export function hideOverlayTopics(): void {
+  shown?.card.querySelector('.topics')?.remove();
 }
 
 export function showPill(text: string): void {

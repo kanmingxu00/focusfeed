@@ -58,9 +58,12 @@ is treated as a failure and is never followed to another host).
 
 - **The opened video's own watch page**, as a fallback when YouTube's in-page data has not described the video within
   a few seconds. Always cookie-free, aborted after 5 seconds, and only for the video the user opened.
-- **"Look closer when unsure"** (on by default, one switch in the Tune tab): for close calls only, the start of the
-  transcript of the video the user opened, or the public RSS feed of a channel (for a feed card, or for the opened
+- **"Look closer when unsure"** (on by default, one switch in Advanced settings): for close calls only, the start of
+  the transcript of the video the user opened, or the public RSS feed of a channel (for a feed card, or for the opened
   video's own channel).
+
+The block screen's **topic suggestions** (off by default) add no requests: they are worked out on the device from the
+evidence already read and the bundled knowledge base, and a topic is added only when the user taps it.
 
 Design constraints that keep the lookups low-risk, all implemented:
 
@@ -82,12 +85,33 @@ Comments are never read: measured on real videos they added about one point of a
   requests are never touched. Do not describe the extension as blocking ads.
 - **Name.** "X for YouTube" is the accepted pattern; "YouTube" must not lead the name or imply affiliation. Say in the
   listing that the project is independent and not affiliated with YouTube or Google.
+- **"FocusFeed" is already taken** (checked 2026-12-06). Several store listings use the name, two of them YouTube
+  filters by other developers: [FocusFeed — Quiet YouTube](https://chromewebstore.google.com/detail/focusfeed-%E2%80%94-quiet-youtube/mpkmkmaklmnflneklenkndpjmfiionhn)
+  (a word filter for the feed, close to this extension's purpose) and
+  [FocusFeed - Block YouTube Recommendations & Shorts](https://chromewebstore.google.com/detail/pendhjahnpicgjdlchacmneijhmhfojn).
+  Publish under a distinct name.
 - **Licences.** The package carries `THIRD_PARTY_NOTICES.txt` (every bundled npm package), `ort/LICENSE` (ONNX Runtime,
   MIT) and `models/Xenova/all-MiniLM-L6-v2/LICENSE` (Apache-2.0), all written by `npm run build`.
 - **Not a downloader, not an engagement tool.** It never downloads media, likes, comments or subscribes.
 
+## Publisher account
+
+Checked 2026-12-06 against [Register your developer account](https://developer.chrome.com/docs/webstore/register),
+[the review process](https://developer.chrome.com/docs/webstore/review-process) and
+[the August 2026 review update](https://developer.chrome.com/blog/cws-review-updates-2026):
+
+- Register yourself, with an email address you will keep: it cannot be changed once the account exists.
+  Registration is open only in listed countries and has a one-time fee; the official page does not state the amount
+  (third-party guides report US$5).
+- Since August 2026 each publisher account can publish a limited number of extensions, two by default. One is enough
+  here.
+- Google says review usually takes a few days and can take a few weeks; new developers, new extensions and large
+  packages take longer. Review times, slow earlier in 2026, were reported back to normal in August.
+- The "Featured" badge is being retired, so do not plan around it.
+
 ## Before you submit
 
+- [ ] Choose a name that is not already in the store (see above) and use it everywhere, the manifest included.
 - [ ] Bump `version` in `package.json`.
 - [x] Contact in `PRIVACY.md` (GitHub issues). Its public URL for the listing:
       <https://github.com/kanmingxu00/focusfeed/blob/main/PRIVACY.md>. Use a dedicated email instead if you prefer.

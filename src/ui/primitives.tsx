@@ -35,8 +35,12 @@ export function Switch({ checked, onChange, label }: { checked: boolean; onChang
   );
 }
 
-export function Card({ children, className }: { children: ReactNode; className?: string }) {
-  return <section className={cx('rounded-xl border border-line bg-surface', className)}>{children}</section>;
+export function Card({ children, className, id }: { children: ReactNode; className?: string; id?: string }) {
+  return (
+    <section id={id} className={cx('rounded-xl border border-line bg-surface', className)}>
+      {children}
+    </section>
+  );
 }
 
 export function SectionTitle({ children, hint, hintId }: { children: ReactNode; hint?: ReactNode; hintId?: string }) {
@@ -105,6 +109,27 @@ export function XIcon({ size = 14 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
       <path d="M18 6 6 18M6 6l12 12" />
+    </svg>
+  );
+}
+
+const CHEVRON_ROTATION = { right: 0, down: 90, left: 180, up: 270 } as const;
+
+export function ChevronIcon({ direction, size = 14 }: { direction: keyof typeof CHEVRON_ROTATION; size?: number }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      style={{ transform: `rotate(${CHEVRON_ROTATION[direction]}deg)` }}
+      aria-hidden
+    >
+      <path d="m9 6 6 6-6 6" />
     </svg>
   );
 }

@@ -39,8 +39,8 @@ function rememberActive(active: boolean): void {
   }
 }
 
-/** Settings that change nothing about what is shown or how it is checked (where the model runs). */
-const UNRELATED_SETTINGS: readonly (keyof Settings)[] = ['device'];
+/** Settings that change nothing about what is shown or how it is checked (where the model runs, what a block screen offers). */
+const UNRELATED_SETTINGS: readonly (keyof Settings)[] = ['device', 'suggestTopics'];
 
 /** Whether two settings filter YouTube identically. Any field not known to be unrelated counts, so a new one is never missed. */
 function sameFiltering(a: Settings, b: Settings): boolean {
@@ -131,7 +131,11 @@ export default defineContentScript({
         }),
       onRecover: () => notify('engine', null),
     });
-    const guard = new WatchGuard({ classify, onDecision, bridge });
+    const suggest = async (video: VideoMeta): Promise<string[]> => {
+      if (!ctx.isValid) return [];
+      return (await send({ type: 'suggest-topics', video })).topics;
+    };
+    const guard = new WatchGuard({ classify, onDecision, bridge, suggest });
     if (hiddenEarly) guard.holdEarly();
 
     let settingsKnown = false;
@@ -155,6 +159,7 @@ export default defineContentScript({
       rememberActive(active || shortsOff);
       // The page's own data is read (on request) only while filtering is on; switching it off forgets what was read.
       bridge.setActive(active);
+      guard.setSuggestTopics(active && settings.suggestTopics);
       // Re-configuring re-hides and re-checks everything on the page: only for a change that can alter a verdict.
       if (!applied || !sameFiltering(applied, settings)) {
         feed.configure({ mode, disableShorts: shortsOff, deepCheck: settings.deepCheck, debug: settings.debug });

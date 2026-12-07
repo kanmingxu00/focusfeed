@@ -350,3 +350,94 @@ describe('Classifier: playground and explanations', () => {
     expect((await classifier.explainTopic('running')).related).not.toContain('Zwift');
   });
 });
+
+describe('Classifier: topic suggestions for the block screen', () => {
+  /** A knowledge base of these topics, with the toy embedder's vectors packed as the real one packs them. */
+  async function withKnowledgeBase(topics: { name: string; aliases?: string[] }[]) {
+    const vectors = await new FakeEmbedder(512).embed(topics.map((t) => t.name));
+    const names = new Int8Array(topics.length * 512);
+    const nameScales = vectors.map((v, t) => {
+      const scale = Math.max(...Array.from(v, Math.abs)) / 127;
+      v.forEach((x, i) => (names[t * 512 + i] = Math.round(x / scale)));
+      return scale;
+    });
+    const kb = new KnowledgeBase({ dims: 512, nameScales, topics: topics.map((t) => ({ name: t.name, aliases: t.aliases ?? [], terms: [] })), names });
+    return new Classifier(new EmbeddingService(new FakeEmbedder(512), new MemoryVectorCache()), async () => kb);
+  }
+
+  const bread: VideoMeta = { videoId: 'sssssssssss', title: 'Sourdough bread: a sourdough starter guide', channel: 'Bakery' };
+  const KB_TOPICS = [{ name: 'sourdough bread', aliases: ['levain'] }, { name: 'starter guide' }, { name: 'bread' }, { name: 'kubernetes networking' }];
+
+  /** The video's score for each topic, alone on the "show me" list. */
+  async function scores(classifier: Classifier, topics: string[]): Promise<Record<string, number>> {
+    const entries = await Promise.all(
+      topics.map(async (topic) => [topic, (await classifier.classify([bread], config({ allow: [topic], threshold: -1e9 })))[0]!.allow!.score] as const),
+    );
+    return Object.fromEntries(entries);
+  }
+
+  const shown = async (classifier: Classifier, cfg: ClassifierConfig) => (await classifier.classify([bread], cfg))[0]!.allowed;
+
+  it('offers the named topics nearest a hidden video, nearest first, and each one gets it shown', async () => {
+    const classifier = await withKnowledgeBase(KB_TOPICS);
+    const s = await scores(classifier, ['sourdough bread', 'starter guide', 'bread', TOPIC]);
+    // Strict enough to hide the video for the user's own topic, loose enough for every candidate.
+    const threshold = Math.min(s['sourdough bread']!, s['starter guide']!, s.bread!) - 0.01;
+    expect(s[TOPIC]!).toBeLessThan(threshold);
+    const cfg = config({ threshold });
+    expect(await shown(classifier, cfg)).toBe(false);
+
+    const suggested = await classifier.suggestTopics(bread, cfg);
+    expect(suggested[0]).toBe('sourdough bread');
+    for (const topic of suggested) expect(await shown(classifier, { ...cfg, allow: [...cfg.allow, topic] })).toBe(true);
+    // "bread" would show it too, but its name is much further from the video than the nearest one.
+    expect(await shown(classifier, { ...cfg, allow: [...cfg.allow, 'bread'] })).toBe(true);
+    expect(suggested).not.toContain('bread');
+    expect(await classifier.suggestTopics(bread, cfg, 1)).toEqual(['sourdough bread']);
+  });
+
+  it('never offers a topic already on a list, also when it was typed under another name', async () => {
+    const classifier = await withKnowledgeBase(KB_TOPICS);
+    const s = await scores(classifier, ['sourdough bread', 'starter guide', 'levain']);
+    const threshold = Math.min(s['sourdough bread']!, s['starter guide']!) - 0.01;
+    // "levain" is the knowledge base's "sourdough bread" by another name; typed, it says nothing about this title.
+    expect(s.levain!).toBeLessThan(threshold);
+    const suggested = await classifier.suggestTopics(bread, config({ allow: ['levain'], threshold }));
+    expect(suggested).not.toContain('sourdough bread');
+    expect(suggested).toContain('starter guide');
+    // Stricter than "starter guide" can reach: adding it would not show the video, so it is not offered.
+    expect(await classifier.suggestTopics(bread, config({ allow: ['levain'], threshold: s['starter guide']! + 0.01 }))).toEqual([]);
+  });
+
+  it('never offers a never-show topic under another name', async () => {
+    const classifier = await withKnowledgeBase(KB_TOPICS);
+    const s = await scores(classifier, ['sourdough bread', 'starter guide', 'bread']);
+    // "bread" on the never-show list, but matching this video too weakly to be what hides it.
+    const threshold = (Math.max(s.bread!, s['starter guide']!) + s['sourdough bread']!) / 2;
+    expect(s.bread!).toBeLessThan(threshold);
+    const cfg = config({ block: ['bread'], threshold });
+    const [verdict] = await classifier.classify([bread], cfg);
+    expect(verdict).toMatchObject({ allowed: false, reason: 'no-match' });
+    expect(await shown(classifier, { ...cfg, allow: [...cfg.allow, 'sourdough bread'] })).toBe(true);
+    expect(await classifier.suggestTopics(bread, cfg)).not.toContain('sourdough bread');
+    expect(await classifier.suggestTopics(bread, config({ threshold }))).toContain('sourdough bread');
+  });
+
+  it('offers nothing for a video that is shown, hidden by a never-show topic, or without "show me" topics', async () => {
+    const classifier = await withKnowledgeBase(KB_TOPICS);
+    const s = await scores(classifier, ['sourdough bread', 'starter guide']);
+    const threshold = Math.min(s['sourdough bread']!, s['starter guide']!) - 0.01;
+    expect(await classifier.suggestTopics(bread, config({ allow: ['sourdough starter'], threshold: -1e9 }))).toEqual([]);
+    expect(await classifier.suggestTopics(bread, config({ block: ['sourdough starter guide'], threshold }))).toEqual([]);
+    // Hidden by "bread", although "starter guide" (the nearest topic not on a list) would beat it: the
+    // never-show list stays the user's decision.
+    const weak = await scores(classifier, ['bread', 'starter guide']);
+    expect(weak['starter guide']!).toBeGreaterThan(weak.bread!);
+    const byNeverShow = config({ allow: ['levain'], block: ['bread'], threshold: weak.bread! - 0.01 });
+    expect(await classifier.suggestTopics(bread, { ...byNeverShow, block: [] })).toEqual(['starter guide']);
+    expect((await classifier.classify([bread], byNeverShow))[0]).toMatchObject({ allowed: false, reason: 'blocked-topic' });
+    expect(await classifier.suggestTopics(bread, byNeverShow)).toEqual([]);
+    expect(await classifier.suggestTopics(bread, config({ allow: [], block: ['kubernetes'], threshold }))).toEqual([]);
+    expect(await classifier.suggestTopics({ videoId: 'eeeeeeeeeee', title: '  ' }, config({ threshold }))).toEqual([]);
+  });
+});

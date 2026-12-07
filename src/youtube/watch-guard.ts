@@ -1,6 +1,7 @@
 import { channelOverrideFor } from '@/engine/overrides';
 import type { EvidenceKind, Verdict, VideoMeta } from '@/engine/types';
 import {
+  addToList,
   filterMode,
   updateSettings,
   upsertChannelOverride,
@@ -10,7 +11,7 @@ import {
 import { extractVideo, isPlayerPage, parseVideoDetailsFromHtml, parseVideoUrl } from './extract';
 import { describeVerdict } from './feed-filter';
 import { gatherEvidence } from './gather';
-import { hideOverlay, hidePill, showOverlay, showPill, type OverlayContent } from './overlay';
+import { hideOverlay, hideOverlayTopics, hidePill, showOverlay, showOverlayTopics, showPill, type OverlayContent } from './overlay';
 import type { PageBridge } from './page-bridge';
 import { ATTR } from './selectors';
 
@@ -18,7 +19,12 @@ export interface WatchGuardDeps {
   classify(videos: VideoMeta[]): Promise<Verdict[]>;
   onDecision(verdict: Verdict): void;
   bridge: PageBridge;
+  /** Topics that would get a hidden video shown, for its block screen (see Classifier.suggestTopics). */
+  suggest?(video: VideoMeta): Promise<string[]>;
 }
+
+/** Above the topics a block screen offers. */
+export const SUGGESTIONS_LABEL = 'Add a topic to show videos like this';
 
 const BRIDGE_TIMEOUT_MS = 2500;
 const BRIDGE_POLL_MS = 150;
@@ -80,6 +86,10 @@ export class WatchGuard {
   /** The video this document was loaded at; only its title can be trusted to be in the tab title. */
   private readonly initialVideoId = parseVideoUrl(location.href)?.videoId ?? null;
   private navigatedAway = false;
+  /** The block screen offers topics to add (an opt-in setting that changes no verdict). */
+  private suggestTopics = false;
+  /** The video on the block screen, while topics may be offered for it. */
+  private offer: { meta: VideoMeta } | null = null;
 
   constructor(private readonly deps: WatchGuardDeps) {
     const onPlay = (event: Event) => {
@@ -121,6 +131,17 @@ export class WatchGuard {
       return;
     }
     this.refresh(true);
+  }
+
+  /**
+   * Whether block screens offer topics to add. Changes no verdict, so nothing is judged again: a
+   * block screen already up gains or loses its offer.
+   */
+  setSuggestTopics(on: boolean): void {
+    if (on === this.suggestTopics) return;
+    this.suggestTopics = on;
+    if (on) this.offerTopics();
+    else hideOverlayTopics();
   }
 
   /** Stops guarding and releases anything held (the extension was reloaded or removed). */
@@ -194,7 +215,15 @@ export class WatchGuard {
         hidePill();
       }
 
-      if (!verdict.allowed) return this.block(this.blockScreen(verdict, meta, settings));
+      if (!verdict.allowed) {
+        this.block(this.blockScreen(verdict, meta, settings));
+        // Only for a video that matched nothing the user asked for: one hidden by a never-show topic stays hidden.
+        if (verdict.reason === 'no-match') {
+          this.offer = { meta };
+          this.offerTopics();
+        }
+        return;
+      }
       if (!quiet) await this.release(videoId, target.isShort, current);
       if (label && current()) showPill(label);
     } catch (error) {
@@ -312,6 +341,26 @@ export class WatchGuard {
           : []),
       ],
     };
+  }
+
+  /** Asks which topics would show the video on the block screen, and offers them there once known. */
+  private offerTopics(): void {
+    const offer = this.offer;
+    const suggest = this.deps.suggest;
+    if (!offer || !this.suggestTopics || !suggest) return;
+    const still = () => this.offer === offer && this.mode === 'blocked' && this.suggestTopics;
+    suggest(offer.meta).then(
+      (topics) => {
+        if (!still() || topics.length === 0) return;
+        showOverlayTopics(
+          SUGGESTIONS_LABEL,
+          // Added like a typed topic; the video is judged again under it, and plays.
+          topics.map((topic) => ({ label: topic, onClick: () => void updateSettings((s) => addToList(s, 'allow', [topic]).settings) })),
+        );
+      },
+      // A nicety: when it cannot be had, the block screen simply has no offer.
+      () => undefined,
+    );
   }
 
   private backAction(primary: boolean) {
@@ -466,6 +515,8 @@ export class WatchGuard {
   /** `resume`: start again what was paused for the check (on release, or when letting go of the page). */
   private setMode(mode: Mode, resume = mode === 'allowed'): void {
     this.mode = mode;
+    // Whatever was offered belonged to the block screen before.
+    this.offer = null;
     const root = document.documentElement;
     if (mode === 'pending' || mode === 'blocked') {
       root.setAttribute(ATTR.watch, mode);

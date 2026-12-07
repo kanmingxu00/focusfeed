@@ -45,6 +45,20 @@ describe('KnowledgeBase', () => {
     expect(kb.crowd(v, 10)).toBeCloseTo(1.4 / 3); // k larger than the knowledge base
   });
 
+  it('lists the topics nearest any of several texts, nearest first', () => {
+    const kb = tiny();
+    const v = new Float32Array([0.8, 0.6, 0, 0]); // cosines 0.8, 0.6, 0
+    expect(kb.nearest([v], 2).map((n) => [n.topic.name, Number(n.similarity.toFixed(2))])).toEqual([
+      ['mukbang', 0.8],
+      ['rock & roll', 0.6],
+    ]);
+    // A topic counts with its best text: the second text is exactly "glass".
+    expect(kb.nearest([v, new Float32Array([0, 0, 1, 0])], 3).map((n) => n.topic.name)).toEqual(['glass', 'mukbang', 'rock & roll']);
+    expect(kb.nearest([v], 0)).toEqual([]);
+    expect(kb.nearest([], 3)).toEqual([]);
+    expect(KnowledgeBase.empty(4).nearest([v], 3)).toEqual([]);
+  });
+
   it('an empty knowledge base matches nothing and adds no crowd', () => {
     const kb = KnowledgeBase.empty();
     expect(kb.lookup('anything')).toBeNull();

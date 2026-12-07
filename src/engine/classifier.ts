@@ -1,7 +1,7 @@
 import type { EmbeddingService } from './embedding-service';
-import type { KnowledgeBase } from './kb';
+import { normLabel, type KnowledgeBase } from './kb';
 import { resolveOverride } from './overrides';
-import { SCORING } from './params';
+import { SCORING, SUGGESTIONS } from './params';
 import { REFERENCE_CORPUS } from './reference-corpus';
 import { isShown, relevanceBar, resolveTopics } from './resolution';
 import { bestOf, channelLift, inChannelBand, inTranscriptBand, quantile, scoreText, transcriptOpinion, type Score } from './scoring';
@@ -56,6 +56,8 @@ interface DecisionOptions {
  */
 export class Classifier {
   private readonly topics = new Map<string, Promise<TopicModel>>();
+  /** Topics prepared only to be tried as suggestions, kept apart so they never push out the user's own. */
+  private readonly candidates = new Map<string, Promise<TopicModel>>();
   private reference: Promise<Float32Array[]> | null = null;
   private kb: Promise<KnowledgeBase> | null = null;
   private crowding: Promise<(vector: Float32Array) => number> | null = null;
@@ -118,6 +120,81 @@ export class Classifier {
     if (!name) return { topic: name, matched: null, related: [] };
     const model = await this.topic(name);
     return { topic: name, matched: model.matched, related: model.related };
+  }
+
+  /**
+   * Named topics a hidden video is about, any one of which would get it shown: the block screen's
+   * one-tap suggestions, best first.
+   *
+   * Nothing is picked out of the video's words. Candidates are the knowledge-base topics whose names
+   * sit nearest the video's own texts, about as near as the nearest one. Each is scored exactly as if
+   * the user had typed it, on the same evidence, and kept only if adding it to "show me" would show
+   * this video: a suggestion is never a dead end, and once added it is an ordinary topic like any
+   * other. Left out: anything already on a list, a candidate whose score still waits on a transcript
+   * (which could lower it), and any topic that is a never-show topic under another name.
+   *
+   * Empty unless the video is hidden for matching nothing on a "show me" list: a video hidden by a
+   * never-show topic stays the user's own decision.
+   */
+  async suggestTopics(
+    video: VideoMeta,
+    config: Pick<ClassifierConfig, 'allow' | 'block' | 'threshold'>,
+    limit: number = SUGGESTIONS.count,
+  ): Promise<string[]> {
+    const allow = cleanTopics(config.allow);
+    const block = cleanTopics(config.block);
+    if (allow.length === 0 || limit <= 0) return [];
+    const evidence = await this.evidence(video);
+    if (!evidence) return [];
+
+    const decision: DecisionOptions = { whitelist: true, threshold: config.threshold };
+    const [kb, allowScores, blockScores, blockModels] = await Promise.all([
+      this.knowledgeBase(),
+      this.scoreList(evidence, allow, 'allow', relevanceBar('allow', decision)),
+      this.scoreList(evidence, block, 'block', relevanceBar('block', decision)),
+      Promise.all(block.map((topic) => this.topic(topic))),
+    ]);
+    const allowBest = best(allowScores);
+    const blockBest = best(blockScores);
+    if (resolveTopics(allowBest, blockBest, decision).reason !== 'no-match') return [];
+
+    // Never what is already on a list, whether as typed or as the known topic it was recognised as.
+    const taken = new Set<string>();
+    for (const typed of [...allow, ...block]) {
+      taken.add(normLabel(typed));
+      const known = kb.lookup(typed);
+      if (known) taken.add(normLabel(known.name));
+    }
+    const texts = [evidence.card, ...evidence.watch.map((w) => w.text), ...(evidence.transcript ? [evidence.transcript] : [])];
+    const nearest = kb
+      .nearest(
+        texts.map((text) => text.vector),
+        SUGGESTIONS.candidates + taken.size,
+      )
+      .filter(({ topic }) => !taken.has(normLabel(topic.name)))
+      .slice(0, SUGGESTIONS.candidates);
+    const closest = nearest[0]?.similarity ?? Infinity;
+    const candidates = nearest.filter(({ similarity }) => similarity >= closest - SUGGESTIONS.window);
+
+    const a = allowBest?.score ?? -Infinity;
+    const b = blockBest?.score ?? -Infinity;
+    const excess = await this.crowdExcess();
+    const tried = await Promise.all(
+      candidates.map(async ({ topic }) => {
+        const model = await this.candidate(topic.name);
+        const name = model.anchors[0]!.vector;
+        return {
+          model,
+          ...scoreTopic(evidence, model, 'allow', decision.threshold),
+          // Read as a title, the topic's own name is clearly about a never-show topic: the same thing by another name.
+          neverShown: blockModels.some((never) => scoreText(name, excess(name), never).score >= SUGGESTIONS.sameAsNeverShow),
+        };
+      }),
+    );
+    return tried
+      .filter(({ match, awaits, neverShown }) => isShown(Math.max(a, match.score), b, decision) && !awaits.includes('transcript') && !neverShown)
+      .slice(0, limit)
+      .map(({ model }) => model.topic);
   }
 
   /** Embeds everything a video came with; null when it has no text at all. */
@@ -202,6 +279,23 @@ export class Classifier {
     this.topics.set(topic, promise);
     promise.catch(() => this.topics.delete(topic));
     if (this.topics.size > 200) this.topics.delete(this.topics.keys().next().value!);
+    return promise;
+  }
+
+  /** Prepares (once) a knowledge-base topic that is only being tried as a suggestion. */
+  private candidate(name: string): Promise<TopicModel> {
+    const own = this.topics.get(name);
+    if (own) return own;
+    const existing = this.candidates.get(name);
+    if (existing) return existing;
+
+    const promise = (async () => {
+      const [kb, reference] = await Promise.all([this.knowledgeBase(), this.referenceVectors()]);
+      return prepareTopic(name, { embeddings: this.embeddings, kb, reference, namespace: 'suggestion' });
+    })();
+    this.candidates.set(name, promise);
+    promise.catch(() => this.candidates.delete(name));
+    if (this.candidates.size > 64) this.candidates.delete(this.candidates.keys().next().value!);
     return promise;
   }
 

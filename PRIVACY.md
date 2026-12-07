@@ -28,6 +28,10 @@ Everything is processed on your device by a machine-learning model that ships in
 into numbers (embeddings) and compared with the topics you typed. FocusFeed does not build a profile of you, and no
 person or service other than you ever sees any of it.
 
+With **Suggest topics on the block screen** turned on (it is off by default), a video you opened that was hidden is
+also compared, on your device, with the topic names built into FocusFeed, to offer a few you could add to your list.
+Nothing is added unless you tap it, and suggestions read and send nothing beyond what is described here.
+
 ## Network requests
 
 FocusFeed never contacts any server other than YouTube, and never sends your topics, history or any other data
@@ -40,7 +44,7 @@ anywhere. There is no analytics, telemetry, account or remote code. Every reques
 - **A channel's public upload feed**, only with "Look closer" on, at most 30 per 10 minutes across all your tabs.
 
 The lookups are rate limited, and they are switched off for an hour, in every tab, if YouTube answers that it is being
-asked too often or redirects them. Turn "Look closer when unsure" off in the Tune tab and FocusFeed makes only the
+asked too often or redirects them. Turn "Look closer when unsure" off in Advanced settings and FocusFeed makes only the
 first kind of request.
 
 ## What is stored, and where
@@ -51,7 +55,7 @@ All in your browser profile:
   data that keeps lookups within their limits (`chrome.storage.local`);
 - embeddings of the text FocusFeed has classified, so the same text is not processed twice (IndexedDB). Each entry is
   identified only by a hash of the text and carries the time it was written; there are no video ids or readable text.
-  The cache keeps at most about 12,000 entries and can be cleared at any time from the Tune tab;
+  The cache keeps at most about 12,000 entries and can be cleared at any time from Advanced settings;
 - a topic you are still typing, so that closing the popup does not lose it (`chrome.storage.session`: held in memory,
   never written to disk, gone when the browser closes);
 - one flag in YouTube's own site storage (`focusfeed:active`), which only records that FocusFeed was active the last

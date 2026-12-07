@@ -4,7 +4,7 @@ import { LEXICON } from './lexicon';
 import { dot } from './math';
 import { SCORING } from './params';
 import { topMean } from './scoring';
-import { cacheKey, cleanText } from './text';
+import { cacheKey, cleanText, type CacheNamespace } from './text';
 
 /** One phrase a video can be compared with: the topic as typed, or a related term. */
 export interface Anchor {
@@ -38,6 +38,11 @@ interface Deps {
   kb: KnowledgeBase;
   /** Embeddings of the reference titles. */
   reference: Float32Array[];
+  /**
+   * Cache namespace of the topic's own vectors. The default, 'topic', is kept for good (the user's topics
+   * are few); a topic only tried out (a suggestion) goes elsewhere, where old entries are pruned.
+   */
+  namespace?: CacheNamespace;
 }
 
 interface Related {
@@ -106,7 +111,8 @@ export async function prepareTopic(typed: string, deps: Deps): Promise<TopicMode
   const topic = cleanText(typed);
   const related = await relatedTerms(topic, deps);
   const texts = [topic, ...related.texts];
-  const vectors = await deps.embeddings.getMany(texts.map((text) => ({ key: cacheKey('topic', text), text })));
+  const namespace = deps.namespace ?? 'topic';
+  const vectors = await deps.embeddings.getMany(texts.map((text) => ({ key: cacheKey(namespace, text), text })));
 
   const anchors = vectors.map((vector, i): Anchor => ({
     kind: i === 0 ? 'name' : 'term',

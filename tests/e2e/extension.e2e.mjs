@@ -232,7 +232,9 @@ try {
   await popup.setViewport({ width: 384, height: 560, deviceScaleFactor: 2 });
   await popup.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'dark' }]);
   await popup.goto(`chrome-extension://${extensionId}/popup.html`);
-  await popup.waitForFunction(() => document.body.innerText.includes('model ready'), { timeout: 15000 });
+  await popup.waitForSelector('input[aria-label="Show me"]', { timeout: 15000 });
+  // The main screen is only about topics: nothing about the model once it is ready, no strictness, no overrides.
+  assert.ok(!(await popup.evaluate(() => /model ready|Strictness|Overrides/.test(document.body.innerText))), 'the main screen should show topics only');
   await popup.screenshot({ path: join(shots, 'popup-topics.png') });
   await popup.type('input[aria-label="Show me"]', 'chess openings, woodworking,');
   await popup.type('input[aria-label="Never show me"]', 'celebrity gossip');
@@ -244,16 +246,25 @@ try {
   ok('topics typed with commas are stored in the two lists');
   await setSettings({ allow: ['system design', 'piano performances', 'Chinese language learning'], block: ['crypto'] });
   await popup.reload();
-  await popup.waitForFunction(() => document.body.innerText.includes('model ready'), { timeout: 15000 });
-  await popup.evaluate(() => [...document.querySelectorAll('[role=tab]')].find((b) => b.textContent === 'Tune').click());
+  await popup.waitForSelector('input[aria-label="Show me"]', { timeout: 15000 });
+  const openAdvanced = () => popup.evaluate(() => [...document.querySelectorAll('button')].find((b) => b.textContent.trim().startsWith('Advanced settings')).click());
+  // Strictness, the title tester, the switches and overrides are all under "Advanced settings".
+  await openAdvanced();
+  await popup.waitForFunction(() => document.body.innerText.includes('model ready') && document.body.innerText.includes('Overrides'), { timeout: 15000 });
   await popup.type('input[aria-label="Title to test"]', 'How Netflix handles millions of concurrent requests');
   await popup.waitForFunction(() => document.body.innerText.includes('Would be shown'), { timeout: 10000 });
-  await popup.screenshot({ path: join(shots, 'popup-tune.png') });
+  await popup.screenshot({ path: join(shots, 'popup-advanced.png') });
+  await popup.click('button[aria-label="Back to topics"]');
+  await popup.waitForSelector('input[aria-label="Show me"]', { timeout: 5000 });
+  ok('the main screen shows topics only; "Advanced settings" holds the rest');
   await popup.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
   await popup.setViewport({ width: 900, height: 1200, deviceScaleFactor: 1 });
   await popup.goto(`chrome-extension://${extensionId}/options.html`);
-  await popup.waitForFunction(() => document.body.innerText.includes('model ready'), { timeout: 15000 });
+  await popup.waitForSelector('input[aria-label="Show me"]', { timeout: 15000 });
   await popup.screenshot({ path: join(shots, 'options.png'), fullPage: true });
+  await openAdvanced();
+  await popup.waitForFunction(() => document.body.innerText.includes('model ready'), { timeout: 15000 });
+  await popup.screenshot({ path: join(shots, 'options-advanced.png'), fullPage: true });
   ok(`screenshots in .output/e2e`);
 
   step('Network');
@@ -396,6 +407,23 @@ try {
     await assertHeld('blocked direct link'); // the consent step showed this same video playing when unguarded
     await yt.screenshot({ path: join(shots, 'youtube-blocked.png') });
     ok('block screen shown and playback held');
+
+    step('Live YouTube: with suggestions on, the block screen offers topics, and one tap adds it');
+    // Off by default: the block screen above had no offer. Switched on, the open block screen gains one.
+    const OFFER = '::-p-aria([name="Add a topic to show videos like this"][role="group"])';
+    assert.equal(await yt.$(OFFER), null, 'no topics are offered while suggestions are off');
+    await setSettings({ ...mainTopics, suggestTopics: true });
+    const offer = await yt.waitForSelector(OFFER, { timeout: 20000 });
+    const chips = await offer.$$('button');
+    assert.ok(chips.length >= 1 && chips.length <= 3, `expected one to three topics, got ${chips.length}`);
+    const labels = await Promise.all(chips.map((chip) => chip.evaluate((el) => el.textContent.replace(/^\+ /, ''))));
+    await yt.screenshot({ path: join(shots, 'youtube-blocked-suggestions.png') });
+    await chips[0].click();
+    await page.waitForFunction(async (topic) => (await chrome.storage.local.get('settings')).settings.allow.includes(topic), { timeout: 5000 }, labels[0]);
+    // Every suggestion is checked first: once added, the video it was offered for plays.
+    await yt.waitForFunction(() => !document.documentElement.hasAttribute('data-ff-watch') && !document.getElementById('focusfeed-overlay'), { timeout: 30000 });
+    ok(`offered: ${labels.join(' · ')}; adding "${labels[0]}" released the video`);
+    await setSettings(mainTopics);
 
     const allowedVideo = onTopic.pick;
     assert.ok(allowedVideo, 'need an allowed, labelled search result to continue');

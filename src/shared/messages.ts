@@ -17,6 +17,8 @@ export type ClientMessage =
   | { type: 'classify'; videos: VideoMeta[] }
   | { type: 'score-text'; text: string }
   | { type: 'explain-topic'; topic: string }
+  /** Knowledge-base topics that would get this hidden video shown, for the block screen (see Classifier.suggestTopics). */
+  | { type: 'suggest-topics'; video: VideoMeta }
   | { type: 'engine-status' }
   /** `device` is the backend the sender wants loaded; without it the stored setting is used. */
   | { type: 'warmup'; device?: Device }
@@ -29,6 +31,7 @@ export interface ClientResponses {
   classify: { verdicts: Verdict[] };
   'score-text': TextVerdict;
   'explain-topic': TopicExplanation;
+  'suggest-topics': { topics: string[] };
   'engine-status': EngineStatus;
   warmup: EngineStatus;
   'clear-cache': { ok: true };
@@ -42,6 +45,7 @@ export interface EngineApi {
   classify(params: { videos: VideoMeta[]; config: ClassifierConfig; device: Device; alwaysScore: boolean }): Promise<Verdict[]>;
   scoreText(params: { text: string; config: ClassifierConfig; device: Device }): Promise<TextVerdict>;
   explainTopic(params: { topic: string; device: Device }): Promise<TopicExplanation>;
+  suggestTopics(params: { video: VideoMeta; config: ClassifierConfig; device: Device }): Promise<string[]>;
   warmup(params: { device: Device }): Promise<EngineStatus>;
   status(params: Record<string, never>): Promise<EngineStatus>;
   clearCache(params: Record<string, never>): Promise<true>;

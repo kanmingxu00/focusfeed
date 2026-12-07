@@ -22,6 +22,8 @@ export interface Settings {
   device: Device;
   /** When a decision is too close to call, look up more evidence from YouTube (a channel's recent uploads, the start of a transcript). */
   deepCheck: boolean;
+  /** The block screen offers the named topics a hidden video is about, to add to "show me" with one tap. Off unless chosen. */
+  suggestTopics: boolean;
   channelOverrides: ChannelOverride[];
   videoOverrides: VideoOverride[];
 }
@@ -41,6 +43,7 @@ export const DEFAULT_SETTINGS: Settings = {
   debug: false,
   device: 'wasm',
   deepCheck: true,
+  suggestTopics: false,
   channelOverrides: [],
   videoOverrides: [],
 };
@@ -147,6 +150,7 @@ export function normalizeSettings(raw: unknown): Settings {
     debug: Boolean(s.debug),
     device: s.device === 'webgpu' ? 'webgpu' : 'wasm',
     deepCheck: s.deepCheck !== false,
+    suggestTopics: s.suggestTopics === true,
     channelOverrides: Array.isArray(s.channelOverrides) ? s.channelOverrides : [],
     videoOverrides: Array.isArray(s.videoOverrides) ? s.videoOverrides : [],
   };

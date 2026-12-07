@@ -13,7 +13,14 @@ import { autoplay, fakeBridge, mainPlayer, verdict } from '../helpers/watch-fake
  * releasing, players outside the watch page and looking closer are in watch-guard.test.ts.
  */
 
-vi.mock('@/youtube/overlay', () => ({ showOverlay: vi.fn(), hideOverlay: vi.fn(), showPill: vi.fn(), hidePill: vi.fn() }));
+vi.mock('@/youtube/overlay', () => ({
+  showOverlay: vi.fn(),
+  hideOverlay: vi.fn(),
+  showOverlayTopics: vi.fn(),
+  hideOverlayTopics: vi.fn(),
+  showPill: vi.fn(),
+  hidePill: vi.fn(),
+}));
 vi.mock('@/youtube/gather', () => ({ gatherEvidence: vi.fn(async (meta: unknown) => meta) }));
 
 const A = 'aaaaaaaaaaa';

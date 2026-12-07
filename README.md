@@ -10,9 +10,9 @@ channel pages and in the player itself.
 Matching is semantic, not keyword-based, and runs **on your device** with a bundled, quantized `all-MiniLM-L6-v2`
 model and a bundled knowledge base of 1,530 topics. There is no backend, no account, no API key and no telemetry.
 
-| Topics | Tuning | Blocked video |
+| Topics | Advanced settings | Blocked video |
 | --- | --- | --- |
-| ![Topics](docs/screenshots/popup-topics.png) | ![Tune](docs/screenshots/popup-tune.png) | ![Blocked](docs/screenshots/youtube-blocked.png) |
+| ![Topics](docs/screenshots/popup-topics.png) | ![Advanced settings](docs/screenshots/popup-advanced.png) | ![Blocked](docs/screenshots/youtube-blocked.png) |
 
 ## Install
 
@@ -38,19 +38,29 @@ Then load it: open `chrome://extensions`, turn on **Developer mode**, click **Lo
 
 ## Using it
 
+The popup is just the two lists, an on/off switch and a count of what was hidden today. Everything else is under
+**Advanced settings** at the bottom of the popup (and of the options page), and none of it needs touching.
+
 - **First run.** FocusFeed explains what it reads and where it is processed, and touches nothing on YouTube until you
   choose **Start filtering**.
 - **Show me / Never show me.** Type topics separated by commas (or paste a list). Select a topic to see how it was
   understood ("Also matches: load balancing and caching, database scaling, …"). With at least one "Show me" topic,
   everything else is hidden. With only "Never show me" topics, everything is shown except those.
+- **The block screen.** A video you open that does not match is held, with **Back to my feed**, **Allow this video**
+  and **Always allow** for its channel.
+
+Under **Advanced settings**:
+
 - **Strictness.** How closely a video has to match. Stricter always hides more, in both modes.
+- **Try a title.** Paste any title to see its score for every topic on both lists.
+- **Hide Shorts.** Removes Shorts shelves, tabs and the Shorts player.
+- **Suggest topics on the block screen** (off by default); see [Topic suggestions](#topic-suggestions).
 - **Look closer when unsure** (on by default). For close calls, FocusFeed may fetch a channel's public upload feed or
   the start of the opened video's transcript; see [What FocusFeed reads](#what-focusfeed-reads-and-why).
-- **Try a title.** Paste any title to see its score for every topic on both lists.
-- **Overrides.** Always allow or always block a channel or a single video. The block screen has one-click "Allow this
-  video" and "Always allow <channel>" buttons. Overrides beat topics; a video override beats a channel override.
-- **Hide Shorts** and **Debug mode** (every card labelled with its score and the topic and evidence behind it; hidden
-  cards dimmed instead of removed).
+- **Debug mode** labels every card with its score and the topic and evidence behind it, and dims hidden cards instead
+  of removing them. **Acceleration** (WebGPU, experimental) and clearing the **Embedding cache** are here too.
+- **Overrides.** Always allow or always block a channel or a single video; the block screen's buttons add them.
+  Overrides beat topics; a video override beats a channel override.
 
 Sponsored cards and ads are left exactly as YouTube shows them: FocusFeed is not an ad blocker.
 
@@ -68,6 +78,32 @@ against each other: an absolute veto made the same useful blocks with three to s
 safety margin on top of "wins ties" bought about one more useful block for every two wrong ones. Where extra evidence is
 involved, the never-show list keeps its priority in another way: a channel or a transcript can raise a never-show
 match far from the threshold, but never lower one, and never raise a show-me match there.
+
+## Topic suggestions
+
+Off by default (**Advanced settings → Suggest topics on the block screen**). With it on, when a video you open is
+hidden only because it matches nothing on your "Show me" list, the block screen offers up to three named topics it is
+about. One tap adds one to "Show me". Nothing is ever added by itself.
+
+<img src="docs/screenshots/youtube-blocked-suggestions.png" alt="The block screen offering two topics, “music videos” and “lyric videos”" width="560">
+
+- **Only named topics from the knowledge base**, never words picked out of titles: the topics whose names are nearest
+  the video, and only those about as near as the nearest one ("Rust", "budgeting", "Italian food", "retirement
+  planning").
+- **Each is checked like a typed topic.** It is offered only if adding it really shows this video, without waiting
+  for more evidence. It is never already on either list (aliases included), and never the same thing as one of your
+  "never show me" topics ("Bitcoin" when you never want "crypto").
+- **Only for misses.** Nothing is offered for a video hidden by a "never show me" topic or an override, or when you
+  have only "never show me" topics.
+- **On the device, from what was already read.** Suggestions make no requests of their own.
+
+Measured on the development set (`tests/classification/suggestions.test.ts`; the rules were tuned on these videos, so
+the numbers are optimistic): 55 wanted videos were hidden on the watch page for matching nothing. Every one got at
+least one suggestion (1.3 on average), and every suggestion would have shown its video. The price is that a topic
+also shows other videos: accepting a suggestion showed 1.6 unwanted videos on average (+0.8 points of "wrongly
+shown") and brought back 2.2 wanted ones, this one included; 57 % of suggestions let in nothing unwanted. Broad
+suggestions cost the most: "tech deals", offered for a video about a tech sell-off, let in 12. The same test has a
+held-out half that has not been run yet.
 
 ## What FocusFeed reads, and why
 
@@ -206,9 +242,10 @@ The full method, every experiment and its independent verification are in [`eval
 ```
 
 - **Engine (`src/engine`)** knows nothing about YouTube or Chrome: `VideoMeta` + settings in, verdicts out.
-  `classifier.ts` (overrides, scoring, resolution, which evidence could still change a verdict), `scoring.ts` and
-  `params.ts` (the maths and its constants), `topic-model.ts` (how a typed topic is understood), `kb.ts` (knowledge
-  base: exact lookup and crowding), `resolution.ts` (the two lists), `embedding-service.ts` (memory → in-flight
+  `classifier.ts` (overrides, scoring, resolution, which evidence could still change a verdict, and the block
+  screen's topic suggestions), `scoring.ts` and `params.ts` (the maths and its constants), `topic-model.ts` (how a
+  typed topic is understood), `kb.ts` (knowledge base: exact lookup, nearest topics and crowding), `resolution.ts`
+  (the two lists), `embedding-service.ts` (memory → in-flight
   de-duplication → IndexedDB → batched model). Cached vectors are keyed by a hash of the text only.
 - **Inference (`src/inference`, `src/entrypoints/offscreen`)** runs in a Web Worker inside an offscreen document: off
   every page's main thread and, unlike the service worker, not suspended when idle. A supervisor recreates the worker
@@ -226,8 +263,9 @@ npm test
 ```
 
 Unit tests (engine maths and orchestration, resolution, knowledge base, caches, overrides, extraction, the feed
-filter, the watch guard, the lookups and their limits, settings and the UI helpers) and, when the evaluation corpus is
-present, the accuracy tests above. The corpus is not in the repository: it is other people's YouTube content
+filter, the watch guard, topic suggestions, the lookups and their limits, settings and the UI helpers) and, when the
+evaluation corpus is present, the accuracy tests above (`tests/classification`: the filter itself, and the topic
+suggestions). The corpus is not in the repository: it is other people's YouTube content
 (titles, descriptions, comments, transcripts), so the accuracy tests skip on a fresh clone. Rebuilding one takes the
 whole pipeline: `npm run collect-corpus` (read the warning at the top of the script first: about 1,800 automated
 requests to YouTube), then `node eval/make-label-batches.mjs`, a labelling step that writes
@@ -242,10 +280,12 @@ npm run test:e2e -- --youtube
 
 Loads the built extension into Chrome for Testing and checks, inside the packaged extension: the model loads under the
 extension CSP, verdicts come back through service worker → offscreen → worker, everything keeps working after the
-service worker is stopped and restarted, the UI renders, and the extension pages, the offscreen document and the
-inference worker make no external requests (the service worker is not observed). On live YouTube: nothing is read,
-hidden or held before consent; on-topic search results are shown and off-topic ones hidden, and endless loading
-pauses; a blocked direct link is blocked with playback held; an allowed video actually plays; in-page navigation is
+service worker is stopped and restarted, the UI renders (the popup's main screen holds only the topics, the rest is
+under Advanced settings), and the extension pages, the offscreen document and the inference worker make no external
+requests (the service worker is not observed). On live YouTube: nothing is read, hidden or held before consent;
+on-topic search results are shown and off-topic ones hidden, and endless loading pauses; a blocked direct link is
+blocked with playback held; with suggestions on, the block screen offers topics, and tapping one adds it and releases
+the video; an allowed video actually plays; in-page navigation is
 re-checked in both directions; a close call fetches the transcript; nothing is fetched with "look closer" off;
 blocklist-only mode; and Shorts. `node tests/e2e/evidence.live.mjs` checks the three anonymous requests against live
 YouTube with the extension's exact options.

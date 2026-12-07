@@ -42,6 +42,10 @@ const api: EngineApi = {
     embedder.setDevice(device);
     return classifier.explainTopic(topic);
   },
+  async suggestTopics({ video, config, device }) {
+    embedder.setDevice(device);
+    return classifier.suggestTopics(video, config);
+  },
   async warmup({ device }) {
     embedder.setDevice(device);
     await embedder.ensureLoaded();

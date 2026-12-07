@@ -27,6 +27,12 @@ describe('settings', () => {
     expect(normalizeSettings({ threshold: Number.NaN }).threshold).toBe(DEFAULT_SETTINGS.threshold);
   });
 
+  it('offers topic suggestions only to someone who switched them on', () => {
+    expect(DEFAULT_SETTINGS.suggestTopics).toBe(false);
+    expect(normalizeSettings({ suggestTopics: 'yes' }).suggestTopics).toBe(false);
+    expect(normalizeSettings({ suggestTopics: true }).suggestTopics).toBe(true);
+  });
+
   it('migrates version-1 topic objects to the "show me" list', () => {
     const s = normalizeSettings({ topics: [{ id: '1', name: 'system design', hints: ['caching'] }, { id: '2', name: ' Piano ' }, null] });
     expect(s.allow).toEqual(['system design', 'Piano']);

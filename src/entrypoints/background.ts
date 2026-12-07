@@ -102,6 +102,12 @@ export default defineBackground(() => {
       }
       case 'explain-topic':
         return engine('explainTopic', { topic: message.topic, device: (await getSettings()).device });
+      case 'suggest-topics': {
+        const s = await getSettings();
+        // Only for someone who chose to see suggestions, and only while filtering is on.
+        if (!s.suggestTopics || !isFilteringActive(s)) return { topics: [] };
+        return { topics: await engine('suggestTopics', { video: message.video, config: toClassifierConfig(s), device: s.device }) };
+      }
       case 'engine-status':
         return engine('status', {});
       case 'warmup': {
