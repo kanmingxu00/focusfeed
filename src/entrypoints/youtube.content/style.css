@@ -3,22 +3,28 @@
  * Loaded from the manifest at document_start, so these apply before the first paint.
  * The card list below must match ITEM_SELECTORS in src/youtube/selectors.ts (enforced by a unit test).
  * Sponsored cards are never hidden by these rules: the content script marks them as allowed untouched.
+ * The rows of a playlist the user opened are left out of rules 1, 2 and 5 (PLAYLIST_PAGE in selectors.ts).
  */
 
 /* 1. Unclassified cards take up their space but are never painted. */
 html[data-ff='on']
-  :is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, ytd-grid-video-renderer, ytd-reel-item-renderer, ytd-compact-radio-renderer, ytd-compact-playlist-renderer, ytd-radio-renderer, ytd-playlist-renderer, ytd-movie-renderer, yt-lockup-view-model, ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2):not([data-ff-state]) {
+  :is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, ytd-grid-video-renderer, ytd-reel-item-renderer, ytd-compact-radio-renderer, ytd-compact-playlist-renderer, ytd-radio-renderer, ytd-playlist-renderer, ytd-movie-renderer, ytd-grid-movie-renderer, yt-lockup-view-model, ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2):not([data-ff-state]):not(ytd-browse[page-subtype='playlist'] *) {
   visibility: hidden !important;
 }
 
 /* 2. Disallowed cards are removed from the layout. */
 html[data-ff='on']:not([data-ff-debug])
-  :is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, ytd-grid-video-renderer, ytd-reel-item-renderer, ytd-compact-radio-renderer, ytd-compact-playlist-renderer, ytd-radio-renderer, ytd-playlist-renderer, ytd-movie-renderer, yt-lockup-view-model, ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2)[data-ff-state='block'] {
+  :is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, ytd-grid-video-renderer, ytd-reel-item-renderer, ytd-compact-radio-renderer, ytd-compact-playlist-renderer, ytd-radio-renderer, ytd-playlist-renderer, ytd-movie-renderer, ytd-grid-movie-renderer, yt-lockup-view-model, ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2):not(ytd-browse[page-subtype='playlist'] *)[data-ff-state='block'] {
   display: none !important;
 }
 
 /* 3. Whitelist mode: the player's own end-of-video suggestions pull you into unchecked videos. */
 html[data-ff='on'][data-ff-mode='whitelist'] :is(.ytp-endscreen-content, .ytp-ce-element, .ytp-fullscreen-grid, .ytp-autonav-endscreen-countdown-container) {
+  display: none !important;
+}
+
+/*    The large banner on YouTube's topic pages (Gaming, Music, Sports, …) rotates through several videos, so it cannot be judged as one. */
+html[data-ff='on'][data-ff-mode='whitelist'] ytd-carousel-item-renderer:not(ytd-ad-slot-renderer *, :has(ytd-ad-slot-renderer)) {
   display: none !important;
 }
 
@@ -60,11 +66,11 @@ html[data-ff='on'][data-ff-debug] [data-ff-label] [data-ff-label]::after {
 
 /* 5. Shorts off. */
 html[data-ff-noshorts]
-  :is(ytd-rich-shelf-renderer[is-shorts], ytd-reel-shelf-renderer, ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]), ytd-rich-section-renderer:has(a[href^='/shorts/']), grid-shelf-view-model:has(a[href^='/shorts/']), ytd-guide-entry-renderer:has(a[title='Shorts']), ytd-mini-guide-entry-renderer:has(a[title='Shorts']), ytd-mini-guide-entry-renderer[aria-label='Shorts'], yt-tab-shape[tab-title='Shorts'], yt-chip-cloud-chip-renderer:has([title='Shorts'])) {
+  :is(ytd-rich-shelf-renderer[is-shorts], ytd-reel-shelf-renderer, ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]), ytd-rich-section-renderer:has(a[href^='/shorts/']), grid-shelf-view-model:has(a[href^='/shorts/']), ytd-guide-entry-renderer:has(a[title='Shorts']), ytd-mini-guide-entry-renderer:has(a[title='Shorts']), ytd-mini-guide-entry-renderer[aria-label='Shorts'], yt-tab-shape[tab-title='Shorts']) {
   display: none !important;
 }
 html[data-ff-noshorts]
-  :is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, ytd-grid-video-renderer, ytd-reel-item-renderer, yt-lockup-view-model, ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2):has(a[href^='/shorts/']) {
+  :is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, ytd-grid-video-renderer, ytd-reel-item-renderer, yt-lockup-view-model, ytm-shorts-lockup-view-model, ytm-shorts-lockup-view-model-v2):not(ytd-browse[page-subtype='playlist'] *):has(a[href^='/shorts/']) {
   display: none !important;
 }
 

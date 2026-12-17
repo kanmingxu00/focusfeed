@@ -4,15 +4,20 @@ import {
   BRIDGE_SOURCE,
   type BridgeMessage,
   type BridgeRequest,
+  type CardChannel,
+  type ChannelRef,
   type ClientInfo,
   type PlayerVideos,
 } from './bridge-protocol';
-import { detailsToMeta, mergeMeta } from './extract';
+import { detailsToMeta, idsOf, mergeMeta, parseChannelUrl } from './extract';
 
 const CHANNELS_TIMEOUT_MS = 800;
 /** The page answers within the same task; this only bounds a page whose bridge did not load. */
 const PLAYERS_TIMEOUT_MS = 300;
+/** How much longer to wait for an answer that may be on its way when the time is up. */
+const GRACE_MS = 100;
 const VIDEO_ID = /^[\w-]{11}$/;
+const CHANNEL_ID = /^UC[\w-]{10,}$/;
 const PLAYER_SLOTS = ['main', 'shorts', 'trailer', 'page'] as const satisfies readonly (keyof PlayerVideos)[];
 
 /**
@@ -71,13 +76,38 @@ export class PageBridge {
     return players;
   }
 
-  /** Channel ids ("UC…") for feed cards, where the page exposes them. Never rejects. */
+  /** Channel ids ("UC…") for feed cards, where the cards' own data names them. Never rejects. */
   async channelIds(videoIds: string[]): Promise<Record<string, string>> {
-    if (videoIds.length === 0) return {};
-    const message = await this.ask<'channels'>('channels', CHANNELS_TIMEOUT_MS, (id) => ({ source: BRIDGE_REQUEST, kind: 'channels', id, videoIds }));
-    const channels: Record<string, string> = {};
-    for (const [videoId, channelId] of Object.entries(message?.channels ?? {})) {
-      if (typeof channelId === 'string' && /^UC[\w-]{10,}$/.test(channelId)) channels[videoId] = channelId;
+    const ids: Record<string, string> = {};
+    for (const [videoId, { own }] of Object.entries(await this.cardChannels(videoIds))) if (own?.[0]) ids[videoId] = own[0].id;
+    return ids;
+  }
+
+  /**
+   * The same videos, with the channel filled in where the card does not show it in a readable way: Shorts, the
+   * cards beside the player, the videos on a channel's own page. The user's choice for that channel, and its
+   * name beside the title, then count there as they do everywhere else. A playlist's card is always asked about:
+   * on its channel's own page it says "Playlist" or "Course" where others say whose they are. Never rejects; a
+   * video whose channel the page does not know stays as it is.
+   */
+  async nameChannels(videos: VideoMeta[]): Promise<VideoMeta[]> {
+    const incomplete = new Set(videos.filter((video) => !video.channel || !video.channelId || video.playlistId));
+    const channels = await this.cardChannels([...incomplete].flatMap(idsOf));
+    return videos.map((video) => {
+      if (!incomplete.has(video)) return video;
+      const answers = idsOf(video).map((id) => channels[id]);
+      return withChannel(video, answers.find((card) => card?.own?.length) ?? answers.find(Boolean));
+    });
+  }
+
+  /** Asked about video ids, and the ids of the playlists that cards stand for. */
+  private async cardChannels(about: string[]): Promise<Record<string, CardChannel>> {
+    if (about.length === 0) return {};
+    const message = await this.ask<'channels'>('channels', CHANNELS_TIMEOUT_MS, (id) => ({ source: BRIDGE_REQUEST, kind: 'channels', id, about }));
+    const channels: Record<string, CardChannel> = {};
+    for (const [id, card] of Object.entries(message?.channels ?? {})) {
+      const own = Array.isArray(card?.own) ? card.own.map(channelRef).filter((ref): ref is ChannelRef => ref !== null) : [];
+      channels[id] = { own, page: channelRef(card?.page) ?? undefined };
     }
     return channels;
   }
@@ -89,10 +119,8 @@ export class PageBridge {
     if (this.details.size > 60) this.details.delete(this.details.keys().next().value!);
     const existing = this.details.get(meta.videoId);
     this.details.set(meta.videoId, existing ? mergeMeta(existing, meta) : meta);
-    const c = message.client;
-    if (c && typeof c.clientVersion === 'string' && /^[\d.]+$/.test(c.clientVersion)) {
-      this.clientInfo = { clientVersion: c.clientVersion, hl: String(c.hl ?? 'en').slice(0, 10), gl: String(c.gl ?? 'US').slice(0, 5) };
-    }
+    const clientVersion = message.client?.clientVersion;
+    if (typeof clientVersion === 'string' && /^[\d.]+$/.test(clientVersion)) this.clientInfo = { clientVersion };
   }
 
   /** Sends a request and waits for the answer carrying its id; null when inactive or out of time. */
@@ -104,10 +132,12 @@ export class PageBridge {
     if (!this.active) return Promise.resolve(null);
     const id = this.nextId++;
     return new Promise((resolve) => {
-      const timer = setTimeout(() => {
+      const giveUp = () => {
         this.pending.delete(id);
         resolve(null);
-      }, timeoutMs);
+      };
+      // While YouTube keeps the page busy, its answer and this timer are both held up, and the timer may go off first.
+      let timer = setTimeout(() => (timer = setTimeout(giveUp, GRACE_MS)), timeoutMs);
       this.pending.set(id, (message) => {
         if (message.kind !== kind) return;
         clearTimeout(timer);
@@ -121,4 +151,24 @@ export class PageBridge {
   private send(request: BridgeRequest): void {
     window.postMessage(request, location.origin);
   }
+}
+
+/** A channel the page named, checked; null unless it has a proper id. */
+function channelRef(value: unknown): ChannelRef | null {
+  const { id, url, name } = (value ?? {}) as Partial<Record<keyof ChannelRef, unknown>>;
+  if (typeof id !== 'string' || !CHANNEL_ID.test(id)) return null;
+  return { id, url: typeof url === 'string' ? url : undefined, name: typeof name === 'string' ? name : undefined };
+}
+
+/** The video with what the page knows about its channel; what the card shows stays where the page has nothing to say. */
+function withChannel(video: VideoMeta, { own = [], page }: CardChannel = {}): VideoMeta {
+  // On a channel's page, a card that names nobody else shows that channel's video, alone or made together with others.
+  const channel = page && (own.length === 0 || own.some(({ id }) => id === page.id)) ? page : own[0];
+  if (!channel) return video;
+  return {
+    ...video,
+    channel: channel.name || video.channel,
+    channelId: channel.id,
+    handle: parseChannelUrl(channel.url) ?? video.handle ?? video.channelId,
+  };
 }

@@ -205,7 +205,7 @@ function ConsentCard({ onAccept }: { onAccept(): void }) {
   const points = [
     [
       'What it reads',
-      'The address of the YouTube page you are on, and the titles, links and channel names of the videos on it. For a video you open, also its description, tags and category.',
+      'The YouTube page’s address and its videos’ titles, links and channel names. For a video you open, or a trailer that plays by itself, also the description, tags and category.',
     ],
     [
       'Where it goes',
@@ -215,7 +215,7 @@ function ConsentCard({ onAccept }: { onAccept(): void }) {
       'What it asks YouTube',
       'If the page does not describe a video you open in time, it requests that video’s own page. For close calls it can also request the start of a video’s transcript or a channel’s public feed; you can turn those two off in Advanced settings. No request carries your cookies.',
     ],
-    ['What it keeps', 'Your topics and settings, the videos and channels you allow or block, daily counts, and a cache of numbers computed from video text. All of it stays in this browser.'],
+    ['What it keeps', 'Only in this browser: your topics and settings, the videos and channels you allow or block, daily counts, request times, and a cache of numbers computed from video text and topics.'],
   ] as const;
   return (
     <Card className="p-4">

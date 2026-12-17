@@ -179,11 +179,16 @@ describe('overrides field', () => {
     }
   });
 
-  it('reduces channel links to the handle, id or name that identifies the channel', () => {
+  it('reduces channel links to the handle or id that identifies the channel', () => {
     expect(parseOverrideInput('youtube.com/@veritasium/videos')).toEqual({ kind: 'channel', key: '@veritasium' });
     expect(parseOverrideInput('https://www.youtube.com/channel/UCHnyfMqiRRG1u-2MsSQLbXA')).toEqual({ kind: 'channel', key: 'UCHnyfMqiRRG1u-2MsSQLbXA' });
-    expect(parseOverrideInput('https://www.youtube.com/c/TomScottGo/about')).toEqual({ kind: 'channel', key: 'TomScottGo' });
-    expect(parseOverrideInput('https://www.youtube.com/user/Caf%C3%A9')).toEqual({ kind: 'channel', key: 'Café' });
+    expect(parseOverrideInput('https://www.youtube.com/@Caf%C3%A9')).toEqual({ kind: 'channel', key: '@Café' });
+  });
+
+  it('does not take an old channel link, whose name is nowhere on the channel or its cards', () => {
+    for (const link of ['https://www.youtube.com/c/inanutshell', 'youtube.com/c/inanutshell/videos', 'https://m.youtube.com/user/Kurzgesagt']) {
+      expect(parseOverrideInput(link), link).toEqual({ kind: 'old-channel-link' });
+    }
   });
 
   it('rejects links that are neither', () => {

@@ -103,19 +103,24 @@ export default defineContentScript({
 
     const bridge = new PageBridge();
 
+    const classifyCards = async (videos: VideoMeta[]): Promise<Verdict[]> => classify(await bridge.nameChannels(videos));
+
     // Close calls on feed cards may only use the channel's public feed (never anything about the video itself).
     const enrich = async (requests: { meta: VideoMeta; wants: EvidenceKind[] }[]): Promise<(VideoMeta | null)[]> => {
-      const channelIds = await bridge.channelIds(requests.filter((r) => r.wants.includes('channel')).map((r) => r.meta.videoId));
+      const [videos, channelIds] = await Promise.all([
+        bridge.nameChannels(requests.map((r) => r.meta)),
+        bridge.channelIds(requests.filter((r) => r.wants.includes('channel')).map((r) => r.meta.videoId)),
+      ]);
       return Promise.all(
-        requests.map(async ({ meta, wants }) => {
-          const enriched = await gatherEvidence(meta, wants, { bridge, surface: 'card', timeoutMs: CARD_EVIDENCE_TIMEOUT_MS, channelIds });
-          return enriched === meta ? null : enriched;
+        requests.map(async ({ wants }, i) => {
+          const enriched = await gatherEvidence(videos[i]!, wants, { bridge, surface: 'card', timeoutMs: CARD_EVIDENCE_TIMEOUT_MS, channelIds });
+          return enriched === videos[i] ? null : enriched;
         }),
       );
     };
 
     const feed = new FeedFilter({
-      classify,
+      classify: classifyCards,
       onDecision,
       enrich,
       onStall: (hidden, resume) =>
@@ -196,8 +201,10 @@ export default defineContentScript({
 
     // ---- SPA navigation: YouTube's own events, history, and a cheap URL poll as a safety net
     let lastUrl = location.href;
-    const onNavigate = () => {
-      if (location.href !== lastUrl) {
+    const onNavigate = (event?: Event) => {
+      // The address changes first. Until the new page is there, the one being left goes on adding cards, and may
+      // have paused again: so once more when it has arrived.
+      if (location.href !== lastUrl || event?.type === 'yt-navigate-finish') {
         lastUrl = location.href;
         feed.navigated();
       }

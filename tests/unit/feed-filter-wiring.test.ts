@@ -329,6 +329,24 @@ describe('FeedFilter: pausing a feed that hides everything (F31)', () => {
     expect(deps.classify).not.toHaveBeenCalled();
   });
 
+  it('does not count cards YouTube still adds to the page before, kept in the document but hidden', async () => {
+    const { feed, deps } = setup();
+    const before = document.createElement('ytd-browse');
+    before.hidden = true;
+    document.body.append(before);
+    for (let n = 0; n < 30; n++) before.append(videoCard(n, 'never show this'), playlistCard(n));
+    for (let n = 100; n < 120; n++) videoCard(n, 'never show this'); // the page now shown: not a page's worth yet
+    feed.configure(WHITELIST);
+    feed.start();
+    await settle();
+    expect(before.querySelectorAll(`[${STATE}="block"]`)).toHaveLength(60); // judged all the same
+    expect(deps.onStall).not.toHaveBeenCalled();
+
+    for (let n = 200; n < 210; n++) videoCard(n, 'never show this');
+    await settle();
+    expect(deps.onStall).toHaveBeenCalledTimes(1);
+  });
+
   it('does not pause in debug mode, where hidden cards stay on screen', async () => {
     const { feed, deps } = setup();
     for (let n = 0; n < 30; n++) videoCard(n, 'never show this');
@@ -389,5 +407,88 @@ describe('FeedFilter: provisional close-call verdicts (F54, F55)', () => {
     expect(second.getAttribute(STATE)).toBe('block');
     expect(deps.onDecision).toHaveBeenCalledTimes(1);
     expect(deps.onDecision.mock.calls[0]![0].allowed).toBe(false);
+  });
+});
+
+describe('FeedFilter: the page of an opened playlist', () => {
+  /** A page of YouTube's, holding what is given. */
+  function browsePage(subtype: string, ...children: Element[]): HTMLElement {
+    const page = document.createElement('ytd-browse');
+    page.setAttribute('page-subtype', subtype);
+    page.append(...children);
+    document.body.append(page);
+    return page;
+  }
+  /** YouTube draws playlist rows and recommendations with the same element. */
+  function lockup(n: number, title: string): HTMLElement {
+    const el = document.createElement('yt-lockup-view-model');
+    el.innerHTML = `<a href="/watch?v=${id(n)}&list=PLx"><h3>${title}</h3></a>`;
+    return el;
+  }
+
+  it.each([WHITELIST, { ...WHITELIST, disableShorts: true }, BLOCKLIST])('is neither judged nor counted: %o', async (options) => {
+    const { feed, deps } = setup();
+    const rows = Array.from({ length: 40 }, (_, n) => lockup(n, 'never show this'));
+    browsePage('playlist', ...rows);
+    feed.configure(options);
+    feed.start();
+    await settle();
+    expect(rows.filter((row) => row.hasAttribute(STATE))).toEqual([]);
+    expect(deps.classify).not.toHaveBeenCalled();
+    expect(deps.onStall).not.toHaveBeenCalled();
+  });
+
+  it('is the only page left alone: the same cards anywhere else are judged', async () => {
+    const { feed } = setup();
+    const [row, video] = [lockup(1, 'never show this'), lockup(1, 'never show this')];
+    browsePage('playlist', row);
+    browsePage('channels', video);
+    feed.configure(WHITELIST);
+    feed.start();
+    await settle();
+    expect(row.hasAttribute(STATE)).toBe(false);
+    expect(video.getAttribute(STATE)).toBe('block');
+  });
+});
+
+describe('FeedFilter: cards that name no channel', () => {
+  const nameless = (n: number) => videoCard(n, 'a title without a channel');
+  const named = (n: number) => {
+    const el = videoCard(n, 'a title with a channel');
+    el.insertAdjacentHTML('beforeend', '<a href="/@someone">Someone</a>');
+    return el;
+  };
+
+  it('are judged again wherever they appear next: the page they are on tells whose they are', async () => {
+    // Hidden in search, where nothing matches; shown on the page of a channel the user always allows.
+    const classify = vi.fn<Classify>(classifyAll);
+    const { feed } = setup({ classify });
+    const inSearch = nameless(1);
+    feed.configure(WHITELIST);
+    feed.start();
+    await settle();
+    expect(inSearch.getAttribute(STATE)).toBe('block');
+
+    classify.mockImplementation(async (videos) => videos.map((v) => verdictFor(v, { allowed: true, reason: 'channel-override' })));
+    feed.navigated();
+    const onChannelPage = nameless(1);
+    await settle();
+    expect(onChannelPage.getAttribute(STATE)).toBe('allow');
+    expect(classify).toHaveBeenCalledTimes(2);
+  });
+
+  it('keep their verdict while they stay, and a card that names its channel keeps it on every page', async () => {
+    const { feed, deps } = setup();
+    nameless(1);
+    named(2);
+    feed.configure(WHITELIST);
+    feed.start();
+    await settle();
+    expect(deps.classify).toHaveBeenCalledTimes(1);
+
+    feed.navigated(); // every card is read again
+    named(2);
+    await settle();
+    expect(deps.classify).toHaveBeenCalledTimes(1);
   });
 });

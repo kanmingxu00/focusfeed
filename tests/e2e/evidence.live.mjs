@@ -30,15 +30,14 @@ try {
 
   const raw = await page.evaluate(
     async ({ videoId, transcript }) => {
-      // The same options as ANONYMOUS in src/youtube/evidence.ts and the watch guard's fetch; keep them in step.
-      const anonymous = { credentials: 'omit', referrerPolicy: 'origin', redirect: 'manual' };
-      const watchPage = { credentials: 'omit', referrerPolicy: 'origin', redirect: 'manual' };
+      // The same options as ANONYMOUS in src/youtube/evidence.ts and the watch guard's fetch; keep the three in step.
+      const anonymous = { credentials: 'omit', referrerPolicy: 'origin', redirect: 'manual', cache: 'no-store' };
       const answer = async (response) => ({ status: response.status, type: response.type, text: await response.text() });
-      const c = window.ytcfg.get('INNERTUBE_CONTEXT').client;
-      const context = { client: { clientName: 'WEB', clientVersion: c.clientVersion, hl: c.hl ?? 'en', gl: c.gl ?? 'US' } };
+      const { clientVersion } = window.ytcfg.get('INNERTUBE_CONTEXT').client;
+      const context = { client: { clientName: 'WEB', clientVersion, hl: 'en', gl: 'US' } };
       const post = (path, body) =>
         fetch(`/youtubei/v1/${path}?prettyPrint=false`, { ...anonymous, method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ context, ...body }) }).then(answer);
-      const watch = await fetch(`/watch?v=${videoId}`, watchPage).then(answer);
+      const watch = await fetch(`/watch?v=${videoId}`, anonymous).then(answer);
       const channelId = /"channelId":"(UC[\w-]+)"/.exec(watch.text)?.[1] ?? '';
       const feed = channelId ? await fetch(`/feeds/videos.xml?channel_id=${channelId}`, anonymous).then(answer) : { status: 0, type: '', text: '' };
       return { transcript: await post('get_panel', { panelId: 'PAmodern_transcript_view', params: transcript }), feed, watch };
@@ -67,7 +66,7 @@ try {
   assert.equal(raw.feed.status, 200);
   const feed = parseChannelFeed(raw.feed.text);
   assert.ok(feed.length >= 5 && feed[0].title && feed[0].videoId, 'channel feed');
-  ok(`channel feed: ${feed.length} uploads, e.g. "${feed[0].title.slice(0, 60)}"; ${feed.filter((e) => e.description).length} with descriptions`);
+  ok(`channel feed: ${feed.length} uploads, e.g. "${feed[0].title.slice(0, 60)}"`);
 
   console.log('\nAll anonymous requests work.');
 } finally {

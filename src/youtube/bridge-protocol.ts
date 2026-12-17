@@ -18,17 +18,20 @@ export interface BridgeDetails {
   channelId?: string;
   /** The channel's address as the player gives it, e.g. "http://www.youtube.com/@name". */
   channelUrl?: string;
+  /**
+   * The channel shown under the video, when that is another one than the uploader's (see VideoMeta.shownAs). Null
+   * when it is the uploader's or cannot be told; left out while the page does not know yet.
+   */
+  shownChannel?: ChannelRef | null;
   shortDescription?: string;
   keywords?: string[];
   /** YouTube's own category, e.g. "Education". */
   category?: string;
 }
 
-/** What YouTube's web client calls itself; needed to make the same requests the page makes. */
+/** The version YouTube's web client goes by; needed to make the same request the page makes. */
 export interface ClientInfo {
   clientVersion: string;
-  hl: string;
-  gl: string;
 }
 
 /** The video each of the page's players currently holds. */
@@ -43,13 +46,29 @@ export interface PlayerVideos {
   page?: string;
 }
 
+/** A channel as the page's data names it: always by its "UC…" id, the rest where it is there. */
+export interface ChannelRef {
+  id: string;
+  /** Its address, e.g. "/@name". */
+  url?: string;
+  name?: string;
+}
+
+/** What the page knows about the channel of a card, beyond what the card shows. */
+export interface CardChannel {
+  /** The channels in the card's own data, the uploader first: a joint video names several. */
+  own?: ChannelRef[];
+  /** The channel whose page the card is on. Cards there leave its name out, and mostly its id as well. */
+  page?: ChannelRef;
+}
+
 export type BridgeRequest =
   /** Details of one video only: the one being checked. */
   | { source: typeof BRIDGE_REQUEST; kind: 'details'; videoId: string }
   | { source: typeof BRIDGE_REQUEST; kind: 'players'; id: number }
-  | { source: typeof BRIDGE_REQUEST; kind: 'channels'; id: number; videoIds: string[] };
+  | { source: typeof BRIDGE_REQUEST; kind: 'channels'; id: number; about: string[] };
 
 export type BridgeMessage =
   | { source: typeof BRIDGE_SOURCE; kind: 'details'; details: BridgeDetails; client: ClientInfo | null }
   | { source: typeof BRIDGE_SOURCE; kind: 'players'; id: number; players: PlayerVideos }
-  | { source: typeof BRIDGE_SOURCE; kind: 'channels'; id: number; channels: Record<string, string> };
+  | { source: typeof BRIDGE_SOURCE; kind: 'channels'; id: number; channels: Record<string, CardChannel> };

@@ -10,7 +10,7 @@ import {
   upsertVideoOverride,
   type Settings,
 } from '@/shared/settings';
-import { extractVideo, isPlayerPage, parseVideoDetailsFromHtml, parseVideoUrl } from './extract';
+import { extractVideo, isPlayerPage, parseVideoDetailsFromHtml, parseVideoUrl, playerPageKey } from './extract';
 import { describeVerdict } from './feed-filter';
 import { gatherEvidence } from './gather';
 import { hideOverlay, hideOverlayTopics, hidePill, showOverlay, showOverlayTopics, showPill, type OverlayContent } from './overlay';
@@ -30,6 +30,8 @@ export const SUGGESTIONS_LABEL = 'Add a topic to show videos like this';
 
 const BRIDGE_TIMEOUT_MS = 2500;
 const BRIDGE_POLL_MS = 150;
+/** How long to wait for the channel shown under the video, which the page learns a moment after the player's details. */
+const SHOWN_CHANNEL_TIMEOUT_MS = 1500;
 /** How long the watch page's own HTML may take when the page itself has published nothing. */
 const FETCH_TIMEOUT_MS = 5000;
 /** Upper bound on how long close calls may wait for a transcript or channel feed, all looks together. */
@@ -46,7 +48,7 @@ const TRAILER = 'ytd-channel-video-player-renderer';
 
 type Mode = 'idle' | 'pending' | 'blocked' | 'allowed';
 
-/** What the address plays: the video it names, or (`videoId` null) one only the player knows: a clip, a channel's live stream. */
+/** What the address plays: the video it names, or (`videoId` null) one only the player knows, as for a clip or a channel's live stream. */
 interface PageTarget {
   videoId: string | null;
   isShort: boolean;
@@ -191,7 +193,7 @@ export class WatchGuard {
   /** What identifies the guarded page; null when it is not guarded. */
   private keyFor(target: PageTarget | null, settings: Settings): string | null {
     if (!target || (filterMode(settings) === 'off' && !this.shortsOff(target, settings))) return null;
-    return target.videoId ?? `page:${location.pathname}`;
+    return target.videoId ?? `page:${playerPageKey(location.href)}`;
   }
 
   /** `quiet`: the video is already allowed and playing; it is only stopped if the new verdict blocks it. */
@@ -204,7 +206,7 @@ export class WatchGuard {
       if (!videoId) return this.setMode('idle', true);
       this.videoId = videoId;
 
-      const judged = await this.judge(videoId, current, settings);
+      const judged = await this.judge({ videoId, isShort: target.isShort }, current, settings);
       if (!judged || !current()) return;
       const { verdict, meta } = judged;
       this.verdicts.set(videoId, verdict.allowed);
@@ -245,11 +247,27 @@ export class WatchGuard {
    * twice, never asking again for evidence already looked up, all within one time limit. Null when
    * superseded.
    */
-  private async judge(videoId: string, current: () => boolean, settings: Settings): Promise<{ verdict: Verdict; meta: VideoMeta } | null> {
+  private async judge(
+    { videoId, isShort }: { videoId: string; isShort: boolean },
+    current: () => boolean,
+    settings: Settings,
+  ): Promise<{ verdict: Verdict; meta: VideoMeta } | null> {
     const details = await this.metadata(videoId, current);
     if (!details || !current()) return null;
     let meta: VideoMeta = { ...details, surface: 'watch' };
     let verdict = await this.classifyOne(meta);
+
+    // Many music videos are shown under the artist's channel but uploaded to the label's. Waited for only where it
+    // matters: when a choice about a channel could change the verdict, and for the channel a block screen offers.
+    const overridden = verdict.reason === 'video-override' || verdict.reason === 'channel-override';
+    if (!isShort && meta.shownAs === undefined && (!verdict.allowed || (!overridden && settings.channelOverrides.length > 0))) {
+      const shownAs = await this.shownChannel(videoId, current);
+      if (!current()) return null;
+      if (shownAs) {
+        meta = { ...meta, shownAs };
+        verdict = await this.classifyOne(meta);
+      }
+    }
 
     const tried = new Set<EvidenceKind>();
     const deadline = Date.now() + EVIDENCE_TIMEOUT_MS;
@@ -266,6 +284,18 @@ export class WatchGuard {
       verdict = await this.classifyOne(meta);
     }
     return current() ? { verdict, meta } : null;
+  }
+
+  /** The channel the page shows this video under, if that is another one than the uploader's. */
+  private async shownChannel(videoId: string, current: () => boolean): Promise<VideoMeta['shownAs']> {
+    const deadline = Date.now() + SHOWN_CHANNEL_TIMEOUT_MS;
+    while (current()) {
+      this.deps.bridge.requestDetails(videoId);
+      await sleep(BRIDGE_POLL_MS);
+      const shownAs = this.deps.bridge.get(videoId)?.shownAs;
+      if (shownAs !== undefined || Date.now() >= deadline) return shownAs;
+    }
+    return undefined;
   }
 
   private async classifyOne(meta: VideoMeta): Promise<Verdict> {
@@ -316,11 +346,12 @@ export class WatchGuard {
   }
 
   private blockScreen(verdict: Verdict, meta: VideoMeta, settings: Settings): OverlayContent {
-    const channelOverride = meta.channel ? channelOverrideFor(meta, 'allow') : null;
+    const channel = meta.shownAs?.channel ?? meta.channel;
+    const channelOverride = channel ? channelOverrideFor(meta, 'allow') : null;
     return {
       ...explain(verdict, settings.threshold),
       title: meta.title,
-      subtitle: meta.channel,
+      subtitle: channel,
       actions: [
         this.backAction(true),
         {
@@ -412,13 +443,14 @@ export class WatchGuard {
   }
 
   /**
-   * The watch page's HTML, as an anonymous visitor gets it: no cookies, no redirect followed, and only the
-   * origin as referrer (the address of the page the user is on would tie the request to their visit).
+   * The watch page's HTML, as an anonymous visitor gets it: no cookies, no redirect followed, nothing left in the
+   * browser's cache, and only the origin as referrer (the address of the page the user is on would tie the request
+   * to their visit).
    * Null on any failure.
    */
   private async fetchDetails(videoId: string, signal: AbortSignal): Promise<VideoMeta | null> {
     try {
-      const response = await fetch(`/watch?v=${encodeURIComponent(videoId)}`, { credentials: 'omit', referrerPolicy: 'origin', redirect: 'manual', signal });
+      const response = await fetch(`/watch?v=${encodeURIComponent(videoId)}`, { credentials: 'omit', referrerPolicy: 'origin', redirect: 'manual', cache: 'no-store', signal });
       if (!response.ok) return null;
       return parseVideoDetailsFromHtml(await response.text(), videoId);
     } catch {

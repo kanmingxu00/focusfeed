@@ -17,7 +17,9 @@ import { parseChannelFeed, transcriptFromPartialJson, transcriptParams, type Fee
  * Every function resolves to null on any failure and never throws.
  */
 
-const FALLBACK_CLIENT: ClientInfo = { clientVersion: '2.20261130.00.00', hl: 'en', gl: 'US' };
+const FALLBACK_CLIENT: ClientInfo = { clientVersion: '2.20261130.00.00' };
+/** The language and region every request states. The same for everyone, so that they say nothing about the user. */
+const LOCALE = { hl: 'en', gl: 'US' } as const;
 /** A short burst is allowed (a watch page may ask for three things at once); after that, one request per interval. */
 const BURST = 3;
 const REFILL_MS = 500;
@@ -46,8 +48,12 @@ type Kind = 'transcript' | 'channel';
  */
 const MAX_WAIT_MS: Record<Kind, number> = { transcript: 3000, channel: 2500 };
 
-/** No cookies; the site's origin instead of the page address as referrer; and a redirect is never followed, so no request can end up at another host. */
-const ANONYMOUS = { credentials: 'omit', referrerPolicy: 'origin', redirect: 'manual' } as const satisfies RequestInit;
+/**
+ * No cookies; the site's origin instead of the page address as referrer; a redirect is never followed, so no request
+ * can end up at another host; and the answer is not kept in the browser's cache on disk, where a channel's feed
+ * would otherwise stay.
+ */
+const ANONYMOUS = { credentials: 'omit', referrerPolicy: 'origin', redirect: 'manual', cache: 'no-store' } as const satisfies RequestInit;
 
 // ---------------------------------------------------------------------------------------------
 // What every open tab shares (through extension storage): the back-off and the channel budget.
@@ -243,13 +249,13 @@ function checked(response: Response): Response | null {
 }
 
 function innertube(path: string, body: Record<string, unknown>, client: ClientInfo | null, signal: AbortSignal): Promise<Response> {
-  const c = client ?? FALLBACK_CLIENT;
+  const { clientVersion } = client ?? FALLBACK_CLIENT;
   return fetch(`/youtubei/v1/${path}?prettyPrint=false`, {
     ...ANONYMOUS,
     method: 'POST',
     signal,
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ context: { client: { clientName: 'WEB', clientVersion: c.clientVersion, hl: c.hl, gl: c.gl } }, ...body }),
+    body: JSON.stringify({ context: { client: { clientName: 'WEB', clientVersion, ...LOCALE } }, ...body }),
   });
 }
 

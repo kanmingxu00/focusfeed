@@ -1,4 +1,5 @@
 import type { VideoMeta } from '@/engine/types';
+import type { ChannelRef } from './bridge-protocol';
 
 export interface VideoRef {
   videoId: string;
@@ -25,9 +26,11 @@ export function parseVideoUrl(href: string, base = 'https://www.youtube.com'): V
 }
 
 /**
- * Pages that play a video without naming it in their address: a clip (/clip/…) and a channel's
- * live stream (/@handle/live, /channel/UC…/live, /c/…/live, /user/…/live). Which video they play
- * is only known once the page has loaded it.
+ * Pages that play a video without naming it in their address, or name a whole row of them: a clip
+ * (/clip/…), a channel's live stream (/@handle/live, /channel/UC…/live, /c/…/live, /user/…/live), a
+ * playlist started from its beginning (/watch?list=…, which YouTube turns into /watch?v=&list=…), and
+ * "Play all" on a channel's page (/watch_videos?video_ids=…). Which video they play is only known once
+ * the page has loaded it.
  */
 export function isPlayerPage(href: string, base = 'https://www.youtube.com'): boolean {
   let url: URL;
@@ -36,7 +39,21 @@ export function isPlayerPage(href: string, base = 'https://www.youtube.com'): bo
   } catch {
     return false;
   }
-  return /^\/clip\/[\w-]+\/?$/.test(url.pathname) || /^\/(?:@[^/]+|channel\/[\w-]+|c\/[^/]+|user\/[^/]+)\/live\/?$/.test(url.pathname);
+  if (url.pathname === '/watch') return !ID.test(url.searchParams.get('v') ?? '');
+  return /^\/(?:clip\/[\w-]+|watch_videos|(?:@[^/]+|channel\/[\w-]+|c\/[^/]+|user\/[^/]+)\/live)\/?$/.test(url.pathname);
+}
+
+/**
+ * What tells one page that plays a video from the next: its path, and the video, list or row of videos it was
+ * given. The rest of the address does not count, since YouTube rewrites it once the page has loaded.
+ */
+export function playerPageKey(href: string, base = 'https://www.youtube.com'): string | null {
+  try {
+    const { pathname, searchParams } = new URL(href, base);
+    return [pathname, ...['v', 'list', 'video_ids'].map((name) => searchParams.get(name) ?? '')].join(' ').trimEnd();
+  } catch {
+    return null;
+  }
 }
 
 /** "@handle" or "UC…" id from a channel URL. */
@@ -84,6 +101,32 @@ function firstText(root: Element, selectors: string[]): string {
   return '';
 }
 
+/** The first link of a card that leads to a video, and the list it opens the video in, if any. */
+function videoLink(card: Element): { ref: VideoRef; anchor: Element; playlistId?: string } | null {
+  for (const anchor of card.querySelectorAll('a[href]')) {
+    const href = anchor.getAttribute('href') ?? '';
+    const ref = parseVideoUrl(href);
+    if (ref) return { ref, anchor, playlistId: /[?&]list=([\w-]+)/.exec(href)?.[1] };
+  }
+  return null;
+}
+
+/** The video a card links to right now: the one `extractVideo` reads, without the rest of its work. */
+export function linkedVideoId(card: Element): string | null {
+  return videoLink(card)?.ref.videoId ?? null;
+}
+
+/** The ids YouTube's own data may know a card by: a playlist's card goes by the list in its link, any other by the video. */
+export function idsOf({ playlistId, videoId }: Pick<VideoMeta, 'playlistId' | 'videoId'>): string[] {
+  return playlistId ? [playlistId, videoId] : [videoId];
+}
+
+/** The same, read from a card. */
+export function linkedIds(card: Element): string[] {
+  const link = videoLink(card);
+  return link ? idsOf({ playlistId: link.playlistId, videoId: link.ref.videoId }) : [];
+}
+
 /**
  * Reads what a recommendation card exposes about its video: its title and channel, which is all a
  * card is judged on (search results also show a description snippet; it is not read).
@@ -91,16 +134,9 @@ function firstText(root: Element, selectors: string[]): string {
  * empty while YouTube is still rendering the card.
  */
 export function extractVideo(item: Element): VideoMeta | null {
-  let ref: VideoRef | null = null;
-  let anchor: HTMLAnchorElement | null = null;
-  for (const a of item.querySelectorAll<HTMLAnchorElement>('a[href]')) {
-    ref = parseVideoUrl(a.getAttribute('href') ?? '');
-    if (ref) {
-      anchor = a;
-      break;
-    }
-  }
-  if (!ref || !anchor) return null;
+  const link = videoLink(item);
+  if (!link) return null;
+  const { ref, anchor, playlistId } = link;
 
   const title = firstText(item, TITLE_SELECTORS) || (anchor.getAttribute('title') ?? '').trim();
   const channel = firstText(item, CHANNEL_SELECTORS);
@@ -111,6 +147,7 @@ export function extractVideo(item: Element): VideoMeta | null {
     title,
     channel: channel || undefined,
     channelId: parseChannelUrl(channelLink?.getAttribute('href')),
+    playlistId,
     isShort: ref.isShort || undefined,
   };
 }
@@ -126,12 +163,12 @@ function microformatString(html: string, name: string): string | undefined {
   }
 }
 
-/** Pulls `videoDetails` out of a watch page's HTML (fallback when the page bridge is silent). */
-export function parseVideoDetailsFromHtml(html: string, videoId: string): VideoMeta | null {
-  const start = html.indexOf('"videoDetails":');
-  if (start === -1) return null;
+/** The object that follows `"name":` in a page's HTML; undefined when it is missing, cut off or malformed. */
+function objectNamed(html: string, name: string): object | undefined {
+  const start = html.indexOf(`"${name}":`);
+  if (start === -1) return undefined;
   const open = html.indexOf('{', start);
-  if (open === -1) return null;
+  if (open === -1) return undefined;
   let depth = 0;
   let inString = false;
   for (let i = open; i < html.length && i < open + 200_000; i++) {
@@ -143,18 +180,55 @@ export function parseVideoDetailsFromHtml(html: string, videoId: string): VideoM
     else if (ch === '{') depth++;
     else if (ch === '}' && --depth === 0) {
       try {
-        const details = JSON.parse(html.slice(open, i + 1)) as unknown;
-        if (!details || typeof details !== 'object') return null;
-        return detailsToMeta(
-          { ...details, category: microformatString(html, 'category'), channelUrl: microformatString(html, 'ownerProfileUrl') },
-          videoId,
-        );
+        return JSON.parse(html.slice(open, i + 1)) as object;
       } catch {
-        return null;
+        return undefined;
       }
     }
   }
+  return undefined;
+}
+
+/** Pulls a video's details out of its watch page's HTML (fallback when the page bridge is silent). */
+export function parseVideoDetailsFromHtml(html: string, videoId: string): VideoMeta | null {
+  const details = objectNamed(html, 'videoDetails');
+  if (!details) return null;
+  return detailsToMeta(
+    {
+      ...details,
+      category: microformatString(html, 'category'),
+      channelUrl: microformatString(html, 'ownerProfileUrl'),
+      shownChannel: ownerOf(objectNamed(html, 'videoOwnerRenderer')),
+    },
+    videoId,
+  );
+}
+
+/**
+ * The channel named in the part of a watch page under the video. A video of several channels opens a list of them
+ * there: then it is the one the player's Subscribe button is for (`subscribeTo`), or null when that is not known.
+ */
+export function ownerOf(videoOwnerRenderer: unknown, subscribeTo?: string): ChannelRef | null {
+  const owner = videoOwnerRenderer as Record<string, any> | undefined;
+  const ref = (id: string, name: unknown): ChannelRef => ({ id, name: typeof name === 'string' ? name.trim() : undefined });
+  const id = owner?.navigationEndpoint?.browseEndpoint?.browseId;
+  if (typeof id === 'string') return ref(id, owner?.title?.runs?.[0]?.text);
+
+  const list = owner?.navigationEndpoint?.showDialogCommand?.panelLoadingStrategy?.inlineContent?.dialogViewModel?.customContent?.listViewModel?.listItems;
+  for (const item of Array.isArray(list) ? list : []) {
+    const title = item?.listItemViewModel?.title;
+    const listed = title?.commandRuns?.[0]?.onTap?.innertubeCommand?.browseEndpoint?.browseId;
+    if (typeof listed === 'string' && listed === subscribeTo) return ref(listed, title.content);
+  }
   return null;
+}
+
+/** The channel a video is shown under, when it is another one than `uploader`. */
+function otherChannel(shown: unknown, uploader: unknown): VideoMeta['shownAs'] {
+  if (shown === undefined) return undefined;
+  const { id, name } = (shown ?? {}) as Partial<ChannelRef>;
+  if (typeof id !== 'string' || !/^UC[\w-]{22}$/.test(id) || id === uploader) return null;
+  return { channelId: id, channel: typeof name === 'string' && name ? name : undefined };
 }
 
 /** How many hashtags YouTube shows above a video's title. */
@@ -193,6 +267,7 @@ export function detailsToMeta(details: unknown, videoId: string): VideoMeta | nu
     channel: typeof d.author === 'string' ? d.author : undefined,
     channelId: typeof d.channelId === 'string' ? d.channelId : undefined,
     handle: handleFrom(d.channelUrl),
+    shownAs: otherChannel(d.shownChannel, d.channelId),
     description,
     tags: strings(d.keywords),
     category: typeof d.category === 'string' ? d.category : undefined,
@@ -245,7 +320,6 @@ export function transcriptFromPartialJson(body: string, maxLength = Infinity): s
 export interface FeedEntry {
   videoId: string;
   title: string;
-  description: string;
 }
 
 const decodeXml = (text: string | undefined) =>
@@ -256,18 +330,14 @@ const decodeXml = (text: string | undefined) =>
     .replace(/&#39;|&apos;/g, "'")
     .replace(/&amp;/g, '&');
 
-/** A channel's latest uploads from its public RSS feed. */
-export function parseChannelFeed(xml: string, limit = 15, maxDescription = 300): FeedEntry[] {
+/** A channel's latest uploads from its public RSS feed. The feed holds their descriptions too; those are not read. */
+export function parseChannelFeed(xml: string, limit = 15): FeedEntry[] {
   const tag = (block: string, name: string) => decodeXml(new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`).exec(block)?.[1]);
   const entries: FeedEntry[] = [];
   for (const [, block] of xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)) {
     const title = tag(block!, 'title').trim();
     if (!title) continue;
-    entries.push({
-      videoId: tag(block!, 'yt:videoId').trim(),
-      title,
-      description: tag(block!, 'media:description').replace(/\s+/g, ' ').trim().slice(0, maxDescription),
-    });
+    entries.push({ videoId: tag(block!, 'yt:videoId').trim(), title });
     if (entries.length >= limit) break;
   }
   return entries;

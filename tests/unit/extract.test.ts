@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { describe, expect, it } from 'vitest';
-import { detailsToMeta, extractVideo, parseChannelUrl, parseVideoDetailsFromHtml, parseVideoUrl } from '@/youtube/extract';
+import { detailsToMeta, extractVideo, ownerOf, parseChannelUrl, parseVideoDetailsFromHtml, parseVideoUrl } from '@/youtube/extract';
 
 function fragment(html: string): Element {
   const host = document.createElement('div');
@@ -104,7 +104,36 @@ describe('watch-page details', () => {
       channelId: 'UCabc',
       description: 'Line one\nLine two }',
       tags: ['system design', 'scaling'],
+      shownAs: null,
     });
+  });
+
+  it("names the channel the page shows the video under, when that is not the uploader's", () => {
+    const UPLOADER = `UC${'b'.repeat(22)}`;
+    const page = (owner: object) =>
+      `<script>var a = {"videoDetails":${JSON.stringify({ ...details, channelId: UPLOADER })}};</script><script>var b = {"owner":{"videoOwnerRenderer":${JSON.stringify(owner)}}};</script>`;
+    const owner = (browseId: string) => ({ title: { runs: [{ text: 'The "Artist"' }] }, navigationEndpoint: { browseEndpoint: { browseId } } });
+    const shownAs = (html: string) => parseVideoDetailsFromHtml(html, 'eeeeeeeeeee')!.shownAs;
+    expect(shownAs(page(owner(`UC${'a'.repeat(22)}`)))).toEqual({ channelId: `UC${'a'.repeat(22)}`, channel: 'The "Artist"' });
+    expect(shownAs(page(owner(UPLOADER)))).toBeNull();
+    // Several channels made this one: a list opens there instead.
+    expect(shownAs(page({ attributedTitle: { content: 'A and B' }, navigationEndpoint: { showDialogCommand: {} } }))).toBeNull();
+    // The page's own data comes in two parts; until the second is there, nothing is known.
+    expect(detailsToMeta(details, 'eeeeeeeeeee')!.shownAs).toBeUndefined();
+    expect(detailsToMeta({ ...details, shownChannel: { id: 'nonsense', name: 5 } }, 'eeeeeeeeeee')!.shownAs).toBeNull();
+  });
+
+  it('names, for a video of several channels, the one the Subscribe button is for', () => {
+    const item = (content: string, browseId: string) => ({
+      listItemViewModel: { title: { content, commandRuns: [{ onTap: { innertubeCommand: { browseEndpoint: { browseId } } } }] } },
+    });
+    const listItems = [{ other: true }, item('Guest', 'UCguest'), item('The Artist ', 'UCartist')];
+    const inlineContent = { dialogViewModel: { customContent: { listViewModel: { listItems } } } };
+    const owner = { navigationEndpoint: { showDialogCommand: { panelLoadingStrategy: { inlineContent } } } };
+    expect(ownerOf(owner, 'UCartist')).toEqual({ id: 'UCartist', name: 'The Artist' });
+    expect(ownerOf(owner, 'UCelse')).toBeNull();
+    expect(ownerOf(owner)).toBeNull();
+    expect(ownerOf(undefined, 'UCartist')).toBeNull();
   });
 
   it('rejects details for a different video or malformed input', () => {

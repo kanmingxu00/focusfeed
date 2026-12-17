@@ -14,9 +14,9 @@ policies were last read on 2026-12-16. Re-read the current Program Policies befo
 No `host_permissions`, `tabs`, `scripting`, `webRequest` or remote-code permissions are requested.
 
 One of the two content scripts runs in the page's own JavaScript world. It only reads data YouTube already holds in
-memory (the player response and the page manager's data), and only when the isolated script asks about the video being
-checked, which it does only while filtering is on. It posts plain values back, makes no requests and patches nothing on
-the page.
+memory (the player response, the page manager's data and the data behind the cards), and only when the isolated script
+asks about the video being checked or about cards whose channel is not readable on the page, which it does only while
+filtering is on. It posts plain values back, makes no requests and patches nothing on the page.
 
 ## Remote code
 
@@ -30,10 +30,12 @@ Data processed only on the device still counts as handled and must be disclosed,
 question 3). Since the July 1, 2026 policy update (enforced from August 1, 2026) all data collection must be disclosed
 prominently, even when it is closely related to the single purpose.
 
-- In the privacy practices form, tick **Website content** and nothing else. "Web history" was considered: the extension
-  reads the address and title of the videos the user opens, but keeps no list of them. "User activity" means logging
-  clicks, scrolling or keystrokes, which it does not do. (It reads channels' public names and handles, never comment
-  authors or avatars.)
+- In the privacy practices form, tick **Website content** and nothing else. "Web history" was considered: the store
+  describes it as the list of web pages a user has visited. The extension reads the address, title and details of a
+  video in order to judge that video, and a tab remembers them until it is closed or reloaded; it writes no such list to
+  disk and sends none anywhere. "Location" does not apply: it reads no language or region, and its transcript requests
+  state the same ones for everyone. "User activity" means logging clicks, scrolling or keystrokes, which it does not do.
+  (It reads channels' public names and handles, never comment authors or avatars.)
 - Certify: not sold or transferred, not used for unrelated purposes, not used for creditworthiness.
 - Link [PRIVACY.md](../PRIVACY.md) from a public URL on a site you control. It already contains the Limited Use
   statement the policy asks for.
@@ -49,8 +51,9 @@ prominently, even when it is closely related to the single purpose.
 ## Requests to YouTube
 
 All of them go to `www.youtube.com` only, with `credentials: 'omit'` (no cookies, nothing that ties a request to the
-user's account), a referrer reduced to the origin, a minimal client description, and `redirect: 'manual'` (a redirect
-is treated as a failure and is never followed to another host).
+user's account), a referrer reduced to the origin, a minimal client description, `redirect: 'manual'` (a redirect is
+treated as a failure and is never followed to another host), and `cache: 'no-store'` (YouTube lets browsers keep a
+channel's feed for 15 minutes; without this, Chrome writes it to its disk cache).
 
 - **The opened video's own watch page**, as a fallback when YouTube's in-page data has not described the video within
   a few seconds. Always cookie-free, aborted after 5 seconds, and only for the video the user opened.

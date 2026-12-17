@@ -69,6 +69,24 @@ describe('overrides', () => {
       expect(findChannelOverride(card, [byName])).toBe(byName);
     });
 
+    it('a typed handle finds a card that shows only id and name, when it is the name without its spaces', () => {
+      const typed = { key: '@TaylorSwift', label: '@TaylorSwift', mode: 'block' as const };
+      const artistCard = { channel: 'Taylor Swift', channelId: 'UCqECaJ8Gagnn7YCbPEzWH6g' };
+      expect(findChannelOverride(artistCard, [typed])).toBe(typed);
+      expect(findChannelOverride({ ...artistCard, channel: 'Taylor Swift Fans' }, [typed])).toBeUndefined();
+      // A card that shows a handle is told by that.
+      expect(findChannelOverride({ channel: 'Taylor Swift', channelId: '@taylor-swift' }, [typed])).toBeUndefined();
+    });
+
+    it('a typed name counts with or without its spaces', () => {
+      const typed = (key: string) => ({ key, label: key, mode: 'allow' as const });
+      const spaced = typed('Imagine Dragons');
+      expect(findChannelOverride({ channel: 'ImagineDragons', channelId: 'UCT9zcQNlyht7fRlcjmflRSA' }, [spaced])).toBe(spaced);
+      expect(findChannelOverride({ channel: 'Playlist', channelId: '@imagine.dragons' }, [spaced])).toBe(spaced);
+      expect(findChannelOverride({ channel: 'Imagine Dragons Live', channelId: '@IDlive' }, [spaced])).toBeUndefined();
+      expect(findChannelOverride({ channel: '...' }, [typed('-')])).toBeUndefined();
+    });
+
     it('takes a typed handle that starts with "UC" for a handle, not a channel id', () => {
       const ucla: VideoMeta = { videoId: 'ddddddddddd', title: 't', channel: 'UCLA Athletics', channelId: '@UCLAAthletics' };
       const typed = { key: 'UCLAAthletics', label: 'UCLAAthletics', mode: 'block' as const };
@@ -80,6 +98,40 @@ describe('overrides', () => {
       expect(findChannelOverride(watch, [odd])).toBe(odd);
       expect(channelOverrideFor({}, 'allow')).toBeNull();
       expect(channelOverrideFor({ channel: 'Name only' }, 'block')).toEqual({ key: 'Name only', label: 'Name only', mode: 'block' });
+    });
+  });
+
+  describe("a music video on the label's channel, shown under the artist's", () => {
+    const ARTIST = 'UCcgqSM4YEo5vVQpqwN-MaNw';
+    const LABEL = 'UC2xskkQVFEpLcGFnNSLQY0A';
+    const watch: VideoMeta = {
+      ...{ videoId: 'lWA2pjMjpBs', title: 'Rihanna - Diamonds' },
+      ...{ channel: 'RihannaVEVO', channelId: LABEL, handle: '@RihannaVEVO', shownAs: { channelId: ARTIST, channel: 'Rihanna' } },
+    };
+    const card: VideoMeta = { videoId: 'lWA2pjMjpBs', title: 'Rihanna - Diamonds', channel: 'Rihanna', channelId: ARTIST };
+    const onHerPage: VideoMeta = { ...card, handle: '@rihanna' };
+
+    it('a choice saved from the block screen is about the artist, and holds on the cards as well', () => {
+      const saved = channelOverrideFor(watch, 'allow')!;
+      expect(saved).toEqual({ key: ARTIST, aliases: [LABEL], label: 'Rihanna', mode: 'allow' });
+      for (const meta of [watch, { ...watch, shownAs: undefined }, card, onHerPage, { channel: 'Rihanna', channelId: '@rihanna' }]) {
+        expect(findChannelOverride(meta, [saved]), JSON.stringify(meta)).toBe(saved);
+      }
+    });
+
+    it('a typed choice about the artist holds for the opened video', () => {
+      for (const key of ['@rihanna', 'Rihanna', ARTIST]) {
+        const typed = { key, label: key, mode: 'block' as const };
+        expect(findChannelOverride(watch, [typed]), key).toBe(typed);
+        expect(findChannelOverride(card, [typed]), key).toBe(typed);
+      }
+    });
+
+    it("one about the label's channel still counts, after one about the artist", () => {
+      const label = { key: '@RihannaVEVO', label: '@RihannaVEVO', mode: 'allow' as const };
+      const artist = { key: ARTIST, label: 'Rihanna', mode: 'block' as const };
+      expect(findChannelOverride(watch, [label])).toBe(label);
+      expect(findChannelOverride(watch, [label, artist])).toBe(artist);
     });
   });
 });

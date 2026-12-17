@@ -2,7 +2,7 @@
   "name": "guestlist",
   "description": "Topic filter for YouTube: list the topics you want and the ones you never want; an on-device AI model hides the rest.",
   "private": true,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "license": "MIT",
   "repository": {
     "type": "git",

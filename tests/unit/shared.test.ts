@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
   addTopics,
   DEFAULT_SETTINGS,
@@ -12,8 +12,8 @@ import {
   upsertChannelOverride,
   upsertVideoOverride,
 } from '@/shared/settings';
-import { addToStats, dayKey, emptyStats } from '@/shared/stats';
-import { ITEM_SELECTORS } from '@/youtube/selectors';
+import { addToStats, dayKey, deleteOldDays, emptyStats, loadStats } from '@/shared/stats';
+import { ITEM_SELECTORS, PLAYLIST_PAGE } from '@/youtube/selectors';
 
 describe('settings', () => {
   it('normalises missing or corrupt values to safe defaults', () => {
@@ -92,12 +92,45 @@ describe('stats', () => {
     expect(stats.days[dayKey(new Date(2026, 0, 40))]).toEqual({ allowed: 1, blocked: 2 });
     expect(stats.days[dayKey(new Date(2026, 0, 1))]).toBeUndefined();
   });
+
+  describe('days without use in between', () => {
+    afterEach(() => {
+      vi.useRealTimers();
+      vi.unstubAllGlobals();
+    });
+
+    /** One day in ten counted, the last of them on 10 October 2026. */
+    const sparse = () => {
+      let stats = emptyStats(0);
+      for (let n = 27; n >= 0; n--) stats = { ...stats, days: { ...stats.days, [dayKey(new Date(2026, 9, 10 - 10 * n))]: { allowed: 1, blocked: 1 } } };
+      return stats;
+    };
+
+    it('do not make older days stay longer', () => {
+      const stats = addToStats(sparse(), { allowed: 1, blocked: 2 }, new Date(2026, 9, 15));
+      expect(Object.keys(stats.days).sort()).toEqual(['2026-09-20', '2026-09-30', '2026-10-10', '2026-10-15']);
+    });
+
+    it('are not shown once past 30 days, and are deleted from storage when the extension next runs', async () => {
+      const store: Record<string, unknown> = { stats: { ...sparse(), allowed: 28, blocked: 28 } };
+      const set = vi.fn(async (patch: Record<string, unknown>) => void Object.assign(store, patch));
+      vi.stubGlobal('chrome', { storage: { local: { get: async (key: string) => ({ [key]: store[key] }), set } } });
+      vi.useFakeTimers({ toFake: ['Date'], now: new Date(2026, 9, 25) });
+      expect(await loadStats()).toMatchObject({ allowed: 28, blocked: 28, days: { '2026-09-30': { allowed: 1, blocked: 1 }, '2026-10-10': { allowed: 1, blocked: 1 } } });
+      expect(Object.keys((await loadStats()).days)).toHaveLength(2);
+
+      await deleteOldDays();
+      expect(Object.keys((store.stats as { days: object }).days).sort()).toEqual(['2026-09-30', '2026-10-10']);
+      await deleteOldDays(); // nothing left to delete: storage is not written again
+      expect(set).toHaveBeenCalledTimes(1);
+    });
+  });
 });
 
 describe('content stylesheet', () => {
+  const css = readFileSync(new URL('../../src/entrypoints/youtube.content/style.css', import.meta.url), 'utf8');
   /** The card list of the rule on the line that matches: the selectors inside its :is(…). */
   const cardList = (matches: (line: string) => boolean): string[] => {
-    const css = readFileSync(new URL('../../src/entrypoints/youtube.content/style.css', import.meta.url), 'utf8');
     const line = css.split('\n').find((l) => l.includes(':is(') && matches(l));
     const list = line && /:is\(([^)]*)\)/.exec(line)?.[1];
     if (!list) throw new Error('rule not found in style.css');
@@ -112,6 +145,13 @@ describe('content stylesheet', () => {
 
   it('removes exactly the card types the feed filter classifies, once blocked', () => {
     expect(cardList((l) => l.includes("[data-ff-state='block'] {")).sort()).toEqual([...ITEM_SELECTORS].sort());
+  });
+
+  // The feed filter gives these rows no verdict, so a rule that forgot them would hide them for good.
+  it('leaves the rows of an opened playlist alone in every rule that hides cards', () => {
+    const rules = css.split('\n').filter((l) => l.includes(':is(') && l.includes('yt-lockup-view-model'));
+    expect(rules).toHaveLength(3);
+    for (const rule of rules) expect(rule).toContain(`:not(${PLAYLIST_PAGE} *)`);
   });
 });
 

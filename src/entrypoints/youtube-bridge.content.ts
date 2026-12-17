@@ -4,9 +4,12 @@ import {
   type BridgeDetails,
   type BridgeMessage,
   type BridgeRequest,
+  type ChannelRef,
   type ClientInfo,
   type PlayerVideos,
 } from '@/youtube/bridge-protocol';
+import { channelsOnPage } from '@/youtube/card-channels';
+import { ownerOf, playerPageKey } from '@/youtube/extract';
 
 /**
  * Runs in the page's own JavaScript world (no extension APIs) so it can read what
@@ -20,23 +23,7 @@ export default defineContentScript({
   runAt: 'document_start',
   main() {
     type Json = Record<string, any>;
-    const CARD_SELECTOR = 'ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, ytd-grid-video-renderer, yt-lockup-view-model';
-
     const post = (message: BridgeMessage) => window.postMessage(message, location.origin);
-
-    /** Bounded depth-first walk; `visit` returns true to stop. */
-    const walk = (root: unknown, visit: (node: Json) => boolean | void, budget = 60_000): void => {
-      const stack: unknown[] = [root];
-      while (stack.length && budget-- > 0) {
-        const node = stack.pop();
-        if (!node || typeof node !== 'object') continue;
-        if (visit(node as Json) === true) return;
-        for (const key in node as Json) {
-          const child = (node as Json)[key];
-          if (child && typeof child === 'object') stack.push(child);
-        }
-      }
-    };
 
     const strings = (value: unknown, max: number): string[] | undefined =>
       Array.isArray(value) ? value.filter((v): v is string => typeof v === 'string').slice(0, max) : undefined;
@@ -61,9 +48,8 @@ export default defineContentScript({
 
     const client = (): ClientInfo | null => {
       try {
-        const c = (window as any).ytcfg?.get?.('INNERTUBE_CONTEXT')?.client;
-        if (typeof c?.clientVersion !== 'string') return null;
-        return { clientVersion: c.clientVersion, hl: typeof c.hl === 'string' ? c.hl : 'en', gl: typeof c.gl === 'string' ? c.gl : 'US' };
+        const clientVersion = (window as any).ytcfg?.get?.('INNERTUBE_CONTEXT')?.client?.clientVersion;
+        return typeof clientVersion === 'string' ? { clientVersion } : null;
       } catch {
         return null;
       }
@@ -83,6 +69,30 @@ export default defineContentScript({
       }
     };
 
+    /** The channel a player's own Subscribe button is for: the one the video is shown under. */
+    const subscribeTo = (player: Json | undefined): string | undefined => {
+      const id = player?.playerConfig?.webPlayerConfig?.webPlayerActionsPorting?.subscribeCommand?.subscribeEndpoint?.channelIds?.[0];
+      return typeof id === 'string' ? id : undefined;
+    };
+
+    /**
+     * The channel a video is shown under, or null when that is its uploader's, as for nearly every video: the player
+     * tells that at once. The name of another one is in what the page draws the part under the video from, which
+     * arrives a little later; undefined until then.
+     */
+    const shownChannel = ({ videoId, channelId }: BridgeDetails, shown: string | undefined): ChannelRef | null | undefined => {
+      if (shown && shown === channelId) return null;
+      try {
+        // The second is only valid until the first in-page navigation. Data about other videos is not read.
+        const page = [pageData()?.response, (window as any).ytInitialData].find((next) => next?.currentVideoEndpoint?.watchEndpoint?.videoId === videoId);
+        if (!page) return undefined;
+        const parts: Json[] = page.contents.twoColumnWatchNextResults.results.results.contents;
+        return ownerOf(parts.find((part) => part.videoSecondaryInfoRenderer)?.videoSecondaryInfoRenderer.owner?.videoOwnerRenderer, shown);
+      } catch {
+        return null; // built differently: nothing to wait for
+      }
+    };
+
     /** Publishes what the page currently knows about one video, and nothing about any other. */
     const publish = (videoId: string) => {
       const players: (Json | undefined)[] = [pageData()?.playerResponse];
@@ -97,8 +107,11 @@ export default defineContentScript({
       players.push((window as any).ytInitialPlayerResponse);
 
       // Player responses about other videos are not read.
-      const details = players.map((player) => (player?.videoDetails?.videoId === videoId ? pick(player) : null)).find(Boolean);
-      if (details) post({ source: BRIDGE_SOURCE, kind: 'details', details, client: client() });
+      const own = players.filter((player) => player?.videoDetails?.videoId === videoId);
+      const details = own.map(pick).find(Boolean);
+      if (!details) return;
+      const shown = shownChannel(details, own.map(subscribeTo).find(Boolean));
+      post({ source: BRIDGE_SOURCE, kind: 'details', details: { ...details, shownChannel: shown }, client: client() });
     };
 
     const videoIn = (id: string): string | undefined => {
@@ -114,12 +127,7 @@ export default defineContentScript({
     /** The video of the page now shown, only when the page's data is for the current address (not the page before). */
     const pageVideo = (): string | undefined => {
       const data = pageData();
-      if (typeof data?.url !== 'string') return undefined;
-      try {
-        if (new URL(data.url, location.origin).pathname !== location.pathname) return undefined;
-      } catch {
-        return undefined;
-      }
+      if (typeof data?.url !== 'string' || playerPageKey(data.url) !== playerPageKey(location.href)) return undefined;
       const videoId = data.playerResponse?.videoDetails?.videoId;
       return typeof videoId === 'string' ? videoId : undefined;
     };
@@ -131,43 +139,6 @@ export default defineContentScript({
       page: pageVideo(),
     });
 
-    /** The view model behind a card element, across YouTube's component generations. */
-    const cardData = (el: any): Json | null => {
-      try {
-        const raw = el.data ?? el.polymerController?.data ?? el.rawProps?.data ?? el.componentProps?.data;
-        const value = typeof raw === 'function' ? raw() : raw;
-        return value && typeof value === 'object' ? value : null;
-      } catch {
-        return null;
-      }
-    };
-
-    /** Maps the requested card video ids to their channel ids ("UC…"), where the page exposes them. */
-    const channelsFor = (videoIds: string[]): Record<string, string> => {
-      const wanted = new Set(videoIds);
-      const found: Record<string, string> = {};
-      for (const el of document.querySelectorAll(CARD_SELECTOR)) {
-        if (Object.keys(found).length >= wanted.size) break;
-        const data = cardData(el);
-        if (!data) continue;
-        const inner = data.content?.videoRenderer ?? data.content?.lockupViewModel ?? data;
-        const videoId = inner.videoId ?? inner.contentId;
-        if (typeof videoId !== 'string' || !wanted.has(videoId) || found[videoId]) continue;
-        walk(
-          inner,
-          (node) => {
-            const id = node.browseEndpoint?.browseId;
-            if (typeof id === 'string' && id.startsWith('UC')) {
-              found[videoId] = id;
-              return true;
-            }
-          },
-          4000,
-        );
-      }
-      return found;
-    };
-
     // The bridge only ever answers. It listens to none of YouTube's own events, so nothing on the page
     // is read unless the content script asks, which it does only while filtering is on.
     window.addEventListener('message', (event: MessageEvent<BridgeRequest>) => {
@@ -176,8 +147,8 @@ export default defineContentScript({
       if (request.kind === 'details' && typeof request.videoId === 'string') publish(request.videoId);
       else if (request.kind === 'players' && typeof request.id === 'number') {
         post({ source: BRIDGE_SOURCE, kind: 'players', id: request.id, players: players() });
-      } else if (request.kind === 'channels' && Array.isArray(request.videoIds) && typeof request.id === 'number') {
-        post({ source: BRIDGE_SOURCE, kind: 'channels', id: request.id, channels: channelsFor(request.videoIds.slice(0, 100)) });
+      } else if (request.kind === 'channels' && Array.isArray(request.about) && typeof request.id === 'number') {
+        post({ source: BRIDGE_SOURCE, kind: 'channels', id: request.id, channels: channelsOnPage(request.about.slice(0, 100)) });
       }
     });
   },

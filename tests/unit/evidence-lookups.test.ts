@@ -69,12 +69,12 @@ afterEach(() => {
 });
 
 describe('how a lookup is sent', () => {
-  it('carries no cookies and no page address, and follows no redirect', async () => {
+  it('carries no cookies and no page address, follows no redirect and leaves nothing in the cache', async () => {
     const { fetchChannel, fetchTranscript, requests } = await load();
     expect(await fetchTranscript('dQw4w9WgXcQ', null)).toBe('hello and welcome');
     expect(await fetchChannel(channel(1))).toEqual([{ title: 'An upload' }]);
     expect(requests.map((r) => r.url)).toEqual(['/youtubei/v1/get_panel?prettyPrint=false', `/feeds/videos.xml?channel_id=${channel(1)}`]);
-    for (const { init } of requests) expect(init).toMatchObject({ credentials: 'omit', referrerPolicy: 'origin', redirect: 'manual' });
+    for (const { init } of requests) expect(init).toMatchObject({ credentials: 'omit', referrerPolicy: 'origin', redirect: 'manual', cache: 'no-store' });
   });
 
   it('leaves out the video being judged', async () => {

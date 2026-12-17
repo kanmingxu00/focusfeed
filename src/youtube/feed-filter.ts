@@ -1,8 +1,8 @@
 import { metadataFingerprint } from '@/engine/text';
 import type { EvidenceKind, Verdict, VideoMeta } from '@/engine/types';
 import type { FilterMode } from '@/shared/settings';
-import { extractVideo, parseVideoUrl } from './extract';
-import { AD_SELECTOR, ATTR, ITEM_SELECTOR } from './selectors';
+import { extractVideo, linkedVideoId } from './extract';
+import { AD_SELECTOR, ATTR, ITEM_SELECTOR, PLAYLIST_PAGE } from './selectors';
 
 export interface FeedFilterDeps {
   classify(videos: VideoMeta[]): Promise<Verdict[]>;
@@ -35,6 +35,8 @@ export interface FeedFilterOptions {
 interface Waiting {
   meta: VideoMeta;
   elements: Set<Element>;
+  /** A close call's first verdict, in use until the final one. */
+  provisional?: Verdict;
 }
 
 const SCAN_DELAY_MS = 80;
@@ -70,6 +72,7 @@ export class FeedFilter {
   private signature = new WeakMap<Element, string>();
   /** The video a card's mark was given for. Absent for marks that name no video (sponsored, not a video, Shorts off). */
   private markedVideo = new WeakMap<Element, string>();
+  /** Final verdicts by signature, for cards that name their channel (see `settle`). */
   private readonly verdicts = new Map<string, Verdict>();
   private readonly waiting = new Map<string, Waiting>();
   private queue: string[] = [];
@@ -204,6 +207,8 @@ export class FeedFilter {
 
   /** Reads one outermost card, then marks it, queues it for classification, or leaves it hidden. */
   private inspect(el: Element): void {
+    // A playlist the user opened: its rows are not judged, and style.css does not hide them.
+    if (el.closest(PLAYLIST_PAGE)) return this.forget(el);
     // Sponsored cards are not ours to judge: leave them exactly as they are.
     // YouTube puts its marker inside the card on the home page and around it in search results.
     if (el.closest(AD_SELECTOR) || el.querySelector(AD_SELECTOR)) return this.markStatic(el, AD_SIG, 'allow', '');
@@ -224,15 +229,15 @@ export class FeedFilter {
     this.signature.set(el, sig);
     this.markedVideo.set(el, meta.videoId);
 
-    const known = this.verdicts.get(sig);
+    let entry = this.waiting.get(sig);
+    const known = entry?.provisional ?? this.verdicts.get(sig);
     if (known) {
-      // Still waiting means the verdict is provisional: this card must receive the final one as well.
-      this.waiting.get(sig)?.elements.add(el);
+      // A provisional verdict is followed by the final one, which this card must receive as well.
+      entry?.elements.add(el);
       this.mark(el, known);
       return;
     }
     clearMark(el);
-    let entry = this.waiting.get(sig);
     if (!entry) {
       entry = { meta, elements: new Set() };
       this.waiting.set(sig, entry);
@@ -241,7 +246,7 @@ export class FeedFilter {
     entry.elements.add(el);
   }
 
-  /** A card with nothing to judge yet. A recycled element must not keep its previous video's mark meanwhile. */
+  /** A card with nothing to judge (yet). A recycled element must not keep its previous video's mark. */
   private forget(el: Element): void {
     this.signature.delete(el);
     this.markedVideo.delete(el);
@@ -260,7 +265,7 @@ export class FeedFilter {
     el.setAttribute(ATTR.state, state);
     this.setLabel(el, label);
     // Counted once, when the mark is first given. Sponsored cards say nothing about what the feed holds.
-    if (sig !== AD_SIG) this.count(state === 'block');
+    if (sig !== AD_SIG && onShownPage(el)) this.count(state === 'block');
   }
 
   /** Labels name the user's topics and any page script can read an attribute, so they exist in debug mode only. */
@@ -370,7 +375,10 @@ export class FeedFilter {
   private settle(sig: string, verdict: Verdict, provisional = false): void {
     const entry = this.waiting.get(sig);
     if (!entry) return;
-    this.verdicts.set(sig, verdict);
+    if (provisional) entry.provisional = verdict;
+    // A card that shows no channel (a Short, one beside the player, one on the channel's own page) is judged with
+    // what its page knows about that. Another page may know more or less, so there it is judged again.
+    else if (entry.meta.channel || entry.meta.channelId) this.verdicts.set(sig, verdict);
     for (const el of entry.elements) {
       if (this.signature.get(el) !== sig) continue;
       // Rebound to another video while this one was being judged: the next scan reads it afresh.
@@ -381,7 +389,7 @@ export class FeedFilter {
     if (provisional) return;
     this.waiting.delete(sig);
     this.deps.onDecision(verdict);
-    this.count(!verdict.allowed);
+    if ([...entry.elements].some(onShownPage)) this.count(!verdict.allowed);
     this.checkStall();
   }
 
@@ -417,6 +425,14 @@ export class FeedFilter {
   }
 }
 
+/**
+ * Whether a card is on the page now shown. YouTube keeps the pages one came from in the document, hidden, and may still
+ * be adding to them: those cards say nothing about this page.
+ */
+function onShownPage(el: Element): boolean {
+  return el.isConnected && !el.closest('[hidden]');
+}
+
 function clearMark(el: Element): void {
   el.removeAttribute(ATTR.state);
   el.removeAttribute(ATTR.label);
@@ -436,15 +452,6 @@ function outermostCard(el: Element): Element | null {
   let card: Element | null = null;
   for (let at = el.closest(ITEM_SELECTOR); at; at = at.parentElement?.closest(ITEM_SELECTOR) ?? null) card = at;
   return card;
-}
-
-/** The video a card links to right now: the link extractVideo reads, without the rest of its work. */
-function linkedVideoId(card: Element): string | null {
-  for (const anchor of card.querySelectorAll('a[href]')) {
-    const ref = parseVideoUrl(anchor.getAttribute('href') ?? '');
-    if (ref) return ref.videoId;
-  }
-  return null;
 }
 
 /** Compact, human-readable summary of a verdict for debug labels: "✓ 4.31 · system design (load balancing · tags)". */

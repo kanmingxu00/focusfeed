@@ -71,7 +71,8 @@ function fakeBridge() {
   const details = new Map<string, VideoMeta>();
   const players: PlayerVideos = {};
   const bridge = {
-    get: vi.fn((id: string) => details.get(id)),
+    // Unless a test says otherwise, the page knows that the video is shown under its uploader's own channel.
+    get: vi.fn((id: string): VideoMeta | undefined => details.has(id) ? { shownAs: null, ...details.get(id)! } : undefined),
     requestDetails: vi.fn(),
     players: vi.fn(async () => ({ ...players })),
     channelIds: vi.fn(async () => ({})),
@@ -299,6 +300,58 @@ describe('the block screen', () => {
   });
 });
 
+describe("a video shown under another channel than its uploader's", () => {
+  const ARTIST = `UC${'a'.repeat(22)}`;
+  const LABEL = `UC${'b'.repeat(22)}`;
+  const onLabel: VideoMeta = { videoId: A, title: 'Diamonds', channel: 'RihannaVEVO', channelId: LABEL, handle: '@RihannaVEVO', shownAs: undefined };
+  const shownAs = { channelId: ARTIST, channel: 'Rihanna' };
+
+  it('gets a block screen that names and saves the channel shown, though the page learns it later', async () => {
+    at(`/watch?v=${A}`);
+    const { guard, details } = setup(async (videos) => videos.map((v) => verdict(v.videoId, false)));
+    details.set(A, onLabel);
+    guard.configure(ON);
+    await settle(300);
+    expect(watchState()).toBe('pending'); // held, and no block screen that names the wrong channel
+    details.set(A, { ...onLabel, shownAs });
+    await settle(200);
+
+    expect(overlay()?.subtitle).toBe('Rihanna');
+    overlay()!.actions.find((a) => a.label === 'Always allow Rihanna')!.onClick();
+    const patch = vi.mocked(updateSettings).mock.calls[0]![0];
+    expect(patch(normalizeSettings({})).channelOverrides).toEqual([{ key: ARTIST, aliases: [LABEL], label: 'Rihanna', mode: 'allow' }]);
+  });
+
+  it('is judged with that channel when the user has chosen channels', async () => {
+    at(`/watch?v=${A}`);
+    const { guard, deps, details } = setup(async (videos) => videos.map((v) => verdict(v.videoId, v.shownAs?.channelId !== ARTIST)));
+    details.set(A, onLabel);
+    guard.configure({ ...ON, channelOverrides: [{ key: ARTIST, label: 'Rihanna', mode: 'block' }] });
+    await settle(300);
+    expect(watchState()).toBe('pending');
+    details.set(A, { ...onLabel, shownAs });
+    await settle(200);
+    expect(watchState()).toBe('blocked');
+    expect(deps.onDecision).toHaveBeenCalledTimes(1);
+  });
+
+  it('is not waited for where it cannot matter, and not for long where the page never says', async () => {
+    at(`/watch?v=${A}`);
+    const { guard, deps, details } = setup(async (videos) => videos.map((v) => verdict(v.videoId, true)));
+    details.set(A, onLabel);
+    guard.configure(ON); // no choice about any channel, and the video matches
+    await settle();
+    expect(watchState()).toBeNull();
+
+    deps.classify.mockImplementation(async (videos) => videos.map((v) => verdict(v.videoId, false)));
+    guard.refresh(true);
+    await settle(1000);
+    expect(watchState()).toBe('pending');
+    await settle(1000);
+    expect(overlay()?.subtitle).toBe('RihannaVEVO');
+  });
+});
+
 describe('when the page publishes nothing (F35, F58)', () => {
   /** A fetch that never answers: it ends only when aborted. */
   const hangingFetch = () =>
@@ -315,7 +368,7 @@ describe('when the page publishes nothing (F35, F58)', () => {
     guard.refresh();
 
     await settle(2600);
-    expect(fetch).toHaveBeenCalledWith(`/watch?v=${B}`, expect.objectContaining({ credentials: 'omit', redirect: 'manual' }));
+    expect(fetch).toHaveBeenCalledWith(`/watch?v=${B}`, expect.objectContaining({ credentials: 'omit', redirect: 'manual', cache: 'no-store' }));
     const signal = fetch.mock.calls.at(-1)![1].signal!;
     await settle(5300);
     expect(signal.aborted).toBe(true);
@@ -357,6 +410,29 @@ describe('pages that do not name their video (F1)', () => {
     guard.configure(ON);
     await settle();
     expect(deps.classify).toHaveBeenCalledWith([expect.objectContaining({ videoId: A, surface: 'watch' })]);
+    expect(watchState()).toBe('blocked');
+  });
+
+  it('checks a playlist opened without naming a video, and the next one opened the same way', async () => {
+    at('/watch?list=PLfirst');
+    const { guard, details, players } = setup(async (videos) => videos.map((v) => verdict(v.videoId, v.videoId === A)));
+    for (const videoId of [A, B]) details.set(videoId, { videoId, title: videoId });
+    guard.holdEarly();
+    expect(watchState()).toBe('pending');
+    players.page = players.main = A;
+    guard.configure(ON);
+    await settle();
+    expect(watchState()).toBeNull();
+
+    at('/watch?v=&list=PLfirst'); // YouTube rewrites the address once the page has loaded: still the same page
+    guard.refresh();
+    expect(watchState()).toBeNull();
+
+    at('/watch?list=PLsecond');
+    players.page = players.main = B;
+    guard.refresh();
+    expect(watchState()).toBe('pending');
+    await settle();
     expect(watchState()).toBe('blocked');
   });
 

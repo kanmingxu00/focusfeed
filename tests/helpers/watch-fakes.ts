@@ -49,10 +49,12 @@ export function fakeBridge() {
   const details = new Map<string, VideoMeta>();
   const players: PlayerVideos = {};
   const bridge = {
-    get: vi.fn((id: string) => details.get(id)),
+    // Unless a test says otherwise, the page knows that the video is shown under its uploader's own channel.
+    get: vi.fn((id: string): VideoMeta | undefined => details.has(id) ? { shownAs: null, ...details.get(id)! } : undefined),
     requestDetails: vi.fn(),
     players: vi.fn(async () => ({ ...players })),
     channelIds: vi.fn(async (_videoIds: string[]): Promise<Record<string, string>> => ({})),
+    nameChannels: vi.fn(async (videos: VideoMeta[]) => videos),
     client: null,
   };
   return { bridge, details, players };

@@ -29,7 +29,9 @@ const ORT_NOTICES_SHA256 = '143764b952fdb1a7c69ce653bfba74a7744d6a8a573bfb73e235
 /** The packages whose code ends up in the extension's bundles, with everything they depend on. */
 const BUNDLED_ROOTS = ['react', 'react-dom', '@huggingface/transformers'];
 /** Build tools that leave a little code of their own in the bundles; what they depend on stays out. */
-const BUNDLED_ALONE = ['wxt', '@wxt-dev/browser', 'tailwindcss'];
+const BUNDLED_ALONE = ['wxt', '@wxt-dev/browser', 'tailwindcss', 'vite', 'rolldown'];
+/** Vite's licence file goes on with the licences of everything Vite itself bundles, none of which reaches the extension. */
+const OWN_LICENCE_ENDS = '\n# Licenses of bundled dependencies';
 /** Dependencies used only under Node.js: never bundled into the extension, so not listed. */
 const NODE_ONLY = new Set(['sharp', 'onnxruntime-node']);
 
@@ -139,7 +141,7 @@ async function writeNotices() {
     const name = path.slice(path.lastIndexOf('node_modules/') + 'node_modules/'.length);
     const dir = join(root, path);
     const files = (await readdir(dir).catch(() => [])).filter((f) => /^(licen[cs]e|copying|notice)(\.[a-z]+)?$/i.test(f)).sort();
-    const texts = await Promise.all(files.map((f) => readFile(join(dir, f), 'utf8')));
+    const texts = await Promise.all(files.map(async (f) => (await readFile(join(dir, f), 'utf8')).split(OWN_LICENCE_ENDS)[0]));
     const stated = { MIT, ISC }[entry.license];
     const fallback = name.startsWith('onnxruntime-')
       ? ORT_LICENSE

@@ -2,7 +2,7 @@
 
 Everything the [developer dashboard](https://chrome.google.com/webstore/devconsole) asks for, in its order. The name
 and the short summary come from the package and cannot be typed there. The pictures named below are in `docs/store` in
-the repository. Background and policy notes: [chrome-web-store.md](chrome-web-store.md).
+the repository, the icon in `public/icon`. Background and policy notes: [chrome-web-store.md](chrome-web-store.md).
 
 ## Account page (once)
 
@@ -12,6 +12,7 @@ the repository. Background and policy notes: [chrome-web-store.md](chrome-web-st
 | Contact email (required) | Add it, then open the link Google sends there. It is shown on the store page |
 | Trader declaration | Your own declaration. Non-trader: you publish this outside any trade, business or profession |
 | Address | Leave empty; needed only for items that sell something |
+| Notifications | Turn on the mail for published items; by default Google only writes when something is wrong |
 
 The Google account also needs 2-Step Verification before anything can be published.
 
@@ -19,7 +20,8 @@ The Google account also needs 2-Step Verification before anything can be publish
 
 `npm run zip` writes `.output/guestlist-<version>-chrome.zip`. The first time: **Add new item** → choose the zip.
 After that: open the item → **Package** → **Upload new package**; each upload needs a higher `version` in
-`package.json` than the one before.
+`package.json` than the one before. While an item is pending review, cancel that first: **⋮** on its Store listing
+page → **Cancel review**.
 
 ## Store listing tab
 
@@ -43,9 +45,9 @@ An AI model inside the extension does the matching on your device. There is no a
 WHAT IT READS, AND WHEN
 Nothing on the page until you have read the first-run screen and pressed "Start filtering". After that, only on www.youtube.com and only while the extension is switched on:
 • the address of the page, and the titles, links and channel names of the videos on it;
-• for a video you open, also its description, tags, hashtags and category. If the page doesn't supply them in time, that video's own page is requested from the site, without your cookies;
+• for a video you open, or a channel trailer that starts by itself, also its description, tags, hashtags and category. If the page doesn't supply those of a video you open in time, that video's own page is requested from the site, without your cookies;
 • for close calls, the start of that video's transcript or a channel's public list of uploads, requested the same way. You can switch these close-call requests off.
-It uses this only to decide what to show you. Your topics and settings, the videos and channels you allow or block, daily counts of shown and hidden videos, the times of recent requests and a cache of numbers computed from video text stay in your browser. One on/off flag is kept in the site's own storage. Nothing is sent to the developer or to anyone other than YouTube, and those requests name a video or a channel, never your topics or settings.
+It uses this only to decide what to show you. Your topics and settings, the videos and channels you allow or block, daily counts of shown and hidden videos, the times of recent requests and a cache of numbers computed from video text and your topics stay in your browser. One on/off flag is kept in the site's own storage. Nothing is sent to the developer or to anyone other than YouTube, and those requests name a video or a channel, never your topics or settings.
 
 PERMISSIONS
 Access to the site, to read the page and hide videos. Storage, to keep what is listed above. Offscreen, to run the model in the background.
@@ -54,7 +56,7 @@ GOOD TO KNOW
 • If the site was already open when you installed this, reload that tab once.
 • It works best with topics and videos in English.
 • It judges by text, so it makes mistakes: expect it to hide some videos you wanted and to let a few others through.
-• With a "Show me" list it also hides posts in your feeds and the suggestions the player shows at the end. After about 30 hidden items in a row it stops loading more until you press "Keep looking".
+• With a "Show me" list it also hides cards that are not videos, such as posts and games, the large rotating banner on pages such as Gaming and Music, and the suggestions the player shows at the end. After about 30 hidden items in a row it stops loading more until you press "Keep looking".
 • If nothing on a page fits your topics, that page stays empty. The switch in the popup brings everything back.
 • Playlists you open are not filtered, but what you play from them is checked.
 • It is not an ad blocker: ads and sponsored results stay.
@@ -68,7 +70,7 @@ An independent project, not affiliated with or endorsed by YouTube or Google. Yo
 | --- | --- |
 | Category | Workflow & Planning (under Productivity) |
 | Language | English |
-| Store icon | `store-icon-128.png` (the same picture as `public/icon/128.png`) |
+| Store icon | `public/icon/128.png` |
 | Screenshots, in this order | `screenshot-1-topics.png`, `screenshot-2-block-screen.png`, `screenshot-3-meaning.png`, `screenshot-4-private.png` |
 | Small promo tile | `tile-440x280.png` |
 | Marquee promo tile, promo video | Leave empty |
@@ -100,7 +102,7 @@ Runs the text-matching model that is bundled in the package. The offscreen docum
 **Host permission justification** (the content scripts on `www.youtube.com`)
 
 ```text
-Filtering YouTube is the extension's only feature. Its content scripts run on www.youtube.com and nowhere else. They read the page address (to know which video is open), the titles, links and channel names of the videos on the page and, for the video the user opens, its description, tags, hashtags and category, and they hide or hold the videos that do not fit the user's topic lists. If the page does not supply the opened video's details in time, they request that video's own page from www.youtube.com without cookies. When a decision is close they request the opened video's transcript or a channel's public feed the same way; the user can switch these close-call requests off. One on/off flag is kept in the site's local storage so that the page can be hidden before it is first drawn.
+Filtering YouTube is the extension's only feature. Its content scripts run on www.youtube.com and nowhere else. They read the page address (to know which video is open), the titles, links and channel names of the videos on the page and, for a video the user opens or a channel trailer that starts by itself, its description, tags, hashtags and category, and they hide or hold the videos that do not fit the user's topic lists. If the page does not supply the opened video's details in time, they request that video's own page from www.youtube.com without cookies. When a decision is close they request the opened video's transcript or a channel's public feed the same way; the user can switch these close-call requests off. One on/off flag is kept in the site's local storage so that the page can be hidden before it is first drawn.
 ```
 
 | Field | Value |

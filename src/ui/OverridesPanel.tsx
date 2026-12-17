@@ -21,18 +21,24 @@ function ModePill({ mode, onToggle }: { mode: OverrideMode; onToggle(): void }) 
   );
 }
 
+/** Why a link was not taken. */
+const REJECTED = {
+  'unknown-link': 'That link is not a YouTube video or channel.',
+  'old-channel-link': 'That is an old channel link. Open it and use the @name on the channel’s page instead.',
+} as const;
+
 const flip = (mode: OverrideMode): OverrideMode => (mode === 'allow' ? 'block' : 'allow');
 
 export function OverridesPanel({ settings, update }: { settings: Settings; update: UpdateSettings }) {
   const [draft, setDraft] = useState('');
   const [mode, setMode] = useState<OverrideMode>('allow');
-  // The draft is a link that is neither a video nor a channel; it stays in the field to be corrected.
-  const [rejected, setRejected] = useState(false);
+  // The draft is a link that names neither a video nor a channel; it stays in the field to be corrected.
+  const [rejected, setRejected] = useState<keyof typeof REJECTED | null>(null);
 
   const add = () => {
     const target = parseOverrideInput(draft);
     if (!target) return;
-    if (target.kind === 'unknown-link') return setRejected(true);
+    if (target.kind === 'unknown-link' || target.kind === 'old-channel-link') return setRejected(target.kind);
     update((s) =>
       target.kind === 'video'
         ? { ...s, videoOverrides: upsertVideoOverride(s.videoOverrides, { videoId: target.videoId, label: target.videoId, mode }) }
@@ -58,11 +64,11 @@ export function OverridesPanel({ settings, update }: { settings: Settings; updat
             value={draft}
             onChange={(e) => {
               setDraft(e.target.value);
-              setRejected(false);
+              setRejected(null);
             }}
             placeholder="Channel name or video link"
             aria-label="Channel or video"
-            aria-invalid={rejected}
+            aria-invalid={rejected !== null}
           />
           <div className="flex h-8 shrink-0 rounded-lg border border-line p-0.5 text-xs">
             {(['allow', 'block'] as const).map((m) => (
@@ -82,7 +88,7 @@ export function OverridesPanel({ settings, update }: { settings: Settings; updat
           </Button>
         </form>
         <p role="status" className={cx('text-xs text-danger', rejected && 'mt-1.5')}>
-          {rejected && 'That link is not a YouTube video or channel.'}
+          {rejected && REJECTED[rejected]}
         </p>
       </div>
 

@@ -10,7 +10,8 @@
  *      settings, playground judges a title
  *   7. (optional, --youtube) the content script on live youtube.com: nothing read, hidden or held before
  *      consent; whitelist, never-show list, blocklist-only mode; a blocked direct link stays paused, an
- *      allowed one plays; videos opened without a page load are checked; Shorts off; sponsored cards stay visible
+ *      allowed one plays; videos opened without a page load are checked; opened playlists stay whole; a channel's
+ *      always-allow or always-block holds on its own pages and beside a video; Shorts off; sponsored cards stay visible
  *      (YouTube serves them when it likes: tests/unit/feed-filter-wiring.test.ts covers them on every run)
  *
  * Usage: npm run build && npm run test:e2e [-- --youtube] [-- --webgpu] [-- --headed]
@@ -22,7 +23,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer';
 import { DEFAULT_THRESHOLD, SCORING, THRESHOLD_MAX, THRESHOLD_MIN, THRESHOLD_STEP } from '../../src/engine/params.ts';
-import { AD_SELECTOR, ITEM_SELECTOR } from '../../src/youtube/selectors.ts';
+import { AD_SELECTOR, ITEM_SELECTOR, PLAYLIST_PAGE } from '../../src/youtube/selectors.ts';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const extensionPath = join(root, '.output/chrome-mv3');
@@ -591,6 +592,167 @@ try {
     assert.ok(untouched.allow > untouched.block * 3, `everything else should stay visible: ${JSON.stringify({ allow: untouched.allow, block: untouched.block })}`);
     assert.equal(await yt.evaluate(() => document.documentElement.hasAttribute('data-ff-paused')), false);
     ok(`cat search: ${blockedCats.allow} shown / ${blockedCats.block} hidden; system design search: ${untouched.allow} shown / ${untouched.block} hidden`);
+
+    /** Every card on the open page that is not sponsored: is it on screen, was it judged, and what does it say under its title? */
+    const onScreen = () =>
+      yt.evaluate(({ item, ad }) => {
+        const outermost = [...document.querySelectorAll(item)].filter((el) => !el.parentElement.closest(item) && !el.closest('[hidden]') && !el.closest(ad) && !el.querySelector(ad));
+        return outermost.map((el) => {
+          const { display, visibility } = getComputedStyle(el);
+          return {
+            shown: display !== 'none' && visibility === 'visible',
+            judged: el.hasAttribute('data-ff-state'),
+            by: (el.querySelector('.ytContentMetadataViewModelMetadataRow, .yt-content-metadata-view-model__metadata-row')?.textContent ?? '').replace(/\s+/g, ' ').trim(),
+          };
+        });
+      }, { item: ITEM_SELECTOR, ad: AD_SELECTOR });
+    /** The same once the page holds at least `count` cards and all of them are judged. */
+    const judged = async (count) => {
+      await yt.waitForFunction(({ item, ad, count }) => {
+        const outermost = [...document.querySelectorAll(item)].filter((el) => !el.parentElement.closest(item) && !el.closest('[hidden]') && !el.closest(ad) && !el.querySelector(ad));
+        return outermost.length >= count && outermost.every((el) => el.hasAttribute('data-ff-state'));
+      }, { timeout: 30000 }, { item: ITEM_SELECTOR, ad: AD_SELECTOR, count });
+      await sleep(2500); // close calls settle, and what YouTube loads next arrives
+      return onScreen();
+    };
+    const shownOf = (cards) => `${cards.filter((card) => card.shown).length} of ${cards.length} shown`;
+
+    step('Live YouTube: a playlist you open keeps all its videos');
+    await setSettings({ allow: ['piano performances'], debug: false });
+    await yt.goto('https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo', { waitUntil: 'domcontentloaded', timeout: 45000 });
+    await yt.waitForFunction(({ page, item }) => [...document.querySelectorAll(page)].some((el) => el.querySelectorAll(item).length >= 20), { timeout: 30000 }, { page: PLAYLIST_PAGE, item: ITEM_SELECTOR });
+    await sleep(4000);
+    const rows = await onScreen();
+    assert.ok(rows.every((row) => row.shown && !row.judged), `rows of an opened playlist were hidden or judged: ${shownOf(rows)}, ${rows.filter((row) => row.judged).length} judged`);
+    assert.equal(await yt.evaluate(() => document.documentElement.hasAttribute('data-ff-paused')), false, 'an opened playlist set off the pause');
+    ok(`computer science lessons with only "piano performances" to show: ${shownOf(rows)}`);
+
+    // Cards on a channel's own pages don't say whose they are, and Shorts and sidebar cards don't link to their
+    // channel, so these choices hold only if the page's data is read correctly.
+    const MRBEAST = { id: 'UCX6OQ3DkcsbYNE6H8uQQuVA', handle: '@MrBeast' };
+    const VERITASIUM = { id: 'UCHnyfMqiRRG1u-2MsSQLbXA', handle: '@veritasium' };
+    const channelPage = async ({ handle }, tab) => {
+      await yt.goto(`https://www.youtube.com/${handle}/${tab}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
+      return judged(20);
+    };
+    /** Goes on to another page without a page load, with the event YouTube's own links raise. */
+    const onTo = async (url, webCommandMetadata, browseEndpoint) => {
+      await yt.evaluate((endpoint) => {
+        document.querySelector('ytd-app').dispatchEvent(new CustomEvent('yt-navigate', { bubbles: true, composed: true, detail: { endpoint } }));
+      }, { commandMetadata: { webCommandMetadata: { url, apiUrl: '/youtubei/v1/browse', ...webCommandMetadata } }, browseEndpoint });
+      await yt.waitForFunction((url) => (location.pathname + location.search).toLowerCase() === url.toLowerCase(), { timeout: 20000 }, url);
+    };
+    const onToVideosOf = async ({ id, handle }) => {
+      await onTo(`/${handle}/videos`, { webPageType: 'WEB_PAGE_TYPE_CHANNEL', rootVe: 3611 }, { browseId: id, params: 'EgZ2aWRlb3PyBgQKAjoA', canonicalBaseUrl: `/${handle}` });
+      await sleep(2500); // the old page's cards make way
+      return judged(20);
+    };
+
+    step('Live YouTube: the pause of a feed where everything was hidden does not follow to a playlist');
+    await setSettings({ allow: ['sourdough baking'], debug: false });
+    await channelPage(MRBEAST, 'videos');
+    await yt.waitForFunction(() => document.documentElement.hasAttribute('data-ff-paused'), { timeout: 20000 });
+    // YouTube keeps the feed in the document, hidden, and goes on loading more of it for a moment.
+    await onTo('/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo', { webPageType: 'WEB_PAGE_TYPE_PLAYLIST', rootVe: 5754 }, { browseId: 'VLPL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo' });
+    await yt.waitForFunction(({ page, item }) => [...document.querySelectorAll(page)].some((el) => !el.hidden && el.querySelectorAll(item).length >= 20), { timeout: 30000 }, { page: PLAYLIST_PAGE, item: ITEM_SELECTOR });
+    await sleep(5000);
+    const followed = await yt.evaluate(() => ({ paused: document.documentElement.hasAttribute('data-ff-paused'), notice: Boolean(document.getElementById('focusfeed-notice')) }));
+    assert.deepEqual(followed, { paused: false, notice: false }, 'the playlist claims that everything on it was hidden');
+    ok(`from a paused channel page to the playlist: ${shownOf(await onScreen())}, no message`);
+
+    step('Live YouTube: "Play all" on a channel\'s page is held like any other video');
+    // It opens /watch_videos?video_ids=…, an address that names a row of videos rather than the one playing.
+    await channelPage({ handle: '@3blue1brown' }, '');
+    const playAll = await yt.evaluate(() => {
+      const link = [...document.querySelectorAll('a[href^="/watch_videos"]')].find((a) => a.getClientRects().length > 0);
+      link?.click();
+      return Boolean(link);
+    });
+    if (playAll) {
+      await yt.waitForFunction(() => location.pathname === '/watch_videos' && document.documentElement.getAttribute('data-ff-watch') === 'blocked', { timeout: 30000 });
+      await assertHeld('"Play all"');
+      ok('its first video does not match: block screen shown and playback held');
+    } else console.log('    no such button on the page today, so nothing was checked');
+
+    step('Live YouTube: a playlist started without naming a video is held like any other video');
+    await yt.goto('https://www.youtube.com/watch?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo', { waitUntil: 'domcontentloaded', timeout: 45000 });
+    await yt.waitForFunction(() => document.documentElement.getAttribute('data-ff-watch') === 'blocked', { timeout: 30000 });
+    await assertHeld('the first video of a playlist');
+    ok('its first video does not match: block screen shown and playback held');
+
+    step("Live YouTube: an always-allowed channel's own pages are full");
+    await setSettings({ allow: ['piano performances'], debug: false, disableShorts: false, channelOverrides: [{ key: MRBEAST.handle, label: 'MrBeast', mode: 'allow' }] });
+    const allowedPages = { videos: await channelPage(MRBEAST, 'videos'), shorts: await channelPage(MRBEAST, 'shorts') };
+    for (const [tab, list] of Object.entries(allowedPages)) assert.ok(list.every((card) => card.shown), `${tab} of an always-allowed channel: ${shownOf(list)}`);
+    const otherChannel = await onToVideosOf(VERITASIUM);
+    assert.ok(otherChannel.filter((card) => card.shown).length <= otherChannel.length / 10, `another channel, opened from there: ${shownOf(otherChannel)}`);
+    const andBack = await onToVideosOf(MRBEAST);
+    assert.ok(andBack.every((card) => card.shown), `the allowed channel, opened without a page load: ${shownOf(andBack)}`);
+    ok(`videos: ${shownOf(allowedPages.videos)}; Shorts: ${shownOf(allowedPages.shorts)}; on to another channel: ${shownOf(otherChannel)}; and back: ${shownOf(andBack)}`);
+
+    step('Live YouTube: an always-blocked channel stays away on its own pages');
+    await setSettings({ block: ['crypto'], debug: false, disableShorts: false, channelOverrides: [{ key: MRBEAST.handle, label: 'MrBeast', mode: 'block' }] });
+    const blockedPages = { videos: await channelPage(MRBEAST, 'videos'), shorts: await channelPage(MRBEAST, 'shorts') };
+    for (const [tab, list] of Object.entries(blockedPages)) assert.ok(list.every((card) => !card.shown), `${tab} of an always-blocked channel: ${shownOf(list)}`);
+    const untouchedChannel = await onToVideosOf(VERITASIUM);
+    assert.ok(untouchedChannel.filter((card) => card.shown).length >= untouchedChannel.length * 0.8, `another channel, opened from there: ${shownOf(untouchedChannel)}`);
+    ok(`videos: ${shownOf(blockedPages.videos)}; Shorts: ${shownOf(blockedPages.shorts)}; on to another channel: ${shownOf(untouchedChannel)}`);
+
+    step('Live YouTube: a channel typed by its name holds on its Playlists tab');
+    // The cards there say "Playlist" or "Course" where others say whose they are.
+    const lists = {};
+    for (const mode of ['allow', 'block']) {
+      await setSettings({
+        ...(mode === 'allow' ? { allow: ['piano performances'] } : { block: ['crypto'] }),
+        debug: false,
+        channelOverrides: [{ key: '3Blue1Brown', label: '3Blue1Brown', mode }],
+      });
+      lists[mode] = await channelPage({ handle: '@3blue1brown' }, 'playlists');
+      assert.ok(lists[mode].every((card) => card.shown === (mode === 'allow')), `always ${mode}: ${shownOf(lists[mode])}`);
+    }
+    ok(`always allow: ${shownOf(lists.allow)}; always block: ${shownOf(lists.block)}`);
+
+    step('Live YouTube: a choice about a channel holds beside a video');
+    for (const mode of ['allow', 'block']) {
+      await setSettings({
+        ...(mode === 'allow' ? { allow: ['piano performances'] } : { block: ['crypto'] }),
+        debug: false,
+        channelOverrides: [{ key: '@3blue1brown', label: '3Blue1Brown', mode }],
+        videoOverrides: [{ videoId: 'IHZwWFHWa-w', label: 'The open video', mode: 'allow' }],
+      });
+      await yt.goto('https://www.youtube.com/watch?v=IHZwWFHWa-w', { waitUntil: 'domcontentloaded', timeout: 45000 });
+      const beside = await judged(10);
+      const own = beside.filter((card) => /^3Blue1Brown\b/i.test(card.by));
+      const others = beside.filter((card) => card.by && !/3Blue1Brown/i.test(card.by));
+      assert.ok(own.length + others.length >= beside.length / 2, 'the sidebar cards no longer say whose they are where this test looks');
+      if (own.length === 0) console.log("    YouTube put none of the channel's videos beside this one, so only the others were checked");
+      assert.ok(own.every((card) => card.shown === (mode === 'allow')), `always ${mode}: ${shownOf(own)} of the channel's own cards`);
+      const othersShown = others.filter((card) => card.shown).length;
+      assert.ok(mode === 'allow' ? othersShown <= others.length / 5 : othersShown >= others.length * 0.8, `always ${mode}: ${shownOf(others)} of other channels' cards`);
+      ok(`always ${mode}: ${shownOf(own)} of the channel's cards, ${shownOf(others)} of the others'`);
+    }
+
+    step("Live YouTube: a music video on the label's channel counts as the artist's");
+    // Uploaded to "RihannaVEVO", shown under "Rihanna": her channel is the one on its cards.
+    const DIAMONDS = 'lWA2pjMjpBs';
+    const openDiamonds = () => yt.goto(`https://www.youtube.com/watch?v=${DIAMONDS}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
+    const heldOrNot = (state) => yt.waitForFunction((state) => document.documentElement.getAttribute('data-ff') === 'on' && document.documentElement.getAttribute('data-ff-watch') === state, { timeout: 30000 }, state);
+    await setSettings({ allow: ['piano performances'], debug: false });
+    await openDiamonds();
+    await heldOrNot('blocked');
+    const alwaysAllow = await yt.waitForSelector('::-p-aria([name="Always allow Rihanna"][role="button"])', { timeout: 5000 });
+    await alwaysAllow.click();
+    await heldOrNot(null);
+    await yt.goto('https://www.youtube.com/results?search_query=rihanna+diamonds', { waitUntil: 'domcontentloaded', timeout: 45000 });
+    await judged(10);
+    // Her own card for it, not a mix that starts with it.
+    const herCards = `:is(${ITEM_SELECTOR}):has(a[href^="/watch?v=${DIAMONDS}"]):has(a[href="/channel/UCcgqSM4YEo5vVQpqwN-MaNw"])`;
+    const inSearch = await yt.$$eval(herCards, (found) => found.map((el) => getComputedStyle(el).display !== 'none'));
+    assert.ok(inSearch.length > 0 && inSearch.every(Boolean), `the video just allowed, in search: ${inSearch}`);
+    await setSettings({ block: ['crypto'], debug: false, channelOverrides: [{ key: '@rihanna', label: '@rihanna', mode: 'block' }] });
+    await openDiamonds();
+    await heldOrNot('blocked');
+    ok('"Always allow Rihanna" releases it and shows it in search; with @rihanna always blocked it is held');
 
     step('Live YouTube: Shorts turned off');
     // No topics, so filtering itself is off: only the Shorts setting can stop the Short.

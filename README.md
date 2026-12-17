@@ -16,7 +16,8 @@ model and a bundled knowledge base of 1,530 topics. There is no backend, no acco
 
 ## Install
 
-Requirements: Node 22.18 or later (or 23.6+; some scripts and tests import TypeScript directly) and Chrome 116+.
+Requirements: Node 22.18 or later (or 23.6+; some scripts and tests import TypeScript directly) and Chrome 116+. Building
+on a Mac needs Apple silicon: the ONNX Runtime package used at build time no longer supports Intel Macs.
 
 ```bash
 npm install
@@ -31,11 +32,14 @@ npm run build
 revisions, every file checked against a SHA-256) into `public/`, and writes the licences of everything bundled into
 `THIRD_PARTY_NOTICES.txt`; then `scripts/build-kb.mjs`, which packages the topic knowledge base (`kb/kb.json`) with one
 precomputed embedding per topic name. After that, everything is local. `npm install` also downloads Chrome for Testing
-(about 150 MB, into `~/.cache/puppeteer`) for the end-to-end tests; set `PUPPETEER_SKIP_DOWNLOAD=1` if you only want to
-build.
+(about 300 MB, 600 MB on disk, into `~/.cache/puppeteer`) for the end-to-end tests; set `PUPPETEER_SKIP_DOWNLOAD=1` if
+you only want to build. If npm skipped that download (npm 12 does by default), `npx puppeteer browsers install` makes up
+for it.
 
 Then load it: open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose
-`.output/chrome-mv3`. For development with hot reload: `npm run dev`.
+`.output/chrome-mv3`. On a Mac, press Cmd+Shift+. in that dialog to see the hidden `.output` folder. After a later build,
+press the reload button on Guestlist's card there: restarting Chrome alone keeps the old background script running. For
+development with hot reload: `npm run dev`.
 
 ## Using it
 
@@ -62,7 +66,9 @@ Under **Advanced settings**:
 - **Debug mode** labels every card with its score and the topic and evidence behind it, and dims hidden cards instead
   of removing them. **Acceleration** (WebGPU, experimental) and clearing the **Embedding cache** are here too.
 - **Overrides.** Always allow or always block a channel or a single video; the block screen's buttons add them.
-  Overrides beat topics; a video override beats a channel override.
+  Overrides beat topics; a video override beats a channel override. A video several channels made together counts as its
+  uploader's, and on the page of a channel that took part as that channel's. A music video uploaded to the label's
+  channel (such as RihannaVEVO) counts as the artist's, under whose name YouTube shows it.
 
 Sponsored cards and ads are left exactly as YouTube shows them: Guestlist is not an ad blocker.
 
@@ -270,8 +276,9 @@ The full method, every experiment and its independent verification are in [`eval
 - **YouTube (`src/youtube`, `src/entrypoints/youtube*.ts`)**: `feed-filter.ts` (cards, batched, re-checked when
   YouTube recycles them, pauses endless loading when everything is hidden), `watch-guard.ts` (holds playback until the
   video is judged; fails closed for that one video, never for all of YouTube), `evidence.ts` / `gather.ts` (the
-  look-closer lookups), `page-bridge.ts` and `youtube-bridge.content.ts` (read-only access to YouTube's in-page data,
-  only while filtering is on).
+  look-closer lookups), `page-bridge.ts`, `youtube-bridge.content.ts` and `card-channels.ts` (read-only access to
+  YouTube's in-page data, only while filtering is on: the open video's details, and the channel of cards that do not
+  show it in a readable way, such as Shorts, the cards beside a video and those on a channel's own page).
 
 ## Tests
 
@@ -304,7 +311,12 @@ YouTube: nothing is read, hidden or held before consent; on-topic search results
 sponsored cards stay visible, and endless loading pauses; a blocked direct link is blocked with playback held, and no
 message about the sidebar covers the block screen; with suggestions on, the block screen offers topics, and tapping one
 adds it and releases the video; an allowed video actually plays; in-page navigation is re-checked in both directions; a
-close call fetches the transcript; no close-call lookup is made with "look closer" off; blocklist-only mode; and Shorts.
+close call fetches the transcript; no close-call lookup is made with "look closer" off; blocklist-only mode; an opened
+playlist keeps all its videos, and the pause of the feed before does not follow to it; "Play all" on a channel's page
+and a playlist started without naming a video are held like any other video; an always-allowed or always-blocked channel
+is shown or hidden as a whole on its own pages, also after moving between channels without a page load, on its Playlists
+tab when it was typed by name, and beside a video; a music video on the label's channel counts as the artist's; and
+Shorts.
 `node tests/e2e/evidence.live.mjs` checks the three anonymous requests against live YouTube with the extension's exact
 options.
 
@@ -334,6 +346,17 @@ remote origins.
   open yourself are not filtered row by row, but a disallowed video from one is still blocked when it plays.
 - **Endless feeds.** With a strict whitelist the home feed can run dry; after 30 hidden items in a row Guestlist stops
   loading more and says so.
+- **Channel overrides go by what YouTube reveals.** Shorts outside their channel's own page carry only the channel's
+  "UC…" id, so an override typed as a name or an @handle misses them there. Cards of official artist channels give the
+  name and the id but no @handle, so there one typed as an @handle counts only where it is the name without its spaces
+  (@TaylorSwift); some other cards show only the @handle, so one typed as a "UC…" id can miss those. A joint video's
+  card says "A and B", which a typed name does not match. The block screen's **Always allow** saves every id and handle
+  the page gives, which holds in all these places. Old channel links (/c/… and /user/…) are not taken: the name in them
+  appears nowhere else. The automatic "… - Topic" channels have no handle, and their own pages are not recognised.
+- **The large rotating banner** on pages such as Gaming and Music shows several videos in turn, so it cannot be judged as
+  one: with a "Show me" list it is hidden, with only a "Never show me" list it stays.
+- A "show" on a channel's Playlists tab links to no video, so it cannot be judged: with a "Show me" list it is hidden,
+  with only a "Never show me" list it stays, whatever is chosen for the channel.
 - **Fail-closed.** A video that cannot be checked is not played ("Couldn't check this video", with Try again). If the
   model itself cannot run, feed cards stay hidden and, after a few failed attempts, the page says so with Try again;
   switch Guestlist off from the toolbar to use YouTube unfiltered.

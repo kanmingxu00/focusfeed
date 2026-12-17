@@ -5,11 +5,9 @@
  * style.css hides exactly these elements until they are classified; a unit
  * test keeps the two lists in sync.
  *
- * Deliberately not listed: the rows of a playlist the user opened (ytd-playlist-video-renderer)
- * and of the queue beside the player (ytd-playlist-panel-video-renderer). Those are lists the
- * user chose, not recommendations: a whitelist would empty their own Watch Later and set off the
- * "everything here was hidden" pause. Playing a disallowed video from one is still stopped on the
- * watch page.
+ * Deliberately not listed: the rows of the queue beside the player (ytd-playlist-panel-video-renderer),
+ * a list the user chose. The rows of a playlist page are such a list too, but YouTube draws them with a
+ * card listed here: see PLAYLIST_PAGE.
  */
 export const ITEM_SELECTORS = [
   'ytd-rich-item-renderer', // home, subscriptions, channel pages
@@ -22,12 +20,20 @@ export const ITEM_SELECTORS = [
   'ytd-radio-renderer',
   'ytd-playlist-renderer',
   'ytd-movie-renderer',
+  'ytd-grid-movie-renderer', // Movies & TV
   'yt-lockup-view-model', // new generic card
   'ytm-shorts-lockup-view-model', // Shorts card
   'ytm-shorts-lockup-view-model-v2',
 ] as const;
 
 export const ITEM_SELECTOR = ITEM_SELECTORS.join(',');
+
+/**
+ * The page of a playlist the user opened. Nothing on it is hidden or judged: its rows are a list the user
+ * chose, not recommendations. A whitelist would empty their own Watch Later and set off the "everything
+ * here was hidden" pause. Playing a disallowed video from it is still stopped on the watch page.
+ */
+export const PLAYLIST_PAGE = "ytd-browse[page-subtype='playlist']";
 
 /**
  * Sponsored cards. Guestlist is not an ad blocker: cards containing one of these, or inside one, are

@@ -12,6 +12,14 @@ export interface VideoMeta {
    * handle). Used to match channel overrides only, never scored.
    */
   handle?: string;
+  /**
+   * The channel YouTube shows an opened video under, when that is not the one it was uploaded to: the artist's, for a
+   * video on the label's channel ("RihannaVEVO"). Cards name this one. Null when there is no such channel; left out
+   * while that is not known yet. Used to match channel overrides only, never scored.
+   */
+  shownAs?: { channelId: string; channel?: string } | null;
+  /** The list a card's link opens its video in. The card of a playlist stands for that playlist, not for the video. */
+  playlistId?: string;
   isShort?: boolean;
   /**
    * Where the decision is being made. A 'card' is judged on its title and channel (and, for a close

@@ -42,10 +42,10 @@ describe('parseChannelFeed', () => {
     <entry><yt:videoId>bbbbbbbbbbb</yt:videoId><title>Second upload</title><media:group><media:description></media:description></media:group></entry>
   </feed>`;
 
-  it('reads titles, ids and descriptions', () => {
+  it('reads titles and ids, and nothing else', () => {
     expect(parseChannelFeed(feed)).toEqual([
-      { videoId: 'aaaaaaaaaaa', title: 'Why caches are "fast"', description: 'Line one line two <3' },
-      { videoId: 'bbbbbbbbbbb', title: 'Second upload', description: '' },
+      { videoId: 'aaaaaaaaaaa', title: 'Why caches are "fast"' },
+      { videoId: 'bbbbbbbbbbb', title: 'Second upload' },
     ]);
   });
 

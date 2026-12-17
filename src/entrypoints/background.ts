@@ -6,7 +6,7 @@
 import { commitAbandonedDrafts } from '@/shared/drafts';
 import { DRAFT_PORT, type ClientMessage, type EngineApi, type EngineMethod, type OffscreenRequest, type RpcResult } from '@/shared/messages';
 import { isFilteringActive, loadSettings, MAX_TOPICS, toClassifierConfig, watchSettings, type Settings } from '@/shared/settings';
-import { addToStats, emptyStats, loadStats, saveStats } from '@/shared/stats';
+import { addToStats, deleteOldDays, emptyStats, loadStats, saveStats } from '@/shared/stats';
 
 const OFFSCREEN_URL = 'offscreen.html';
 
@@ -76,7 +76,7 @@ export default defineBackground(() => {
   }
 
   // ---- statistics (serialised read-modify-write)
-  let statsChain: Promise<unknown> = Promise.resolve();
+  let statsChain: Promise<unknown> = deleteOldDays().catch(() => {});
   function updateStats(allowed: number, blocked: number): Promise<unknown> {
     statsChain = statsChain
       .then(async () => saveStats(addToStats(await loadStats(), { allowed, blocked })))

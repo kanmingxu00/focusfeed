@@ -1,4 +1,4 @@
-import { env, pipeline, type FeatureExtractionPipeline, type ProgressInfo } from '@huggingface/transformers';
+import { env, LogLevel, pipeline, type FeatureExtractionPipeline, type ProgressInfo } from '@huggingface/transformers';
 import type { Embedder } from '@/engine/types';
 import type { EngineStatus } from '@/shared/messages';
 import type { Device } from '@/shared/settings';
@@ -18,6 +18,9 @@ function configureRuntime(origin: string): void {
   // The Cache API rejects chrome-extension:// requests, and the files are local anyway.
   env.useBrowserCache = false;
   env.useWasmCache = false;
+  // Extension files come without a content length, which the library warns about at every start. Chrome lists
+  // warnings under "Errors" for an extension loaded by hand, where they look like a fault.
+  env.logLevel = LogLevel.ERROR;
 
   const wasm = env.backends.onnx.wasm!;
   wasm.wasmPaths = {
