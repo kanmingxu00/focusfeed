@@ -1,4 +1,4 @@
-// Experiment 6 — the filter-bubble case. FocusFeed hides everything else, so a user's feed drifts toward the topic
+// Experiment 6 — the filter-bubble case. Guestlist hides everything else, so a user's feed drifts toward the topic
 // they whitelisted. Simulate a feed in which ONE topic is 40% of what was seen (all other topics as they come) and
 // look at that topic's own recall / F1 at the single global threshold, for every topic in turn.
 import { loadSplit } from '../../lib/run.mjs';

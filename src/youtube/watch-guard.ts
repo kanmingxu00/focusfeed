@@ -177,7 +177,7 @@ export class WatchGuard {
     if (this.shortsOff(target, settings)) {
       return this.block({
         heading: 'Shorts are turned off',
-        detail: 'You turned off Shorts in FocusFeed.',
+        detail: 'You turned off Shorts in Guestlist.',
         actions: [this.backAction(true)],
       });
     }
@@ -287,7 +287,7 @@ export class WatchGuard {
       if (Date.now() >= deadline) break;
       await sleep(BRIDGE_POLL_MS);
     }
-    if (this.playAttempted) throw new Error('FocusFeed couldn’t tell which video this page plays.');
+    if (this.playAttempted) throw new Error('Guestlist couldn’t tell which video this page plays.');
     return null;
   }
 
@@ -446,7 +446,7 @@ export class WatchGuard {
     try {
       const videoId = await this.offPageVideo(container);
       if (!current()) return;
-      // A player that cannot say what it holds (an advert, say): FocusFeed is not an ad blocker, so it plays.
+      // A player that cannot say what it holds (an advert, say): Guestlist is not an ad blocker, so it plays.
       const allowed = videoId === undefined || (this.verdicts.get(videoId) ?? (await this.judgeOffPage(videoId, container, current)));
       if (!current()) return;
       if (!allowed) return this.hold(video, container, 'blocked');

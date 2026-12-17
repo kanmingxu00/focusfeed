@@ -84,7 +84,7 @@ export const DRAFT_HEARTBEAT_MS = 20_000;
 
 export async function send<M extends ClientMessage>(message: M): Promise<ClientResponses[M['type']]> {
   const response = (await chrome.runtime.sendMessage(message)) as RpcResult<ClientResponses[M['type']]> | undefined;
-  if (!response) throw new Error('No response from FocusFeed background');
+  if (!response) throw new Error('No response from Guestlist background');
   if (!response.ok) throw new Error(response.error);
   return response.value;
 }

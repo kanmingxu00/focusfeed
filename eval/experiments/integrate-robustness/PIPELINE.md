@@ -1,4 +1,4 @@
-# FocusFeed scoring pipeline — robustness integration
+# Guestlist scoring pipeline — robustness integration
 
 Porting specification. Reference implementation: `final.mjs` in this directory (`makeScorer`, `resolve`, `PARAMS`).
 Everything below can be implemented in TypeScript without reading it.

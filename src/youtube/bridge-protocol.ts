@@ -5,7 +5,7 @@
  * (player response, watch-next data, card view models) and posts plain, validated
  * values. It makes no network requests and changes nothing on the page. It only ever
  * answers requests, and the content script only asks while filtering is on, so before
- * consent or while FocusFeed is off nothing on the page is read.
+ * consent or while Guestlist is off nothing on the page is read.
  */
 export const BRIDGE_SOURCE = 'focusfeed:bridge';
 export const BRIDGE_REQUEST = 'focusfeed:request';

@@ -1,6 +1,6 @@
 # Chrome Web Store submission notes
 
-Build the upload with `npm run zip` → `.output/focusfeed-<version>-chrome.zip`.
+Build the upload with `npm run zip` → `.output/guestlist-<version>-chrome.zip`.
 
 These notes reflect the store policies as researched on 2026-11-30 (see "What changed in 2026" below). Re-read the
 current Program Policies before submitting; they change.

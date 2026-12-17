@@ -5,7 +5,7 @@ export type Device = 'wasm' | 'webgpu';
 
 export interface Settings {
   /**
-   * The user has read what FocusFeed reads and where it is processed, and chose to start.
+   * The user has read what Guestlist reads and where it is processed, and chose to start.
    * Nothing on YouTube is read or filtered before this is true.
    */
   consent: boolean;

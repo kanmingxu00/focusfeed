@@ -60,11 +60,11 @@ export function App({ variant }: { variant: 'popup' | 'page' }) {
         <Logo />
       </div>
       <div className="min-w-0 flex-1">
-        <h1 className="text-[15px] leading-tight font-semibold tracking-tight">FocusFeed</h1>
+        <h1 className="text-[15px] leading-tight font-semibold tracking-tight">Guestlist</h1>
         <p className="truncate text-xs text-muted">{summary(settings)}</p>
       </div>
       {settings.consent && (
-        <Switch label="Enable FocusFeed" checked={settings.enabled} onChange={(v) => update((s) => ({ ...s, enabled: v }))} />
+        <Switch label="Enable Guestlist" checked={settings.enabled} onChange={(v) => update((s) => ({ ...s, enabled: v }))} />
       )}
     </header>
   );
@@ -191,7 +191,7 @@ function TodayLine({ stats }: { stats: Stats | null }) {
   );
 }
 
-/** First-run disclosure. FocusFeed reads nothing on YouTube until the user has seen this and chosen to start. */
+/** First-run disclosure. Guestlist reads nothing on YouTube until the user has seen this and chosen to start. */
 function ConsentCard({ onAccept }: { onAccept(): void }) {
   const points = [
     ['What it reads', 'Titles, channel names, descriptions and tags of videos on the YouTube pages you visit.'],
@@ -204,7 +204,7 @@ function ConsentCard({ onAccept }: { onAccept(): void }) {
   ] as const;
   return (
     <Card className="p-4">
-      <h2 className="text-[15px] font-semibold tracking-tight">Before FocusFeed starts</h2>
+      <h2 className="text-[15px] font-semibold tracking-tight">Before Guestlist starts</h2>
       <dl className="mt-3 space-y-2.5">
         {points.map(([term, detail]) => (
           <div key={term}>

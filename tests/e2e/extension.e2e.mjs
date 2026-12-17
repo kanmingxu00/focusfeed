@@ -325,12 +325,12 @@ try {
     };
     const mainTopics = { allow: ['system design', 'piano performances', 'Chinese language learning'], block: ['crypto'] };
 
-    // First of the YouTube steps on purpose: no YouTube page has seen FocusFeed switched on in this
+    // First of the YouTube steps on purpose: no YouTube page has seen Guestlist switched on in this
     // profile yet, so nothing may be hidden ahead of the settings either.
     step('Live YouTube: nothing is read, hidden or held before consent');
     await setSettings({ ...mainTopics, consent: false });
-    // From before any page script runs: every FocusFeed attribute set anywhere in the document, and every
-    // message between FocusFeed's content script and its page bridge.
+    // From before any page script runs: every Guestlist attribute set anywhere in the document, and every
+    // message between Guestlist's content script and its page bridge.
     const recorder = await yt.evaluateOnNewDocument(() => {
       const seen = { attributes: [], messages: 0 };
       window.__focusfeedSeen = seen;
@@ -353,8 +353,8 @@ try {
         present: [...new Set([...document.querySelectorAll('*')].flatMap((el) => el.getAttributeNames().filter((n) => n.startsWith('data-ff'))))],
         ui: ['focusfeed-overlay', 'focusfeed-pill', 'focusfeed-notice'].filter((id) => document.getElementById(id)),
       }));
-      assert.deepEqual({ set: seen.attributes, present: seen.present, ui: seen.ui }, { set: [], present: [], ui: [] }, `FocusFeed touched ${url} before consent`);
-      assert.equal(seen.messages, 0, `FocusFeed talked to the page bridge on ${url} before consent`);
+      assert.deepEqual({ set: seen.attributes, present: seen.present, ui: seen.ui }, { set: [], present: [], ui: [] }, `Guestlist touched ${url} before consent`);
+      assert.equal(seen.messages, 0, `Guestlist talked to the page bridge on ${url} before consent`);
     }
     assert.deepEqual(lookups, { channel: 0, transcript: 0 }, 'lookups were made before consent');
     await yt.removeScriptToEvaluateOnNewDocument(recorder.identifier);

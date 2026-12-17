@@ -1,10 +1,10 @@
-# FocusFeed — a topic filter for YouTube
+# Guestlist — a topic filter for YouTube
 
 > Don't quit YouTube. Decide what YouTube is allowed to show you.
 
-FocusFeed is a Chrome extension (Manifest V3) that turns YouTube into an intentional feed. You type, separated by
+Guestlist is a Chrome extension (Manifest V3) that turns YouTube into an intentional feed. You type, separated by
 commas, the topics you want ("system design, piano performances, learn Mandarin") and the ones you never want
-("crypto, mukbang"). FocusFeed hides everything else on the home page, in search, in the sidebar, in subscriptions, on
+("crypto, mukbang"). Guestlist hides everything else on the home page, in search, in the sidebar, in subscriptions, on
 channel pages and in the player itself.
 
 Matching is semantic, not keyword-based, and runs **on your device** with a bundled, quantized `all-MiniLM-L6-v2`
@@ -41,7 +41,7 @@ Then load it: open `chrome://extensions`, turn on **Developer mode**, click **Lo
 The popup is just the two lists, an on/off switch and a count of what was hidden today. Everything else is under
 **Advanced settings** at the bottom of the popup (and of the options page), and none of it needs touching.
 
-- **First run.** FocusFeed explains what it reads and where it is processed, and touches nothing on YouTube until you
+- **First run.** Guestlist explains what it reads and where it is processed, and touches nothing on YouTube until you
   choose **Start filtering**.
 - **Show me / Never show me.** Type topics separated by commas (or paste a list). Select a topic to see how it was
   understood ("Also matches: load balancing and caching, database scaling, …"). With at least one "Show me" topic,
@@ -55,14 +55,14 @@ Under **Advanced settings**:
 - **Try a title.** Paste any title to see its score for every topic on both lists.
 - **Hide Shorts.** Removes Shorts shelves, tabs and the Shorts player.
 - **Suggest topics on the block screen** (off by default); see [Topic suggestions](#topic-suggestions).
-- **Look closer when unsure** (on by default). For close calls, FocusFeed may fetch a channel's public upload feed or
-  the start of the opened video's transcript; see [What FocusFeed reads](#what-focusfeed-reads-and-why).
+- **Look closer when unsure** (on by default). For close calls, Guestlist may fetch a channel's public upload feed or
+  the start of the opened video's transcript; see [What Guestlist reads](#what-guestlist-reads-and-why).
 - **Debug mode** labels every card with its score and the topic and evidence behind it, and dims hidden cards instead
   of removing them. **Acceleration** (WebGPU, experimental) and clearing the **Embedding cache** are here too.
 - **Overrides.** Always allow or always block a channel or a single video; the block screen's buttons add them.
   Overrides beat topics; a video override beats a channel override.
 
-Sponsored cards and ads are left exactly as YouTube shows them: FocusFeed is not an ad blocker.
+Sponsored cards and ads are left exactly as YouTube shows them: Guestlist is not an ad blocker.
 
 ## Show me and never show me: how the two lists combine
 
@@ -120,7 +120,7 @@ about Anthropic. On 18 pages written while designing it, it keeps out "Tesla", "
 on pages about them, and misses "Rust", "jazz", "sharks", "nails", "React" and "Fallout". The same test has a held-out
 half that has not been run yet.
 
-## What FocusFeed reads, and why
+## What Guestlist reads, and why
 
 Every signal a page offers was measured on real videos before deciding whether to use it (see
 [Accuracy](#accuracy)). In order of what they are worth:
@@ -315,7 +315,7 @@ npm run typecheck
 npm run zip
 ```
 
-produces `.output/focusfeed-<version>-chrome.zip`. See [docs/chrome-web-store.md](docs/chrome-web-store.md) for the
+produces `.output/guestlist-<version>-chrome.zip`. See [docs/chrome-web-store.md](docs/chrome-web-store.md) for the
 single-purpose statement, permission justifications, the 2026 data-disclosure rules and the remaining submission
 steps, and [PRIVACY.md](PRIVACY.md) for the privacy policy. All executable code ships in the package: scripts, the
 WebAssembly runtime, the model and the knowledge base. The CSP is `script-src 'self' 'wasm-unsafe-eval'` with no
@@ -329,11 +329,11 @@ remote origins.
   selector is added; if the in-page data changes, opened videos fall back to a cookie-free fetch of their own page.
 - Only `www.youtube.com`: not `m.youtube.com`, YouTube Music, or players embedded on other sites. Playlist pages you
   open yourself are not filtered row by row, but a disallowed video from one is still blocked when it plays.
-- **Endless feeds.** With a strict whitelist the home feed can run dry; after 30 hidden items in a row FocusFeed stops
+- **Endless feeds.** With a strict whitelist the home feed can run dry; after 30 hidden items in a row Guestlist stops
   loading more and says so.
 - **Fail-closed.** A video that cannot be checked is not played ("Couldn't check this video", with Try again). If the
   model itself cannot run, feed cards stay hidden and, after a few failed attempts, the page says so with Try again;
-  switch FocusFeed off from the toolbar to use YouTube unfiltered.
+  switch Guestlist off from the toolbar to use YouTube unfiltered.
 - WebGPU is optional and off by default; for a model this small it is not meaningfully faster than WASM.
 
 ## Project layout
@@ -351,6 +351,9 @@ tests/             unit, classification (real model, real videos), e2e (real Chr
 scripts/           asset fetching, knowledge-base packaging, corpus collection
 ```
 
+Storage keys, element ids and this repository still say `focusfeed`, the project's first name. Keep the storage keys:
+renaming them would lose what people have saved.
+
 ## Third-party
 
 - [Transformers.js](https://github.com/huggingface/transformers.js) — Apache-2.0.
@@ -358,10 +361,10 @@ scripts/           asset fetching, knowledge-base packaging, corpus collection
 - [`all-MiniLM-L6-v2`](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) (ONNX export by Xenova) — Apache-2.0.
 - [React](https://react.dev) — MIT.
 
-FocusFeed's own code is released under the [MIT licence](LICENSE). The model and the libraries above keep their own
+Guestlist's own code is released under the [MIT licence](LICENSE). The model and the libraries above keep their own
 licences. The model weights are downloaded at build time (pinned revision) and the ONNX Runtime binary is copied from
 the `onnxruntime-web` npm package; neither is stored in this repository, but both are included in the built extension,
 together with `THIRD_PARTY_NOTICES.txt` and their licence files.
 
-FocusFeed is an independent project, not affiliated with or endorsed by YouTube or Google. YouTube is a trademark of
+Guestlist is an independent project, not affiliated with or endorsed by YouTube or Google. YouTube is a trademark of
 Google LLC.

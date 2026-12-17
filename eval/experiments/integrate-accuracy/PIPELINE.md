@@ -1,4 +1,4 @@
-# FocusFeed scoring pipeline — porting specification (integrate-accuracy)
+# Guestlist scoring pipeline — porting specification (integrate-accuracy)
 
 Reference implementation: `eval/experiments/integrate-accuracy/final.mjs` (exports `makeScorer`, `resolve`, `PARAMS`).
 Run `node eval/experiments/integrate-accuracy/final.mjs [--split holdout] [--quick]` from the project root; it prints every table quoted here.

@@ -41,7 +41,7 @@ export default defineContentScript({
     const strings = (value: unknown, max: number): string[] | undefined =>
       Array.isArray(value) ? value.filter((v): v is string => typeof v === 'string').slice(0, max) : undefined;
 
-    /** The details FocusFeed judges a watch page on, from a player response. */
+    /** The details Guestlist judges a watch page on, from a player response. */
     const pick = (player: Json | undefined): BridgeDetails | null => {
       const d = player?.videoDetails;
       if (!d || typeof d.videoId !== 'string' || typeof d.title !== 'string') return null;

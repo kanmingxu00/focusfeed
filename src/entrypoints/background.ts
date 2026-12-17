@@ -27,7 +27,7 @@ export default defineBackground(() => {
   function showStartBadge(s: Settings): void {
     const waiting = !s.consent && (s.allow.length > 0 || s.block.length > 0);
     void chrome.action.setBadgeText({ text: waiting ? '!' : '' }).catch(() => {});
-    void chrome.action.setTitle({ title: waiting ? 'FocusFeed: not started yet. Click to review and start filtering.' : 'FocusFeed' }).catch(() => {});
+    void chrome.action.setTitle({ title: waiting ? 'Guestlist: not started yet. Click to review and start filtering.' : 'Guestlist' }).catch(() => {});
     if (waiting) void chrome.action.setBadgeBackgroundColor({ color: '#b45309' }).catch(() => {});
   }
 

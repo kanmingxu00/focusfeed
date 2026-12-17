@@ -1,5 +1,5 @@
 /*
- * FocusFeed — YouTube visibility rules.
+ * Guestlist — YouTube visibility rules.
  * Loaded from the manifest at document_start, so these apply before the first paint.
  * The card list below must match ITEM_SELECTORS in src/youtube/selectors.ts (enforced by a unit test).
  * Sponsored cards are never hidden by these rules: the content script marks them as allowed untouched.

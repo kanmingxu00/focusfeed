@@ -144,8 +144,8 @@ function Strictness({ settings, update }: { settings: Settings; update: UpdateSe
       <SectionTitle
         hint={
           blocklistOnly
-            ? 'How readily FocusFeed hides a video that resembles a “never show me” topic. Stricter hides more.'
-            : 'How sure FocusFeed must be before it shows a video. Stricter hides more.'
+            ? 'How readily Guestlist hides a video that resembles a “never show me” topic. Stricter hides more.'
+            : 'How sure Guestlist must be before it shows a video. Stricter hides more.'
         }
       >
         Strictness

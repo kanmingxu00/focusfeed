@@ -91,7 +91,7 @@ z ≈ √((1 − p)/p). When every topic has the same p (the benchmark: ≈ 7% e
 z and looks like perfect cross-topic calibration. When p differs between topics it does the opposite:
 
 - half the topics absent, or uneven presence: **-2.4 / -3.5** and **-3.1 / -2.9**, persona accuracy -1.1 / -1.3;
-- one topic at 40% of the feed (the normal outcome of using FocusFeed: you whitelist a topic, the feed fills with it):
+- one topic at 40% of the feed (the normal outcome of using Guestlist: you whitelist a topic, the feed fills with it):
   that topic's recall falls **75.2 → 41.4** (card) and **82.4 → 37.5** (watch). The more you watch a topic the more of
   it gets hidden — a self-defeating loop;
 - five videos seen: -11.6.

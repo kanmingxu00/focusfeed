@@ -134,7 +134,7 @@ export function showOverlay(content: OverlayContent): void {
 
   const mark = el('div', 'mark');
   mark.innerHTML = MARK_SVG; // static markup, no user data
-  card.append(mark, el('div', 'eyebrow', 'FocusFeed'), el('h1', '', content.heading));
+  card.append(mark, el('div', 'eyebrow', 'Guestlist'), el('h1', '', content.heading));
 
   if (content.title) {
     const video = el('div', 'video');

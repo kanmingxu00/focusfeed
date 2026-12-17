@@ -31,8 +31,8 @@ export default defineConfig({
     worker: { format: 'es' as const, plugins: () => [stripRemoteRuntimeUrl()] },
   }),
   manifest: {
-    name: 'FocusFeed — Topic Filter for YouTube',
-    short_name: 'FocusFeed',
+    name: 'Guestlist — Topic Filter for YouTube',
+    short_name: 'Guestlist',
     description:
       // Chrome rejects descriptions longer than 132 characters.
       'Decide what YouTube may show you. List the topics you want and the ones you never want; an on-device AI model hides the rest.',
@@ -44,7 +44,7 @@ export default defineConfig({
       extension_pages: "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'",
     },
     icons: { 16: 'icon/16.png', 32: 'icon/32.png', 48: 'icon/48.png', 128: 'icon/128.png' },
-    action: { default_title: 'FocusFeed' },
+    action: { default_title: 'Guestlist' },
   },
-  zip: { name: 'focusfeed' },
+  zip: { name: 'guestlist' },
 });

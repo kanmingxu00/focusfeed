@@ -180,13 +180,13 @@ function dropQueued(): void {
 }
 
 /**
- * Set while the settings last seen say FocusFeed or "look closer" is off. Callers only ask while
+ * Set while the settings last seen say Guestlist or "look closer" is off. Callers only ask while
  * both are on, but one that was already on its way to asking when the switch was flipped (it was
  * waiting for a channel id, say) must not get a request out afterwards.
  */
 let switchedOff = false;
 
-// Switching FocusFeed or "look closer" off withdraws every lookup that is still waiting or under way.
+// Switching Guestlist or "look closer" off withdraws every lookup that is still waiting or under way.
 watchSettings((settings) => {
   switchedOff = !settings.deepCheck || filterMode(settings) === 'off';
   if (!switchedOff) return;

@@ -97,7 +97,7 @@ export default defineContentScript({
     };
 
     const classify = async (videos: VideoMeta[]): Promise<Verdict[]> => {
-      if (!ctx.isValid) throw new Error('FocusFeed was updated — reload this tab.');
+      if (!ctx.isValid) throw new Error('Guestlist was updated — reload this tab.');
       return (await send({ type: 'classify', videos })).verdicts;
     };
 
@@ -120,13 +120,13 @@ export default defineContentScript({
       enrich,
       onStall: (hidden, resume) =>
         notify('stall', {
-          text: `The last ${hidden} items here were all hidden, so FocusFeed paused loading more.`,
+          text: `The last ${hidden} items here were all hidden, so Guestlist paused loading more.`,
           action: { label: 'Keep looking', onClick: resume },
         }),
       onResume: () => notify('stall', null),
       onError: (message, retry) =>
         notify('engine', {
-          text: `FocusFeed can’t check videos right now, so they stay hidden (${message}). You can pause it from its toolbar button.`,
+          text: `Guestlist can’t check videos right now, so they stay hidden (${message}). You can pause it from its toolbar button.`,
           action: { label: 'Try again', onClick: retry },
         }),
       onRecover: () => notify('engine', null),
@@ -179,7 +179,7 @@ export default defineContentScript({
       // A page that was never hidden early belongs to someone who may not have agreed yet: say nothing.
       if (!hiddenEarly) return;
       notify('settings', {
-        text: 'FocusFeed couldn’t read its settings, so nothing on this page is filtered.',
+        text: 'Guestlist couldn’t read its settings, so nothing on this page is filtered.',
         action: { label: 'Try again', onClick: readSettings },
       });
     };

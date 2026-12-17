@@ -135,7 +135,7 @@ async function writeNotices() {
     sections.push(`${name} ${entry.version} (${entry.license ?? 'licence not stated'})\n${texts.length > 0 ? texts.join('\n\n').trim() : fallback.trim()}`);
   }
   const header =
-    'FocusFeed bundles the following open-source packages. Their licences follow.\n' +
+    'Guestlist bundles the following open-source packages. Their licences follow.\n' +
     'The on-device model and the ONNX Runtime WebAssembly binary carry their own LICENSE files in models/ and ort/.\n';
   await writeFile(join(root, 'public/THIRD_PARTY_NOTICES.txt'), `${header}\n${sections.join(`\n\n${'-'.repeat(78)}\n\n`)}\n`);
   console.log(`[assets] licences of ${sections.length} bundled packages -> public/THIRD_PARTY_NOTICES.txt`);
