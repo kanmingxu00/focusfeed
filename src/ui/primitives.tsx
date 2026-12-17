@@ -27,8 +27,9 @@ export function Switch({ checked, onChange, label }: { checked: boolean; onChang
     >
       <span
         className={cx(
-          'absolute top-[3px] left-[3px] h-4 w-4 rounded-full bg-surface shadow-sm transition-transform duration-200',
-          checked && 'translate-x-4',
+          // In px like the track: rem sizes shrink with the 13px root font and leave the knob off centre.
+          'absolute top-[3px] left-[3px] h-[16px] w-[16px] rounded-full bg-surface shadow-sm transition-transform duration-200',
+          checked && 'translate-x-[16px]',
         )}
       />
     </button>
