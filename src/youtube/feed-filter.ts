@@ -205,7 +205,8 @@ export class FeedFilter {
   /** Reads one outermost card, then marks it, queues it for classification, or leaves it hidden. */
   private inspect(el: Element): void {
     // Sponsored cards are not ours to judge: leave them exactly as they are.
-    if (el.querySelector(AD_SELECTOR)) return this.markStatic(el, AD_SIG, 'allow', '');
+    // YouTube puts its marker inside the card on the home page and around it in search results.
+    if (el.closest(AD_SELECTOR) || el.querySelector(AD_SELECTOR)) return this.markStatic(el, AD_SIG, 'allow', '');
 
     const meta = extractVideo(el);
     if (!meta) {

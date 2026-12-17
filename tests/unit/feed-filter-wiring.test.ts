@@ -192,6 +192,27 @@ describe('FeedFilter: recycled cards (F28)', () => {
     expect(ad.getAttribute(STATE)).toBe('allow');
     expect(deps.classify).not.toHaveBeenCalled();
   });
+
+  // Search results put the sponsored marker around the card rather than inside it.
+  it.each([
+    ['whose title cannot be read', '<a href="https://www.googleadservices.com/pagead/aclk?x=1">Visit site</a>'],
+    ['that links to a video', `<a href="/watch?v=${id(9)}"><h3>a sponsored video</h3></a>`],
+    ['that has not been filled in yet', ''],
+  ])('never hides a card inside a sponsored slot: one %s', async (_, html) => {
+    for (const options of [WHITELIST, BLOCKLIST]) {
+      const { feed, deps } = setup();
+      const slot = document.createElement('ytd-ad-slot-renderer');
+      slot.innerHTML = `<ytd-in-feed-ad-layout-renderer><yt-lockup-view-model>${html}</yt-lockup-view-model></ytd-in-feed-ad-layout-renderer>`;
+      document.body.append(slot);
+      feed.configure(options);
+      feed.start();
+      await settle();
+      expect(slot.querySelector('yt-lockup-view-model')!.getAttribute(STATE)).toBe('allow');
+      expect(deps.classify).not.toHaveBeenCalled();
+      feed.stop();
+      slot.remove();
+    }
+  });
 });
 
 describe('FeedFilter: scans re-read only what changed (F27)', () => {

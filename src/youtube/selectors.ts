@@ -30,7 +30,7 @@ export const ITEM_SELECTORS = [
 export const ITEM_SELECTOR = ITEM_SELECTORS.join(',');
 
 /**
- * Sponsored cards. Guestlist is not an ad blocker: cards containing one of these are
+ * Sponsored cards. Guestlist is not an ad blocker: cards containing one of these, or inside one, are
  * left exactly as YouTube rendered them, in every mode.
  */
 export const AD_SELECTOR =
