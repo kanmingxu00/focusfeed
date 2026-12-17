@@ -74,6 +74,11 @@ html[data-ff-paused] ytd-continuation-item-renderer:not(ytd-comments ytd-continu
   display: none !important;
 }
 
+/*    The message about that pause waits while the open video is checked or blocked: the feed beside it is hidden then. */
+html[data-ff-watch] #focusfeed-notice[data-ff-notice='stall'] {
+  display: none !important;
+}
+
 /* 7. Watch page: nothing of the video is visible until it has been allowed. */
 html[data-ff-watch] :is(#movie_player, #shorts-player, #player-container, ytd-watch-metadata, ytd-reel-video-renderer, #secondary) {
   visibility: hidden !important;

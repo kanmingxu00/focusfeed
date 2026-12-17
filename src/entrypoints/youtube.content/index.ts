@@ -72,8 +72,8 @@ export default defineContentScript({
     const notify = (kind: NoticeKind, notice: Notice | null) => {
       if (notice) notices.set(kind, notice);
       else if (!notices.delete(kind)) return;
-      const top = NOTICE_KINDS.map((k) => notices.get(k)).find(Boolean);
-      if (top) showNotice(top.text, top.action);
+      const top = NOTICE_KINDS.find((k) => notices.has(k));
+      if (top) showNotice(top, notices.get(top)!.text, notices.get(top)!.action);
       else hideNotice();
     };
 

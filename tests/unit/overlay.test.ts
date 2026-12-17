@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
+import { readFileSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { hideOverlay, hideOverlayTopics, showOverlay, showOverlayTopics, type OverlayTopic } from '@/youtube/overlay';
+import { hideNotice, hideOverlay, hideOverlayTopics, showNotice, showOverlay, showOverlayTopics, type OverlayTopic } from '@/youtube/overlay';
 
 /** The overlay renders into a closed shadow root; keep a handle on it to look inside. */
 let roots: ShadowRoot[] = [];
@@ -99,5 +100,38 @@ describe('topics offered on the block screen', () => {
     await vi.waitFor(() => expect(chips().every((c) => !c.disabled)).toBe(true));
     click(chips()[1]!, { at: 4_000 });
     expect(other.onAdd).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe('the message at the bottom of the page', () => {
+  const visible = () => getComputedStyle(document.getElementById('focusfeed-notice')!).display !== 'none';
+  const action = { label: 'OK', onClick: () => {} };
+
+  afterEach(() => {
+    hideNotice();
+    document.documentElement.removeAttribute('data-ff-watch');
+  });
+
+  it('about a paused feed waits while the open video is checked or blocked; any other shows at once', () => {
+    const css = readFileSync('src/entrypoints/youtube.content/style.css', 'utf8');
+    const rule = /^html\[data-ff-watch\] #focusfeed-notice.*?^\}/ms.exec(css)?.[0];
+    expect(rule, 'rule not found in style.css').toBeDefined();
+    const style = document.createElement('style');
+    style.textContent = rule!;
+    document.head.append(style);
+
+    showNotice('stall', 'The last 30 items here were all hidden.', action);
+    expect(visible()).toBe(true);
+    for (const state of ['pending', 'blocked']) {
+      document.documentElement.setAttribute('data-ff-watch', state);
+      expect(visible()).toBe(false);
+    }
+    showNotice('engine', 'Videos cannot be checked right now.', action);
+    expect(visible()).toBe(true);
+
+    showNotice('stall', 'The last 30 items here were all hidden.', action);
+    document.documentElement.removeAttribute('data-ff-watch'); // the video was allowed: the feed is back in view
+    expect(visible()).toBe(true);
+    style.remove();
   });
 });

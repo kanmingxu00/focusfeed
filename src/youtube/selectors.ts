@@ -55,4 +55,6 @@ export const ATTR = {
   state: 'data-ff-state',
   /** On an item, debug mode only (it names the user's topics): label rendered via CSS. */
   label: 'data-ff-label',
+  /** On the message at the bottom of the page: what it is about ("settings" | "engine" | "stall"). */
+  notice: 'data-ff-notice',
 } as const;

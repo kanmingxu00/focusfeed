@@ -1,3 +1,5 @@
+import { ATTR } from './selectors';
+
 /**
  * The full-page "not on your whitelist" screen and the small debug pill.
  * Rendered in a closed shadow root so YouTube's styles and ours never mix.
@@ -216,9 +218,10 @@ export function hidePill(): void {
   document.getElementById(PILL_ID)?.remove();
 }
 
-/** A small, dismissible message at the bottom of the page with one action. */
-export function showNotice(text: string, action: OverlayAction): void {
+/** A small, dismissible message at the bottom of the page with one action. `kind` is marked on it for style.css. */
+export function showNotice(kind: string, text: string, action: OverlayAction): void {
   const root = mount(NOTICE_ID, NOTICE_CSS);
+  root.host.setAttribute(ATTR.notice, kind);
   const notice = el('div', 'notice');
   notice.setAttribute('role', 'status');
   const button = el('button', '', action.label);
