@@ -1,9 +1,10 @@
 // Prepares the third-party assets the extension ships with:
-//   1. The ONNX Runtime WebAssembly binary + loader (copied from node_modules), with its licence.
+//   1. The ONNX Runtime WebAssembly binary + loader (copied from node_modules), with its licence and the
+//      notices for the libraries compiled into it (downloaded once from its repository, at the same commit).
 //   2. The quantized all-MiniLM-L6-v2 model (downloaded once from Hugging Face, pinned to an exact
 //      revision, every file verified by SHA-256), with its licence.
 //   3. THIRD_PARTY_NOTICES.txt: the licence of every package bundled into the extension's code.
-// Nothing is fetched from Hugging Face or a CDN at runtime: the model and the runtime ship in the
+// Nothing is fetched from Hugging Face, GitHub or a CDN at runtime: the model and the runtime ship in the
 // package. The only requests the extension makes are to www.youtube.com, described in PRIVACY.md.
 import { createHash } from 'node:crypto';
 import { copyFile, mkdir, readdir, readFile, stat, writeFile } from 'node:fs/promises';
@@ -22,9 +23,13 @@ const MODEL_FILES = {
 };
 
 const ORT_FILES = ['ort-wasm-simd-threaded.asyncify.mjs', 'ort-wasm-simd-threaded.asyncify.wasm'];
+/** ThirdPartyNotices.txt at the commit onnxruntime-web was built from. Update it together with that package. */
+const ORT_NOTICES_SHA256 = '143764b952fdb1a7c69ce653bfba74a7744d6a8a573bfb73e235fba356c83de3';
 
 /** The packages whose code ends up in the extension's bundles, with everything they depend on. */
 const BUNDLED_ROOTS = ['react', 'react-dom', '@huggingface/transformers'];
+/** Build tools that leave a little code of their own in the bundles; what they depend on stays out. */
+const BUNDLED_ALONE = ['wxt', '@wxt-dev/browser', 'tailwindcss'];
 /** Dependencies used only under Node.js: never bundled into the extension, so not listed. */
 const NODE_ONLY = new Set(['sharp', 'onnxruntime-node']);
 
@@ -64,29 +69,33 @@ const ORT_LICENSE = `MIT License\n\nCopyright (c) Microsoft Corporation\n\n${MIT
 const exists = (p) => stat(p).then(() => true, () => false);
 const sha256 = async (p) => createHash('sha256').update(await readFile(p)).digest('hex');
 
+/** Downloads a pinned file once. A file left by an interrupted download fails the check and is fetched again. */
+async function download(url, dest, expected) {
+  if ((await exists(dest)) && (await sha256(dest)) === expected) return;
+  console.log(`[assets] downloading ${url}`);
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`Failed to download ${url}: ${res.status}`);
+  await mkdir(dirname(dest), { recursive: true });
+  await writeFile(dest, Buffer.from(await res.arrayBuffer()));
+  const actual = await sha256(dest);
+  if (actual !== expected) throw new Error(`[assets] checksum mismatch for ${url}\n  expected ${expected}\n  actual   ${actual}`);
+}
+
 async function copyOrt() {
   const from = join(root, 'node_modules/onnxruntime-web');
   const to = join(root, 'public/ort');
   await mkdir(to, { recursive: true });
   for (const f of ORT_FILES) await copyFile(join(from, 'dist', f), join(to, f));
   await writeFile(join(to, 'LICENSE'), ORT_LICENSE);
+  const commit = (await readFile(join(from, '__commit.txt'), 'utf8')).trim();
+  await download(`https://raw.githubusercontent.com/microsoft/onnxruntime/${commit}/ThirdPartyNotices.txt`, join(to, 'ThirdPartyNotices.txt'), ORT_NOTICES_SHA256);
   console.log(`[assets] ONNX Runtime wasm copied -> public/ort`);
 }
 
 async function fetchModel() {
   const base = join(root, 'public/models', MODEL_ID);
   for (const [file, expected] of Object.entries(MODEL_FILES)) {
-    const dest = join(base, file);
-    // A file left by an interrupted download fails the check and is fetched again.
-    if ((await exists(dest)) && (await sha256(dest)) === expected) continue;
-    const url = `https://huggingface.co/${MODEL_ID}/resolve/${MODEL_REVISION}/${file}`;
-    console.log(`[assets] downloading ${file}`);
-    const res = await fetch(url);
-    if (!res.ok) throw new Error(`Failed to download ${url}: ${res.status}`);
-    await mkdir(dirname(dest), { recursive: true });
-    await writeFile(dest, Buffer.from(await res.arrayBuffer()));
-    const actual = await sha256(dest);
-    if (actual !== expected) throw new Error(`[assets] checksum mismatch for ${file}\n  expected ${expected}\n  actual   ${actual}`);
+    await download(`https://huggingface.co/${MODEL_ID}/resolve/${MODEL_REVISION}/${file}`, join(base, file), expected);
   }
   const apache = await readFile(join(root, 'node_modules/@huggingface/transformers/LICENSE'), 'utf8');
   await writeFile(
@@ -119,6 +128,11 @@ async function writeNotices() {
     }
   };
   for (const name of BUNDLED_ROOTS) visit(resolve(packages, '', name));
+  for (const name of BUNDLED_ALONE) {
+    const path = resolve(packages, '', name);
+    if (!path) throw new Error(`[assets] ${name} is not in package-lock.json: update BUNDLED_ALONE`);
+    seen.set(path, packages[path]);
+  }
 
   const sections = [];
   for (const [path, entry] of [...seen].sort(([a], [b]) => a.localeCompare(b))) {
@@ -136,7 +150,7 @@ async function writeNotices() {
   }
   const header =
     'Guestlist bundles the following open-source packages. Their licences follow.\n' +
-    'The on-device model and the ONNX Runtime WebAssembly binary carry their own LICENSE files in models/ and ort/.\n';
+    'The on-device model and the ONNX Runtime WebAssembly binary carry their own licence files in models/ and ort/.\n';
   await writeFile(join(root, 'public/THIRD_PARTY_NOTICES.txt'), `${header}\n${sections.join(`\n\n${'-'.repeat(78)}\n\n`)}\n`);
   console.log(`[assets] licences of ${sections.length} bundled packages -> public/THIRD_PARTY_NOTICES.txt`);
 }

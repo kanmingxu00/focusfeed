@@ -27,11 +27,12 @@ npm run build
 ```
 
 `npm run build` first runs `scripts/fetch-assets.mjs`, which copies the ONNX Runtime WebAssembly binary out of
-`node_modules`, downloads the model once from Hugging Face (pinned revision, every file checked against a SHA-256) into
-`public/`, and writes the licences of everything bundled into `THIRD_PARTY_NOTICES.txt`; then `scripts/build-kb.mjs`,
-which packages the topic knowledge base (`kb/kb.json`) with one precomputed embedding per topic name. After that,
-everything is local. `npm install` also downloads Chrome for Testing (about 150 MB, into `~/.cache/puppeteer`) for the
-end-to-end tests; set `PUPPETEER_SKIP_DOWNLOAD=1` if you only want to build.
+`node_modules`, downloads the model once from Hugging Face and the runtime's licence notices from GitHub (pinned
+revisions, every file checked against a SHA-256) into `public/`, and writes the licences of everything bundled into
+`THIRD_PARTY_NOTICES.txt`; then `scripts/build-kb.mjs`, which packages the topic knowledge base (`kb/kb.json`) with one
+precomputed embedding per topic name. After that, everything is local. `npm install` also downloads Chrome for Testing
+(about 150 MB, into `~/.cache/puppeteer`) for the end-to-end tests; set `PUPPETEER_SKIP_DOWNLOAD=1` if you only want to
+build.
 
 Then load it: open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose
 `.output/chrome-mv3`. For development with hot reload: `npm run dev`.
@@ -42,7 +43,8 @@ The popup is just the two lists, an on/off switch and a count of what was hidden
 **Advanced settings** at the bottom of the popup (and of the options page), and none of it needs touching.
 
 - **First run.** Guestlist explains what it reads and where it is processed, and touches nothing on YouTube until you
-  choose **Start filtering**.
+  choose **Start filtering**. Reload YouTube tabs that were open before you installed it: Chrome does not run a new
+  extension in them.
 - **Show me / Never show me.** Type topics separated by commas (or paste a list). Select a topic to see how it was
   understood ("Also matches: load balancing and caching, database scaling, …"). With at least one "Show me" topic,
   everything else is hidden. With only "Never show me" topics, everything is shown except those.
@@ -293,17 +295,18 @@ eval/add-transcripts.mjs`. The accuracy tests also need `npm run build` (for `pu
 npm run test:e2e -- --youtube
 ```
 
-Loads the built extension into Chrome for Testing and checks, inside the packaged extension: the model loads under the
-extension CSP, verdicts come back through service worker → offscreen → worker, everything keeps working after the
-service worker is stopped and restarted, the UI renders (the popup's main screen holds only the topics, the rest is
-under Advanced settings), and the extension pages, the offscreen document and the inference worker make no external
-requests (the service worker is not observed). On live YouTube: nothing is read, hidden or held before consent;
-on-topic search results are shown and off-topic ones hidden, and endless loading pauses; a blocked direct link is
-blocked with playback held; with suggestions on, the block screen offers topics, and tapping one adds it and releases
-the video; an allowed video actually plays; in-page navigation is
-re-checked in both directions; a close call fetches the transcript; nothing is fetched with "look closer" off;
-blocklist-only mode; and Shorts. `node tests/e2e/evidence.live.mjs` checks the three anonymous requests against live
-YouTube with the extension's exact options.
+Loads the built extension into Chrome for Testing and checks, inside the packaged extension: only the first-run
+disclosure is shown until it is accepted, the model loads under the extension CSP, verdicts come back through service
+worker → offscreen → worker, everything keeps working after the service worker is stopped and restarted, the UI renders
+(the popup's main screen holds only the topics, the rest is under Advanced settings), and the extension pages, the
+offscreen document and the inference worker make no external requests (the service worker is not observed). On live
+YouTube: nothing is read, hidden or held before consent; on-topic search results are shown and off-topic ones hidden,
+sponsored cards stay visible, and endless loading pauses; a blocked direct link is blocked with playback held, and no
+message about the sidebar covers the block screen; with suggestions on, the block screen offers topics, and tapping one
+adds it and releases the video; an allowed video actually plays; in-page navigation is re-checked in both directions; a
+close call fetches the transcript; no close-call lookup is made with "look closer" off; blocklist-only mode; and Shorts.
+`node tests/e2e/evidence.live.mjs` checks the three anonymous requests against live YouTube with the extension's exact
+options.
 
 ```bash
 npm run typecheck
@@ -315,9 +318,9 @@ npm run typecheck
 npm run zip
 ```
 
-produces `.output/guestlist-<version>-chrome.zip`. See [docs/chrome-web-store.md](docs/chrome-web-store.md) for the
-single-purpose statement, permission justifications, the 2026 data-disclosure rules and the remaining submission
-steps, and [PRIVACY.md](PRIVACY.md) for the privacy policy. All executable code ships in the package: scripts, the
+produces `.output/guestlist-<version>-chrome.zip`. See [docs/store-listing.md](docs/store-listing.md) for everything the
+store's dashboard asks for, [docs/chrome-web-store.md](docs/chrome-web-store.md) for the policies behind it, and
+[PRIVACY.md](PRIVACY.md) for the privacy policy. All executable code ships in the package: scripts, the
 WebAssembly runtime, the model and the knowledge base. The CSP is `script-src 'self' 'wasm-unsafe-eval'` with no
 remote origins.
 

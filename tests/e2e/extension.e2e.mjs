@@ -6,11 +6,12 @@
  *   3. classification through background → offscreen → worker returns sane verdicts
  *   4. embeddings are persisted to IndexedDB
  *   5. everything still works after the service worker has been stopped and started again
- *   6. the popup UI works: topics typed with commas land in settings, playground judges a title
+ *   6. the UI works: only the disclosure is shown until the user agrees; topics typed with commas land in
+ *      settings, playground judges a title
  *   7. (optional, --youtube) the content script on live youtube.com: nothing read, hidden or held before
  *      consent; whitelist, never-show list, blocklist-only mode; a blocked direct link stays paused, an
- *      allowed one plays; videos opened without a page load are checked; Shorts off
- * Sponsored cards are left untouched by the feed filter; that is tested in tests/unit/feed-filter-wiring.test.ts.
+ *      allowed one plays; videos opened without a page load are checked; Shorts off; sponsored cards stay visible
+ *      (YouTube serves them when it likes: tests/unit/feed-filter-wiring.test.ts covers them on every run)
  *
  * Usage: npm run build && npm run test:e2e [-- --youtube] [-- --webgpu] [-- --headed]
  */
@@ -21,6 +22,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer';
 import { DEFAULT_THRESHOLD, SCORING, THRESHOLD_MAX, THRESHOLD_MIN, THRESHOLD_STEP } from '../../src/engine/params.ts';
+import { AD_SELECTOR, ITEM_SELECTOR } from '../../src/youtube/selectors.ts';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const extensionPath = join(root, '.output/chrome-mv3');
@@ -85,6 +87,19 @@ try {
       if (!r?.ok) throw new Error(r?.error ?? 'no response');
       return r.value;
     }, message);
+
+  step('First run: the disclosure comes first');
+  for (const file of ['popup.html', 'options.html']) {
+    await page.goto(`chrome-extension://${extensionId}/${file}`);
+    await page.waitForFunction(() => document.body.innerText.includes('you agree to this data being read'), { timeout: 15000 });
+    assert.equal(await page.$('input'), null, `${file} offers something to type into before the user has agreed`);
+  }
+  const consent = () => page.evaluate(async () => Boolean((await chrome.storage.local.get('settings')).settings?.consent));
+  assert.equal(await consent(), false);
+  await page.evaluate(() => [...document.querySelectorAll('button')].find((b) => b.textContent.trim() === 'Start filtering').click());
+  await page.waitForSelector('input[aria-label="Show me"]', { timeout: 5000 });
+  assert.equal(await consent(), true);
+  ok('popup and options page show only the disclosure until "Start filtering" is chosen; then the topics appear');
 
   step('Model load inside the packaged extension');
   let t0 = Date.now();
@@ -282,8 +297,9 @@ try {
       if (url.includes('/youtubei/v1/get_panel')) lookups.transcript++;
     });
     const cards = () =>
-      yt.evaluate(({ threshold, band }) => {
-        const all = [...document.querySelectorAll('[data-ff-state]')].filter((el) => !el.parentElement.closest('[data-ff-state]'));
+      yt.evaluate(({ threshold, band, ad }) => {
+        // Sponsored cards are always shown, so they say nothing about the filter; assertSponsoredShown looks at them.
+        const all = [...document.querySelectorAll('[data-ff-state]')].filter((el) => !el.parentElement.closest('[data-ff-state]') && !el.closest(ad) && !el.querySelector(ad));
         const videos = all.filter((c) => c.querySelector('a[href^="/watch"]'));
         // Labels exist in debug mode only: "✓ 4.12 · system design (tags)".
         const allowed = videos
@@ -305,7 +321,7 @@ try {
           sample: videos.slice(0, 12).map((c) => `${(c.getAttribute('data-ff-label') ?? '').padEnd(46).slice(0, 46)} | ${(c.querySelector('#video-title, h3')?.textContent ?? '').trim().slice(0, 64)}`),
           pick: safe ?? (best && { ...best, fallback: true }),
         };
-      }, { threshold: DEFAULT_THRESHOLD, band: SCORING.transcriptBand });
+      }, { threshold: DEFAULT_THRESHOLD, band: SCORING.transcriptBand, ad: AD_SELECTOR });
     const open = async (url, minCards = 5) => {
       await yt.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
       if (minCards > 0) await yt.waitForFunction((n) => document.querySelectorAll('[data-ff-state]').length >= n, { timeout: 30000 }, minCards);
@@ -322,6 +338,19 @@ try {
       const after = await times();
       assert.ok(after.every((v) => v.paused), `${what}: a video is playing`);
       assert.ok(after.every((v, i) => !before[i] || v.time - before[i].time < 0.5), `${what}: playback moved on: ${JSON.stringify({ before, after })}`);
+    };
+    /** Asserts that every sponsored card on the page is as visible as YouTube made it, and says how many there were. */
+    const assertSponsoredShown = async () => {
+      const sponsored = await yt.evaluate(({ ad, item }) => {
+        const slots = [...document.querySelectorAll(ad)].filter((el) => !el.parentElement.closest(ad));
+        const cards = new Set(slots.flatMap((el) => [...el.querySelectorAll(item), ...(el.closest(item) ? [el.closest(item)] : [])]));
+        return [...cards].map((el) => {
+          const { display, visibility } = getComputedStyle(el);
+          return { text: el.textContent.replace(/\s+/g, ' ').trim().slice(0, 60), hidden: display === 'none' || visibility !== 'visible' };
+        });
+      }, { ad: AD_SELECTOR, item: ITEM_SELECTOR });
+      assert.deepEqual(sponsored.filter((card) => card.hidden), [], 'sponsored cards were hidden');
+      ok(sponsored.length > 0 ? `all ${sponsored.length} sponsored cards are still visible` : 'YouTube served no sponsored cards here');
     };
     const mainTopics = { allow: ['system design', 'piano performances', 'Chinese language learning'], block: ['crypto'] };
 
@@ -369,6 +398,7 @@ try {
     assert.equal(onTopic.mode, 'whitelist');
     assert.ok(onTopic.allow >= 5, `expected on-topic results to be shown: ${JSON.stringify({ allow: onTopic.allow, block: onTopic.block })}`);
     ok(`${onTopic.allow} shown, ${onTopic.block} hidden`);
+    await assertSponsoredShown();
     await yt.screenshot({ path: join(shots, 'youtube-search-debug.png') });
 
     step('Live YouTube: an off-topic query is hidden, and endless loading is paused');
@@ -388,6 +418,7 @@ try {
     // before 30 video cards have been judged.
     assert.ok(offTopic.block >= 10 && offTopic.block > offTopic.allow * 5, `off-topic search should be hidden: ${JSON.stringify({ allow: offTopic.allow, block: offTopic.block })}`);
     ok(`${offTopic.allow} shown, ${offTopic.block} hidden`);
+    await assertSponsoredShown();
     const loaded = () => yt.evaluate(() => document.querySelectorAll('ytd-video-renderer').length);
     const loadedBefore = await loaded();
     for (let i = 0; i < 4; i++) {
@@ -420,10 +451,28 @@ try {
     await yt.screenshot({ path: join(shots, 'youtube-blocked-suggestions.png') });
     await sleep(600); // offered topics ignore pointer clicks for half a second after they appear
     await chips[0].click();
-    await page.waitForFunction(async (topic) => (await chrome.storage.local.get('settings')).settings.allow.includes(topic), { timeout: 5000 }, labels[0]);
+    // On a timer: this page is behind the YouTube tab, where the default (animation frames) never fires again.
+    await page.waitForFunction(async (topic) => (await chrome.storage.local.get('settings')).settings.allow.includes(topic), { timeout: 5000, polling: 100 }, labels[0]);
     // Every suggestion is checked first: once added, the video it was offered for plays.
     await yt.waitForFunction(() => !document.documentElement.hasAttribute('data-ff-watch') && !document.getElementById('focusfeed-overlay'), { timeout: 30000 });
     ok(`offered: ${labels.join(' · ')}; adding "${labels[0]}" released the video`);
+    await setSettings(mainTopics);
+
+    step('Live YouTube: messages about the sidebar stay off the block screen');
+    // Outside debug mode a sidebar whose videos are all hidden pauses like any feed, with a message about it.
+    await setSettings({ ...mainTopics, debug: false });
+    await yt.goto('https://www.youtube.com/watch?v=dQw4w9WgXcQ', { waitUntil: 'domcontentloaded', timeout: 45000 });
+    await yt.waitForFunction(() => document.documentElement.getAttribute('data-ff-watch') === 'blocked', { timeout: 30000 });
+    const messageShown = () => yt.evaluate(() => getComputedStyle(document.getElementById('focusfeed-notice')).display !== 'none');
+    const paused = await yt.waitForFunction(() => document.documentElement.hasAttribute('data-ff-paused'), { timeout: 20000 }).then(() => true, () => false);
+    if (paused) {
+      assert.equal(await messageShown(), false, 'the paused-feed message covers the block screen');
+      await yt.evaluate(() => document.documentElement.removeAttribute('data-ff-watch')); // what releasing the video does
+      assert.equal(await messageShown(), true, 'the paused-feed message does not come back with the sidebar');
+      ok('the sidebar paused behind the block screen; its message waits until the video is released');
+    } else {
+      console.log('    the sidebar did not fill up with hidden videos this time, so there was no message to check');
+    }
     await setSettings(mainTopics);
 
     const allowedVideo = onTopic.pick;

@@ -12,7 +12,7 @@ import { addWithoutMoving, updateSettings, type Settings, type TopicList } from 
  *    options page puts it back into its field. Opening a page never commits anything.
  *
  * It lives in session storage: both the pages and the service worker can reach it (unlike
- * localStorage), and half-typed text is never written to disk.
+ * localStorage), and text is not written to disk while it is being typed.
  */
 export type Drafts = Record<TopicList, string>;
 

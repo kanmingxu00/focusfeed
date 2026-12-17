@@ -31,11 +31,11 @@ export default defineConfig({
     worker: { format: 'es' as const, plugins: () => [stripRemoteRuntimeUrl()] },
   }),
   manifest: {
-    name: 'Guestlist — Topic Filter for YouTube',
+    name: 'Guestlist — Topic Filter for YouTube™',
     short_name: 'Guestlist',
     description:
       // Chrome rejects descriptions longer than 132 characters.
-      'Decide what YouTube may show you. List the topics you want and the ones you never want; an on-device AI model hides the rest.',
+      'Topic filter for YouTube™. List the topics you want to see and the ones you don’t. A model on your device hides what doesn’t fit.',
     minimum_chrome_version: '116',
     permissions: ['storage', 'offscreen'],
     content_security_policy: {

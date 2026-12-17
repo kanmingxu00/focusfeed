@@ -42,7 +42,7 @@ export function TopicsPanel({ settings, update }: { settings: Settings; update: 
     allow: 'Only videos about these are shown.',
     block:
       settings.allow.length > 0
-        ? 'Hidden even if they match something above.'
+        ? 'Hidden, unless something above is a closer match.'
         : 'Videos about these are hidden. Everything else stays visible.',
   };
   const placeholders: Record<ListId, string> = {

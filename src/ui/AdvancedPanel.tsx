@@ -61,7 +61,7 @@ export function AdvancedPanel({
         />
         <SettingRow
           title="Debug mode"
-          hint="Shows each video’s score and closest topic; hidden videos appear dimmed."
+          hint="Shows each video’s score and closest topic; hidden videos appear dimmed. While it is on, YouTube’s own scripts could read these labels."
           control={<Switch label="Debug mode" checked={settings.debug} onChange={(v) => update((s) => ({ ...s, debug: v }))} />}
         />
         <SettingRow

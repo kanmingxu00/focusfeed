@@ -87,17 +87,22 @@ export function App({ variant }: { variant: 'popup' | 'page' }) {
         </div>
         {consent}
         {!advanced && engineNotice}
-        <Card className="p-4">
-          <TopicsPanel settings={settings} update={update} />
-        </Card>
-        <div className="flex items-center justify-between gap-3 px-0.5">
-          <TodayLine stats={stats} />
-          <AdvancedToggle expanded={advanced} onClick={() => setAdvanced((open) => !open)} />
-        </div>
-        {advanced && (
-          <Card id="advanced-settings" className="p-4">
-            {advancedPanel}
-          </Card>
+        {/* Like the popup: nothing to type into, and so nothing to store, before the user has agreed. */}
+        {settings.consent && (
+          <>
+            <Card className="p-4">
+              <TopicsPanel settings={settings} update={update} />
+            </Card>
+            <div className="flex items-center justify-between gap-3 px-0.5">
+              <TodayLine stats={stats} filtering={active} />
+              <AdvancedToggle expanded={advanced} onClick={() => setAdvanced((open) => !open)} />
+            </div>
+            {advanced && (
+              <Card id="advanced-settings" className="p-4">
+                {advancedPanel}
+              </Card>
+            )}
+          </>
         )}
         <p className="pt-2 text-center text-xs text-muted">
           Everything runs on this device. No account, no server, no telemetry. The only site it ever contacts is YouTube itself.
@@ -148,7 +153,7 @@ export function App({ variant }: { variant: 'popup' | 'page' }) {
         <TopicsPanel settings={settings} update={update} />
       </div>
       <footer className="flex items-center justify-between gap-3 border-t border-line px-4 py-2">
-        <TodayLine stats={stats} />
+        <TodayLine stats={stats} filtering={active} />
         <AdvancedToggle
           autoFocus={returning.current}
           onClick={() => {
@@ -179,7 +184,11 @@ function AdvancedToggle({ expanded, autoFocus, onClick }: { expanded?: boolean; 
 }
 
 /** Today's count of hidden videos, in one quiet line. */
-function TodayLine({ stats }: { stats: Stats | null }) {
+function TodayLine({ stats, filtering }: { stats: Stats | null; filtering: boolean }) {
+  // Chrome does not run a new extension in tabs that were already open, so nothing happens there at first.
+  if (filtering && stats && stats.allowed + stats.blocked === 0) {
+    return <p className="min-w-0 text-[11px] text-muted">YouTube already open? Reload that tab once.</p>;
+  }
   const hiddenToday = stats?.days[dayKey()]?.blocked ?? 0;
   const hiddenEver = stats?.blocked ?? 0;
   return (
@@ -194,13 +203,19 @@ function TodayLine({ stats }: { stats: Stats | null }) {
 /** First-run disclosure. Guestlist reads nothing on YouTube until the user has seen this and chosen to start. */
 function ConsentCard({ onAccept }: { onAccept(): void }) {
   const points = [
-    ['What it reads', 'Titles, channel names, descriptions and tags of videos on the YouTube pages you visit.'],
-    ['Where it goes', 'Nowhere. A model inside this extension compares them with your topics on this device. There is no server, account or tracking.'],
     [
-      'Looking closer',
-      'For close calls it can also ask YouTube, without your cookies, for the start of a video’s transcript or a channel’s public feed. You can turn this off in Advanced settings.',
+      'What it reads',
+      'The address of the YouTube page you are on, and the titles, links and channel names of the videos on it. For a video you open, also its description, tags and category.',
     ],
-    ['What it keeps', 'Your topics and settings, simple counters, and a cache of numbers computed from video text. All stay in this browser.'],
+    [
+      'Where it goes',
+      'A model inside this extension compares it with your topics, on this device. Nothing goes to the developer, or to anyone but YouTube. There is no server, account or tracking.',
+    ],
+    [
+      'What it asks YouTube',
+      'If the page does not describe a video you open in time, it requests that video’s own page. For close calls it can also request the start of a video’s transcript or a channel’s public feed; you can turn those two off in Advanced settings. No request carries your cookies.',
+    ],
+    ['What it keeps', 'Your topics and settings, the videos and channels you allow or block, daily counts, and a cache of numbers computed from video text. All of it stays in this browser.'],
   ] as const;
   return (
     <Card className="p-4">
@@ -208,12 +223,13 @@ function ConsentCard({ onAccept }: { onAccept(): void }) {
       <dl className="mt-3 space-y-2.5">
         {points.map(([term, detail]) => (
           <div key={term}>
-            <dt className="text-xs font-medium">{term}</dt>
-            <dd className="mt-0.5 text-xs text-muted">{detail}</dd>
+            <dt className="text-[11px] font-medium">{term}</dt>
+            <dd className="mt-0.5 text-[11px] text-muted">{detail}</dd>
           </div>
         ))}
       </dl>
-      <Button variant="primary" className="mt-4 w-full" onClick={onAccept}>
+      <p className="mt-4 text-[12px]">By choosing “Start filtering” you agree to this data being read and used as described.</p>
+      <Button variant="primary" className="mt-2.5 w-full" onClick={onAccept}>
         Start filtering
       </Button>
     </Card>

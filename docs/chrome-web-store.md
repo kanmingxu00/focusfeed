@@ -1,22 +1,15 @@
 # Chrome Web Store submission notes
 
-Build the upload with `npm run zip` → `.output/guestlist-<version>-chrome.zip`.
-
-These notes reflect the store policies as researched on 2026-11-30 (see "What changed in 2026" below). Re-read the
-current Program Policies before submitting; they change.
-
-## Single purpose
-
-Filter YouTube by topic: show only videos that match topics the user wants, and hide videos that match topics the
-user never wants.
+Background for [store-listing.md](store-listing.md), which holds every text to paste into the dashboard. The store
+policies were last read on 2026-12-16. Re-read the current Program Policies before submitting; they change.
 
 ## Permission justifications
 
 | Permission | Why |
 | --- | --- |
-| `storage` | Saves the user's topics, overrides, preferences and local show/hide counters. |
+| `storage` | Saves the user's topics, overrides, preferences, local show/hide counters and the times of recent lookups. |
 | `offscreen` | Hosts the Web Worker that runs the bundled on-device embedding model, off the page's main thread and independent of service-worker suspension (reason: `WORKERS`). |
-| Content scripts on `*://www.youtube.com/*` | Read video titles and metadata on the page and hide or block videos that do not match. No other sites are touched. |
+| Content scripts on `*://www.youtube.com/*` | Read the page address, video titles and metadata on the page, hide or block videos that do not match, and make the requests listed below. No other sites are touched. |
 
 No `host_permissions`, `tabs`, `scripting`, `webRequest` or remote-code permissions are requested.
 
@@ -33,22 +26,25 @@ instantiate the bundled WebAssembly module; nothing is fetched or evaluated from
 
 ## Data usage disclosure
 
-What changed in 2026: since the July 1, 2026 policy update (enforced from August 1, 2026), processing page content
-**locally** counts as handling user data and must be disclosed, with a privacy policy, even when nothing is transmitted.
+Data processed only on the device still counts as handled and must be disclosed, with a privacy policy (user data FAQ,
+question 3). Since the July 1, 2026 policy update (enforced from August 1, 2026) all data collection must be disclosed
+prominently, even when it is closely related to the single purpose.
 
-- In the privacy practices form, tick **Website content**. Nothing else applies: no personally identifiable
-  information, no authentication data, no location, no web history. (FocusFeed does not read comment authors,
-  handles or avatars at all.)
+- In the privacy practices form, tick **Website content** and nothing else. "Web history" was considered: the extension
+  reads the address and title of the videos the user opens, but keeps no list of them. "User activity" means logging
+  clicks, scrolling or keystrokes, which it does not do. (It reads channels' public names and handles, never comment
+  authors or avatars.)
 - Certify: not sold or transferred, not used for unrelated purposes, not used for creditworthiness.
 - Link [PRIVACY.md](../PRIVACY.md) from a public URL on a site you control. It already contains the Limited Use
   statement the policy asks for.
-- In-product disclosure and consent: built in. On first run FocusFeed shows "Before FocusFeed starts" (what it reads,
-  where it is processed, the optional lookups, what is stored) and reads, hides or holds nothing on YouTube until the
-  user chooses **Start filtering**. Google's own documents disagree on whether a store-listing disclosure alone is
-  enough, so both are provided: repeat the same points in the listing description.
+- In-product disclosure and consent: built in. On first run Guestlist shows "Before Guestlist starts" (what it reads,
+  where it is processed, what it asks YouTube for, what is stored, and that choosing **Start filtering** means agreeing)
+  and reads, hides or holds nothing on YouTube until the user chooses it. Google's own documents disagree on whether a
+  store-listing disclosure alone is enough, so both are provided: repeat the same points in the listing description.
 - Storage worth mentioning in the listing: embeddings cached in IndexedDB are keyed by a hash of the text, never by
-  video id; half-typed topics live in `chrome.storage.session` only; one flag (`focusfeed:active`, no data) is kept in
-  YouTube's own site storage so the page can be hidden before it paints.
+  video id; a topic being typed is held in `chrome.storage.session`, and when the popup closes it normally joins the
+  topic list in `chrome.storage.local`; one flag (`focusfeed:active`, no data) is kept in YouTube's own site storage so
+  the page can be hidden before it paints.
 
 ## Requests to YouTube
 
@@ -72,8 +68,9 @@ Design constraints that keep the lookups low-risk, all implemented:
 - rate limited (a small token bucket per tab, transcripts and the opened video's lookups first), at most 30 channel
   feeds per 10 minutes across all tabs, and switched off for an hour in every tab after an HTTP 429 or 403 or three
   redirects in a row;
-- transcripts are never requested for videos the user has not opened, never written to storage, never shown or
-  exported (the start of the open video's transcript is held in memory while it is open).
+- transcripts are never requested for videos the user has not opened, and their text is never written to storage
+  (numbers computed from it are in the embedding cache), never shown or exported. The last one stays in the tab's memory
+  until another is asked for or the tab closes.
 
 Deliberately **not** built, because the risk was judged high: looking up details of videos the user has not opened
 through YouTube's player endpoint, and anything that needs minting attestation tokens or imitating another client.
@@ -81,44 +78,45 @@ Comments are never read: measured on real videos they added about one point of a
 
 ## Things reviewers and YouTube care about
 
-- **Not an ad blocker.** Sponsored cards are left exactly as YouTube rendered them, in every mode; player ads and ad
-  requests are never touched. Do not describe the extension as blocking ads.
-- **Name.** "X for YouTube" is the accepted pattern; "YouTube" must not lead the name or imply affiliation. Say in the
-  listing that the project is independent and not affiliated with YouTube or Google.
-- **"FocusFeed" is already taken** (checked 2026-12-06). Several store listings use the name, two of them YouTube
-  filters by other developers: [FocusFeed — Quiet YouTube](https://chromewebstore.google.com/detail/focusfeed-%E2%80%94-quiet-youtube/mpkmkmaklmnflneklenkndpjmfiionhn)
-  (a word filter for the feed, close to this extension's purpose) and
-  [FocusFeed - Block YouTube Recommendations & Shorts](https://chromewebstore.google.com/detail/pendhjahnpicgjdlchacmneijhmhfojn).
-  Publish under a distinct name.
+- **Not an ad blocker.** Sponsored cards are left exactly as YouTube rendered them, in every mode, and ad requests are
+  never touched. While a video is being checked or is blocked, the whole player is paused and hidden, an ad included. Do
+  not describe the extension as blocking ads.
+- **Name.** "X for YouTube™" is the accepted pattern, with the ™; "YouTube" must not lead the name or imply affiliation.
+  The listing ends with the independence line and the trademark line the branding guidelines ask for.
+- **Guestlist** replaced the first name, FocusFeed, on 2026-12-16: nine store listings already used that name, two of
+  them YouTube filters, and the listing guidelines say to avoid titles similar to existing extensions. A search of the
+  store and the web found no other extension called Guestlist; trademarks were not checked.
 - **Licences.** The package carries `THIRD_PARTY_NOTICES.txt` (every bundled npm package), `ort/LICENSE` (ONNX Runtime,
-  MIT) and `models/Xenova/all-MiniLM-L6-v2/LICENSE` (Apache-2.0), all written by `npm run build`.
+  MIT), `ort/ThirdPartyNotices.txt` (the libraries compiled into it) and
+  `models/Xenova/all-MiniLM-L6-v2/LICENSE` (Apache-2.0), all written by `npm run build`.
 - **Not a downloader, not an engagement tool.** It never downloads media, likes, comments or subscribes.
 
 ## Publisher account
 
-Checked 2026-12-06 against [Register your developer account](https://developer.chrome.com/docs/webstore/register),
+Checked 2026-12-16 against [Register your developer account](https://developer.chrome.com/docs/webstore/register),
+[Set up your account](https://developer.chrome.com/docs/webstore/set-up-account),
 [the review process](https://developer.chrome.com/docs/webstore/review-process) and
 [the August 2026 review update](https://developer.chrome.com/blog/cws-review-updates-2026):
 
-- Register yourself, with an email address you will keep: it cannot be changed once the account exists.
-  Registration is open only in listed countries and has a one-time fee; the official page does not state the amount
-  (third-party guides report US$5).
+- Register yourself, with an email address you will keep: it cannot be changed once the account exists. There is a
+  one-time fee of US$5, and 2-Step Verification must be on before anything can be published.
 - Since August 2026 each publisher account can publish a limited number of extensions, two by default. One is enough
   here.
-- Google says review usually takes a few days and can take a few weeks; new developers, new extensions and large
-  packages take longer. Review times, slow earlier in 2026, were reported back to normal in August.
+- Google says most reviews take a few days and some a few weeks, with a closer look at new developers and new
+  extensions. After three weeks without an answer, contact developer support. Review times, slow earlier in 2026, were
+  reported back to normal in August.
 - The "Featured" badge is being retired, so do not plan around it.
 
 ## Before you submit
 
-- [ ] Choose a name that is not already in the store (see above) and use it everywhere, the manifest included.
-- [ ] Bump `version` in `package.json`.
-- [x] Contact in `PRIVACY.md` (GitHub issues). Its public URL for the listing:
-      <https://github.com/kanmingxu00/focusfeed/blob/main/PRIVACY.md>. Use a dedicated email instead if you prefer.
-- [ ] End the listing description with: "FocusFeed is an independent project, not affiliated with or endorsed by
-      YouTube or Google." 
-- [ ] Take your own store screenshots (1280×800) and a 440×280 promo tile. The images in `docs/screenshots` come from
-      automated test runs and include third-party video titles.
+- [ ] Raise `version` in `package.json`: every upload needs a higher number than the one before, also one that only
+      corrects a draft. The name, the summary and the icon in the package cannot be edited in the dashboard.
 - [ ] Run `npm test`, `npm run test:e2e -- --youtube` and `node tests/e2e/evidence.live.mjs` on the exact build you
       upload.
-- [ ] Expect a longer first review: the package is about 52 MB unpacked and uses WebAssembly.
+- [ ] If the interface changed, take the store pictures again: `node scripts/store-pictures.mjs` writes them to
+      `docs/store`. Screenshots are 1280×800; the 440×280 tile is optional, but extensions without one are shown after
+      those that have it. The images in `docs/screenshots` come from automated test runs and include third-party video
+      titles: do not use them in the store.
+- [ ] Merge to `main` first: the listing links to the [privacy policy](https://github.com/kanmingxu00/focusfeed/blob/main/PRIVACY.md)
+      there, and it must match what the extension does.
+- [ ] Expect a longer first review: the package is about 53 MB unpacked and uses WebAssembly.
